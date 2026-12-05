@@ -357,6 +357,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ovalos": [

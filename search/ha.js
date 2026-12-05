@@ -12803,6 +12803,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
     ]
   ],
   "halle": [
@@ -16401,6 +16407,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Refuerzo de las obligaciones de suministro"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "halla": [
@@ -23579,6 +23597,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de capacidad de las empresas."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "habiles": [
@@ -31259,6 +31289,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-86",
       "Artículo 86. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
     ]
   ],
   "hacersele": [
@@ -31539,6 +31575,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-8",
       "Artículo 8. Derechos y obligaciones del Consorcio en el"
+    ],
+    [
+      "BOE-A-2025-9963",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto y acreditación de la pareja de hec"
     ]
   ],
   "habituales": [
@@ -32183,6 +32225,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Discriminación y dependencia económica."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
     ]
   ],
   "habiendo": [
@@ -33945,6 +33999,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Transmisión de la explotación."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de mantenimiento."
     ]
   ],
   "haciendolo": [
@@ -41979,6 +42045,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-44",
       "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
     ]
   ],
   "hacerlas": [
@@ -42711,6 +42783,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-21",
       "Artículo 21. Seguridad de la información."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos del Certificado de Matrícula."
     ]
   ],
   "haberlos": [
@@ -45133,6 +45211,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Complementos por mínimos."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "habitante": [
@@ -46451,6 +46535,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19",
       "Artículo 19. Bienes y servicios de carácter sanitario y"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "habilitaba": [
@@ -46745,6 +46835,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "habeas": [
@@ -50885,6 +50981,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "habitable": [

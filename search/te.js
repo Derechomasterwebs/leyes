@@ -26563,6 +26563,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-22",
       "Artículo 22. Control de la instalación terminada."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "terminacion": [
@@ -30367,6 +30391,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ter": [
@@ -38827,6 +38863,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-9",
+      "Artículo 9. Pleno."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-11",
+      "Artículo 11. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos competentes para la gestión y exped"
     ]
   ],
   "temporalidad": [
@@ -39697,6 +39757,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Base reguladora."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación."
     ]
   ],
   "tematicamente": [
@@ -41571,6 +41637,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Cálculo de la pensión."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "tesis": [
@@ -41785,6 +41863,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-29",
       "Artículo 29. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "tenido": [
@@ -44215,6 +44299,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Art. 1. Acreditación de la situación legal de desempleo"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "tenidas": [
@@ -44901,6 +45003,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-18",
       "Art. 18. Responsabilidades familiares."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "tejidos": [
@@ -48367,6 +48475,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de Trabajo."
     ]
   ],
   "tecnologicas": [
@@ -49209,6 +49329,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Art. 1. Acreditación de la situación legal de desempleo"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "teniendose": [
@@ -49945,6 +50083,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-21",
       "Artículo 21. De las personas sujetas a la jurisdicción "
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos ante los tribunales y en sus rela"
     ]
   ],
   "tenerla": [
@@ -55153,6 +55297,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-28",
       "Artículo 28. Coordinación en la aprobación y control de"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-10",
+      "Artículo 10. De las medidas preventivas."
     ]
   ],
   "termina": [
@@ -55275,6 +55425,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-21",
       "Artículo 21. Composición, elección y mandato."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tercios": [
@@ -56051,6 +56207,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-32",
+      "Artículo 32. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuestión de confianza."
     ]
   ],
   "terceras": [
@@ -59189,6 +59363,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "telematicamente": [
@@ -62417,6 +62597,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-25",
       "Artículo 25. Régimen de internado o externado."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "testimonio": [
@@ -63393,6 +63579,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios generales de armonización."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "tecnicamente": [
@@ -66293,6 +66485,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen general de aplicación y duración de"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y definiciones"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-7",
+      "Artículo 7. Información al paciente."
     ]
   ],
   "telex": [
@@ -68119,6 +68335,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "tervicies": [
@@ -68833,6 +69055,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "tendido": [
@@ -69831,6 +70059,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "templo": [
@@ -72711,6 +72945,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2025-11070",
+      "title1",
+      "art-1",
+      "Artículo 1. Plantilla reglamentaria."
     ]
   ],
   "telepresencia": [
@@ -73901,6 +74141,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-21",
       "Artículo 21. Funciones de las Delegaciones de Economía "
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-8",
+      "Artículo 8. Épocas de peligro."
     ]
   ],
   "temprana": [
@@ -74281,6 +74527,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Departamento de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-7",
+      "Artículo 7. Seguimiento y notificación de las políticas"
     ]
   ],
   "teledeteccion": [
@@ -74593,6 +74851,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-122",
       "Artículo 122. Centro Nacional de Información Geográfica"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
     ]
   ],
   "tensiones": [
@@ -74775,6 +75039,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-35",
       "Artículo 35. La red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de una línea de avales para la c"
     ]
   ],
   "tenedora": [
@@ -74971,6 +75241,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
     ]
   ],
   "tenian": [
@@ -75141,6 +75441,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-43",
       "Artículo 43. Insuficiencia de cobertura de riesgos por "
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-9",
+      "Artículo 9. Expedición de duplicados."
     ]
   ],
   "tenderse": [
@@ -75991,6 +76297,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Adecuación normativa."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-11",
+      "Artículo 11. Pruebas de aceptación del equipamiento, es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de mantenimiento."
     ]
   ],
   "telefonico": [
@@ -76873,6 +77215,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-37",
       "Artículo 37. Cese del ingreso."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
     ]
   ],
   "terrazas": [
@@ -81385,6 +81751,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
     ]
   ],
   "tejas": [
@@ -81699,6 +82071,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-47",
       "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
     ]
   ],
   "teorias": [
@@ -82325,6 +82709,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-48",
+      "Artículo 48. Ámbito territorial."
     ]
   ],
   "termia": [
@@ -83177,6 +83567,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tenerlo": [
@@ -87881,6 +88277,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
+    ]
+  ],
+  "terpenofenoles": [
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "terres": [
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-48",
+      "Artículo 48. Ámbito territorial."
+    ]
+  ],
+  "temporaria": [
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-7",
+      "Artículo 7. Importe total del ajuste por impuestos dife"
     ]
   ]
 };

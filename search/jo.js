@@ -2633,6 +2633,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-23",
       "Artículo 23. Dependencia académica del alumnado en los "
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-9",
+      "Artículo 9. Jornada de trabajo."
     ]
   ],
   "joven": [

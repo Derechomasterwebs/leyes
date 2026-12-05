@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-5",
       "Artículo 5"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-84",
+      "Artículo 84. Ámbito y competencia."
     ]
   ],
   "vulnerar": [
@@ -691,6 +697,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-29",
       "Artículo 29. Prácticas agresivas por acoso."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-57",
+      "Artículo 57. Pérdida de la condición de persona colegia"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-6",
+      "Artículo 6. Tratamiento de créditos fiscales."
     ]
   ],
   "vulnera": [
@@ -753,6 +771,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-20",
       "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "vulneracion": [
@@ -1451,6 +1475,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-22",
       "Artículo 22. Seguridad del suministro."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title9",
+      "art-32",
+      "Artículo 32. Inspección."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-9",
+      "Artículo 9. Toma de conciencia y de respeto a los perro"
     ]
   ],
   "vulneraciones": [
@@ -1507,6 +1543,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección del derecho de defensa."
     ]
   ],
   "vulnerables": [
@@ -2837,6 +2879,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title5",
+      "art-27",
+      "Artículo 27. Concesión."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title5",
+      "art-29",
+      "Artículo 29. Validez de la matrícula de prueba."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
     ]
   ],
   "vuelo": [
@@ -5055,6 +5121,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-14",
       "Art. 14. Reconocimiento de un nuevo derecho."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-6",
+      "Artículo 6. Tratamiento de créditos fiscales."
     ]
   ],
   "vulnerada": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2025-9963 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2025-9963"] = {
+  "idBoe": "BOE-A-2025-9963",
+  "titulo": "Real Decreto 396/2025, de 20 de mayo, por el que se regula el pasaporte de servicio.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20250520",
+  "fechaPublicacion": "20250521",
+  "fechaVigencia": "20250522",
+  "fechaActualizacionBoe": "20251220T185944Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2025/05/20/396",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Pasaporte de servicio.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9963/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Competencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9963/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Supuestos en que cabe la expedición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9963/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Concepto y acreditación de la pareja de hecho.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9963/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Período de validez.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9963/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Devolución de pasaportes.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-9963/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

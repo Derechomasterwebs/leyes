@@ -22,5 +22,19 @@ window.BOE_SEARCH_SHARDS["ax"] = {
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
     ]
+  ],
+  "axis": [
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
+    ]
   ]
 };

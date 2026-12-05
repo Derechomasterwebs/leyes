@@ -6267,6 +6267,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-17",
       "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "utilizaran": [
@@ -8831,6 +8849,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-6",
+      "Artículo 6. Fecha de aplicación para fines estadísticos"
     ]
   ],
   "utilicen": [
@@ -15601,6 +15631,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizandolas": [
@@ -15957,6 +15993,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizaciones": [
@@ -16187,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-244-sexies",
       "Artículo 244 sexies. Catálogo Nacional de Reservas Hidr"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
     ]
   ],
   "utillaje": [

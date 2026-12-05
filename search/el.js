@@ -6545,6 +6545,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudios en centros docentes de otros país"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Subdirección General de Dir"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "elaboracion": [
@@ -18985,6 +19003,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-17",
       "Artículo 17. El Departamento de Documentación y Difusió"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
     ]
   ],
   "elaborada": [
@@ -19593,6 +19623,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-22",
       "Artículo 22. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
     ]
   ],
   "electronicas": [
@@ -24579,6 +24627,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-40",
       "Artículo 40. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-8",
+      "Artículo 8. Elaboración de fórmulas magistrales tipific"
     ]
   ],
   "elegir": [
@@ -26169,6 +26223,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección y procedimiento."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas Académicas Correspondientes Extra"
     ]
   ],
   "electorales": [
@@ -27343,6 +27409,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido del Plan Estadístico Nacional 202"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
     ]
   ],
   "electoral": [
@@ -31875,6 +31947,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición del Pleno."
     ]
   ],
   "electronicamente": [
@@ -34103,6 +34187,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-5",
+      "Artículo 5. Dotaciones del Fondo de Reserva de la Segur"
     ]
   ],
   "elegira": [
@@ -34609,6 +34699,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité mixto de los Ministerios e Industria"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición del Pleno."
     ]
   ],
   "els": [
@@ -36131,6 +36233,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de protección del puerto."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
     ]
   ],
   "eleven": [
@@ -40517,6 +40625,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-45",
       "Artículo 45. Manuales del sistema."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "electromagneticos": [
@@ -41149,6 +41263,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección y procedimiento."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-59",
+      "Artículo 59. Deberes de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de las personas Académicas."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-18",
+      "Artículo 18. Las Secciones."
     ]
   ],
   "elevados": [
@@ -41547,6 +41697,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "elevando": [
@@ -44655,6 +44823,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
     ]
   ],
   "elusion": [
@@ -45055,6 +45235,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-ocho-la-comision-de-coordinacion-de-la-funcion-publ",
       "Artículo ocho. La Comisión de Coordinación de la Funció"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "eliminarse": [
@@ -45105,6 +45291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-3",
+      "Artículo 3. Desajuste en los ejercicios económicos o fi"
     ]
   ],
   "elevandose": [
@@ -45821,6 +46013,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Prácticas prohibidas en los mostos de manza"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Catálogo de sí"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-6",
+      "Artículo 6. Tratamiento de créditos fiscales."
     ]
   ],
   "eliminado": [
@@ -46195,6 +46399,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-37",
       "Artículo 37. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "elevarle": [
@@ -47367,6 +47577,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-22",
       "Artículo 22. Optimización del procedimiento de tramitac"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-6",
+      "Artículo 6. Simplificación de la tramitación en el alma"
     ]
   ],
   "electrointensivas": [
@@ -47511,6 +47733,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-65",
       "Artículo 65. Limitación de la exención sobre dividendos"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "elaboradoras": [
@@ -47903,6 +48131,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-25",
+      "Artículo 25. Moción de censura."
     ]
   ],
   "elisa": [
@@ -48529,6 +48763,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento para la calificación y revisi"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "elasticidad": [
@@ -48843,6 +49083,28 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Estado de salud de los buceadores."
+    ]
+  ],
+  "elt": [
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-24",
+      "Artículo 24. Cancelación de la matrícula."
+    ]
+  ],
+  "elp": [
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
     ]
   ]
 };

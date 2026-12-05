@@ -6069,6 +6069,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-30",
       "Artículo 30. Inspecciones iniciales."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantizan": [
@@ -6479,6 +6485,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-18",
       "Artículo 18. Condiciones de los equipos y materiales."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "garantizara": [
@@ -10527,6 +10539,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-14",
+      "Artículo 14. Garantías del profesional de la abogacía."
     ]
   ],
   "garantizando": [
@@ -12945,6 +12963,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-6",
+      "Artículo 6. Determinación del riesgo zoosanitario."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones del titular de la explotación "
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-8",
+      "Artículo 8. Funciones y responsabilidades del profesion"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones de la autoridad competente."
     ]
   ],
   "ganado": [
@@ -17973,6 +18027,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "garantizado": [
@@ -23293,6 +23353,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12. Navegaciones de interés público garantizad"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de mantenimiento."
     ]
   ],
   "garante": [
@@ -27011,6 +27077,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-27",
       "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-6",
+      "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-11",
+      "Artículo 11. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "gama": [
@@ -31443,6 +31533,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "galisancho": [
@@ -31665,6 +31767,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ganen": [
@@ -31689,6 +31797,56 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-22",
       "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ]
+  ],
+  "gastrostomia": [
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ]
+  ],
+  "galardonada": [
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-95",
+      "Artículo 95. Categorías."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-8",
+      "Artículo 8. Periodicidad e imposición de la condecoraci"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de Concesiones de la Orden del Mér"
+    ]
+  ],
+  "galardon": [
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-12",
+      "Artículo 12. Personas Académicas de Honor."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-13",
+      "Artículo 13. Personas Académicas Correspondientes Insti"
+    ]
+  ],
+  "gamos": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

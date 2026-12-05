@@ -15713,6 +15713,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-44",
       "Artículo 44. Dirección General de Seguros."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "porten": [
@@ -26315,6 +26321,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "portal": [
@@ -29451,6 +29463,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-66",
       "Artículo 66. Relaciones con las regiones europeas."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Europa Occidental, Ce"
     ]
   ],
   "porcinos": [
@@ -31811,6 +31829,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "porcinas": [
@@ -33551,6 +33575,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-38",
       "Artículo 38. Traslado de las oposiciones al titular de "
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "potestativamente": [
@@ -33907,6 +33937,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos contra actos del Consejo General."
     ]
   ],
   "pondran": [
@@ -36171,6 +36207,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Subdirección General de Dir"
     ]
   ],
   "positiva": [
@@ -37147,6 +37189,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
     ]
   ],
   "porcentajes": [
@@ -38933,6 +38981,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-31",
       "Artículo 31. Publicación de la solicitud y del informe "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "posterioridad": [
@@ -41647,6 +41701,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación profesional."
     ]
   ],
   "poniendolo": [
@@ -44233,6 +44299,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-10",
+      "Artículo 10. Pruebas genéticas."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-15",
+      "Artículo 15. Devolución del salvoconducto."
     ]
   ],
   "potenciara": [
@@ -45149,6 +45227,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Oficina de Asuntos Económicos y G-20."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado para la Unión Europea."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
     ]
   ],
   "politicos": [
@@ -47301,6 +47421,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-12",
       "Artículo 12. Profesorado titular."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-15",
+      "Artículo 15. Devolución del salvoconducto."
     ]
   ],
   "pobreza": [
@@ -47687,6 +47813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-17",
+      "Artículo 17. Planificación de la política de prevención"
     ]
   ],
   "populares": [
@@ -51865,6 +51997,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-10",
+      "Artículo 10. Pruebas genéticas."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-21",
+      "Artículo 21. Exhibiciones."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title6",
+      "art-22",
+      "Artículo 22. Circulación en el mercado de la Unión Euro"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "poseer": [
@@ -54815,6 +54983,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-21",
       "Artículo 21. Seguridad de la información."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-6",
+      "Artículo 6. Tratamiento de créditos fiscales."
     ]
   ],
   "ponderado": [
@@ -58597,6 +58777,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title12",
       "art-107",
       "Artículo 107. Representación en el ámbito de las invenc"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "porcentual": [
@@ -59801,6 +59987,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-52",
       "Artículo 52. Presentación de ofertas y adjudicación del"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ponderaciones": [
@@ -60275,6 +60479,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
     ]
   ],
   "pormenorizado": [
@@ -61121,6 +61337,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "postor": [
@@ -61605,6 +61833,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Subsecretaría de Juventud e Infancia."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y seguimiento con las comunida"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "ponerla": [
@@ -64937,6 +65195,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Aprobación y publicación de los precios de "
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "portugues": [
@@ -65975,6 +66239,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-29",
       "Artículo 29. Recompensas."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-9",
+      "Artículo 9. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Integración y Coordin"
     ]
   ],
   "poseido": [
@@ -66585,6 +66873,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-6",
       "Artículo 6. Coordinadores y Coordinadoras Docentes."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-17",
+      "Artículo 17. La Presidencia."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "potenciarse": [
@@ -67847,6 +68147,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-11",
       "Artículo 11. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligaciones contables."
     ]
   ],
   "poseera": [
@@ -69105,6 +69411,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-30",
       "Artículo 30. Actos administrativos y resoluciones de la"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-27",
+      "Artículo 27. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos de la organización de producción."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title7",
+      "art-40",
+      "Artículo 40. Disposiciones comunes sobre procedimiento "
     ]
   ],
   "poblada": [
@@ -69939,6 +70275,66 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title15",
       "art-319",
       "Artículo 319."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-16",
+      "Artículo 16. Matrícula definitiva."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-17",
+      "Artículo 17. Certificado de Matrícula definitivo."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-18",
+      "Artículo 18. Vigencia del Certificado de Matrícula."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-22",
+      "Artículo 22. Cambio de titularidad registral."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-26",
+      "Artículo 26. Cancelación de la matrícula de oficio."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-21",
+      "Artículo 21. Almacenamiento y traslado de neumáticos al"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "posgrado": [
@@ -70743,6 +71139,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
     ]
   ],
   "potencien": [
@@ -71757,6 +72165,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Plazo y validez de los procedimientos de di"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
     ]
   ],
   "portamerica": [
@@ -72713,6 +73127,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pormenorizada": [
@@ -73549,6 +73969,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los productores y poseedor"
     ]
   ],
   "postores": [
@@ -74225,6 +74657,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
     ]
   ],
   "poligonal": [
@@ -75035,6 +75473,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-36",
       "Artículo 36. Suelo público disponible para vivienda."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
     ]
   ],
   "postcombustion": [
@@ -75743,6 +76187,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-30",
       "Artículo 30. Desarrollo."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "posidonia": [
@@ -76089,6 +76539,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-28",
       "Artículo 28. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-10",
+      "Artículo 10. Farmacovigilancia."
     ]
   ],
   "pornografia": [
@@ -76415,6 +76871,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "pormenores": [
@@ -77901,6 +78363,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Comunicación pública."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General de Comunicación, Diploma"
     ]
   ],
   "postumos": [
@@ -79695,6 +80163,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades y categorías."
     ]
   ],
   "ponderables": [
@@ -79719,6 +80193,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-66",
       "Artículo 66. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ],
   "portadora": [
@@ -79807,6 +80287,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-6",
+      "Artículo 6. Exigencias básicas de seguridad en caso de "
     ]
   ],
   "poliny": [
@@ -79871,6 +80357,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-25",
+      "Artículo 25. Dirección General de Diplomacia Económica."
     ]
   ],
   "polimerizacion": [
@@ -80577,6 +81075,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-43",
       "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "poseerlas": [
@@ -81633,6 +82137,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-9",
       "Artículo 9. Formato y contenido."
+    ]
+  ],
+  "power": [
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ]
 };

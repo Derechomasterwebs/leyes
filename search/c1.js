@@ -304,5 +304,13 @@ window.BOE_SEARCH_SHARDS["c1"] = {
       "art-8",
       "Artículo 8. Características de los productos terminados"
     ]
+  ],
+  "c199": [
+    [
+      "BOE-A-2025-6597",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de las fechas de consumo p"
+    ]
   ]
 };

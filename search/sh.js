@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title8",
       "art-49",
       "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "shore": [
@@ -65,6 +71,22 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ]
+  ],
+  "shp": [
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ]
+  ],
+  "shocks": [
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe de Evaluación de las medidas para "
     ]
   ]
 };

@@ -7701,6 +7701,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "anuales": [
@@ -13255,6 +13261,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-82",
       "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-6",
+      "Artículo 6. Naturaleza."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-5",
+      "Artículo 5. Dotaciones del Fondo de Reserva de la Segur"
     ]
   ],
   "anulacion": [
@@ -14703,6 +14721,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2025-20696",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción de la edad de jubilación."
     ]
   ],
   "analizar": [
@@ -17141,6 +17165,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-15",
+      "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-16",
+      "Artículo 16. Auditoría."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "anticipar": [
@@ -19723,6 +19783,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-25",
+      "Artículo 25. Cancelación de la matrícula a instancia de"
     ]
   ],
   "anomalias": [
@@ -20157,6 +20223,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-144",
       "Artículo 144. Inspecciones."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
     ]
   ],
   "anuncios": [
@@ -22355,6 +22427,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title14",
       "art-317",
       "Artículo 317."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-25",
+      "Artículo 25. Cancelación de la matrícula a instancia de"
     ]
   ],
   "anuncio": [
@@ -23367,6 +23445,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Contratos de servicio."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinación de los excedentes de las enti"
     ]
   ],
   "anulados": [
@@ -24237,6 +24321,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ],
   "anexos": [
@@ -30391,6 +30481,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-13",
+      "Artículo 13. De los indicadores de medidas preventivas."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "anulabilidad": [
@@ -30939,6 +31041,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-67",
       "Artículo 67. Datos estadísticos."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos ante los tribunales y en sus rela"
     ]
   ],
   "anualidades": [
@@ -37687,6 +37795,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-38",
       "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinación de los excedentes de las enti"
     ]
   ],
   "antiguo": [
@@ -38151,6 +38265,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-4",
+      "Artículo 4. Persona titular de la Intervención General "
     ]
   ],
   "analoga": [
@@ -44661,6 +44781,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-28",
       "Artículo 28. Ausencia del alumnado del centro docente."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ],
   "anejas": [
@@ -45987,6 +46113,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-25",
       "Artículo 25. Titulares y usuarios."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
     ]
   ],
   "analizadas": [
@@ -48311,6 +48443,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Pago y devolución."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
     ]
   ],
   "anunciados": [
@@ -49327,6 +49465,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-45",
       "Artículo 45. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-8",
+      "Artículo 8. Épocas de peligro."
     ]
   ],
   "antiguedades": [
@@ -50103,6 +50259,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Cobertura financiera subsidiaria para la at"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-32",
+      "Artículo 32. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuestión de confianza."
     ]
   ],
   "anomalo": [
@@ -50141,6 +50309,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "analizada": [
@@ -50305,6 +50479,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de reembolso del pago de la "
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las estrategias marinas de se"
     ]
   ],
   "anadidos": [
@@ -51197,6 +51377,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-18",
       "Artículo 18. Recuperación de las inversiones, o su valo"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-12",
+      "Artículo 12. De las modalidades de ejecución de los tra"
     ]
   ],
   "anadirla": [
@@ -51763,6 +51949,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Europa Occidental, Ce"
     ]
   ],
   "anularan": [
@@ -52495,6 +52687,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-72",
       "Artículo 72. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-11",
+      "Artículo 11. Coordinación con el Registro de Bienes Mue"
     ]
   ],
   "anotada": [
@@ -53811,6 +54009,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-150",
       "Artículo 150. Disposiciones comunes a los sistemas comu"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "anularse": [
@@ -54555,6 +54759,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "animacion": [
@@ -55293,6 +55503,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-137",
       "Artículo 137"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "ancianidad": [
@@ -55713,6 +55929,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. La Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y seguimiento con las comunida"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "anticipen": [
@@ -56663,6 +56891,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de la comunicación de información "
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "anularlos": [
@@ -56707,6 +56941,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-313",
       "Artículo 313. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-8",
+      "Artículo 8. Tratamiento de los impuestos cubiertos ajus"
     ]
   ],
   "anticresis": [
@@ -56837,6 +57077,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-149",
       "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
     ]
   ],
   "aniversario": [
@@ -57831,6 +58077,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "andamios": [
@@ -59737,6 +59989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-22",
       "Artículo 22. Acuerdos con otros operadores para la fina"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
     ]
   ],
   "anillas": [
@@ -61331,6 +61589,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
     ]
   ],
   "antropogenicas": [
@@ -61641,6 +61905,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-10",
       "Artículo 10. Garantías de la financiación reembolsable "
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-15",
+      "Artículo 15. Análisis de riesgo y registro y análisis d"
     ]
   ],
   "ana": [
@@ -62125,6 +62395,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-120",
       "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "antropologia": [
@@ -62229,6 +62505,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "anticiparon": [
@@ -62405,6 +62687,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-77",
       "Artículo 77. Límite de circulación de moneda metálica."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Contenido del Documento Nacional de Identi"
     ]
   ],
   "anotandolo": [
@@ -62961,6 +63249,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-118",
       "Artículo 118. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y alcance."
     ]
   ],
   "analogias": [
@@ -63097,6 +63391,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
     ]
   ],
   "antropizacion": [
@@ -63275,6 +63587,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de los propietarios o criadore"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "anteponiendo": [
@@ -63365,6 +63683,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
     ]
   ],
   "antisepticos": [
@@ -64527,6 +64851,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-122",
       "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "anticipatorias": [
@@ -65223,6 +65553,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "antipanico": [
@@ -65253,6 +65595,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-13",
       "Artículo 13. Cometidos de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "antieconomico": [
@@ -65573,6 +65921,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-21",
       "Artículo 21. De las personas sujetas a la jurisdicción "
+    ]
+  ],
+  "antropogenos": [
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "andinos": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
     ]
   ]
 };

@@ -1515,6 +1515,96 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-23423",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los productores y poseedor"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-20",
+      "Artículo 20. Tratamiento de neumáticos al final de su v"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de los convenios o acuerdo"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "jerarquica": [
@@ -2227,6 +2317,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-46",
       "Artículo 46. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
     ]
   ],
   "jerarquico": [
@@ -4871,6 +4967,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
     ]
   ],
   "jergas": [

@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title9",
       "art-91",
       "Artículo 91. Rectificación de los asientos por procedim"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "lgtbifobia": [

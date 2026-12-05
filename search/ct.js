@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title7",
       "art-60",
       "Artículo 60. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad reglamentaria."
     ]
   ],
   "cts": [

@@ -57,6 +57,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title4",
       "art-13",
       "Artículo 13. Límite máximo de inversión anual en la red"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
     ]
   ],
   "pnacc": [
@@ -65,6 +71,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title6",
       "art-17",
       "Artículo 17. Adaptación al Cambio Climático."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-7",
+      "Artículo 7. Seguimiento y notificación de las políticas"
     ]
   ],
   "pnot": [
@@ -177,6 +189,18 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title4",
       "art-18",
       "Artículo 18. Mesa de ordenación de los sectores ganader"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
     ]
   ]
 };

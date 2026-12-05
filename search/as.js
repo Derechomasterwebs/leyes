@@ -6115,6 +6115,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-48",
       "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2025-23423",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "asignarse": [
@@ -7981,6 +7993,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2025-12861",
+      "title1",
+      "art-6",
+      "Artículo 6. Dependencia funcional del personal destinad"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, suspensión y pérdida de la "
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura central."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "asigna": [
@@ -8523,6 +8565,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-17",
       "Artículo 17. Derechos y deberes del personal docente."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-8",
+      "Artículo 8. Funciones y responsabilidades del profesion"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
     ]
   ],
   "asignados": [
@@ -10243,6 +10297,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-22",
       "Artículo 22. Carácter de los cargos."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Subdirección General de Int"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Subdirección General de Dir"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de la Subdirección General de Aud"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Subdirección General de Con"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de la Subdirección General de Or"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-12",
+      "Artículo 12. Intervenciones delegadas y Unidades territ"
     ]
   ],
   "asumidas": [
@@ -21805,6 +21907,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Departamentos Docentes."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-18",
+      "Artículo 18. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-25",
+      "Artículo 25. Vocalías de la Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de actuación de los profesionales "
     ]
   ],
   "asumidos": [
@@ -26193,6 +26319,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-43",
       "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-4",
+      "Artículo 4. Marcas de nacionalidad y matrícula."
     ]
   ],
   "aspecto": [
@@ -33529,6 +33661,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-34",
       "Artículo 34. Evaluación académica del alumnado."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
     ]
   ],
   "asignaturas": [
@@ -34131,6 +34269,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
     ]
   ],
   "asociadas": [
@@ -36839,6 +36989,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. Recepción de la solicitud y remisión a la "
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-20",
+      "Artículo 20. Matricula provisional."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-7",
+      "Artículo 7. Inscripción de los productores de neumático"
     ]
   ],
   "asalariados": [
@@ -37605,6 +37767,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-63",
+      "Artículo 63. Otras comunicaciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "ascendientes": [
@@ -43995,6 +44169,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-155",
       "Artículo 155"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas básicas de funcionamiento."
     ]
   ],
   "asamblea": [
@@ -45259,6 +45445,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-22",
+      "Artículo 22. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-74",
+      "Artículo 74. Presidencia."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones del titular de la explotación "
     ]
   ],
   "asunto": [
@@ -47929,6 +48133,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-3",
+      "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos de los colegiados y colegiadas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-59",
+      "Artículo 59. Deberes de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de funcionamiento."
     ]
   ],
   "asistir": [
@@ -49205,6 +49433,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-15",
+      "Artículo 15. Garantías del encargo profesional."
     ]
   ],
   "asistentes": [
@@ -53795,6 +54029,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y principios generales de "
     ]
   ],
   "asesorar": [
@@ -55805,6 +56045,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Departamento de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
     ]
   ],
   "asesoria": [
@@ -56305,6 +56563,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
     ]
   ],
   "aspira": [
@@ -58683,6 +58947,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title16",
       "art-328",
       "Artículo 328."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado para la Unión Europea."
     ]
   ],
   "asociativas": [
@@ -59069,6 +59339,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-14",
       "Artículo 14. Amortización del inmovilizado material de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asociativa": [
@@ -59287,6 +59563,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Explotaciones asociativas."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones del titular de la explotación "
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones de la autoridad competente."
     ]
   ],
   "asesora": [
@@ -59547,6 +59835,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-47",
       "Artículo 47. Organización de la Comisión Asesora."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura central."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión financiera del Fondo de Reserva de "
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Asesora de Inversiones del Fondo d"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Seguimiento del Fondo de Reser"
     ]
   ],
   "asociarse": [
@@ -65967,6 +66285,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-30",
       "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Comité Interministerial."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de sustituciones."
     ]
   ],
   "asignando": [
@@ -69563,6 +69905,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 56 de la Ley 31/2"
     ]
   ],
   "astillado": [
@@ -70603,6 +70951,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-135",
       "Artículo 135."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Integración y Coordin"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-22",
+      "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-12",
+      "Artículo 12. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-15",
+      "Artículo 15. Devolución del salvoconducto."
     ]
   ],
   "ascendiente": [
@@ -72385,6 +72757,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de ejercicio del control interno"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos económicos."
     ]
   ],
   "ascienda": [
@@ -74401,6 +74779,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "astronomicas": [
@@ -75009,6 +75393,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-11",
       "Artículo 11. La Secretaría del Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
     ]
   ],
   "asegurandose": [
@@ -75125,6 +75515,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "aseis": [
@@ -76765,6 +77161,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Artículo 18. Celebración de la comparecencia."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-17",
+      "Artículo 17. La Presidencia."
     ]
   ],
   "asequibles": [
@@ -77033,6 +77435,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-51",
       "Artículo 51. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "asignandole": [
@@ -77363,6 +77771,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "astillero": [
@@ -78941,6 +79367,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de actuación de los profesionales "
     ]
   ],
   "asignandose": [
@@ -79091,6 +79523,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Coordinadores y Coordinadoras Docentes."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
     ]
   ],
   "asilada": [
@@ -79575,6 +80013,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la elección, renuncia y sustituci"
     ]
   ],
   "asocian": [
@@ -80151,6 +80595,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "asimilaciones": [
@@ -80545,6 +80995,94 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ]
+  ],
+  "ascensional": [
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "asincrona": [
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ]
+  ],
+  "astronomicos": [
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ]
+  ],
+  "astronomico": [
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ]
+  ],
+  "assistance": [
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ]
+  ],
+  "asienten": [
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-75",
+      "Artículo 75. Secretaría."
+    ]
+  ],
+  "asnos": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "ask": [
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
+    ]
+  ],
+  "asean": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
+    ]
+  ],
+  "asem": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
+    ]
+  ],
+  "asiatico": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ]
 };

@@ -621,6 +621,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-23",
       "Artículo 23. Mercado de producción. Sistema de ofertas "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligación del cálculo de la huella de car"
     ]
   ],
   "homologaciones": [
@@ -2561,6 +2573,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-26",
+      "Artículo 26. Indemnización por daños y perjuicios en lo"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
     ]
   ],
   "hora": [
@@ -6823,6 +6853,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "homologara": [
@@ -7691,6 +7733,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Aprobación y publicación de los precios de "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "hoja": [
@@ -10325,6 +10373,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "honor": [
@@ -10933,6 +10987,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de datos por comunidades autónom"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de las personas Académicas."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-12",
+      "Artículo 12. Personas Académicas de Honor."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title5",
+      "art-20",
+      "Artículo 20. Sesiones."
     ]
   ],
   "horario": [
@@ -12599,6 +12701,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el otorgamiento de la licen"
     ]
   ],
   "hospitalizacion": [
@@ -12871,6 +12985,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-14",
+      "Artículo 14. Garantías del profesional de la abogacía."
     ]
   ],
   "hospitalizados": [
@@ -13337,6 +13457,96 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los laboratorios farmacéuti"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-8",
+      "Artículo 8. Elaboración de fórmulas magistrales tipific"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de dispensación y seguimiento f"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidad del técnico superior en ra"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-11",
+      "Artículo 11. Pruebas de aceptación del equipamiento, es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-16",
+      "Artículo 16. Auditoría."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-17",
+      "Artículo 17. Formación continuada de los profesionales."
     ]
   ],
   "hospitalizado": [
@@ -14081,6 +14291,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-16",
       "Artículo 16. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-9",
+      "Artículo 9. Catálogo de medios y recursos."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title5",
+      "art-10",
+      "Artículo 10. Controles sobre el terreno y mecanismos de"
     ]
   ],
   "homogeneizar": [
@@ -14635,6 +14863,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25. Bienes y servicios de naturaleza turística"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los consumidores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "homofobia": [
@@ -14945,6 +15227,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-56",
       "Artículo 56. Compatibilidad de pensiones en favor de fa"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los consumidores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "honorabilidad": [
@@ -16041,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-35",
       "Artículo 35. Desplazamientos para consulta médica o ing"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
     ]
   ],
   "honorables": [
@@ -17331,6 +17637,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-36",
       "Artículo 36. Retribuciones de los funcionarios de Cuerp"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "horizontal": [
@@ -20009,6 +20321,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones de aplicación de la ayuda para"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
     ]
   ],
   "hospedaje": [
@@ -20525,6 +20849,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title22",
       "art-454",
       "Art. 454."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ],
   "horarias": [
@@ -21217,6 +21553,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General para África."
     ]
   ],
   "honorario": [
@@ -21499,6 +21841,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-14",
       "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "homologuen": [
@@ -22219,6 +22567,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-22",
       "Artículo 22. Carácter de los cargos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-54",
+      "Artículo 54. Clases de personas colegiadas."
     ]
   ],
   "homologo": [
@@ -23021,6 +23375,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17. Compensaciones económicas."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-22",
+      "Artículo 22. Dirección General de Españoles en el Exter"
     ]
   ],
   "homologos": [
@@ -23507,6 +23867,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-74",
       "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de actuación de los profesionales "
     ]
   ],
   "hollin": [
@@ -24023,6 +24389,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-28-ter",
       "Artículo 28 ter. Medidas para garantizar el derecho a l"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "hongos": [
@@ -24747,6 +25119,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Nombramiento de la misma persona por un te"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la obtención del pasaporte provis"
     ]
   ],
   "homotetica": [

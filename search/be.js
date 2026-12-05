@@ -5817,6 +5817,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento."
     ]
   ],
   "beneficas": [
@@ -6059,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-132",
       "Artículo 132. Administraciones de Lotería y Despachos d"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "benefico": [
@@ -9389,6 +9407,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-20",
       "Artículo 20. Financiación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos de los colegiados y colegiadas."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas urgentes para hacer frente a las pe"
     ]
   ],
   "beneficiado": [
@@ -10773,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-44",
       "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "beca": [

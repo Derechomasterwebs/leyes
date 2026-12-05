@@ -11115,6 +11115,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "nacera": [
@@ -14037,6 +14043,90 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los laboratorios farmacéuti"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y notificación del apoyo financ"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación Nacional de España e Informe b"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Naciones Unidas, Organ"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
     ]
   ],
   "navarra": [
@@ -15807,6 +15897,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-107",
       "Artículo 107. Representación en el ámbito de las invenc"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "nace": [
@@ -16049,6 +16145,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-5",
+      "Artículo 5. Fecha de aplicación de la CNAE-2025 en las "
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-8",
+      "Artículo 8. Cambios en la estructura de la CNAE-2025."
     ]
   ],
   "navegado": [
@@ -17391,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "narraran": [
@@ -18261,6 +18381,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
     ]
   ],
   "nazantini": [
@@ -19417,6 +19543,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ]
+  ],
+  "national": [
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ]
+  ],
+  "narrativas": [
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ]
 };

@@ -15,6 +15,18 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-15",
+      "Artículo 15. Registro de comercialización."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-16",
+      "Artículo 16. Identificación y trazabilidad de los produ"
     ]
   ],
   "udes": [

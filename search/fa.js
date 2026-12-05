@@ -5997,6 +5997,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "favorables": [
@@ -6845,6 +6851,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Bienes y servicios de carácter social, asi"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-25",
+      "Artículo 25. Moción de censura."
     ]
   ],
   "favorecer": [
@@ -8115,6 +8127,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title5",
+      "art-14",
+      "Artículo 14. Programas especiales de inspección."
     ]
   ],
   "facultada": [
@@ -8435,6 +8453,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-79",
       "Artículo 79. Sector público."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "facturar": [
@@ -20419,6 +20443,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "fase": [
@@ -22933,6 +22963,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y cooperación en la aplicación"
     ]
   ],
   "facilitara": [
@@ -24041,6 +24077,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-151",
       "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title5",
+      "art-26",
+      "Artículo 26. Inspección y control."
     ]
   ],
   "factores": [
@@ -26375,6 +26417,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-47",
       "Artículo 47. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title8",
+      "art-30",
+      "Artículo 30. Sistema de vigilancia."
     ]
   ],
   "facilitado": [
@@ -29565,6 +29613,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-11070",
+      "title1",
+      "art-1",
+      "Artículo 1. Plantilla reglamentaria."
     ]
   ],
   "facultadas": [
@@ -36817,6 +36877,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligaciones contables."
     ]
   ],
   "faculta": [
@@ -38855,6 +38921,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-40",
       "Artículo 40. Servicios con armas de fuego."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de gestión."
     ]
   ],
   "fabricaciones": [
@@ -39201,6 +39273,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-29",
       "Artículo 29. Prácticas agresivas por acoso."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "favoritismo": [
@@ -42947,6 +43025,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title6",
+      "art-23",
+      "Artículo 23. Exportación."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title9",
+      "art-32",
+      "Artículo 32. Inspección."
     ]
   ],
   "fabricado": [
@@ -43213,6 +43303,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-14",
       "Artículo 14. Venta con pérdida."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por centros sanita"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "facturacion": [
@@ -44301,6 +44403,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "fabrica": [
@@ -45503,6 +45629,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-77",
       "Artículo 77. Límite de circulación de moneda metálica."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos."
     ]
   ],
   "falte": [
@@ -47959,6 +48109,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-11",
+      "Artículo 11. Características de la tarjeta soporte."
     ]
   ],
   "factico": [
@@ -49885,6 +50041,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Adecuación normativa."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-12",
+      "Artículo 12. Personas Académicas de Honor."
     ]
   ],
   "faltando": [
@@ -50365,6 +50539,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-32",
       "Artículo 32. Deberes de las autoridades, funcionarios y"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "facilitados": [
@@ -51087,6 +51273,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Prueba del ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-4",
+      "Artículo 4. Difusión."
     ]
   ],
   "fallado": [
@@ -52101,6 +52293,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "faltaren": [
@@ -52897,6 +53095,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección del derecho de defensa."
     ]
   ],
   "favorecen": [
@@ -53419,6 +53623,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "falseen": [
@@ -55321,6 +55531,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
     ]
   ],
   "fabricarse": [
@@ -55937,6 +56159,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-44",
       "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por centros sanita"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "fabricadas": [
@@ -56005,6 +56239,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
     ]
   ],
   "fallido": [
@@ -56359,6 +56599,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title6",
+      "art-22",
+      "Artículo 22. Circulación en el mercado de la Unión Euro"
     ]
   ],
   "fallezca": [
@@ -56485,6 +56731,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-39",
+      "Artículo 39. Comisión de recursos."
     ]
   ],
   "faltare": [
@@ -57689,6 +57941,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-59",
       "Artículo 59. Autorización de comercialización de los ga"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-4",
+      "Artículo 4. Monografías del Formulario Nacional de fórm"
     ]
   ],
   "factible": [
@@ -58547,6 +58805,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité mixto de los Ministerios e Industria"
     ]
   ],
   "farmacologia": [
@@ -59051,6 +59315,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-81",
       "Artículo 81. Otros casos de operaciones de los disposit"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-10",
+      "Artículo 10. Farmacovigilancia."
     ]
   ],
   "farmacoepidemiologia": [
@@ -59777,6 +60047,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-6",
       "Artículo 6. Ejercicio de la diligencia debida y obligac"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Seguimiento del Fondo de Reser"
     ]
   ],
   "facilitarle": [
@@ -61201,6 +61477,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
     ]
   ],
   "farmacologica": [
@@ -61397,6 +61679,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "falsificada": [
@@ -61971,6 +62259,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos de la dispensación y el uso rac"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de dispensación y seguimiento f"
     ]
   ],
   "farmacodinamicos": [
@@ -63005,6 +63299,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-57",
       "Artículo 57. Normas para la distribución."
+    ]
+  ],
+  "faisanes": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "familiarizadas": [
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "fantasma": [
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ]
 };

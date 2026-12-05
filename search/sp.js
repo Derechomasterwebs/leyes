@@ -120,5 +120,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
+  ],
+  "spread": [
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
+    ]
   ]
 };

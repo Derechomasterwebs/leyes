@@ -21317,6 +21317,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-33",
       "Art. 33. Procedimiento para el reintegro de prestacione"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones a realizar para dar cumplimient"
     ]
   ],
   "sociales": [
@@ -23771,6 +23783,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-23",
       "Artículo 23. Dependencia académica del alumnado en los "
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones a realizar para dar cumplimient"
     ]
   ],
   "solicitantes": [
@@ -30641,6 +30659,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-36",
       "Artículo 36. Funciones de la persona que ostente la Pre"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
     ]
   ],
   "software": [
@@ -30897,6 +30927,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-27",
+      "Artículo 27. Cambios en el diseño para las declaracione"
     ]
   ],
   "sorteos": [
@@ -34371,6 +34407,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-81",
       "Artículo 81. Consejo Económico y Social."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "solidarias": [
@@ -34493,6 +34535,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "articulo-ciento-diez",
       "Artículo ciento diez."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "solidez": [
@@ -36673,6 +36721,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-118",
       "Artículo 118"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-18",
+      "Artículo 18. Obligaciones de los agentes económicos."
     ]
   ],
   "solos": [
@@ -40957,6 +41017,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "sola": [
@@ -42257,6 +42323,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de las empresas de buceo prof"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de funcionamiento."
     ]
   ],
   "solucionado": [
@@ -43007,6 +43085,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "soportar": [
@@ -43375,6 +43483,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-23",
       "Artículo 23. Recursos económicos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "soportes": [
@@ -44795,6 +44909,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "sobrevenidos": [
@@ -47811,6 +47943,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-33-bis",
       "Art. 33 bis. Fraccionamiento del pago de las deudas der"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos ante los tribunales y en sus rela"
     ]
   ],
   "sostenidos": [
@@ -48445,6 +48583,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "sordera": [
@@ -49375,6 +49525,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-33",
       "Artículo 33. Deberes."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicaciones con la organización colegial"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-44",
+      "Artículo 44. Régimen económico del Consejo General."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinación de los excedentes de las enti"
     ]
   ],
   "socio": [
@@ -50393,6 +50567,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Cupón precinto."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para las empresas "
     ]
   ],
   "sonido": [
@@ -51209,6 +51395,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-34",
       "Artículo 34. Derechos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-53",
+      "Artículo 53. Sociedades profesionales."
     ]
   ],
   "societarias": [
@@ -53303,6 +53501,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-24",
       "Artículo 24. Apertura de despachos de detectives privad"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "sobrevaloracion": [
@@ -54385,6 +54589,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
     ]
   ],
   "sobrepasara": [
@@ -55345,6 +55555,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "solicitarlo": [
@@ -56333,6 +56549,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Ayudas de asistencia social autorizada"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
     ]
   ],
   "solitario": [
@@ -56909,6 +57143,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "sondeos": [
@@ -57781,6 +58027,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Denominación, naturaleza jurídica y sede."
     ]
   ],
   "sobrante": [
@@ -58585,6 +58837,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-26",
       "Artículo 26. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sobrevuelen": [
@@ -58935,6 +59193,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Prácticas comerciales encubiertas."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "solidarios": [
@@ -59321,6 +59585,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-105",
       "Artículo 105. Recaudación en vía de apremio de las deud"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias del Pleno."
     ]
   ],
   "soportarlo": [
@@ -60331,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de funcionamiento."
     ]
   ],
   "solemne": [
@@ -60471,6 +60747,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title22",
       "art-471",
       "Art. 471."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title5",
+      "art-20",
+      "Artículo 20. Sesiones."
     ]
   ],
   "solemnes": [
@@ -60581,6 +60869,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title22",
       "art-453",
       "Art. 453."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
     ]
   ],
   "sometiendo": [
@@ -60673,6 +60967,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-28",
+      "Artículo 28. Elección de la Presidencia."
     ]
   ],
   "sostuvieren": [
@@ -61673,6 +61973,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del perro de asistencia."
     ]
   ],
   "societario": [
@@ -61875,6 +62181,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
     ]
   ],
   "soberano": [
@@ -63111,6 +63423,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-15",
       "Artículo 15. De la entrega a la Corte."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-18",
+      "Artículo 18. Vigencia del Certificado de Matrícula."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe de impacto de las posibles medidas"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la asistencia jurídica."
     ]
   ],
   "sobrepasarse": [
@@ -63757,6 +64087,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "sobreexplotados": [
@@ -66441,6 +66777,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-10",
+      "Artículo 10. Farmacovigilancia."
     ]
   ],
   "someterlo": [
@@ -67637,6 +67979,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-18",
       "Artículo 18. Responsabilidad institucional de detección"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "sociosanitarias": [
@@ -68399,6 +68747,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos de trabajo."
     ]
   ],
   "sonoras": [
@@ -70181,6 +70535,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Coordinación del Merc"
     ]
   ],
   "soleamiento": [
@@ -72521,6 +72881,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento para garantizar que no se sob"
     ]
   ],
   "sobrepasarlos": [
@@ -72883,6 +73255,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-27",
       "Artículo 27. Centros de referencia estatal."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "sobreimpresa": [
@@ -73993,6 +74371,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "soltarse": [
@@ -74553,6 +74937,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-27",
       "Artículo 27. Otras prácticas engañosas."
+    ]
+  ],
+  "sostienen": [
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

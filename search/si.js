@@ -18069,6 +18069,54 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-72",
       "Artículo 72. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito material."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Catálogo de sí"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de datos por comunidades autónom"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto, naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "situarse": [
@@ -21045,6 +21093,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y cooperación en la aplicación"
     ]
   ],
   "silencio": [
@@ -23577,6 +23631,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Información y comunicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración de capacidad de diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-18",
+      "Artículo 18. Declaración de capacidad de producción."
     ]
   ],
   "siglas": [
@@ -24005,6 +24071,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-16",
+      "Artículo 16. Matrícula definitiva."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-24",
+      "Artículo 24. Cancelación de la matrícula."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "simultanea": [
@@ -25281,6 +25383,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Productos fertilizantes."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title5",
+      "art-13",
+      "Artículo 13. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "sincronicas": [
@@ -30747,6 +30867,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación y relaciones entre Administracion"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
     ]
   ],
   "siniestros": [
@@ -31607,6 +31739,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-45",
       "Artículo 45. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "simultaneo": [
@@ -34207,6 +34345,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. En el ámbito del consumo."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "sirven": [
@@ -34813,6 +34957,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Recepción de informaciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-5",
+      "Artículo 5. Validez del pasaporte provisional."
     ]
   ],
   "similares": [
@@ -36257,6 +36407,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de la evaluación ambiental."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-6",
+      "Artículo 6. Simplificación de la tramitación en el alma"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "singularidades": [
@@ -37633,6 +37801,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-24",
       "Artículo 24. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "simplificado": [
@@ -40085,6 +40259,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de datos por comunidades autónom"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
     ]
   ],
   "simple": [
@@ -41283,6 +41475,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-3",
+      "Artículo 3. Desajuste en los ejercicios económicos o fi"
     ]
   ],
   "simbolico": [
@@ -41707,6 +41905,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-16",
       "Artículo 16. Materiales no considerados residuos."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "siquiera": [
@@ -41961,6 +42183,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones."
     ]
   ],
   "simplificados": [
@@ -43893,6 +44121,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sistemico": [
@@ -45261,6 +45507,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas de control."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-18",
+      "Artículo 18. Plan Nacional de control de las pérdidas y"
     ]
   ],
   "significativamente": [
@@ -46387,6 +46639,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Actos de imitación."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación Nacional de España e Informe b"
     ]
   ],
   "significado": [
@@ -46833,6 +47091,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-12",
+      "Artículo 12. Personas Académicas de Honor."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-13",
+      "Artículo 13. Personas Académicas Correspondientes Insti"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-17",
+      "Artículo 17. Garantías de la libertad de expresión del "
     ]
   ],
   "simples": [
@@ -48297,6 +48579,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento para garantizar que no se sob"
     ]
   ],
   "simplificar": [
@@ -49519,6 +49807,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-25",
       "Artículo 25. Régimen de internado o externado."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
     ]
   ],
   "simbologia": [
@@ -50039,6 +50333,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-254",
       "Artículo 254."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
     ]
   ],
   "signifique": [
@@ -50397,6 +50697,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-84",
       "Artículo 84. Libre designación."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-9",
+      "Artículo 9. Catálogo de medios y recursos."
     ]
   ],
   "singularizada": [
@@ -50471,6 +50777,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Patrimonio."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
     ]
   ],
   "sistematicamente": [
@@ -53995,6 +54307,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-37",
       "Artículo 37. Direcciones de investigación técnica."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-4",
+      "Artículo 4. Difusión."
     ]
   ],
   "sips": [
@@ -54395,6 +54713,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "simplificadas": [
@@ -54747,6 +55071,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "sistematizado": [
@@ -55617,6 +55947,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-84",
       "Artículo 84. Establecimiento del Nodo SNSFarma y su int"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "sincronas": [
@@ -57103,6 +57439,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8. Departamento de Psicopedagogía."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Subdirección General de Dir"
     ]
   ],
   "simultanee": [
@@ -57153,6 +57495,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-22",
       "Artículo 22. Modificación y revisión de los caudales co"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-57",
+      "Artículo 57. Pérdida de la condición de persona colegia"
     ]
   ],
   "sidra": [
@@ -57843,6 +58191,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-60",
       "Artículo 60. Sistema de interconexión de Registros."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-22",
+      "Artículo 22. Información a las administraciones pública"
     ]
   ],
   "sincronizara": [
@@ -58079,6 +58433,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "siose": [
@@ -59113,6 +59473,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-333-bis",
       "Artículo 333 bis."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "sirga": [
@@ -59891,6 +60257,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ]
+  ],
+  "sirvieran": [
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-87",
+      "Artículo 87. Resolución."
     ]
   ]
 };

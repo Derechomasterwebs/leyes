@@ -9533,6 +9533,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title5",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "agropecuaria": [
@@ -10035,6 +10059,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "agroalimentario": [
@@ -10283,6 +10313,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-17",
+      "Artículo 17. Planificación de la política de prevención"
     ]
   ],
   "agrario": [
@@ -13587,6 +13629,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "agilidad": [
@@ -16889,6 +16937,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-23",
       "Art. 23. Normas de tramitación del subsidio por desempl"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "agota": [
@@ -17643,6 +17697,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-44",
       "Artículo 44. Dirección General de Seguros."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-17",
+      "Artículo 17. Planificación de la política de prevención"
     ]
   ],
   "agregada": [
@@ -18311,6 +18371,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Aprobación y publicación de los precios de "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-29",
+      "Artículo 29. Información sobre el cálculo del impuesto "
     ]
   ],
   "agrupando": [
@@ -18693,6 +18777,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title16",
       "art-354",
       "Art. 354."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-13",
+      "Artículo 13. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "agravamiento": [
@@ -19383,6 +19479,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Línea extraordinaria de cobertura asegurad"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "agregadas": [
@@ -19487,6 +19589,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "agilizacion": [
@@ -21247,6 +21355,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-206",
       "Artículo 206."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "agropecuarios": [
@@ -24091,6 +24205,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-34-bis",
       "Artículo 34 bis. Designación y certificación del gestor"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-66",
+      "Artículo 66. Impugnación de los actos y resoluciones de"
     ]
   ],
   "agregarla": [
@@ -24643,6 +24763,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
     ]
   ],
   "agregaciones": [
@@ -27703,6 +27829,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-13",
       "Art. 13. Reanudación del derecho."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de información en materia de n"
     ]
   ],
   "agraviada": [
@@ -28849,6 +28981,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Coordinación del Merc"
     ]
   ],
   "agrifish": [
@@ -30739,6 +30877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "aglutinantes": [
@@ -31459,6 +31603,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Otras prácticas agresivas."
+    ]
+  ],
+  "agency": [
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
+    ]
+  ],
+  "agilizando": [
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ]
+  ],
+  "agrupables": [
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
     ]
   ]
 };

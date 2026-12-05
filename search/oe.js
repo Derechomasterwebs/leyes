@@ -512,5 +512,19 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-19",
       "Artículo 19. Recursos económicos y patrimonio."
     ]
+  ],
+  "oea": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
+    ]
   ]
 };

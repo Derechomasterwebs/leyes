@@ -21489,6 +21489,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-87",
       "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "publicara": [
@@ -28137,6 +28143,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Convocatoria y desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Técnica Interministerial."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-36",
+      "Artículo 36. Código deontológico de actuación profesion"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-59",
+      "Artículo 59. Deberes de las personas colegiadas."
     ]
   ],
   "puestas": [
@@ -29015,6 +29045,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones de la Comisión de Control."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
     ]
   ],
   "puntualidad": [
@@ -29107,6 +29161,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-26",
       "Artículo 26. Derechos académicos del alumnado."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos ante los tribunales y en sus rela"
     ]
   ],
   "publicandose": [
@@ -30277,6 +30337,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-57",
       "Artículo 57. Consecuencias jurídicas de la declaración "
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
     ]
   ],
   "publicarlos": [
@@ -32189,6 +32261,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-194",
       "Artículo 194."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "pueblo": [
@@ -37001,6 +37079,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "punible": [
@@ -37599,6 +37683,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-10",
       "Artículo 10. Reintegro, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-25",
+      "Artículo 25. Información jurisdiccional del grupo multi"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación de las bases de certificación."
     ]
   ],
   "pudiere": [
@@ -39209,6 +39305,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Contratación directa de inversiones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividades del Instituto Nacional de Estad"
     ]
   ],
   "purificado": [
@@ -39943,6 +40051,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-12",
+      "Artículo 12. Los grupos de trabajo."
     ]
   ],
   "puntuaciones": [
@@ -41633,6 +41747,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "pusiesen": [
@@ -42101,6 +42221,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ]
+  ],
+  "pulgar": [
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ]
 };

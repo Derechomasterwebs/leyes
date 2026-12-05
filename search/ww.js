@@ -415,6 +415,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title3",
       "art-17",
       "Artículo 17. De los informes sobre accidentes e inciden"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ]
 };

@@ -7907,6 +7907,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title7",
+      "art-32",
+      "Artículo 32. Autoliquidación."
     ]
   ],
   "nulas": [
@@ -13197,6 +13209,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-7",
       "Artículo 7. Guías de buenas prácticas en fertilización "
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "numerador": [
@@ -13531,6 +13549,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-39",
       "Artículo 39. Creaciones, reclasificación e integracione"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y descripción del pasaporte"
     ]
   ],
   "numericas": [
@@ -14101,6 +14125,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ],
   "nucleares": [
@@ -15101,6 +15155,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-34",
       "Artículo 34. Hoja de ruta."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la CNAE-2025."
     ]
   ],
   "num": [
@@ -15235,6 +15301,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-14",
       "Artículo 14. Información de la investigación."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de los preparados estandarizados d"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "nutren": [
@@ -16341,6 +16419,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "numericamente": [
@@ -16477,6 +16561,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General del Español en el Mundo."
     ]
   ],
   "nube": [
@@ -16527,6 +16617,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicaciones con la organización colegial"
     ]
   ],
   "nutritiva": [
@@ -16799,6 +16895,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "numerar": [
@@ -16931,6 +17033,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title12",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de las personas Académicas."
     ]
   ],
   "numerarse": [
@@ -17235,6 +17343,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
     ]
   ],
   "numerado": [
@@ -17747,6 +17861,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-42",
       "Artículo 42. Visitas de familiares y otras personas."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y notificación del apoyo financ"
     ]
   ],
   "nubesara": [
@@ -17899,6 +18019,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de las personas Académicas."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-11",
+      "Artículo 11. Personas Académicas Supernumerarias."
     ]
   ],
   "numerarias": [
@@ -17925,6 +18057,60 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-23",
       "Artículo 23. Personas Académicas Numerarias de las Real"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de las personas Académicas."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-9",
+      "Artículo 9. Personas Académicas Correspondientes."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-11",
+      "Artículo 11. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-19",
+      "Artículo 19. Las Juntas de Sección."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title5",
+      "art-20",
+      "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title6",
+      "art-23",
+      "Artículo 23. Modificación de los Estatutos."
     ]
   ],
   "numeraciontelefonica": [

@@ -1263,6 +1263,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de las fechas de consumo p"
     ]
   ],
   "lograr": [
@@ -2365,6 +2377,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title22",
       "art-469",
       "Art. 469."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "localizada": [
@@ -5293,6 +5311,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-16",
+      "Artículo 16. Identificación y trazabilidad de los produ"
     ]
   ],
   "longitudinalmente": [
@@ -6015,6 +6039,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-34",
       "Artículo 34. Prohibición de ofertas conjuntas."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "lonchas": [
@@ -7529,6 +7559,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-34",
       "Artículo 34. Examen sustantivo y resolución."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
     ]
   ],
   "lograrlos": [
@@ -7567,6 +7603,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-55",
       "Artículo 55. Control de eficacia y de supervisión conti"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title5",
+      "art-21",
+      "Artículo 21. Planificación de la actividad."
     ]
   ],
   "logro": [
@@ -8277,6 +8319,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
     ]
   ],
   "logistico": [
@@ -8543,6 +8591,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-101",
       "Artículo 101. Instituto para la Vivienda de las Fuerzas"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "localizarse": [
@@ -9337,6 +9391,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "logren": [
@@ -9381,6 +9441,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "loterias": [
@@ -9725,6 +9791,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-242-bis",
       "Artículo 242 bis."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-24",
+      "Artículo 24. Cancelación de la matrícula."
     ]
   ],
   "localidades": [
@@ -10581,6 +10653,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-22",
       "Artículo 22. Finalidades y requisitos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lograre": [
@@ -10723,6 +10801,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-2",
       "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "longitudinal": [
@@ -11241,6 +11325,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Determinación del Estado de residencia del "
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por centros sanita"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "longitud": [
@@ -11825,6 +11921,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "logrados": [
@@ -12305,6 +12407,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
     ]
   ],
   "lo3": [
@@ -13531,6 +13639,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos adicionales a la oferta alimenta"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-10",
+      "Artículo 10. De las medidas preventivas."
     ]
   ],
   "logias": [
@@ -14443,6 +14557,22 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "locator": [
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-24",
+      "Artículo 24. Cancelación de la matrícula."
+    ]
+  ],
+  "logradas": [
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ]
 };

@@ -15947,6 +15947,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-8",
+      "Artículo 8. Renovación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "jurisdiccional": [
@@ -28039,6 +28051,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-55",
       "Artículo 55. Control de eficacia y de supervisión conti"
+    ],
+    [
+      "BOE-A-2025-9963",
+      "title1",
+      "art-5",
+      "Artículo 5. Período de validez."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-56",
+      "Artículo 56. Denegación de la solicitud de colegiación."
     ]
   ],
   "justificado": [
@@ -30801,6 +30825,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-53",
       "Artículo 53. Definición."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "justificandolo": [
@@ -31369,6 +31405,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-102-bis",
       "Artículo 102 bis."
+    ],
+    [
+      "BOE-A-2025-12861",
+      "title1",
+      "art-6",
+      "Artículo 6. Dependencia funcional del personal destinad"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "justa": [
@@ -32869,6 +32917,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-64",
       "Artículo 64. Selección de subcontratistas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
     ]
   ],
   "justificados": [
@@ -38701,6 +38761,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2025-23423",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y adscripción de la Comisión Inter"
+    ],
+    [
+      "BOE-A-2025-23423",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-4",
+      "Artículo 4. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones a realizar para dar cumplimient"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Coordinación del Merc"
     ]
   ],
   "juristas": [
@@ -40565,6 +40673,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-111",
       "Artículo 111. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "justificandose": [
@@ -40877,6 +40991,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-19",
       "Artículo 19. Definición de dificultades financieras."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
     ]
   ],
   "justificante": [
@@ -42407,6 +42527,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-28",
       "Artículo 28. Certificado de mantenimiento."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "justificables": [
@@ -42977,6 +43103,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales de prestación de línea"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "justifica": [
@@ -43827,6 +43959,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-65",
       "Artículo 65. Excepciones a las normas de seguridad."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
     ]
   ],
   "justificase": [
@@ -43859,6 +43997,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, funcionamiento y adopción de "
     ]
   ],
   "justificadores": [
@@ -44079,6 +44223,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22. Colaboración entre autoridades y ejercicio"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-19",
+      "Artículo 19. Intercambio de información en caso de grup"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-22",
+      "Artículo 22. Información resumida de cada jurisdicción."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-29",
+      "Artículo 29. Información sobre el cálculo del impuesto "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-30",
+      "Artículo 30. Información sobre el cálculo de los impues"
     ]
   ],
   "juveniles": [
@@ -44165,6 +44339,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-74",
       "Artículo 74. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "juridic": [
@@ -44603,6 +44783,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title38",
       "art-786",
       "Artículo 786."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un lenguaje claro en los actos, r"
     ]
   ],
   "juzgando": [
@@ -46215,6 +46401,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-86",
       "Artículo 86. Solicitud de licencia obligatoria."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-18",
+      "Artículo 18. Obligaciones de los agentes económicos."
     ]
   ],
   "jurisprudencial": [
@@ -46949,6 +47141,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-9",
+      "Artículo 9. Personas Académicas Correspondientes."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
     ]
   ],
   "juan": [
@@ -49587,6 +49797,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ]
+  ],
+  "juntarse": [
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-11",
+      "Artículo 11. Puesta en servicio."
+    ]
+  ],
+  "jura": [
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de información."
     ]
   ]
 };

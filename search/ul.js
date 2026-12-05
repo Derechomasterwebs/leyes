@@ -5725,6 +5725,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones del CAPECC."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Integración y Coordin"
     ]
   ],
   "ultimados": [
@@ -6887,6 +6893,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ulm": [
@@ -6937,6 +6955,72 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos y obligaciones de las organizaci"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y obligaciones de las organizaci"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de un certificado de tipo restri"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-21",
+      "Artículo 21. Ejecución del programa de certificación y "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-24",
+      "Artículo 24. Cambios al certificado de tipo restringido"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-28",
+      "Artículo 28. Certificado de aeronavegabilidad restringi"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title6",
+      "art-39",
+      "Artículo 39. Directivas de aeronavegabilidad."
     ]
   ],
   "ultraligero": [
@@ -7031,6 +7115,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-9",
       "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-4",
+      "Artículo 4. Marcas de nacionalidad y matrícula."
     ]
   ],
   "ulla": [

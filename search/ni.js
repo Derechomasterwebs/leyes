@@ -6629,6 +6629,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-6",
       "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-4",
+      "Artículo 4. Difusión."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-8",
+      "Artículo 8. Actos sujetos a inscripción de la Sección c"
     ]
   ],
   "nie": [
@@ -7679,6 +7697,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y principios generales de "
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
     ]
   ],
   "nina": [
@@ -8023,6 +8053,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "nicotina": [
@@ -9293,6 +9329,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ]
+  ],
+  "nid": [
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ]
 };

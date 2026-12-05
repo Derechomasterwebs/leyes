@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisito previo para la venta de los produ"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "symbols": [

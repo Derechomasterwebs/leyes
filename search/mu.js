@@ -9573,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-25",
       "Artículo 25. Intervención de las cuentas justificativas"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "muestre": [
@@ -9851,6 +9857,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos para la expedición de las autor"
     ]
   ],
   "multidisciplinar": [
@@ -10177,6 +10195,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
     ]
   ],
   "multilingues": [
@@ -10367,6 +10397,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
     ]
   ],
   "multidisciplinares": [
@@ -19289,6 +19325,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Determinación del Estado de residencia del "
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-19",
+      "Artículo 19. Intercambio de información en caso de grup"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
     ]
   ],
   "multimodal": [
@@ -22631,6 +22703,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-83",
       "Artículo 83. Relaciones de la Hacienda de la Comunidad "
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title9",
+      "art-32",
+      "Artículo 32. Inspección."
     ]
   ],
   "mutua": [
@@ -24297,6 +24381,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title5",
+      "art-13",
+      "Artículo 13. Enseñanzas artísticas profesionales."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación."
     ]
   ],
   "multilateralidad": [
@@ -24805,6 +24919,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Duración de la protección."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General del Español en el Mundo."
     ]
   ],
   "multiplex": [
@@ -25387,6 +25519,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones de aplicación de la ayuda para"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "mutualidad": [
@@ -26629,6 +26767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "multiplo": [
@@ -29047,6 +29191,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
     ]
   ],
   "municipalizacion": [
@@ -33279,6 +33429,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-99",
       "Artículo 99. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas tributarios de distribución admis"
     ]
   ],
   "muestral": [
@@ -33925,6 +34081,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "museografia": [
@@ -35481,6 +35655,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-70",
       "Artículo 70. Transferencias sujetas a autorización del "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-del-impuesto-comple",
+      "Artículo único. Aprobación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-19",
+      "Artículo 19. Intercambio de información en caso de grup"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-23",
+      "Artículo 23. Puertos seguros y otros supuestos de no ex"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-24",
+      "Artículo 24. Otros supuestos de no exigibilidad transit"
     ]
   ],
   "muflon": [
@@ -36003,6 +36201,90 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title2",
+      "art-1",
+      "Artículo 1. Actividades auxiliares a las realizadas por"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-3",
+      "Artículo 3. Desajuste en los ejercicios económicos o fi"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title4",
+      "art-15",
+      "Artículo 15. Aplicación de la regla de inclusión de ren"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-18",
+      "Artículo 18. Comunicación de la entidad declarante y pl"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-20",
+      "Artículo 20. Identificación de la entidad declarante e "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-22",
+      "Artículo 22. Información resumida de cada jurisdicción."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-24",
+      "Artículo 24. Otros supuestos de no exigibilidad transit"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-25",
+      "Artículo 25. Información jurisdiccional del grupo multi"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-27",
+      "Artículo 27. Información sobre el ejercicio de opciones"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-30",
+      "Artículo 30. Información sobre el cálculo de los impues"
     ]
   ],
   "multiplicadas": [
@@ -38663,6 +38945,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ]
+  ],
+  "mulas": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

@@ -93,6 +93,18 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-5",
       "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
     ]
   ],
   "cdgae": [
@@ -155,6 +167,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title2",
       "art-14",
       "Artículo 14. Coherencia del seguro con la sostenibilida"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "cds": [
@@ -203,6 +221,20 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ]
+  ],
+  "cdcl": [
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-22",
+      "Artículo 22. Cambio de titularidad registral."
     ]
   ]
 };

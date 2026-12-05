@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title6",
       "art-71-bis",
       "Artículo 71 bis. Profesionales altamente cualificados t"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
     ]
   ],
   "umts": [

@@ -3755,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Estrategia Nacional contra la Pobreza Energ"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "fermentacion": [
@@ -6067,6 +6073,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-44",
       "Artículo 44. Averías."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos contra actos del Consejo General."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "fenomenos": [
@@ -6483,6 +6501,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-6",
       "Artículo 6. En relación con los riesgos extraordinarios"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
     ]
   ],
   "fechadas": [
@@ -10871,6 +10901,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-76",
       "Artículo 76. Competencias de ejecución."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-21",
+      "Artículo 21. Exhibiciones."
     ]
   ],
   "ferrocarriles": [
@@ -15059,6 +15095,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-10",
       "Artículo 10. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-7",
+      "Artículo 7. Información al paciente."
     ]
   ],
   "felicitaciones": [
@@ -15703,6 +15751,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias del Secretario General de la "
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-18",
+      "Artículo 18. Las Secciones."
     ]
   ],
   "festival": [
@@ -18693,6 +18753,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Causas de inadmisibilidad de solicitudes."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de las personas titulares de la"
     ]
   ],
   "fecyt": [
@@ -19327,6 +19399,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-9",
       "Artículo 9. Campañas institucionales de prevención e in"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "fenosa": [
@@ -20141,6 +20219,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-29",
       "Artículo 29. Recompensas."
+    ]
+  ],
+  "federation": [
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ]
+  ],
+  "feos": [
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
     ]
   ]
 };

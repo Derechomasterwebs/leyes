@@ -2893,6 +2893,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos para la expedición de las autor"
     ]
   ],
   "optimas": [
@@ -2979,6 +2991,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-17",
       "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
     ]
   ],
   "optimizacion": [
@@ -3413,6 +3431,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y definiciones"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de las fechas de consumo p"
     ]
   ],
   "operen": [
@@ -16139,6 +16193,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Objeto del Consejo de Seguridad Nuclear."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
     ]
   ],
   "operara": [
@@ -19005,6 +19065,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "opta": [
@@ -20137,6 +20215,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Lugar de presentación de las declaraciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-10",
+      "Artículo 10. Mantenimiento de plantillas en caso de suc"
     ]
   ],
   "opiniones": [
@@ -23971,6 +24067,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 14/1994, de 1 de jun"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-21",
+      "Artículo 21. Garantías de la institución colegial."
     ]
   ],
   "opere": [
@@ -24567,6 +24669,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-18",
       "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos para la expedición de las autor"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
     ]
   ],
   "operar": [
@@ -26113,6 +26233,54 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-29",
       "Artículo 29. Compatibilidad con otros planes existentes"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación de las bases de certificación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
     ]
   ],
   "operativas": [
@@ -27009,6 +27177,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-49",
       "Artículo 49. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
     ]
   ],
   "optimizando": [
@@ -27607,6 +27781,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-14",
       "Artículo 14. Niveles de protección marítima."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
     ]
   ],
   "opcionalmente": [
@@ -28781,6 +28961,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-12",
+      "Artículo 12. Iniciación del procedimiento."
     ]
   ],
   "opongan": [
@@ -29233,6 +29419,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oponga": [
@@ -29679,6 +29871,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-34-bis",
       "Art. 34 bis. Compensaciones parciales de las prestacion"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "oponen": [
@@ -30629,6 +30827,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-16",
       "Artículo 16. Consulta médica por radio."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
     ]
   ],
   "operatividad": [
@@ -32195,6 +32399,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-106",
       "Artículo 106. Solicitud y tramitación."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "opuesto": [
@@ -32917,6 +33127,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos de la organización de producción."
     ]
   ],
   "opstetri": [
@@ -33233,6 +33449,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22",
       "Artículo 22. Cámara hiperbárica."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
     ]
   ],
   "operantes": [
@@ -33857,6 +34085,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "optimistas": [

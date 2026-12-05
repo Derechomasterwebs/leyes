@@ -10361,6 +10361,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de revocación."
     ]
   ],
   "dada": [
@@ -11481,6 +11487,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
     ]
   ],
   "danoso": [
@@ -11953,6 +11965,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title5",
+      "art-13",
+      "Artículo 13. Enseñanzas artísticas profesionales."
     ]
   ],
   "darsele": [
@@ -12985,6 +13009,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "danosas": [
@@ -14261,6 +14291,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-16",
       "Artículo 16. Materiales no considerados residuos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "danada": [
@@ -14931,6 +14967,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "articulo-quince-bis-tratamientos-de-datos-de-caracter-person",
       "Artículo quince bis. Tratamientos de datos de carácter "
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "danino": [
@@ -15097,6 +15139,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title22",
       "art-32-3",
       "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
     ]
   ],
   "davpvmr": [
@@ -15467,6 +15515,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-46",
       "Artículo 46. Comunicación del nacimiento por los centro"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-7",
+      "Artículo 7. Validez."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-8",
+      "Artículo 8. Renovación."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-11",
+      "Artículo 11. Características de la tarjeta soporte."
     ]
   ],
   "dancistico": [
@@ -15637,6 +15709,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title16",
       "art-358",
       "Art. 358."
+    ]
+  ],
+  "damping": [
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ]
 };

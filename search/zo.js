@@ -2177,6 +2177,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-15",
       "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-5",
+      "Artículo 5. Análisis de riesgo y zonificación del terri"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-7",
+      "Artículo 7. Zonificación unificada."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "zonificaran": [
@@ -2515,6 +2533,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "zootecnico": [
@@ -2775,6 +2799,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "zoosanitarios": [
@@ -2975,6 +3005,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "zoosanitario": [
@@ -3043,6 +3079,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-55",
       "Artículo 55. Inspecciones y auditorías comunitarias."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-6",
+      "Artículo 6. Determinación del riesgo zoosanitario."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones de la autoridad competente."
     ]
   ],
   "zoologico": [
@@ -3325,6 +3379,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-6",
+      "Artículo 6. Determinación del riesgo zoosanitario."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones del titular de la explotación "
     ]
   ],
   "zoonoticos": [
@@ -3427,6 +3511,44 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-120",
       "Artículo 120. Medidas de seguridad concretas."
+    ]
+  ],
+  "zoosanitarias": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-6",
+      "Artículo 6. Determinación del riesgo zoosanitario."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-8",
+      "Artículo 8. Funciones y responsabilidades del profesion"
     ]
   ]
 };

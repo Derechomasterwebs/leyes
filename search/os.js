@@ -3593,6 +3593,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-22",
+      "Artículo 22. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-28",
+      "Artículo 28. Elección de la Presidencia."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
     ]
   ],
   "oscilaciones": [
@@ -3643,6 +3667,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-29",
       "Artículo 29. Concepto y enumeración de la provisiones t"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "ostentaran": [
@@ -3933,6 +3963,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-9",
+      "Artículo 9. Personas Académicas Correspondientes."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas Académicas Correspondientes Extra"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-11",
+      "Artículo 11. Personas Académicas Supernumerarias."
     ]
   ],
   "ostentada": [
@@ -5349,6 +5397,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-32",
       "Artículo 32. Delegados y delegadas de clase."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-30",
+      "Artículo 30. Información sobre el cálculo de los impues"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos ante los tribunales y en sus rela"
     ]
   ],
   "ostentando": [
@@ -5799,6 +5859,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-25",
       "Artículo 25. Abono de la cuantía complementaria a las p"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-94",
+      "Artículo 94. Candidaturas."
     ]
   ],
   "oscilara": [
@@ -6373,6 +6439,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ostentaren": [
@@ -6481,6 +6553,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-8",
       "Artículo 8. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "oscuros": [
@@ -6489,6 +6573,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title20",
       "art-436",
       "Artículo 436."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "ostracismo": [
@@ -6535,6 +6631,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-93",
       "Artículo 93. Valoración de las indemnizaciones por secu"
+    ]
+  ],
+  "oscilografia": [
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ]
+  ],
+  "oscillation": [
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ]
+  ],
+  "ostentarla": [
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
     ]
   ]
 };

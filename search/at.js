@@ -13265,6 +13265,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "atribuira": [
@@ -14819,6 +14825,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "atendera": [
@@ -17063,6 +17075,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-33",
       "Artículo 33. Régimen presupuestario y control económico"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "atribuirle": [
@@ -17119,6 +17137,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura central."
     ]
   ],
   "atendidas": [
@@ -18823,6 +18847,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-26",
       "Artículo 26. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "atendido": [
@@ -19563,6 +19629,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title13",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen económico."
     ]
   ],
   "atengan": [
@@ -20013,6 +20085,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-64",
       "Artículo 64. Ajuste por impuestos directos."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
     ]
   ],
   "atenuantes": [
@@ -20527,6 +20605,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title4",
+      "art-15",
+      "Artículo 15. Aplicación de la regla de inclusión de ren"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
     ]
   ],
   "atribuyera": [
@@ -21487,6 +21583,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-47",
       "Artículo 47. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-11",
+      "Artículo 11. Acceso a la información."
     ]
   ],
   "athos": [
@@ -21677,6 +21809,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-52",
       "Artículo 52. Levantamiento de secreto."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "atomica": [
@@ -22745,6 +22883,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura presupuestaria de las ejecuciones"
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de una línea de avales para la c"
     ]
   ],
   "atribuyendoles": [
@@ -22949,6 +23093,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "atendran": [
@@ -24475,6 +24625,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Cabotaje insular."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "atraviesen": [
@@ -24809,6 +24965,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "atarjeas": [
@@ -25387,6 +25549,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-18",
       "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "atenderlo": [
@@ -26449,6 +26635,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "atacar": [
@@ -27161,6 +27353,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
     ]
   ],
   "aterrice": [
@@ -29339,6 +29537,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title25",
       "art-960",
       "Artículo 960."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "atat306": [

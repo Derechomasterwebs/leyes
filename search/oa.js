@@ -51,6 +51,18 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title9",
       "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
       "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "oamr": [

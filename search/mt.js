@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "mtds": [
@@ -163,6 +169,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

@@ -6307,6 +6307,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-52",
       "Artículo 52. Tipos de medidas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-24",
+      "Artículo 24. Vocalía de asuntos económicos."
     ]
   ],
   "salvo": [
@@ -10673,6 +10679,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "sancionadora": [
@@ -13929,6 +13941,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-21",
       "Artículo 21. Seguridad de la información."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-15",
+      "Artículo 15. Garantías del encargo profesional."
     ]
   ],
   "sancionadas": [
@@ -16473,6 +16497,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-29",
       "Art. 29. Sanciones a los empresarios."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title7",
+      "art-18",
+      "Artículo 18. Infracciones y sanciones."
     ]
   ],
   "sancionado": [
@@ -18909,6 +18939,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-147",
       "Artículo 147"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title9",
+      "art-32",
+      "Artículo 32. Inspección."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-92",
+      "Artículo 92. Efectividad de las sanciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title5",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
     ]
   ],
   "salazones": [
@@ -20043,6 +20091,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Riesgos pecuarios."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title5",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
     ]
   ],
   "sacrificado": [
@@ -31107,6 +31161,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-32",
       "Artículo 32. Subrogación."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "satisfechos": [
@@ -31925,6 +31985,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-256",
       "Artículo 256."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-31",
+      "Artículo 31. Retribuciones y dietas de los cargos."
     ]
   ],
   "sabado": [
@@ -33615,6 +33681,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de capacidad de las empresas."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
     ]
   ],
   "sancionaran": [
@@ -34217,6 +34295,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Reintegro, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-84",
+      "Artículo 84. Ámbito y competencia."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title7",
+      "art-18",
+      "Artículo 18. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantías de protección de los titulares d"
     ]
   ],
   "sancionada": [
@@ -34753,6 +34849,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de elegibilidad."
     ]
   ],
   "sanguesa": [
@@ -36431,6 +36533,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-23",
       "Artículo 23. Determinación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title7",
+      "art-41",
+      "Artículo 41. Vigilancia de las organizaciones y titular"
     ]
   ],
   "salvaguardando": [
@@ -36529,6 +36637,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "satisfacerla": [
@@ -38599,6 +38719,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-15",
       "Artículo 15. Expedición de derechos de emisión."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
     ]
   ],
   "satisface": [
@@ -38883,6 +39009,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-29",
       "Artículo 29. Falta de unidad de invención."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title4",
+      "art-13",
+      "Artículo 13. Organismos notificados."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satisfagan": [
@@ -41411,6 +41549,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-30",
       "Artículo 30. Jornada, horario, vacaciones, permisos, li"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Denominación, naturaleza jurídica y sede."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
     ]
   ],
   "salvoconductos": [
@@ -41431,6 +41581,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-18",
       "Artículo 18. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-12",
+      "Artículo 12. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "san": [
@@ -42389,6 +42545,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-155",
       "Artículo 155"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-24",
+      "Artículo 24. Garantías de procedimiento en casos especi"
     ]
   ],
   "sabados": [
@@ -42559,6 +42721,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos contra actos del Consejo General."
     ]
   ],
   "sancione": [
@@ -43461,6 +43629,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-48",
       "Artículo 48. Solicitudes que reivindiquen la prioridad "
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un lenguaje claro en los actos, r"
     ]
   ],
   "salubridad": [
@@ -43661,6 +43835,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-21",
+      "Artículo 21. Almacenamiento y traslado de neumáticos al"
     ]
   ],
   "salvaguardarse": [
@@ -45295,6 +45475,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title22",
       "art-454",
       "Art. 454."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
     ]
   ],
   "satisfizo": [
@@ -46681,6 +46867,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-10",
       "Artículo 10. Relación con los programas de desarrollo r"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "sabores": [
@@ -47977,6 +48169,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2025-11070",
+      "title1",
+      "art-1",
+      "Artículo 1. Plantilla reglamentaria."
     ]
   ],
   "sat": [
@@ -48079,6 +48277,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-35",
       "Artículo 35. Financiación."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "sancionarlas": [
@@ -48447,6 +48651,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
     ]
   ],
   "salve": [
@@ -52331,6 +52541,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-16",
       "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "sagep": [
@@ -52625,6 +52841,68 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ]
+  ],
+  "salvoconducto": [
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza del salvoconducto y funciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la obtención del salvoconducto p"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-12",
+      "Artículo 12. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-13",
+      "Artículo 13. Validez del salvoconducto."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-15",
+      "Artículo 15. Devolución del salvoconducto."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-16",
+      "Artículo 16. Tasas consulares."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos."
     ]
   ]
 };

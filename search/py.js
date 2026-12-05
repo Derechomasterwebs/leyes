@@ -379,6 +379,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title6",
+      "art-17",
+      "Artículo 17. Investigación de incendios."
     ]
   ],
   "pymes": [

@@ -4753,6 +4753,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-32",
       "Artículo 32. Recursos económicos y su gestión."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos económicos."
     ]
   ],
   "helipuertos": [
@@ -7279,6 +7285,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "herencia": [
@@ -11587,6 +11605,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones."
     ]
   ],
   "hermosura": [
@@ -11733,6 +11757,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "hemoterapia": [
@@ -12797,6 +12833,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title6",
+      "art-39",
+      "Artículo 39. Directivas de aeronavegabilidad."
     ]
   ],
   "hemoderivados": [
@@ -13175,6 +13223,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones de la Administración General del"
+    ],
+    [
+      "BOE-A-2025-9963",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos en que cabe la expedición."
     ]
   ],
   "herbemont": [
@@ -13493,6 +13547,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-36",
+      "Artículo 36. Programa de mantenimiento."
     ]
   ],
   "hermana": [
@@ -13601,6 +13679,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-42",
       "Artículo 42. Tiempos máximos de exposición."
+    ]
+  ],
+  "herbivorismo": [
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ]
 };

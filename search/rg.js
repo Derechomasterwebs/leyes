@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title1",
       "art-15",
       "Artículo 15. Confidencialidad y protección de datos."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-4",
+      "Artículo 4. Difusión."
     ]
   ],
   "rgfp": [

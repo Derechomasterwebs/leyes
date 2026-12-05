@@ -4601,6 +4601,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de las personas Académicas."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
     ]
   ],
   "usadas": [
@@ -4783,6 +4807,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "usados": [
@@ -5415,6 +5451,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
     ]
   ],
   "usuario": [
@@ -6487,6 +6535,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "usando": [
@@ -7395,6 +7449,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-45",
       "Artículo 45. Manuales del sistema."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title4",
+      "art-13",
+      "Artículo 13. Versión digital del Documento Nacional de "
     ]
   ],
   "usaran": [
@@ -7771,6 +7831,42 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-17",
       "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, suspensión y pérdida de la "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de atención a personas consumidor"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicaciones con la organización colegial"
     ]
   ],
   "usen": [
@@ -8523,6 +8619,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-23",
+      "Artículo 23. Secretaría General."
     ]
   ],
   "usado": [
@@ -8729,6 +8831,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-57",
       "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-11",
+      "Artículo 11. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title5",
+      "art-13",
+      "Artículo 13. Inspecciones periódicas."
     ]
   ],
   "usual": [
@@ -8959,6 +9073,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
     ]
   ],
   "usa": [

@@ -5981,6 +5981,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "ajusta": [
@@ -6529,6 +6535,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-44",
       "Artículo 44. Dirección General de Seguros."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema de gestión del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
     ]
   ],
   "ajustes": [
@@ -9109,6 +9133,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y notificación del apoyo financ"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación Nacional de España e Informe b"
     ]
   ],
   "ajustados": [
@@ -9489,6 +9525,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-26",
       "Artículo 26. Controles."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-3",
+      "Artículo 3. Desajuste en los ejercicios económicos o fi"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-8",
+      "Artículo 8. Tratamiento de los impuestos cubiertos ajus"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-13",
+      "Artículo 13. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "ajustandose": [
@@ -9959,6 +10037,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-35",
       "Artículo 35. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-3",
+      "Artículo 3. Información contenida en los planes anuales"
     ]
   ],
   "ajusten": [
@@ -12269,6 +12353,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-20",
       "Artículo 20. Financiación."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "ajeno": [

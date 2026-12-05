@@ -2589,6 +2589,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a ser oídas."
     ]
   ],
   "legales": [
@@ -11213,6 +11219,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-19",
+      "Artículo 19. Archivo de la documentación."
     ]
   ],
   "legitimo": [
@@ -13025,6 +13037,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a un lenguaje claro en los actos, r"
     ]
   ],
   "lectivos": [
@@ -13159,6 +13189,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-30",
       "Artículo 30. Jornada, horario, vacaciones, permisos, li"
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-4",
+      "Artículo 4. Tiempos lectivos mínimos."
     ]
   ],
   "lectiva": [
@@ -19205,6 +19241,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Subcontratación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos contra actos del Consejo General."
     ]
   ],
   "lealtad": [
@@ -19705,6 +19747,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación y relaciones entre Administracion"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de actuación de los profesionales "
     ]
   ],
   "legislativas": [
@@ -20923,6 +20977,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-32",
       "Artículo 32. Principios de la responsabilidad."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "lesiones": [
@@ -22133,6 +22193,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "legados": [
@@ -22831,6 +22897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-32",
       "Artículo 32. Recursos económicos y su gestión."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos económicos."
     ]
   ],
   "lesivas": [
@@ -28833,6 +28905,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-35",
       "Artículo 35. Prescripción."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-4",
+      "Artículo 4. Difusión."
     ]
   ],
   "leyendas": [
@@ -28895,6 +28973,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-77",
       "Artículo 77. Límite de circulación de moneda metálica."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "legumbres": [
@@ -31149,6 +31233,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la obtención del pasaporte provis"
     ]
   ],
   "lesa": [
@@ -35803,6 +35893,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Legalización de libros."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-13",
+      "Artículo 13. Títulos jurídicos."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-22",
+      "Artículo 22. Dirección General de Españoles en el Exter"
     ]
   ],
   "leon": [
@@ -37747,6 +37849,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Comunicación, incorporación y actualización"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "letonia": [
@@ -38043,6 +38151,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Carta de porte emitida electrónicamente."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "lenguajes": [
@@ -38517,6 +38631,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-68",
       "Artículo 68. Régimen de plazos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-23",
+      "Artículo 23. Secretaría General."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-75",
+      "Artículo 75. Secretaría."
     ]
   ],
   "lejano": [
@@ -39007,6 +39133,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las estrategias marinas de se"
     ]
   ],
   "legajos": [
@@ -40649,6 +40787,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-15",
       "Artículo 15. Finalidad, alcance y elaboración."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
     ]
   ],
   "leporidos": [
@@ -41717,6 +41861,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ]
+  ],
+  "letter": [
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ]
 };

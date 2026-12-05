@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["nf"] = {
       "art-5",
       "Artículo 5. Dirección General de Relaciones Internacion"
     ]
+  ],
+  "nfr": [
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ]
   ]
 };

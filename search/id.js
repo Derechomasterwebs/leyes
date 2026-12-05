@@ -3735,6 +3735,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido del informe sobre el estado de l"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-15",
+      "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title7",
+      "art-32",
+      "Artículo 32. Autoliquidación."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "identificados": [
@@ -7115,6 +7151,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-31",
       "Artículo 31. Protección jurídica de agente de la autori"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "identificadas": [
@@ -8005,6 +8053,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-6",
+      "Artículo 6. Recursos de la organización de diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos de la organización de producción."
     ]
   ],
   "identidad": [
@@ -9401,6 +9461,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title6",
+      "art-23",
+      "Artículo 23. Exportación."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "idioma": [
@@ -10237,6 +10321,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-23",
       "Artículo 23. Practicas engañosas sobre la naturaleza y "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General del Español en el Mundo."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de información."
     ]
   ],
   "identico": [
@@ -11133,6 +11229,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-6",
+      "Artículo 6. Tratamiento de créditos fiscales."
     ]
   ],
   "identificativos": [
@@ -12325,6 +12427,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicaciones con la organización colegial"
     ]
   ],
   "ideas": [
@@ -13091,6 +13205,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicaciones con la organización colegial"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-20",
+      "Artículo 20. Identificación de la entidad declarante e "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-22",
+      "Artículo 22. Información resumida de cada jurisdicción."
     ]
   ],
   "idoneos": [
@@ -13567,6 +13705,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Unidad de seguridad."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title9",
+      "art-33",
+      "Artículo 33. Medidas de protección de la salud."
     ]
   ],
   "identica": [
@@ -14867,6 +15011,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "identificativa": [
@@ -16817,6 +16967,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "identificable": [
@@ -17571,6 +17733,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title12",
       "art-109",
       "Artículo 109. Prueba de aptitud."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "idea": [
@@ -17883,6 +18051,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza del pasaporte provisional y func"
     ]
   ],
   "identificador": [
@@ -18167,6 +18341,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title11",
       "art-246",
       "Artículo 246."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-15",
+      "Artículo 15. Registro de comercialización."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "identificables": [
@@ -19273,6 +19465,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-77",
+      "Artículo 77. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
     ]
   ],
   "identifica": [
@@ -19827,6 +20043,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Actos de imitación."
+    ],
+    [
+      "BOE-A-2025-12861",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de funcionamiento de las Agrupacion"
     ]
   ],
   "ideales": [
@@ -20029,6 +20251,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-61",
       "Artículo 61. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identification": [
@@ -20863,6 +21091,26 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-41",
       "Artículo 41. Carné profesional en instalaciones térmica"
+    ]
+  ],
+  "idera": [
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-22",
+      "Artículo 22. Cambio de titularidad registral."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-25",
+      "Artículo 25. Cancelación de la matrícula a instancia de"
     ]
   ]
 };

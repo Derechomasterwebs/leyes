@@ -3577,6 +3577,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-6",
       "Art. 6. Suspensión y extinción del derecho."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "buscan": [
@@ -5865,6 +5871,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-19",
       "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-71",
+      "Artículo 71. Actas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-75",
+      "Artículo 75. Secretaría."
     ]
   ],
   "bulto": [
@@ -10027,6 +10045,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title9",
       "art-101",
       "Artículo 101. Tramitación de la solicitud internacional"
+    ]
+  ],
+  "bufe": [
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para las empresas "
     ]
   ]
 };

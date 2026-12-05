@@ -9675,6 +9675,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones del profesorado titular."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de la Subdirección General de Aud"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Subdirección General de Con"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de la Subdirección General de Or"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
     ]
   ],
   "planeamiento": [
@@ -11685,6 +11709,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-26",
       "Artículo 26. Bienes y servicios de carácter medioambien"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "pleno": [
@@ -14049,6 +14079,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-238",
       "Artículo 238."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "plenamente": [
@@ -15981,6 +16029,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "planteadas": [
@@ -16583,6 +16643,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-87",
+      "Artículo 87. Resolución."
     ]
   ],
   "plurianuales": [
@@ -17323,6 +17395,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-11",
       "Artículo 11. La Dirección."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "plantillas": [
@@ -17841,6 +17919,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-29",
       "Artículo 29. Recompensas."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-10",
+      "Artículo 10. Mantenimiento de plantillas en caso de suc"
     ]
   ],
   "plantee": [
@@ -18265,6 +18349,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuestión de confianza."
     ]
   ],
   "planteados": [
@@ -19563,6 +19653,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos contra actos del Consejo General."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-15",
+      "Artículo 15. Garantías del encargo profesional."
     ]
   ],
   "pluralidad": [
@@ -24845,6 +24953,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-33",
       "Artículo 33. Jurisdicción."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-39",
+      "Artículo 39. Comisión de recursos."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
     ]
   ],
   "plurales": [
@@ -26179,6 +26311,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades y categorías."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-5",
+      "Artículo 5. Méritos y criterios de concesión."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos competentes para la concesión."
     ]
   ],
   "platino": [
@@ -27121,6 +27271,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-68",
       "Artículo 68. Identificación."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "plastico": [
@@ -27489,6 +27645,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-6",
+      "Artículo 6. Sección de productores de neumáticos en el "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para las empresas "
     ]
   ],
   "plaguicidas": [
@@ -28165,6 +28333,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones."
     ]
   ],
   "plantaciones": [
@@ -28845,6 +29025,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones."
     ]
   ],
   "plantas": [
@@ -31125,6 +31323,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-95",
+      "Artículo 95. Categorías."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades y categorías."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos competentes para la concesión."
     ]
   ],
   "pleito": [
@@ -32329,6 +32569,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-9",
       "Artículo 9. Formato y contenido."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de un certificado de tipo restri"
     ]
   ],
   "planificara": [
@@ -33357,6 +33609,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "plasmara": [
@@ -33785,6 +34043,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14-quater",
       "Artículo 14 quater. Informe previo sobre actos y planes"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "planificador": [
@@ -33977,6 +34241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-252",
       "Artículo 252. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "pluriempleo": [
@@ -35425,6 +35695,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "pleamar": [
@@ -37289,6 +37565,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "platanera": [

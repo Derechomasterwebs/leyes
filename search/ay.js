@@ -3141,6 +3141,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-11",
+      "Artículo 11. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "ayuntamiento": [

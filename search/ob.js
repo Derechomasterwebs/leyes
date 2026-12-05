@@ -12351,6 +12351,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-35",
       "Artículo 35. Contenido."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligatoriedad de los acuerdos."
     ]
   ],
   "obtenidos": [
@@ -20517,6 +20523,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Juventud e Infancia"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "obtencion": [
@@ -22141,6 +22159,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación Nacional de España e Informe b"
     ]
   ],
   "obtenida": [
@@ -27045,6 +27069,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "observada": [
@@ -28913,6 +28943,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones de baja."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe de Evaluación de las medidas para "
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe de impacto de las posibles medidas"
     ]
   ],
   "obrantes": [
@@ -30543,6 +30585,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-34",
       "Artículo 34. Contabilidad."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-26",
+      "Artículo 26. Normas aplicables."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-8",
+      "Artículo 8. Marco normativo."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-5",
+      "Artículo 5. Fecha de aplicación de la CNAE-2025 en las "
     ]
   ],
   "observaran": [
@@ -31427,6 +31493,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-71",
       "Artículo 71. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-10",
+      "Artículo 10. Pruebas genéticas."
     ]
   ],
   "observarse": [
@@ -37395,6 +37467,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza del salvoconducto y funciones."
     ]
   ],
   "observando": [
@@ -37649,6 +37727,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
     ]
   ],
   "obsta": [
@@ -39751,6 +39835,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-28",
       "Artículo 28. Designación de los Peritos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-68",
+      "Artículo 68. Naturaleza."
     ]
   ],
   "observado": [
@@ -40065,6 +40155,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Informe anual sobre transformación digital"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe de Evaluación de las medidas para "
     ]
   ],
   "obren": [
@@ -42005,6 +42101,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-100",
       "Artículo 100. Procedimiento para la protección provisio"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
     ]
   ],
   "observaciones": [
@@ -43095,6 +43197,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-29",
       "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
     ]
   ],
   "obtenerla": [
@@ -43899,6 +44007,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
     ]
   ],
   "observara": [
@@ -44615,6 +44729,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-71",
       "Artículo 71. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-12",
+      "Artículo 12. Buen gobierno."
     ]
   ],
   "observan": [
@@ -45029,6 +45155,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-44",
       "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
     ]
   ],
   "observen": [
@@ -45717,6 +45849,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-60",
       "Artículo 60. Confidencialidad."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-12",
+      "Artículo 12. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
     ]
   ],
   "obstara": [
@@ -47947,6 +48097,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-59",
+      "Artículo 59. Deberes de las personas colegiadas."
     ]
   ],
   "observaren": [
@@ -49637,6 +49793,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "observase": [
@@ -50523,6 +50685,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-28",
       "Artículo 28. Vinculación de los acuerdos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligatoriedad de los acuerdos."
     ]
   ],
   "obtienen": [
@@ -51031,6 +51199,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "objetivadas": [
@@ -51429,6 +51603,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
     ]
   ],
   "obtendria": [
@@ -51593,6 +51773,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "obedeciere": [
@@ -52855,6 +53053,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
     ]
   ],
   "obligacionista": [
@@ -53161,6 +53365,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title40",
       "art-67-2",
       "Artículo 67. Seguimiento del Programa de Medidas."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title5",
+      "art-15",
+      "Artículo 15. Medidas correctoras."
     ]
   ],
   "obsequie": [

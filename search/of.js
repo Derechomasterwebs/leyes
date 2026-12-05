@@ -9403,6 +9403,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Omisiones engañosas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de atención a personas consumidor"
     ]
   ],
   "ofertados": [
@@ -11275,6 +11281,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Bienes y servicios de carácter sanitario y"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "ofertan": [
@@ -12889,6 +12907,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-33",
       "Artículo 33. Mantenimiento de la condición de convenido"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofensas": [
@@ -14781,6 +14805,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicio de atención a personas colegiadas."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oferentes": [
@@ -15211,6 +15247,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-27",
       "Artículo 27. Administraciones públicas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-3",
+      "Artículo 3. Ventanilla única."
     ]
   ],
   "ofertado": [
@@ -15761,6 +15803,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-16",
       "Artículo 16. En el ámbito del consumo."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de información."
     ]
   ],
   "ofreciera": [
@@ -17407,6 +17455,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Servicios e Inspecció"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "oferente": [
@@ -18157,6 +18211,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Países, territorios o jurisdicciones de ri"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ofertantes": [

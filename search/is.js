@@ -1349,6 +1349,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-5",
       "Artículo 5. Remisión a normas."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por centros sanita"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "isla": [
@@ -3309,6 +3327,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-5",
       "Artículo 5.º"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ],
   "isabelle": [
@@ -3491,6 +3515,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "isae": [
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
     ]
   ]
 };

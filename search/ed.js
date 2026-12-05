@@ -2445,6 +2445,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-29",
       "Artículo 29. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de organización."
     ]
   ],
   "educacion": [
@@ -10911,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -11655,6 +11667,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-29",
       "Artículo 29. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "ediciones": [
@@ -12637,6 +12655,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro Administrativo Centralizado de inf"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "editado": [
@@ -13523,6 +13547,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "edu": [

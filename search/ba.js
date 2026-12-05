@@ -5035,6 +5035,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-25",
       "Artículo 25. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-27",
+      "Artículo 27. Contabilidad."
     ]
   ],
   "baja": [
@@ -12451,6 +12457,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Verificación de la información."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "basicas": [
@@ -16703,6 +16715,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-38",
       "Artículo 38. Imposición de sanciones y tramitación del "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de las bases de certificació"
     ]
   ],
   "bajas": [
@@ -21989,6 +22007,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Obtención de información."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
     ]
   ],
   "bastaran": [
@@ -22911,6 +22941,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "balances": [
@@ -24443,6 +24479,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-30",
       "Artículo 30. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de las estrategias marinas."
     ]
   ],
   "bastantes": [
@@ -26645,6 +26687,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "baremo": [
@@ -27313,6 +27367,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos inscribibles."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "barnices": [
@@ -29965,6 +30037,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las estrategias marinas de se"
     ]
   ],
   "bandos": [
@@ -31115,6 +31199,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "bajada": [
@@ -36521,6 +36611,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ]
+  ],
+  "balistico": [
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

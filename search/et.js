@@ -775,6 +775,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-29",
       "Artículo 29. Infracciones disciplinarias."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title7",
+      "art-97",
+      "Artículo 97. Principio de igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "etiquetado": [
@@ -3205,6 +3223,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-11",
       "Artículo 11. Productos fertilizantes."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos."
     ]
   ],
   "etapas": [
@@ -5115,6 +5145,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-34",
       "Artículo 34. Evaluación de proyectos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-36",
+      "Artículo 36. Código deontológico de actuación profesion"
     ]
   ],
   "etnologico": [
@@ -5665,6 +5701,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-4",
       "Artículo 4. Potestades administrativas y principios bás"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "etiquetas": [
@@ -6147,6 +6189,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "etico": [
@@ -6605,6 +6659,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "etnicas": [
@@ -7383,6 +7449,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-4",
       "Artículo 4. Potestades administrativas y principios bás"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-18",
+      "Artículo 18. Investigación clínica."
     ]
   ],
   "etiquetados": [
@@ -7511,6 +7601,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-8",
       "Artículo 8. Estructura básica del organismo autónomo."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title6",
+      "art-23",
+      "Artículo 23. Exportación."
     ]
   ],
   "etnica": [

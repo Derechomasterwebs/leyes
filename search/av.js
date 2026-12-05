@@ -2511,6 +2511,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-11",
+      "Artículo 11. Características de la tarjeta soporte."
     ]
   ],
   "aviso": [
@@ -3619,6 +3625,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-11",
       "Artículo 11. La Dirección."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-18",
+      "Artículo 18. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretaría General y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-20",
+      "Artículo 20. Tesorería y Vicetesorería."
     ]
   ],
   "avalada": [
@@ -4133,6 +4157,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-56",
       "Artículo 56. Elección a miembros del Consejo."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-25",
+      "Artículo 25. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos de los productos de construcción"
     ]
   ],
   "avanzadas": [
@@ -5123,6 +5159,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "averias": [
@@ -5533,6 +5575,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
     ]
   ],
   "aviones": [
@@ -5679,6 +5739,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "avion": [
@@ -5807,6 +5885,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "aviacion": [
@@ -7181,6 +7265,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Técnica Interministerial."
     ]
   ],
   "averiguacion": [
@@ -8387,6 +8483,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-29",
       "Artículo 29. Limitaciones del buceo profesional en técn"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-14",
+      "Artículo 14. De la elaboración de la estadística defini"
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de las estrategias marinas."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
     ]
   ],
   "avanzados": [
@@ -8709,6 +8841,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -9249,6 +9387,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-227",
       "Artículo 227."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title6",
+      "art-17",
+      "Artículo 17. Investigación de incendios."
     ]
   ],
   "avalistas": [
@@ -10361,6 +10505,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-122",
       "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "avanzaran": [
@@ -10965,6 +11121,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "avocarlas": [
@@ -11229,6 +11391,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-27",
       "Artículo 27. Finalidad de la verificación de la sosteni"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
     ]
   ],
   "avisadores": [
@@ -11919,6 +12087,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-25",
       "Artículo 25. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
     ]
   ],
   "avd": [

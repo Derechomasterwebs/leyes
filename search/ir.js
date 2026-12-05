@@ -903,6 +903,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "ira": [
@@ -2979,6 +2985,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-59",
+      "Artículo 59. Deberes de las personas colegiadas."
     ]
   ],
   "irregularidades": [
@@ -3839,6 +3851,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-11",
       "Artículo 11. Financiación de retiradas y de operaciones"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-22",
+      "Artículo 22. Subsanación."
     ]
   ],
   "irrevocables": [
@@ -4525,6 +4543,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de la descripción en las invenci"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ],
   "irse": [
@@ -4633,6 +4657,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-66",
+      "Artículo 66. Impugnación de los actos y resoluciones de"
     ]
   ],
   "irrelevante": [
@@ -5091,6 +5121,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para solicitar el reconocimie"
     ]
   ],
   "irrogarian": [
@@ -5395,6 +5443,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-24",
       "Artículo 24. Mención “natural” en el etiquetado de los "
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidad del técnico superior en ra"
     ]
   ],
   "irrogados": [
@@ -6373,6 +6427,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Autorización para la creación del Consorcio"
+    ]
+  ],
+  "irradiaciones": [
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
     ]
   ]
 };

@@ -11733,6 +11733,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
     ]
   ],
   "validados": [
@@ -11921,6 +11933,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-31",
       "Artículo 31. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "vayan": [
@@ -13485,6 +13509,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantías financieras de los sistemas de r"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidad del técnico superior en ra"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "validada": [
@@ -14035,6 +14083,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-5",
+      "Artículo 5. Méritos y criterios de concesión."
     ]
   ],
   "validaciones": [
@@ -18217,6 +18271,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-33",
       "Art. 33. Procedimiento para el reintegro de prestacione"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-17",
+      "Artículo 17. Contenido."
     ]
   ],
   "variables": [
@@ -24209,6 +24269,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de datos por comunidades autónom"
     ]
   ],
   "valorando": [
@@ -24727,6 +24793,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-10",
       "Artículo 10. Competencias y régimen jurídico del Consej"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-11",
+      "Artículo 11. Pruebas de aceptación del equipamiento, es"
     ]
   ],
   "vagones": [
@@ -26227,6 +26311,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. El Centro Nacional para la Protección de la"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-12",
+      "Artículo 12. Laboratorios de referencia."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "valorado": [
@@ -26643,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-18",
       "Artículo 18. Valoración del personal docente."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
     ]
   ],
   "valoren": [
@@ -27925,6 +28027,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-76",
       "Artículo 76. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-16",
+      "Artículo 16. Garantía de confidencialidad de las comuni"
     ]
   ],
   "varien": [
@@ -28807,6 +28921,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-29",
       "Artículo 29. Variantes."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variaran": [
@@ -29587,6 +29713,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "valorizacion": [
@@ -30027,6 +30159,72 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de gestión."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-20",
+      "Artículo 20. Tratamiento de neumáticos al final de su v"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-21",
+      "Artículo 21. Almacenamiento y traslado de neumáticos al"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
     ]
   ],
   "vaciados": [
@@ -30205,6 +30403,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "valencia": [
@@ -31843,6 +32065,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-11",
       "Artículo 11. La Dirección."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-18",
+      "Artículo 18. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretaría General y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-20",
+      "Artículo 20. Tesorería y Vicetesorería."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-23",
+      "Artículo 23. Duración de los mandatos, reelección limit"
     ]
   ],
   "valora": [
@@ -34147,6 +34393,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
     ]
   ],
   "variante": [
@@ -34233,6 +34485,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Las marcas de calidad."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-10",
+      "Artículo 10. Pruebas genéticas."
     ]
   ],
   "vaselina": [
@@ -35109,6 +35367,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
     ]
   ],
   "valorizable": [
@@ -36399,6 +36669,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "vatios": [
@@ -36509,6 +36791,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-31",
       "Artículo 31. Comunicaciones de las organizaciones de pr"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-22",
+      "Artículo 22. Información a las administraciones pública"
     ]
   ],
   "validarlo": [
@@ -40307,6 +40595,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-2",
       "Artículo 2. Formación de la matrícula."
+    ]
+  ],
+  "valorizadores": [
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

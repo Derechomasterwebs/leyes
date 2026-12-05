@@ -313,6 +313,54 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la CNAE-2025."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación de la CNAE-2025 en las operacion"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de la CNAE-2025 en los registros"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-5",
+      "Artículo 5. Fecha de aplicación de la CNAE-2025 en las "
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-6",
+      "Artículo 6. Fecha de aplicación para fines estadísticos"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-8",
+      "Artículo 8. Cambios en la estructura de la CNAE-2025."
     ]
   ],
   "cnig": [
@@ -1373,6 +1421,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-5",
       "Artículo 5. Ingresos procedentes de las subastas de der"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-3",
+      "Artículo 3. Mandatos a la Comisión Nacional de los Merc"
     ]
   ],
   "cnvm": [

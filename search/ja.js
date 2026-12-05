@@ -1019,6 +1019,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "jai": [
@@ -1313,6 +1319,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "jarras": [

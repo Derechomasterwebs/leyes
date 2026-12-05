@@ -5003,6 +5003,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "necesario": [
@@ -10585,6 +10591,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-58",
       "Artículo 58. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "negarse": [
@@ -11787,6 +11799,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-34",
       "Artículo 34. Derechos."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "necrofaga": [
@@ -12881,6 +12899,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-47",
       "Artículo 47. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-5",
+      "Artículo 5. Dotaciones del Fondo de Reserva de la Segur"
     ]
   ],
   "negociadora": [
@@ -15489,6 +15513,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos de la organización de producción."
     ]
   ],
   "negociar": [
@@ -16133,6 +16163,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-47",
       "Artículo 47. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
     ]
   ],
   "neonato": [
@@ -17705,6 +17741,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligación del cálculo de la huella de car"
     ]
   ],
   "negociarse": [
@@ -19937,6 +19991,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-116",
       "Artículo 116. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones a realizar para dar cumplimient"
     ]
   ],
   "necesitados": [
@@ -20121,6 +20181,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuesta final de medidas normativas para"
     ]
   ],
   "negligentes": [
@@ -20129,6 +20195,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-28",
       "Artículo 28. Derechos de los consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "neutral": [
@@ -20741,6 +20813,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen jurídico y patrimonio."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "neta": [
@@ -21385,6 +21463,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-7",
+      "Artículo 7. Importe total del ajuste por impuestos dife"
     ]
   ],
   "necesiten": [
@@ -21897,6 +21993,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title13",
       "art-288",
       "Artículo 288."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
     ]
   ],
   "netos": [
@@ -22715,6 +22823,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-65",
       "Artículo 65. Limitación de la exención sobre dividendos"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinación de los excedentes de las enti"
     ]
   ],
   "negativos": [
@@ -23557,6 +23671,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-8",
+      "Artículo 8. Tratamiento de los impuestos cubiertos ajus"
     ]
   ],
   "necesitadas": [
@@ -23961,6 +24081,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Expediente de averiguación de causas."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-27",
+      "Artículo 27. Régimen de responsabilidad en los estudios"
     ]
   ],
   "negativas": [
@@ -24611,6 +24737,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title16",
       "art-328",
       "Artículo 328."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "negare": [
@@ -25019,6 +25151,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos constructivos y determinación de"
     ]
   ],
   "negar": [
@@ -25373,6 +25511,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-53",
       "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuesta final de medidas normativas para"
     ]
   ],
   "neutralizacion": [
@@ -25699,6 +25843,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-159",
       "Artículo 159."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "negros": [
@@ -25985,6 +26135,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del Registro de producción y gest"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones generales de los gestores de "
     ]
   ],
   "negados": [
@@ -26043,6 +26199,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-16",
       "Artículo 16. Retribución de las actividades y funciones"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe de impacto de las posibles medidas"
     ]
   ],
   "neutro": [
@@ -26777,6 +26939,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-46",
       "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-8",
+      "Artículo 8. Tratamiento de los impuestos cubiertos ajus"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "necesitase": [
@@ -27255,6 +27435,156 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-6",
+      "Artículo 6. Sección de productores de neumáticos en el "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-7",
+      "Artículo 7. Inscripción de los productores de neumático"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de información en materia de n"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantías financieras de los sistemas de r"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los productores y poseedor"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-18",
+      "Artículo 18. Recogida excepcional de neumáticos al fina"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones generales de los gestores de "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-20",
+      "Artículo 20. Tratamiento de neumáticos al final de su v"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-21",
+      "Artículo 21. Almacenamiento y traslado de neumáticos al"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-22",
+      "Artículo 22. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-23",
+      "Artículo 23. Sistema unificado de información sectorial"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title5",
+      "art-25",
+      "Artículo 25. Control, seguimiento y supervisión por las"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title5",
+      "art-26",
+      "Artículo 26. Inspección y control."
     ]
   ],
   "network": [
@@ -27349,6 +27679,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-113",
       "Artículo 113. Gastos previsibles de asistencia sanitari"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para solicitar el reconocimie"
     ]
   ],
   "nested": [
@@ -27691,6 +28033,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de gestión."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title5",
+      "art-26",
+      "Artículo 26. Inspección y control."
     ]
   ],
   "negociabilidad": [
@@ -28285,6 +28663,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Autorización para la creación del Consorcio"
+    ]
+  ],
+  "neoplasicas": [
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y definiciones"
     ]
   ]
 };

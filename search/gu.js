@@ -6507,6 +6507,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "gubernativas": [
@@ -7075,6 +7087,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "guie": [
@@ -7733,6 +7751,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Juventud e Infancia"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
     ]
   ],
   "guerra": [
@@ -8873,6 +8909,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-70",
       "Artículo 70. Límites para la aplicación del régimen sim"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-4",
+      "Artículo 4. Marcas de nacionalidad y matrícula."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title5",
+      "art-28",
+      "Artículo 28. Marca de matrícula de prueba."
     ]
   ],
   "guarderia": [
@@ -10677,6 +10725,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-37",
       "Artículo 37. Transformación digital, agilidad y trabajo"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-37",
+      "Artículo 37. Comisión de deontología profesional."
     ]
   ],
   "guiada": [
@@ -10885,6 +10939,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "guardas": [
@@ -12383,6 +12443,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-61",
       "Artículo 61. Notificación de actividad."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-11",
+      "Artículo 11. Pruebas de aceptación del equipamiento, es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de mantenimiento."
     ]
   ],
   "guardiamarina": [
@@ -12507,6 +12591,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-22",
       "Artículo 22. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-85",
+      "Artículo 85. Órgano Instructor."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de actuación de los profesionales "
     ]
   ],
   "guardados": [
@@ -12541,6 +12637,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "guarniciones": [
@@ -12671,6 +12773,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-106",
       "Art. 106. Trasvase entre buques abarloados."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
     ]
   ],
   "guernica": [
@@ -13235,6 +13343,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ]
+  ],
+  "guiarlas": [
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ]
 };

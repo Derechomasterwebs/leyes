@@ -17153,6 +17153,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-11",
       "Artículo 11. Presidencia del CAPECC."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición, funcionamiento y adopción de "
     ]
   ],
   "dia": [
@@ -23741,6 +23771,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-24",
       "Art. 24. Presentación de solicitudes y otra documentaci"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-17",
+      "Artículo 17. La Presidencia."
     ]
   ],
   "direccion": [
@@ -30267,6 +30303,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "directivo": [
@@ -32133,6 +32175,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-46",
       "Artículo 46. Quórum de constitución y de adopción de ac"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-22",
+      "Artículo 22. Presidencia y Vicepresidencia."
     ]
   ],
   "dicte": [
@@ -33811,6 +33859,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-33",
       "Artículo 33. Régimen presupuestario y control económico"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-3",
+      "Artículo 3. Desajuste en los ejercicios económicos o fi"
     ]
   ],
   "dispone": [
@@ -36133,6 +36193,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Subcontratación."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "dictadas": [
@@ -39363,6 +39435,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Prácticas engañosas sobre códigos de condu"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-4",
+      "Artículo 4. Marcas de nacionalidad y matrícula."
     ]
   ],
   "dispuesta": [
@@ -39857,6 +39935,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-22",
       "Artículo 22. De la ejecución de las penas en España."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
     ]
   ],
   "diferente": [
@@ -49049,6 +49133,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-25",
       "Artículo 25. Bienes y servicios de naturaleza turística"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "discapacidad": [
@@ -51641,6 +51731,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-20",
       "Artículo 20. De otras formas de cooperación con la Cort"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de información."
     ]
   ],
   "difusion": [
@@ -54855,6 +54951,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "disenaran": [
@@ -56559,6 +56661,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-51",
       "Artículo 51. Diálogo con los licitadores."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "discriminatorias": [
@@ -57281,6 +57389,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "dispondra": [
@@ -62673,6 +62787,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "diversos": [
@@ -64799,6 +64919,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-24",
       "Artículo 24. Reclamación ante el Consejo de Transparenc"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "dictada": [
@@ -67605,6 +67737,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-19",
+      "Artículo 19. Archivo de la documentación."
     ]
   ],
   "dirijan": [
@@ -73007,6 +73151,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-78",
       "Artículo 78. Tasa por homologación de centros, certific"
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title3",
+      "art-7",
+      "Artículo 7. Centros que imparten enseñanzas artísticas "
     ]
   ],
   "digitales": [
@@ -74365,6 +74521,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-15",
       "Artículo 15. Designación y acreditación de los oficiale"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y competencias."
     ]
   ],
   "diferenciar": [
@@ -74613,6 +74775,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "diferenciando": [
@@ -74891,6 +75059,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-27",
+      "Artículo 27. Información sobre el ejercicio de opciones"
     ]
   ],
   "diploma": [
@@ -75325,6 +75499,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-62",
       "Artículo 62. Habilitación múltiple."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-95",
+      "Artículo 95. Categorías."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-8",
+      "Artículo 8. Periodicidad e imposición de la condecoraci"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de Concesiones de la Orden del Mér"
     ]
   ],
   "discrepancias": [
@@ -76047,6 +76239,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones en materia de gestión económi"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Subdirección General de Int"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
     ]
   ],
   "disfrutan": [
@@ -84741,6 +84957,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-31",
       "Artículo 31. Tratamiento de llamadas telefónicas."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "digital": [
@@ -89089,6 +89317,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-34",
       "Art. 34. Compensación de prestaciones por desempleo."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-25",
+      "Artículo 25. Cancelación de la matrícula a instancia de"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-26",
+      "Artículo 26. Cancelación de la matrícula de oficio."
     ]
   ],
   "dispensara": [
@@ -90523,6 +90763,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "diferencias": [
@@ -93901,6 +94147,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-26",
       "Artículo 26. Derechos académicos del alumnado."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
     ]
   ],
   "disfrutarlas": [
@@ -94403,6 +94655,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-31",
+      "Artículo 31. Retribuciones y dietas de los cargos."
     ]
   ],
   "disconforme": [
@@ -95435,6 +95693,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-29",
       "Artículo 29. Infracciones disciplinarias."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-91",
+      "Artículo 91. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantías de protección de los titulares d"
     ]
   ],
   "disfrutando": [
@@ -96103,6 +96373,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-22",
       "Artículo 22. Venta multinivel."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-19",
+      "Artículo 19. Distribución y venta."
     ]
   ],
   "dimision": [
@@ -96689,6 +96965,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title11",
       "art-249",
       "Artículo 249."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title5",
+      "art-13",
+      "Artículo 13. Inspecciones periódicas."
     ]
   ],
   "disciplinario": [
@@ -98355,6 +98649,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-68",
       "Artículo 68. Obligaciones estadísticas respecto de los "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "diecisiete": [
@@ -101785,6 +102097,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-26",
       "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "directas": [
@@ -104631,6 +104949,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del CAPECC."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas básicas de funcionamiento."
     ]
   ],
   "dictamenes": [
@@ -110293,6 +110623,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2025-23423",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y alcance."
     ]
   ],
   "disponen": [
@@ -111045,6 +111393,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title12",
       "art-110",
       "Artículo 110. Ejercicio de la actividad profesional y R"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-4",
+      "Artículo 4. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
     ]
   ],
   "diligentemente": [
@@ -112047,6 +112407,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-108",
       "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-6",
+      "Artículo 6. Fecha de aplicación para fines estadísticos"
     ]
   ],
   "directorios": [
@@ -112133,6 +112499,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-28",
       "Artículo 28. Estadística industrial"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de la CNAE-2025 en los registros"
     ]
   ],
   "diecinueve": [
@@ -112765,6 +113137,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-162",
       "Artículo 162."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-25",
+      "Artículo 25. Cancelación de la matrícula a instancia de"
     ]
   ],
   "disconformidad": [
@@ -115051,6 +115429,42 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de capacidad de las empresas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-13",
+      "Artículo 13. Títulos jurídicos."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-22",
+      "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General de Comunicación, Diploma"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "dictaminara": [
@@ -117045,6 +117459,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos y deberes de los ciudadanos de Cas"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la obtención del pasaporte provis"
     ]
   ],
   "diputado": [
@@ -118189,6 +118609,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "dificulta": [
@@ -118395,6 +118821,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title33",
       "art-472",
       "Artículo 472."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "dictaminar": [
@@ -118845,6 +119277,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de Concesiones de la Orden del Mér"
     ]
   ],
   "distribuidoras": [
@@ -123725,6 +124163,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-47",
       "Artículo 47. Organización de la Comisión Asesora."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión financiera del Fondo de Reserva de "
     ]
   ],
   "dinamica": [
@@ -125611,6 +126055,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-31",
       "Artículo 31. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "disminuyan": [
@@ -126601,6 +127051,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-33-bis",
       "Art. 33 bis. Fraccionamiento del pago de las deudas der"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos constructivos y determinación de"
     ]
   ],
   "dinerario": [
@@ -128137,6 +128593,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-6",
+      "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-7",
+      "Artículo 7. Importe total del ajuste por impuestos dife"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "diferenciados": [
@@ -129037,6 +129517,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-34",
       "Artículo 34. Hoja de ruta."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
     ]
   ],
   "divisas": [
@@ -129399,6 +129885,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-16",
       "Artículo 16. Cuentas del FES-CO2."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
     ]
   ],
   "distorsionada": [
@@ -129531,6 +130023,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
     ]
   ],
   "dispuestos": [
@@ -130235,6 +130733,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-11",
       "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias del Pleno."
     ]
   ],
   "divulgue": [
@@ -133319,6 +133823,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias del Comité Directivo."
     ]
   ],
   "dividiran": [
@@ -134103,6 +134613,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-18",
       "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantías financieras de los sistemas de r"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-24",
+      "Artículo 24. Vocalía de asuntos económicos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-32",
+      "Artículo 32. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
     ]
   ],
   "dimensiones": [
@@ -137069,6 +137609,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
     ]
   ],
   "dispusiera": [
@@ -137323,6 +137869,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-64",
       "Artículo 64. Selección de subcontratistas."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "distinguiendo": [
@@ -137673,6 +138225,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-22",
+      "Artículo 22. Información resumida de cada jurisdicción."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-23",
+      "Artículo 23. Puertos seguros y otros supuestos de no ex"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-25",
+      "Artículo 25. Información jurisdiccional del grupo multi"
     ]
   ],
   "diferencial": [
@@ -138757,6 +139333,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-10",
+      "Artículo 10. Ajuste por ganancias o pérdidas de capital"
     ]
   ],
   "dificultando": [
@@ -139099,6 +139681,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-34-bis",
       "Art. 34 bis. Compensaciones parciales de las prestacion"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-94",
+      "Artículo 94. Candidaturas."
     ]
   ],
   "disenara": [
@@ -139639,6 +140227,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-94",
+      "Artículo 94. Candidaturas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-95",
+      "Artículo 95. Categorías."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-8",
+      "Artículo 8. Periodicidad e imposición de la condecoraci"
     ]
   ],
   "difundiendose": [
@@ -140525,6 +141131,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title16",
       "art-354",
       "Art. 354."
+    ],
+    [
+      "BOE-A-2025-9963",
+      "title1",
+      "art-1",
+      "Artículo 1. Pasaporte de servicio."
+    ],
+    [
+      "BOE-A-2025-9963",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos en que cabe la expedición."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "diplomaticas": [
@@ -140947,6 +141577,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-9963",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos en que cabe la expedición."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza del pasaporte provisional y func"
     ]
   ],
   "difunto": [
@@ -141579,6 +142233,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-20",
+      "Artículo 20. Actividad de distribución."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-18",
+      "Artículo 18. Plan Nacional de control de las pérdidas y"
     ]
   ],
   "disenos": [
@@ -141797,6 +142463,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-14",
       "Artículo 14. Departamento de Patentes, Diseños e Inform"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de las bases de certificació"
     ]
   ],
   "dibujos": [
@@ -142249,6 +142921,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-22",
       "Artículo 22. Seguridad del suministro."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "diapositivas": [
@@ -142683,6 +143361,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-23",
+      "Artículo 23. Sistema unificado de información sectorial"
     ]
   ],
   "disfruten": [
@@ -143607,6 +144291,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-7",
       "Artículo 7. El Centro Nacional para la Protección de la"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Subdirección General de Dir"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-6",
+      "Artículo 6. Recursos de la organización de diseño."
     ]
   ],
   "diamante": [
@@ -144183,6 +144885,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-4",
       "Artículo 4. Recursos contra la matrícula."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
     ]
   ],
   "din": [
@@ -146827,6 +147535,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-18",
+      "Artículo 18. Vigencia del Certificado de Matrícula."
     ]
   ],
   "dieron": [
@@ -148037,6 +148751,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title13",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-84",
+      "Artículo 84. Ámbito y competencia."
     ]
   ],
   "dividan": [
@@ -148553,6 +149279,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-25",
       "Artículo 25. Convocatorias."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "disintiere": [
@@ -149847,6 +150585,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-25",
       "Artículo 25. Abono de la cuantía complementaria a las p"
+    ],
+    [
+      "BOE-A-2025-23423",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "dividirse": [
@@ -150723,6 +151473,48 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites al derecho de acceso."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen en materia disciplinaria."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-3",
+      "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-38",
+      "Artículo 38. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-85",
+      "Artículo 85. Órgano Instructor."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes deontológicos de los profesionales"
     ]
   ],
   "difundir": [
@@ -151577,6 +152369,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de organización."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "disfrutaban": [
@@ -153399,6 +154209,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-2",
       "Artículo 2. Formación de la matrícula."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la CNAE-2025."
     ]
   ],
   "distinciones": [
@@ -153569,6 +154385,42 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de ordenación."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-95",
+      "Artículo 95. Categorías."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-96",
+      "Artículo 96. Formalización."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "disueltas": [
@@ -154577,6 +155429,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones del profesorado titular."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Subdirección General de Con"
     ]
   ],
   "distribuya": [
@@ -154825,6 +155683,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-65",
       "Artículo 65. Limitación de la exención sobre dividendos"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-20",
+      "Artículo 20. Actividad de distribución."
     ]
   ],
   "distorsionadores": [
@@ -155679,6 +156543,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "disenarse": [
@@ -156367,6 +157237,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-24",
       "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "difundan": [
@@ -156921,6 +157797,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "dictan": [
@@ -157405,6 +158287,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas Académicas Correspondientes Extra"
     ]
   ],
   "disponente": [
@@ -157909,6 +158803,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento para el libramiento de los re"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "difundirla": [
@@ -160287,6 +161187,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de fiscalización de los prepara"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de dispensación y seguimiento f"
     ]
   ],
   "dispensen": [
@@ -161149,6 +162079,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-16",
+      "Artículo 16. Garantía de confidencialidad de las comuni"
     ]
   ],
   "dispensadas": [
@@ -161473,6 +162409,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-82",
       "Artículo 82. Actuaciones sanitarias de urgencia de las "
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
     ]
   ],
   "distingan": [
@@ -161529,6 +162471,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-59",
       "Artículo 59. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-94",
+      "Artículo 94. Candidaturas."
     ]
   ],
   "discrepara": [
@@ -163557,6 +164505,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "diligencie": [
@@ -163839,6 +164793,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. Presentación de la declaración del Impuest"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones a realizar para dar cumplimient"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-3",
+      "Artículo 3. Desajuste en los ejercicios económicos o fi"
     ]
   ],
   "dispusiere": [
@@ -164339,6 +165305,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-66",
       "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Contenido del Documento Nacional de Identi"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "dilatorio": [
@@ -166733,6 +167717,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title6",
+      "art-23",
+      "Artículo 23. Exportación."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las estrategias marinas de se"
     ]
   ],
   "discriminando": [
@@ -166899,6 +167895,48 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de aumento de sumideros de carb"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos inscribibles."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y seguimiento con las comunida"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-8",
+      "Artículo 8. Actos sujetos a inscripción de la Sección c"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title4",
+      "art-12",
+      "Artículo 12. Inscripción en el registro de huella de ca"
     ]
   ],
   "discrepase": [
@@ -167607,6 +168645,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de las bases de certificació"
     ]
   ],
   "diametro": [
@@ -168217,6 +169261,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de la relación de equipos, apa"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-18",
+      "Artículo 18. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "disimular": [
@@ -168477,6 +169539,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
     ]
   ],
   "dilucion": [
@@ -168939,6 +170007,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "distintivas": [
@@ -169013,6 +170087,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-20",
       "Artículo 20. Practicas engañosas por confusión para los"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de las condecoraciones."
     ]
   ],
   "difiere": [
@@ -169847,6 +170927,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Prácticas engañosas sobre códigos de condu"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "diferenciaran": [
@@ -170823,6 +171909,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title4",
+      "art-10",
+      "Artículo 10. Máster de especialización en investigación"
     ]
   ],
   "dinamice": [
@@ -170991,6 +172089,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de las fechas de consumo p"
     ]
   ],
   "difusas": [
@@ -171055,6 +172165,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "discurso": [
@@ -171147,6 +172263,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
     ]
   ],
   "diagnosticos": [
@@ -171425,6 +172553,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "diversificaciones": [
@@ -171725,6 +172859,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title5",
+      "art-27",
+      "Artículo 27. Concesión."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-19",
+      "Artículo 19. Distribución y venta."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-11",
+      "Artículo 11. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
     ]
   ],
   "difunden": [
@@ -172323,6 +173487,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-10",
+      "Artículo 10. Ajuste por ganancias o pérdidas de capital"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-11",
+      "Artículo 11. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "displays": [
@@ -172425,6 +173601,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Naciones Unidas, Organ"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General de Comunicación, Diploma"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-25",
+      "Artículo 25. Dirección General de Diplomacia Económica."
     ]
   ],
   "dieta": [
@@ -172705,6 +173905,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-14",
       "Articulo 14. Prohibición de recomendaciones sobre honor"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-5",
+      "Artículo 5. Análisis de riesgo y zonificación del terri"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-8",
+      "Artículo 8. Épocas de peligro."
     ]
   ],
   "diversificar": [
@@ -173051,6 +174263,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
     ]
   ],
   "divorcios": [
@@ -173469,6 +174687,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los prestadores de servici"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema de gestión del diseño."
     ]
   ],
   "distribuirlas": [
@@ -173819,6 +175043,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "articulo-sesenta-y-siete",
       "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-7",
+      "Artículo 7. Importe total del ajuste por impuestos dife"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-26",
+      "Artículo 26. Información sobre el cálculo del tipo impo"
     ]
   ],
   "disfrutada": [
@@ -174209,6 +175451,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2025-20696",
+      "title1",
+      "art-3",
+      "Artículo 3. Cómputo del tiempo trabajado."
     ]
   ],
   "disparidad": [
@@ -174903,6 +176151,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dicentrachus": [
@@ -176747,6 +178001,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-23",
       "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos para la expedición de las autor"
     ]
   ],
   "dilatada": [
@@ -177355,6 +178615,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "dictador": [
@@ -177587,6 +178853,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "disociaran": [
@@ -178083,6 +179355,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-7",
       "Artículo 7. Descuentos, reducciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "disolvente": [
@@ -178277,6 +179555,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Publicación y difusión de la información re"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo y fines."
     ]
   ],
   "diferenciarlo": [
@@ -180631,6 +181915,14 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Art. 10. Prórrogas de la duración del subsidio y declar"
+    ]
+  ],
+  "divulgador": [
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ]
 };

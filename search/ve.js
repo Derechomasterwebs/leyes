@@ -2401,6 +2401,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
     ]
   ],
   "velar": [
@@ -14611,6 +14617,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-11",
       "Artículo 11. Financiación de retiradas y de operaciones"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y descripción del pasaporte"
     ]
   ],
   "verificado": [
@@ -15363,6 +15375,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
     ]
   ],
   "vencimiento": [
@@ -17093,6 +17117,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-16",
       "Artículo 16. Proyecto."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación del programa de certificación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-21",
+      "Artículo 21. Ejecución del programa de certificación y "
     ]
   ],
   "veterinarios": [
@@ -18201,6 +18255,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Adquisición de créditos de carbono derivad"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "veracidad": [
@@ -19447,6 +19507,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Plazo y validez de los procedimientos de di"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-22",
+      "Artículo 22. Subsanación."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-7",
+      "Artículo 7. Validez."
     ]
   ],
   "velaran": [
@@ -24321,6 +24393,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2025-20696",
+      "title1",
+      "art-3",
+      "Artículo 3. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de los bomberos forestales adscri"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "ventas": [
@@ -25627,6 +25717,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-22",
       "Artículo 22. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "veintidos": [
@@ -29455,6 +29551,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones."
     ]
   ],
   "vehiculo": [
@@ -30695,6 +30815,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veintisiete": [
@@ -32069,6 +32195,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "vecinales": [
@@ -32227,6 +32359,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Art. 22."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos inscribibles."
     ]
   ],
   "veguerias": [
@@ -32719,6 +32857,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
     ]
   ],
   "vela": [
@@ -33291,6 +33435,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
     ]
   ],
   "version": [
@@ -33929,6 +34079,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title4",
+      "art-13",
+      "Artículo 13. Versión digital del Documento Nacional de "
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "vecinos": [
@@ -36847,6 +37021,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-31",
       "Artículo 31. Otras prácticas agresivas."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por centros sanita"
     ]
   ],
   "verdadera": [
@@ -38061,6 +38241,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-10",
+      "Artículo 10. Mantenimiento de plantillas en caso de suc"
     ]
   ],
   "versen": [
@@ -39725,6 +39911,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "ventajas": [
@@ -40351,6 +40543,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-51",
       "Artículo 51. Diálogo con los licitadores."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "vertical": [
@@ -41931,6 +42129,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-24",
       "Artículo 24. Conservación del salvamento."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-12",
+      "Artículo 12. Laboratorios de referencia."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title4",
+      "art-13",
+      "Artículo 13. Organismos notificados."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones de los organismos notificados"
     ]
   ],
   "verificables": [
@@ -44183,6 +44399,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title16",
       "art-328",
       "Artículo 328."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "vencidos": [
@@ -44665,6 +44887,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-23",
+      "Artículo 23. Secretaría General."
     ]
   ],
   "vencidas": [
@@ -45095,6 +45323,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-18",
       "Artículo 18. Recargos a favor del Consorcio."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones."
     ]
   ],
   "venderlos": [
@@ -46761,6 +47007,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "veterinario": [
@@ -49353,6 +49605,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-40-quater",
       "Artículo 40 quater. Exacción del impuesto y normativa a"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-20",
+      "Artículo 20. Tratamiento de neumáticos al final de su v"
     ]
   ],
   "veintinueve": [
@@ -52119,6 +52377,72 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-6",
       "Artículo 6. Ventanilla única y Servicio de atención a l"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de organización."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-3",
+      "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicio de atención a personas colegiadas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de atención a personas consumidor"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-36",
+      "Artículo 36. Código deontológico de actuación profesion"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-61",
+      "Artículo 61. Visado colegial."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-93",
+      "Artículo 93. Deontología profesional."
     ]
   ],
   "vertebracion": [
@@ -52759,6 +53083,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones de la Comisión de Control."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-60",
+      "Artículo 60. Régimen general."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantías de protección de los titulares d"
     ]
   ],
   "verdadero": [
@@ -53893,6 +54259,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
     ]
   ],
   "verter": [
@@ -54605,6 +54977,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
     ]
   ],
   "veleros": [
@@ -55419,6 +55797,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-58",
       "Artículo 58. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-19",
+      "Artículo 19. Distribución y venta."
     ]
   ],
   "ventanillas": [
@@ -56125,6 +56509,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-40-quater",
       "Artículo 40 quater. Exacción del impuesto y normativa a"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-20",
+      "Artículo 20. Tratamiento de neumáticos al final de su v"
     ]
   ],
   "veterinaria": [
@@ -56901,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
     ]
   ],
   "vertice": [
@@ -58283,6 +58679,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-51",
       "Artículo 51. El Plan Estratégico de Internacionalizació"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "vetar": [
@@ -58721,6 +59123,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title6",
+      "art-17",
+      "Artículo 17. Investigación de incendios."
     ]
   ],
   "venciendo": [
@@ -58779,6 +59187,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
     ]
   ],
   "vertices": [
@@ -60131,6 +60545,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad reglamentaria."
     ]
   ],
   "velocipedos": [
@@ -60703,6 +61123,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
     ]
   ],
   "vertebrado": [
@@ -61249,6 +61675,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Niveles de protección marítima."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vegas": [
@@ -62217,6 +62649,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ]
+  ],
+  "ventiscas": [
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ]
 };

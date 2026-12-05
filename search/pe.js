@@ -8263,6 +8263,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "permanentemente": [
@@ -8949,6 +8955,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Tipos de botiquines y su contenido."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-3",
+      "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-11",
+      "Artículo 11. Registro central de personas colegiadas y "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "persona": [
@@ -11145,6 +11169,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "persistir": [
@@ -22607,6 +22637,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y dependencia."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Subdirección General de Con"
     ]
   ],
   "periodos": [
@@ -29909,6 +29951,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-35",
       "Artículo 35. Publicidad de la adjudicación y de la form"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantías de protección de los titulares d"
     ]
   ],
   "peligro": [
@@ -31811,6 +31859,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-47",
       "Artículo 47. Otros derechos."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantías de protección de los titulares d"
     ]
   ],
   "perjuicios": [
@@ -33171,6 +33225,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-41",
       "Artículo 41. Agrupación de Entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "pendencias": [
@@ -41961,6 +42021,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría de Estado de Comunicación."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-11",
+      "Artículo 11. Estructura periférica."
     ]
   ],
   "peculiaridades": [
@@ -45999,6 +46065,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Exposición al medio hiperbárico y gestión "
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
     ]
   ],
   "perdurabilidad": [
@@ -47183,6 +47255,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pesaje": [
@@ -51059,6 +51137,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-33",
       "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "permitiran": [
@@ -51859,6 +51949,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-22",
       "Artículo 22. Seguridad del suministro."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
     ]
   ],
   "permitiendo": [
@@ -52365,6 +52467,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de buceo."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y seguimiento con las comunida"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-11",
+      "Artículo 11. Características de la tarjeta soporte."
     ]
   ],
   "permanezcan": [
@@ -53093,6 +53207,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2025-20696",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos del coeficiente reductor."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-84",
+      "Artículo 84. Ámbito y competencia."
     ]
   ],
   "periodico": [
@@ -54427,6 +54553,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title5",
+      "art-26",
+      "Artículo 26. Inspección y control."
     ]
   ],
   "persigue": [
@@ -54615,6 +54747,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores del CAPECC."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
     ]
   ],
   "permanentes": [
@@ -56359,6 +56497,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-12",
       "Artículo 12. Declaración de cumplimiento de los puertos"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, suspensión y pérdida de la "
     ]
   ],
   "personalmente": [
@@ -58829,6 +58979,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-23",
       "Artículo 23. Personal directivo."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-83",
+      "Artículo 83. Responsabilidad disciplinaria."
     ]
   ],
   "pension": [
@@ -69559,6 +69721,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title13",
       "art-287",
       "Artículo 287."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-25",
+      "Artículo 25. Moción de censura."
     ]
   ],
   "persista": [
@@ -75097,6 +75265,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title13",
       "art-290",
       "Artículo 290."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
     ]
   ],
   "persistente": [
@@ -77971,6 +78169,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Modelo de contenedores y armarios."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de las personas Académicas."
     ]
   ],
   "peticiones": [
@@ -81765,6 +81975,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title14",
       "art-300",
       "Artículo 300."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
     ]
   ],
   "pervivencia": [
@@ -82405,6 +82633,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Resultado de la investigación."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantías de protección de los titulares d"
     ]
   ],
   "pertenecido": [
@@ -82793,6 +83027,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-21",
       "Artículo 21. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-23",
+      "Artículo 23. Duración de los mandatos, reelección limit"
     ]
   ],
   "permanecen": [
@@ -82915,6 +83155,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "personalizadas": [
@@ -85783,6 +86035,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Uso particular de las motos náuticas."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title7",
+      "art-32",
+      "Artículo 32. Autoliquidación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
     ]
   ],
   "persecucion": [
@@ -88067,6 +88331,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-61",
       "Artículo 61"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "personificaciones": [
@@ -91719,6 +91989,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "art-105",
       "Artículo 105. Reducción de tasas del apartado 1 del art"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "personificacion": [
@@ -92489,6 +92783,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-12",
       "Art. 12. Derecho a la prestación y subsidio por desempl"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "perecederas": [
@@ -92709,6 +93009,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "perciban": [
@@ -96885,6 +97191,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-34",
       "Artículo 34. Derechos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "persistieran": [
@@ -97563,6 +97875,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-56",
       "Artículo 56. Supuestos especiales de nulidad contractua"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "persiste": [
@@ -98241,6 +98559,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "penalizacion": [
@@ -98723,6 +99047,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-42",
       "Artículo 42. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "peor": [
@@ -99405,6 +99735,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-63",
       "Artículo 63. Petición de informe sobre el estado de la "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "perseguidos": [
@@ -101037,6 +101373,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Permutas de fincas rústicas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "penalidades": [
@@ -101843,6 +102185,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-11",
       "Artículo 11. Forma de los contratos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "perfeccionaran": [
@@ -104901,6 +105249,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "perduracion": [
@@ -106753,6 +107107,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y descripción del pasaporte"
     ]
   ],
   "perfumes": [
@@ -108271,6 +108631,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Art. 3. Duración de la prestación."
+    ],
+    [
+      "BOE-A-2025-20696",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos del coeficiente reductor."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones a realizar para dar cumplimient"
     ]
   ],
   "perfeccionando": [
@@ -109239,6 +109611,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones."
     ]
   ],
   "peligrosidad": [
@@ -110009,6 +110399,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-40",
       "Artículo 40. Servicios con armas de fuego."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "penosidad": [
@@ -110209,6 +110605,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "persisten": [
@@ -110489,6 +110891,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-82",
       "Artículo 82. Personas perjudicadas."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-19",
+      "Artículo 19. Distribución y venta."
     ]
   ],
   "permanencias": [
@@ -111409,6 +111817,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-142",
       "Artículo 142"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
     ]
   ],
   "personadas": [
@@ -111983,6 +112403,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-21",
+      "Artículo 21. Garantías de la institución colegial."
     ]
   ],
   "penado": [
@@ -114945,6 +115371,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-29",
       "Art. 29. Sanciones a los empresarios."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-9",
+      "Artículo 9. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-23",
+      "Artículo 23. Validez de los certificados de tipo restri"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-26",
+      "Artículo 26. Validez de las declaraciones de cumplimien"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida de la condición de vocal."
     ]
   ],
   "pericialmente": [
@@ -115367,6 +115829,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Permutas de fincas rústicas."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "perciben": [
@@ -115981,6 +116449,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "perceptor": [
@@ -120109,6 +120583,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Patrones de embarcaciones de apoyo."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "petrolero": [
@@ -121557,6 +122037,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-11",
+      "Artículo 11. Estructura periférica."
     ]
   ],
   "permeabilidad": [
@@ -122983,6 +123469,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-16",
       "Artículo 16. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "percibiendolos": [
@@ -123461,6 +123953,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "permanece": [
@@ -123613,6 +124111,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-130",
       "Artículo 130"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
     ]
   ],
   "percebeiros": [
@@ -126659,6 +127163,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
     ]
   ],
   "percentil": [
@@ -127199,6 +127715,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-12",
       "Artículo 12. Profesorado titular."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-5",
+      "Artículo 5. Méritos y criterios de concesión."
     ]
   ],
   "perteneceran": [
@@ -129231,6 +129753,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-17",
+      "Artículo 17. Formación continuada de los profesionales."
     ]
   ],
   "periurbanas": [
@@ -129509,6 +130037,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Ayudas a entidades registradas en un Proye"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General del Español en el Mundo."
     ]
   ],
   "periodismo": [
@@ -129655,6 +130189,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title12",
       "art-140",
       "Artículo 140. Causas de exoneración de la responsabilid"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "pernoctaciones": [
@@ -132195,6 +132735,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-12",
+      "Artículo 12. Personas Académicas de Honor."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-13",
+      "Artículo 13. Personas Académicas Correspondientes Insti"
     ]
   ],
   "pelagicas": [
@@ -132689,6 +133241,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "percibiria": [
@@ -134621,6 +135179,54 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-13",
       "Artículo 13. Perros de asistencia."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del perro de asistencia."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, suspensión y pérdida de la "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-9",
+      "Artículo 9. Toma de conciencia y de respeto a los perro"
     ]
   ],
   "perro": [
@@ -134647,6 +135253,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos adicionales para perros, gatos "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del perro de asistencia."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento, suspensión y pérdida de la "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "personajes": [
@@ -135907,6 +136549,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-79",
+      "Artículo 79. Recursos extraordinarios del Colegio."
     ]
   ],
   "pedrera": [
@@ -136507,6 +137155,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "pezunas": [
@@ -137725,6 +138379,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "perdurable": [
@@ -138641,6 +139301,38 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-22",
       "Artículo 22. Siniestro y su notificación."
+    ]
+  ],
+  "permitirla": [
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos del Certificado de Matrícula."
+    ]
+  ],
+  "percutanea": [
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ]
+  ],
+  "perdices": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "peru": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
     ]
   ]
 };

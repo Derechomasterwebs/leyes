@@ -1622,5 +1622,13 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-40",
       "Artículo 40. Provisión de prestaciones pendientes de li"
     ]
+  ],
+  "iir": [
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ]
   ]
 };

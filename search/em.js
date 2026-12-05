@@ -7917,6 +7917,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación y relaciones entre Administracion"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-7",
+      "Artículo 7. Publicidad."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
     ]
   ],
   "emitir": [
@@ -10143,6 +10155,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-11",
       "Artículo 11. Presidencia del CAPECC."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-22",
+      "Artículo 22. Presidencia y Vicepresidencia."
     ]
   ],
   "emergencias": [
@@ -14877,6 +14907,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-42",
       "Artículo 42. Recursos contra los actos colegiales."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-27",
+      "Artículo 27. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-39",
+      "Artículo 39. Comisión de recursos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-66",
+      "Artículo 66. Impugnación de los actos y resoluciones de"
     ]
   ],
   "emanadas": [
@@ -16371,6 +16437,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Solicitudes de información accesible y que"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-22",
+      "Artículo 22. Cambio de titularidad registral."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
     ]
   ],
   "empleados": [
@@ -20257,6 +20335,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "emprendimiento": [
@@ -20985,6 +21069,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Formación del profesorado en materia de emp"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de las personas titulares de la"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de sustituciones."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
     ]
   ],
   "empleadores": [
@@ -22491,6 +22605,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title16",
       "art-340",
       "Art. 340."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para las empresas "
     ]
   ],
   "embutida": [
@@ -23247,6 +23373,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de los preparados estandarizados d"
     ]
   ],
   "empleadas": [
@@ -24043,6 +24181,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
     ]
   ],
   "emitidas": [
@@ -26753,6 +26897,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "empleara": [
@@ -27301,6 +27457,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-16",
+      "Artículo 16. Tasas consulares."
     ]
   ],
   "emitidos": [
@@ -28667,6 +28829,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-62",
       "Artículo 62. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "empleando": [
@@ -29807,6 +29975,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-25",
       "Artículo 25. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la obtención del salvoconducto p"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "empleador": [
@@ -30619,6 +30805,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "embarazo": [
@@ -31855,6 +32047,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-7",
+      "Artículo 7. Información al paciente."
     ]
   ],
   "embriaguez": [
@@ -32561,6 +32765,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-6",
+      "Artículo 6. La presidencia."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas básicas de funcionamiento."
     ]
   ],
   "emisiones": [
@@ -34421,6 +34643,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-38",
       "Artículo 38. Solicitudes de protección internacional en"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ],
   "embarcados": [
@@ -36421,6 +36667,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "emanan": [
@@ -37385,6 +37643,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-66",
       "Artículo 66. Pagos a subcontratistas y suministradores."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del perro de asistencia."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos de los productos de construcción"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-11",
+      "Artículo 11. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
     ]
   ],
   "emancipacion": [
@@ -37579,6 +37879,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-70",
       "Artículo 70. Emancipación y beneficio de la mayor edad."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
     ]
   ],
   "emprendedor": [
@@ -38929,6 +39235,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
     ]
   ],
   "emprenda": [
@@ -40791,6 +41103,66 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de las personas titulares de la"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida de la condición de vocal."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-9",
+      "Artículo 9. Pleno."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-11",
+      "Artículo 11. Grupos de trabajo."
     ]
   ],
   "emisoras": [
@@ -46033,6 +46405,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligatoriedad de los acuerdos."
     ]
   ],
   "emocional": [
@@ -46209,6 +46587,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "emana": [
@@ -46901,6 +47285,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-4",
+      "Artículo 4. Marcas de nacionalidad y matrícula."
     ]
   ],
   "emancipadas": [
@@ -47391,6 +47781,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-11",
       "Artículo 11. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "empadronada": [
@@ -47703,6 +48099,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-134",
       "Artículo 134. Valoración de la indemnización por lesion"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "emblematicos": [
@@ -49513,6 +49921,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-186",
       "Artículo 186. Selección de personal docente e investiga"
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title4",
+      "art-11",
+      "Artículo 11. Profesorado emérito."
     ]
   ],
   "embarazada": [
@@ -49629,6 +50049,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-111",
       "Artículo 111. Pérdida de feto a consecuencia del accide"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
     ]
   ],
   "empadronado": [
@@ -52013,6 +52439,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado para la Unión Europea."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ],
   "empatia": [
@@ -53503,6 +53947,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title18",
       "art-64",
       "Artículo 64. Organización de asociaciones de antiguos e"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
     ]
   ],
   "embalado": [
@@ -53551,6 +54013,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-33",
       "Artículo 33. Capacidad de respuesta a incidentes de seg"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-24",
+      "Artículo 24. Cancelación de la matrícula."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "empleandose": [
@@ -53567,6 +54041,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-27",
       "Artículo 27. Estudios de estabilidad geotécnica."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-24",
+      "Artículo 24. Cambios al certificado de tipo restringido"
     ]
   ],
   "embarcadero": [
@@ -54841,6 +55321,34 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Embarcación de apoyo a buceadores."
+    ]
+  ],
+  "embrion": [
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-7",
+      "Artículo 7. Información al paciente."
+    ]
+  ],
+  "embajadora": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-19",
+      "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ]
 };

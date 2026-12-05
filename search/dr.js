@@ -705,6 +705,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-8",
       "Artículo 8. Estado de salud de los buceadores."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Integración y Coordin"
     ]
   ],
   "dramaticos": [

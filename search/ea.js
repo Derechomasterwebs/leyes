@@ -69,6 +69,18 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title7",
       "art-34",
       "Artículo 34. Régimen de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves obligadas a matricularse en el Re"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title6",
+      "art-39",
+      "Artículo 39. Directivas de aeronavegabilidad."
     ]
   ]
 };

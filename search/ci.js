@@ -5479,6 +5479,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "circunstancia": [
@@ -7951,6 +7963,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-223",
       "Artículo 223."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "citados": [
@@ -10459,6 +10477,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-25",
       "Artículo 25. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura de la CNAE-2025."
     ]
   ],
   "cincuenta": [
@@ -23073,6 +23097,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-9",
+      "Artículo 9. La secretaría."
     ]
   ],
   "ciencia": [
@@ -30269,6 +30299,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-30",
       "Artículo 30. Actos administrativos y resoluciones de la"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretaría General y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title4",
+      "art-23",
+      "Artículo 23. Garantías de las circulares deontológicas."
     ]
   ],
   "cimentacion": [
@@ -35225,6 +35267,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
     ]
   ],
   "circos": [
@@ -35843,6 +35891,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cines": [
@@ -36139,6 +36193,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
     ]
   ],
   "circuito": [
@@ -38571,6 +38631,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-18",
+      "Artículo 18. Plan Nacional de control de las pérdidas y"
     ]
   ],
   "circenses": [
@@ -39837,6 +39903,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "cite": [
@@ -40489,6 +40561,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Departamento de Coordinación Técnica y Jurí"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "circulada": [
@@ -42417,6 +42495,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-57",
       "Artículo 57. Mantenimiento."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cinegetico": [
@@ -43187,6 +43271,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-37",
       "Artículo 37. Faltas y sanciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "cinturones": [
@@ -44399,6 +44489,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cinca": [

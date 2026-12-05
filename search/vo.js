@@ -9885,6 +9885,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-32",
       "Artículo 32. Recursos económicos y su gestión."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
     ]
   ],
   "votacion": [
@@ -11407,6 +11437,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-22",
+      "Artículo 22. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-18",
+      "Artículo 18. Las Secciones."
     ]
   ],
   "voten": [
@@ -13039,6 +13087,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "vocalias": [
@@ -15613,6 +15673,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Art. 15. Compatibilidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y seguimiento con las comunida"
     ]
   ],
   "volante": [
@@ -15711,6 +15777,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Documentación a aportar para obtener el rec"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "votar": [
@@ -16221,6 +16293,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
     ]
   ],
   "votantes": [
@@ -16343,6 +16421,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
     ]
   ],
   "volantes": [
@@ -17419,6 +17503,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "volatilidad": [
@@ -18077,6 +18185,114 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2025-23423",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-21",
+      "Artículo 21. Vocalías Nacionales de Sección."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección y procedimiento."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura central."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-21",
+      "Artículo 21. Enumeración y designación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-22",
+      "Artículo 22. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-23",
+      "Artículo 23. Secretaría General."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-24",
+      "Artículo 24. Vocalía de asuntos económicos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-25",
+      "Artículo 25. Vocalías de la Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-26",
+      "Artículo 26. Mandato."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-28",
+      "Artículo 28. Elección de la Presidencia."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de las personas titulares de la"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de sustituciones."
     ]
   ],
   "voluminosos": [
@@ -18599,6 +18815,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-193",
       "Artículo 193."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
     ]
   ],
   "volframio": [
@@ -19007,6 +19229,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title17",
       "articulo-ciento-cuarenta-y-cinco",
       "Artículo ciento cuarenta y cinco."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
     ]
   ],
   "voladores": [
@@ -19111,6 +19351,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ]
+  ],
+  "volcarse": [
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
     ]
   ]
 };

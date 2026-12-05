@@ -433,6 +433,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-27",
       "Artículo 27. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-13",
+      "Artículo 13. Títulos jurídicos."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title3",
+      "art-5",
+      "Artículo 5. Ordenación de las enseñanzas de grado y más"
     ]
   ],
   "xiv": [
@@ -699,6 +717,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-28",
       "Artículo 28. Datos que deberán suministrarse para el se"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "xiii": [
@@ -995,6 +1019,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-106",
       "Artículo 106. Transacciones, arbitraje y convenios de l"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-18",
+      "Artículo 18. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
     ]
   ],
   "xiphias": [

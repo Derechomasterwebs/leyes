@@ -2029,6 +2029,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "fresco": [
@@ -3207,6 +3213,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Pagos a los proveedores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "frontera": [
@@ -6443,6 +6467,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-149",
       "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-11",
+      "Artículo 11. Características de la tarjeta soporte."
     ]
   ],
   "fraudes": [
@@ -7613,6 +7643,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title16",
       "art-324",
       "Art. 324."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraccionadas": [
@@ -8039,6 +8075,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-45",
       "Artículo 45. Manuales del sistema."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-18",
+      "Artículo 18. Plan Nacional de control de las pérdidas y"
     ]
   ],
   "francesa": [
@@ -8229,6 +8271,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-47",
       "Artículo 47. Zonas o compartimentos libres de enfermeda"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Europa Occidental, Ce"
     ]
   ],
   "franceses": [
@@ -8793,6 +8841,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-26",
       "Artículo 26. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "fronteriza": [
@@ -10885,6 +10945,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones de aplicación de la ayuda para"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
     ]
   ],
   "franqueados": [
@@ -11299,6 +11371,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-40",
       "Artículo 40. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "fronteras": [
@@ -11925,6 +12009,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-62",
       "Artículo 62. Requisitos generales para la estancia o re"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Integración y Coordin"
     ]
   ],
   "fronterizo": [
@@ -14711,6 +14801,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-34-bis",
       "Art. 34 bis. Compensaciones parciales de las prestacion"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
     ]
   ],
   "francisco": [
@@ -15763,6 +15871,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-38-bis",
       "Artículo 38 bis. Régimen de las Máquinas Expendedoras."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "fruto": [
@@ -17301,6 +17415,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "franquistas": [

@@ -8931,6 +8931,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y notificación del apoyo financ"
     ]
   ],
   "modificara": [
@@ -9401,6 +9407,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-81",
       "Artículo 81. Contenido de la solicitud de cancelación o"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-7",
+      "Artículo 7. Validez."
     ]
   ],
   "motor": [
@@ -12379,6 +12391,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-39",
       "Artículo 39. Examen de las oposiciones y resolución."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "motivado": [
@@ -16797,6 +16815,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "modifica": [
@@ -19095,6 +19119,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Limitaciones específicas a las emisiones de"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title6",
+      "art-39",
+      "Artículo 39. Directivas de aeronavegabilidad."
     ]
   ],
   "mortalidad": [
@@ -19717,6 +19765,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-47",
       "Artículo 47. Servicios de gestión de alarmas."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
     ]
   ],
   "modulos": [
@@ -30991,6 +31045,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title4",
+      "art-13",
+      "Artículo 13. Versión digital del Documento Nacional de "
     ]
   ],
   "motivan": [
@@ -31323,6 +31395,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-58",
       "Artículo 58. Iniciación."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de revocación."
     ]
   ],
   "moderar": [
@@ -31571,6 +31649,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Presidencia del CAPECC."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-6",
+      "Artículo 6. La presidencia."
     ]
   ],
   "motivar": [
@@ -31987,6 +32071,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-38",
       "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
     ]
   ],
   "modifican": [
@@ -33155,6 +33245,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión."
     ]
   ],
   "montante": [
@@ -34425,6 +34521,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-44",
       "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "motiva": [
@@ -36245,6 +36353,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-37",
       "Artículo 37. Disolución anticipada de las Cortes."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-25",
+      "Artículo 25. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-32",
+      "Artículo 32. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-69",
+      "Artículo 69. Funciones."
     ]
   ],
   "mociones": [
@@ -36613,6 +36745,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-69",
+      "Artículo 69. Funciones."
     ]
   ],
   "monumental": [
@@ -38059,6 +38197,66 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-57",
       "Artículo 57. Normas para la distribución."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "articulo-unico-aprobacion-de-las-directrices-y-criterios-com",
+      "Artículo único. Aprobación de las directrices y criteri"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-14",
+      "Artículo 14. De la elaboración de la estadística defini"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos inscribibles."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y alcance."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestación del Servicio de extinción de inc"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de los bomberos forestales adscri"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "monetaria": [
@@ -44761,6 +44959,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-24",
+      "Artículo 24. Cancelación de la matrícula."
     ]
   ],
   "motivando": [
@@ -44907,6 +45111,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-28",
+      "Artículo 28. Elección de la Presidencia."
     ]
   ],
   "monte": [
@@ -45125,6 +45335,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-45",
       "Artículo 45. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-11",
+      "Artículo 11. De los programas de concienciación y sensi"
     ]
   ],
   "monaco": [
@@ -45687,6 +45903,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-7",
+      "Artículo 7. Inscripción de los productores de neumático"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
     ]
   ],
   "montada": [
@@ -45701,6 +45971,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "monumentos": [
@@ -47185,6 +47461,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "moldes": [
@@ -49243,6 +49531,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "motivaba": [
@@ -51657,6 +51951,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Resolución."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "monoparental": [
@@ -51811,6 +52111,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Denominación, naturaleza jurídica y sede."
     ]
   ],
   "modularse": [
@@ -53887,6 +54193,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe de morbilidad y mortalidad."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "montar": [
@@ -54273,6 +54585,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-27",
       "Artículo 27. Publicaciones de las personas Académicas."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-4",
+      "Artículo 4. Monografías del Formulario Nacional de fórm"
     ]
   ],
   "modulares": [
@@ -54773,6 +55091,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-26",
       "Artículo 26. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "moralidad": [
@@ -55261,6 +55585,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-108",
       "Artículo 108"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias del Pleno."
     ]
   ],
   "morales": [
@@ -55645,6 +55975,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "molido": [
@@ -55765,6 +56101,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-19",
       "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title8",
+      "art-30",
+      "Artículo 30. Sistema de vigilancia."
     ]
   ],
   "motivare": [
@@ -56413,6 +56755,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-102",
       "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-11",
+      "Artículo 11. De la igualdad de género."
     ]
   ],
   "modificarlas": [
@@ -56477,6 +56825,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "modificare": [
@@ -57477,6 +57837,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "mortuoria": [
@@ -58001,6 +58373,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mota": [
@@ -59139,6 +59517,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-4",
+      "Artículo 4. Monografías del Formulario Nacional de fórm"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
     ]
   ],
   "mofa": [
@@ -59183,6 +59573,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "morten": [
@@ -60543,6 +60939,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "movilizadas": [
@@ -60687,6 +61089,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Departamento de Seguridad."
+    ]
+  ],
+  "monoplazas": [
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "modulables": [
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
+    ]
+  ],
+  "modificadora": [
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ]
 };

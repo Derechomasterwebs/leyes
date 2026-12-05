@@ -573,6 +573,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "kilovatio": [
@@ -1259,6 +1271,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligación de reducción de la intensidad d"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
     ]
   ],
   "kilovatios": [

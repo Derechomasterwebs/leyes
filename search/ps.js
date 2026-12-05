@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-78",
       "Artículo 78. Represión del tráfico de estupefacientes."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de fiscalización de los prepara"
     ]
   ],
   "psicologicos": [
@@ -1909,6 +1915,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-14",
       "Artículo 14. De la igualdad de género."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "psiquicas": [
@@ -3703,6 +3715,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-45",
       "Artículo 45. Control de alcoholemia y drogas."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de fiscalización de los prepara"
     ]
   ],
   "psicologicas": [
@@ -4267,6 +4291,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de fiscalización de los prepara"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los laboratorios farmacéuti"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-8",
+      "Artículo 8. Elaboración de fórmulas magistrales tipific"
     ]
   ],
   "psitacidas": [
@@ -4383,6 +4425,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-24",
       "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pseudotuberculosis": [
@@ -4427,6 +4475,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "psicotecnico": [
@@ -4511,6 +4565,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ]
+  ],
+  "psicoactivos": [
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "psicotropas": [
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los laboratorios farmacéuti"
     ]
   ]
 };

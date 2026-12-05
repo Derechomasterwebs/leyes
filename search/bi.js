@@ -2303,6 +2303,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "bilateral": [
@@ -3091,6 +3103,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-59",
       "Artículo 59. Comisión de Cooperación entre la Comunidad"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-25",
+      "Artículo 25. Dirección General de Diplomacia Económica."
     ]
   ],
   "biodiversidad": [
@@ -4373,6 +4397,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "biologica": [
@@ -4777,6 +4813,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "bilaterales": [
@@ -5475,6 +5517,78 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-50",
       "Artículo 50. Consultas de otros Estados en sus procedim"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-4",
+      "Artículo 4. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del artículo 56 de la Ley 31/2"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-19",
+      "Artículo 19. Intercambio de información en caso de grup"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General para el Magreb, Mediterrá"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General para África."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Europa Occidental, Ce"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-25",
+      "Artículo 25. Dirección General de Diplomacia Económica."
     ]
   ],
   "biologicas": [
@@ -5927,6 +6041,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2025-3189",
+      "title1",
+      "art-2",
+      "Artículo 2. Perfil profesional de la persona especialis"
     ]
   ],
   "billete": [
@@ -6199,6 +6319,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "billetes": [
@@ -7001,6 +7127,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-85",
       "Artículo 85. Pruebas psicotécnicas periódicas."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-17",
+      "Artículo 17. Formación continuada de los profesionales."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación Nacional de España e Informe b"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-11",
+      "Artículo 11. Acceso a la información."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-18",
+      "Artículo 18. Oficina de Evaluación de la Cooperación Es"
     ]
   ],
   "biblioteca": [
@@ -7687,6 +7867,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-17",
       "Artículo 17. El Departamento de Documentación y Difusió"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "bibliotecas": [
@@ -8487,6 +8697,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "biotica": [
@@ -9661,6 +9883,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de la Subdirección General de Or"
     ]
   ],
   "bibliograficos": [
@@ -9803,6 +10031,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza del pasaporte provisional y func"
     ]
   ],
   "biometricas": [
@@ -11229,6 +11463,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "bibliografia": [
@@ -11311,6 +11551,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta de Gobierno."
     ]
   ],
   "bibliotecarias": [
@@ -12123,6 +12369,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
     ]
   ],
   "biodegradable": [
@@ -13301,6 +13553,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-74",
       "Artículo 74. Competencias sobre sanidad."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-10",
+      "Artículo 10. Pruebas genéticas."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "bilingue": [
@@ -13741,6 +14005,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-35",
       "Artículo 35. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "bianualmente": [
@@ -14103,6 +14373,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-5",
+      "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title4",
+      "art-8",
+      "Artículo 8. Funciones y responsabilidades del profesion"
     ]
   ],
   "bifobico": [
@@ -14127,6 +14421,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Principio de uso en cascada."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "bicicletas": [
@@ -14923,6 +15223,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité mixto de los Ministerios e Industria"
     ]
   ],
   "bizkaia": [
@@ -15285,6 +15591,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title16",
       "art-17-2",
       "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "bioquimica": [
@@ -15311,6 +15623,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3189",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-3189",
+      "title1",
+      "art-5",
+      "Artículo 5. Órgano asesor."
     ]
   ],
   "bioticos": [
@@ -15325,6 +15649,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "bioticas": [
@@ -15333,6 +15663,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "biogeneticas": [
@@ -15793,6 +16129,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de Trabajo."
     ]
   ],
   "bioacumulacion": [
@@ -16193,6 +16535,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de la estructura de cargos."
+    ]
+  ],
+  "biplazas": [
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "bifaciales": [
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
+    ]
+  ],
+  "biogenico": [
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ]
+  ],
+  "bid": [
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
     ]
   ]
 };

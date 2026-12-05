@@ -2657,6 +2657,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General de Política Nacional."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "gozando": [
@@ -5245,6 +5251,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones."
     ]
   ],
   "gocen": [
@@ -7533,6 +7545,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-57",
       "Art. 57. Manipulación."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "gomero": [
@@ -7943,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-40",
       "Artículo 40. Supuestos específicos de exención de la si"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "gofrado": [
@@ -8085,6 +8109,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ]
+  ],
+  "gomas": [
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

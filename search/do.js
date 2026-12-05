@@ -7829,6 +7829,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-17",
       "Artículo 17. Deudas deducibles."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "donaciones": [
@@ -9381,6 +9399,72 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-29",
       "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-5",
+      "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de los convenios o acuerdo"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los consumidores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title4",
+      "art-14",
+      "Artículo 14. Racionalización de las fechas de consumo p"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "dolo": [
@@ -10133,6 +10217,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-32",
       "Artículo 32. Acciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "documento": [
@@ -13123,6 +13213,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-46",
       "Artículo 46. Recursos económicos ordinarios del Consorc"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title5",
+      "art-21",
+      "Artículo 21. Planificación de la actividad."
     ]
   ],
   "dotaran": [
@@ -13395,6 +13491,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-37",
       "Artículo 37. Fomento de los códigos de conducta."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-11",
+      "Artículo 11. Grupos de trabajo."
     ]
   ],
   "doctorado": [
@@ -13943,6 +14045,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-72",
       "Artículo 72. Formación, Investigación, desarrollo e inn"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
     ]
   ],
   "dominar": [
@@ -19495,6 +19603,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6-bis",
       "Art. 6 bis. Consideración del trabajo a efectos de la s"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-18",
+      "Artículo 18. Vigencia del Certificado de Matrícula."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "documentara": [
@@ -19979,6 +20105,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-40",
+      "Artículo 40. Recursos contra actos del Consejo General."
     ]
   ],
   "domingo": [
@@ -20265,6 +20397,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "dotados": [
@@ -20945,6 +21083,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Medios de defensa: condiciones y aptitudes "
+    ],
+    [
+      "BOE-A-2025-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución de las Oficinas de Justicia en"
     ]
   ],
   "dotadas": [
@@ -21289,6 +21433,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
     ]
   ],
   "dota": [
@@ -21869,6 +22025,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Denominación, naturaleza jurídica y sede."
     ]
   ],
   "dolor": [
@@ -23545,6 +23707,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-17",
       "Artículo 17. El Departamento de Documentación y Difusió"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-23",
+      "Artículo 23. Secretaría General."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema de gestión del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
     ]
   ],
   "doblaje": [
@@ -24205,6 +24385,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-68",
       "Artículo 68. Obligaciones estadísticas respecto de los "
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-26",
+      "Artículo 26. Indemnización por daños y perjuicios en lo"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los laboratorios farmacéuti"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "domiciliado": [
@@ -24997,6 +25195,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "domiciliaria": [
@@ -26559,6 +26763,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37. Presidente del Consejo de Transparencia y "
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-10",
+      "Artículo 10. Revocación de condecoraciones."
     ]
   ],
   "dominadas": [
@@ -27699,6 +27915,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
     ]
   ],
   "dotar": [
@@ -28349,6 +28571,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-21",
       "Artículo 21. Proposición, pólizas y tarifas."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-23",
+      "Artículo 23. Sistema unificado de información sectorial"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
     ]
   ],
   "documentado": [
@@ -28681,6 +28915,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-17",
       "Artículo 17. Pagos a los proveedores."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-16",
+      "Artículo 16. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-20",
+      "Artículo 20. Actividad de distribución."
     ]
   ],
   "documentada": [
@@ -29513,6 +29759,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-32",
       "Artículo 32. Observaciones de terceros a la solicitud."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-5",
+      "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-11",
+      "Artículo 11. Puesta en servicio."
     ]
   ],
   "donativos": [
@@ -29677,6 +29935,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-29",
       "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-79",
+      "Artículo 79. Recursos extraordinarios del Colegio."
     ]
   ],
   "documenten": [
@@ -31111,6 +31381,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de los convenios o acuerdo"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "domestica": [
@@ -32321,6 +32603,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen en materia disciplinaria."
     ]
   ],
   "dora": [
@@ -33179,6 +33467,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
     ]
   ],
   "doctoras": [
@@ -33223,6 +33517,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-11",
       "Artículo 11. Personas Académicas Correspondientes Españ"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
     ]
   ],
   "dolosos": [
@@ -34603,6 +34903,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de los contratos de t"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-17",
+      "Artículo 17. La Presidencia."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretaría General y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-20",
+      "Artículo 20. Tesorería y Vicetesorería."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuestos y cuentas."
     ]
   ],
   "dolencias": [
@@ -34659,6 +34983,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "dominicales": [
@@ -34853,6 +35183,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-23",
       "Artículo 23. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
     ]
   ],
   "dolosas": [
@@ -35473,6 +35809,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-7",
+      "Artículo 7. Información al paciente."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
     ]
   ],
   "dosificacion": [
@@ -35839,6 +36211,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
     ]
   ],
   "dote": [
@@ -36211,6 +36595,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
     ]
   ],
   "dotacionales": [
@@ -37633,6 +38023,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-11",
+      "Artículo 11. Personas Académicas Supernumerarias."
     ]
   ],
   "documentaciones": [
@@ -38705,6 +39101,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-95",
       "Artículo 95. Personal de los Servicios de dosimetría pe"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
     ]
   ],
   "dosimetria": [
@@ -38749,6 +39151,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title14",
       "articulo-ochenta-y-nueve-sanciones",
       "Artículo ochenta y nueve. Sanciones."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidad del técnico superior en ra"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-16",
+      "Artículo 16. Auditoría."
     ]
   ],
   "dosimetros": [
@@ -38783,6 +39233,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-39",
       "Artículo 39. Funciones y estructura de las Direcciones "
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad del especialista o de la es"
     ]
   ],
   "dosimetrica": [
@@ -38791,6 +39259,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-94",
       "Artículo 94. Obligaciones de los Servicios de dosimetrí"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-15",
+      "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-19",
+      "Artículo 19. Archivo de la documentación."
     ]
   ],
   "dosimetricas": [
@@ -39013,6 +39493,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title32",
       "art-1635",
       "Artículo 1635."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones generales para todos los agent"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de los convenios o acuerdo"
     ]
   ],
   "donador": [
@@ -39433,6 +39925,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "dones": [
@@ -39497,6 +39995,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ]
+  ],
+  "dogs": [
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
+    ]
+  ],
+  "dog": [
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-3",
+      "Artículo 3. Unidades de vinculación."
     ]
   ]
 };

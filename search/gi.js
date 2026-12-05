@@ -1845,6 +1845,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Europa Occidental, Ce"
     ]
   ],
   "gitanas": [

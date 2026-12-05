@@ -4069,6 +4069,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-26",
       "Artículo 26. Publicidad de las licitaciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
     ]
   ],
   "bolsa": [
@@ -4413,6 +4431,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-15",
       "Artículo 15. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "bolsas": [
@@ -5003,6 +5027,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-6",
+      "Artículo 6. Sección de productores de neumáticos en el "
     ]
   ],
   "bonificacion": [
@@ -7147,6 +7177,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-38",
       "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
     ]
   ],
   "borrara": [
@@ -8365,6 +8407,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y alcance."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestación del Servicio de extinción de inc"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de los bomberos forestales adscri"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-7",
+      "Artículo 7. Salud laboral y Prevención de Riesgos Labor"
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-9",
+      "Artículo 9. Jornada de trabajo."
     ]
   ],
   "borde": [
@@ -9405,6 +9489,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "bonn": [
@@ -11937,6 +12027,26 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de protección del puerto."
+    ]
+  ],
+  "bombero": [
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y alcance."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación profesional."
     ]
   ]
 };

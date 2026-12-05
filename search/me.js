@@ -21081,6 +21081,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencias."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
     ]
   ],
   "mecanismos": [
@@ -25005,6 +25011,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General para el Magreb, Mediterrá"
     ]
   ],
   "mencion": [
@@ -34965,6 +34989,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-12",
+      "Artículo 12. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "metodos": [
@@ -39529,6 +39559,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones de aplicación de la ayuda para"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
     ]
   ],
   "metodologicas": [
@@ -40493,6 +40529,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-12",
       "Artículo 12. Profesorado titular."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-22",
+      "Artículo 22. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-7",
+      "Artículo 7. Memoria anual."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "merezcan": [
@@ -41927,6 +41993,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias del Comité Directivo."
     ]
   ],
   "mensuales": [
@@ -49325,6 +49397,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
     ]
   ],
   "mesas": [
@@ -54243,6 +54321,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Bienes y servicios de carácter sanitario y"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
     ]
   ],
   "metropolitanas": [
@@ -55387,6 +55471,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-16",
       "Artículo 16. Las Direcciones Funcionales."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "meteorologicas": [
@@ -55955,6 +56045,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "medido": [
@@ -58989,6 +59085,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-24",
+      "Artículo 24. Cancelación de la matrícula."
     ]
   ],
   "medir": [
@@ -61009,6 +61111,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-105",
       "Artículo 105. Reducción de tasas del apartado 1 del art"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "mediadores": [
@@ -62083,6 +62203,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "metro": [
@@ -62899,6 +63025,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-13",
       "Artículo 13. Colaboración de otros órganos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
     ]
   ],
   "mencionar": [
@@ -64219,6 +64351,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-112",
       "Artículo 112. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos."
     ]
   ],
   "metalico": [
@@ -64929,6 +65091,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-95",
+      "Artículo 95. Categorías."
     ]
   ],
   "menciona": [
@@ -67697,6 +67865,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de fiscalización de los prepara"
     ]
   ],
   "metodologica": [
@@ -68187,6 +68367,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "menguadas": [
@@ -68945,6 +69131,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-95",
+      "Artículo 95. Categorías."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-9",
+      "Artículo 9. Personas Académicas Correspondientes."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas Académicas Correspondientes Extra"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-11",
+      "Artículo 11. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
     ]
   ],
   "merecer": [
@@ -70047,6 +70269,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-48",
+      "Artículo 48. Ámbito territorial."
     ]
   ],
   "menoscabe": [
@@ -70241,6 +70469,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "articulo-setenta-y-dos",
       "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos ante los tribunales y en sus rela"
     ]
   ],
   "metropolitana": [
@@ -70807,6 +71041,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "medibles": [
@@ -72937,6 +73177,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Cumplimiento de los requisitos relativos a "
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "medicas": [
@@ -73569,6 +73821,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-37",
       "Artículo 37. Cese del ingreso."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y definiciones"
     ]
   ],
   "megavatios": [
@@ -76373,6 +76649,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-7",
+      "Artículo 7. Publicidad."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ],
   "menoscabara": [
@@ -76431,6 +76719,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "mejorado": [
@@ -77607,6 +77901,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-92",
       "Artículo 92. Cooperación jurídica internacional y comun"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de la CNAE-2025 en los registros"
     ]
   ],
   "mecu": [
@@ -79053,6 +79365,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-18",
       "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
     ]
   ],
   "menoscabados": [
@@ -79743,6 +80061,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-427",
       "Artículo 427."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "metrico": [
@@ -80581,6 +80905,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de buenas prácticas para el sector"
     ]
   ],
   "menu": [
@@ -80631,6 +80973,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Atención personalizada."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para las empresas "
     ]
   ],
   "mediodia": [
@@ -80937,6 +81285,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones del Registro Estatal de Entidade"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de datos por comunidades autónom"
     ]
   ],
   "memoriales": [
@@ -82325,6 +82679,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "medianias": [
@@ -82579,6 +82939,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-11",
       "Artículo 11. Personas Académicas Correspondientes Españ"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-94",
+      "Artículo 94. Candidaturas."
     ]
   ],
   "mecanograficamente": [
@@ -82815,6 +83181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-16",
+      "Artículo 16. Matrícula definitiva."
     ]
   ],
   "meteorological": [
@@ -83009,6 +83381,38 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ]
+  ],
+  "medicamos": [
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-4",
+      "Artículo 4. Monografías del Formulario Nacional de fórm"
+    ]
+  ],
+  "megajulios": [
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "mercosur": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
+    ]
+  ],
+  "mecanizada": [
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ]
 };

@@ -229,6 +229,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido del informe sobre el estado de l"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-68",
+      "Artículo 68. Naturaleza."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-18",
+      "Artículo 18. Las Secciones."
     ]
   ],
   "totalidad": [
@@ -2359,6 +2377,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-19",
       "Art. 19. Cotización."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento para garantizar que no se sob"
     ]
   ],
   "toxicas": [
@@ -5445,6 +5475,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-11",
+      "Artículo 11. Pruebas de aceptación del equipamiento, es"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y descripción del pasaporte"
     ]
   ],
   "totalizara": [
@@ -6573,6 +6615,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-22",
       "Artículo 22. Decisión por parte del órgano competente s"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "tomo": [
@@ -9223,6 +9289,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
     ]
   ],
   "tomaran": [
@@ -10829,6 +10901,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-8",
       "Artículo 8. Permanencia en el exterior y convocatorias."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
     ]
   ],
   "toxinas": [
@@ -11905,6 +11989,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. Gestión de la accesibilidad universal."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-22",
+      "Artículo 22. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title2",
+      "art-1",
+      "Artículo 1. Actividades auxiliares a las realizadas por"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe de Evaluación de las medidas para "
     ]
   ],
   "toman": [
@@ -13919,6 +14027,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisito de estar en alta o en situación a"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "tomen": [
@@ -14311,6 +14431,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title13",
       "art-292",
       "Artículo 292."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-44",
+      "Artículo 44. Régimen económico del Consejo General."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-8",
+      "Artículo 8. Personas Académicas Numerarias."
     ]
   ],
   "toxicomanos": [
@@ -14941,6 +15073,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-9",
       "Artículo 9. Local de cuidados médico-sanitarios."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
     ]
   ],
   "torturas": [
@@ -16879,6 +17017,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento para garantizar que no se sob"
     ]
   ],
   "toxicidad": [
@@ -17079,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-21",
       "Artículo 21. Resolución."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos específicos."
     ]
   ],
   "toxica": [
@@ -17651,6 +17807,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-11",
+      "Artículo 11. Pruebas de aceptación del equipamiento, es"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de mantenimiento."
     ]
   ],
   "totalizador": [
@@ -17825,6 +18017,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-6",
+      "Artículo 6. Puntos estratégicos de gestión y áreas de a"
     ]
   ],
   "tocante": [
@@ -18747,6 +18945,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe de Evaluación de las medidas para "
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe de impacto de las posibles medidas"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuesta final de medidas normativas para"
     ]
   ],
   "tortugas": [
@@ -19099,6 +19315,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "totalizadas": [
@@ -20669,6 +20891,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-47",
       "Artículo 47. Exenciones."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidad del técnico superior en ra"
     ]
   ],
   "tostones": [
@@ -21141,6 +21369,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ]
+  ],
+  "tomarla": [
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ]
 };

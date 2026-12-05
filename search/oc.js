@@ -1371,6 +1371,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "oceanografia": [
@@ -4255,6 +4261,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title14",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-31",
+      "Artículo 31. Retribuciones y dietas de los cargos."
     ]
   ],
   "ocasion": [
@@ -6639,6 +6651,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title6",
+      "art-16",
+      "Artículo 16. Comunicación de incendios."
     ]
   ],
   "ocupabilidad": [
@@ -10231,6 +10249,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección y estructura del Gabinete del Pre"
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "ocupe": [
@@ -12567,6 +12591,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas Académicas Correspondientes Extra"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocurra": [
@@ -15759,6 +15801,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
     ]
   ],
   "ocurridas": [
@@ -18177,6 +18225,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Matriculación y seguro de responsabilidad c"
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen de cobranza y garantías."
     ]
   ],
   "ochocientos": [
@@ -18535,6 +18589,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Inoponibilidad por el asegurador."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ocde": [
@@ -18831,6 +18891,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Determinación del Estado de residencia del "
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-21",
+      "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-25",
+      "Artículo 25. Dirección General de Diplomacia Económica."
     ]
   ],
   "ocurrencia": [
@@ -18983,6 +19061,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-30",
       "Artículo 30. Pago de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "ocultas": [
@@ -19283,6 +19367,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento de la Mesa de coordinación s"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-18",
+      "Artículo 18. Plan Nacional de control de las pérdidas y"
     ]
   ],
   "octiesdecies": [
@@ -19625,6 +19721,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Autoridad de protección portuaria."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title5",
+      "art-20",
+      "Artículo 20. Sesiones."
     ]
   ],
   "ocasionan": [
@@ -19945,6 +20053,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-9",
+      "Artículo 9. Personas Académicas Correspondientes."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "ocuparen": [
@@ -20381,6 +20501,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Local de cuidados médico-sanitarios."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-6",
+      "Artículo 6. Exigencias básicas de seguridad en caso de "
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos para la expedición de las autor"
     ]
   ],
   "ocasionadas": [
@@ -22327,6 +22477,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ochoa": [
@@ -23017,6 +23173,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-262",
       "Artículo 262."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-15",
+      "Artículo 15. Análisis de riesgo y registro y análisis d"
     ]
   ],
   "ocupandose": [
@@ -23253,6 +23415,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Ayuda a la paralización temporal de la act"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General para África."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado para la Unión Europea."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Europa Occidental, Ce"
     ]
   ],
   "ocupo": [
@@ -24037,6 +24223,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "ocuparia": [
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-28",
+      "Artículo 28. Elección de la Presidencia."
+    ]
+  ],
+  "ocr": [
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Contenido del Documento Nacional de Identi"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
+    ]
+  ],
+  "oceanicos": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-25",
+      "Artículo 25. Dirección General de Diplomacia Económica."
     ]
   ]
 };

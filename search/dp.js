@@ -110,5 +110,19 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "art-7",
       "Artículo 7. Cálculo del importe de la ayuda."
     ]
+  ],
+  "dpv": [
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos."
+    ]
   ]
 };

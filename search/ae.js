@@ -2653,6 +2653,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-37",
       "Artículo 37. Otros medios de transporte."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
     ]
   ],
   "aeronaves": [
@@ -7627,6 +7633,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title22",
       "art-469",
       "Art. 469."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-9",
+      "Artículo 9. Catálogo de medios y recursos."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y alcance."
     ]
   ],
   "aeronautica": [
@@ -7995,6 +8019,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-36",
+      "Artículo 36. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title6",
+      "art-39",
+      "Artículo 39. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title7",
+      "art-41",
+      "Artículo 41. Vigilancia de las organizaciones y titular"
     ]
   ],
   "aerodromo": [
@@ -8813,6 +8873,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-9",
       "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
     ]
   ],
   "aeroespaciales": [
@@ -8897,6 +8975,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aeepp": [
@@ -8985,6 +9069,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-5",
       "Artículo 5. Instalaciones existentes."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "aerogeneradores": [
@@ -9261,6 +9351,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-14",
       "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-4",
+      "Artículo 4. Monografías del Formulario Nacional de fórm"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de los preparados estandarizados d"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-10",
+      "Artículo 10. Farmacovigilancia."
     ]
   ],
   "aesap": [
@@ -10581,6 +10695,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección de pruebas y acceso a las misma"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aeronautico": [
@@ -10901,6 +11021,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
     ]
   ],
   "aeronavegabilidad": [
@@ -10999,6 +11131,198 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title18",
       "articulo-ciento-cincuenta-y-uno",
       "Artículo ciento cincuenta y uno."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-15",
+      "Artículo 15. Reserva de matrícula."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-16",
+      "Artículo 16. Matrícula definitiva."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-21",
+      "Artículo 21. Emisión de certificado de aeronavegabilida"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-25",
+      "Artículo 25. Cancelación de la matrícula a instancia de"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-26",
+      "Artículo 26. Cancelación de la matrícula de oficio."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title5",
+      "art-29",
+      "Artículo 29. Validez de la matrícula de prueba."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-4",
+      "Artículo 4. Manual de Diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-6",
+      "Artículo 6. Recursos de la organización de diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de gestión de la producción."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos de la organización de producción."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos esenciales de aeronavegabilidad"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación de las bases de certificación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-28",
+      "Artículo 28. Certificado de aeronavegabilidad restringi"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos para la expedición de las autor"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones y reparaciones de aeronaves"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-36",
+      "Artículo 36. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-37",
+      "Artículo 37. Certificado de revisión de la aeronavegabi"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-38",
+      "Artículo 38. Validez del certificado de revisión de la "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title6",
+      "art-39",
+      "Artículo 39. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title7",
+      "art-40",
+      "Artículo 40. Disposiciones comunes sobre procedimiento "
     ]
   ],
   "aeroclubes": [
@@ -11109,6 +11433,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-90",
       "Artículo 90. Contratación con intervención de entidades"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-20",
+      "Artículo 20. Secretaría General Técnica."
     ]
   ],
   "aee": [
@@ -11629,6 +11959,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-3",
       "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-7",
+      "Artículo 7. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y notificación del apoyo financ"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-16",
+      "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-17",
+      "Artículo 17. Dirección General de Políticas de Desarrol"
     ]
   ],
   "aerodeslizadores": [
@@ -12089,6 +12443,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "aerostatos": [
@@ -12097,6 +12457,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aerolineas": [
@@ -12129,6 +12495,26 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas."
+    ]
+  ],
+  "aeronavegable": [
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones de diseñ"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ]
 };

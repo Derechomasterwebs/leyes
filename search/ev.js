@@ -3115,6 +3115,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-5",
       "Artículo 5. Jefatura de Régimen Interior."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-6",
+      "Artículo 6. Exigencias básicas de seguridad en caso de "
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
     ]
   ],
   "evacuaciones": [
@@ -5695,6 +5719,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-22",
       "Artículo 22. De la ejecución de las penas en España."
+    ],
+    [
+      "BOE-A-2024-23272",
+      "title1",
+      "art-10",
+      "Artículo 10. Mantenimiento de plantillas en caso de suc"
     ]
   ],
   "eventos": [
@@ -9909,6 +9939,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-11",
+      "Artículo 11. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de la CNAE-2025 en los registros"
     ]
   ],
   "evaluado": [
@@ -10397,6 +10463,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-34",
       "Artículo 34. Evaluación académica del alumnado."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de los preparados estandarizados d"
     ]
   ],
   "evaluativo": [
@@ -12013,6 +12085,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-76",
       "Artículo 76. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
     ]
   ],
   "evaluaran": [
@@ -12435,6 +12513,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-17",
+      "Artículo 17. Planificación de la política de prevención"
     ]
   ],
   "evaluaciones": [
@@ -13965,6 +14055,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-46",
       "Artículo 46. Solicitud y examen para la delegación de t"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-8",
+      "Artículo 8. Autorizaciones administrativas de proyectos"
     ]
   ],
   "evita": [
@@ -14023,6 +14119,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-28",
       "Artículo 28. Pruebas para la detección de sustancias es"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "evaluen": [
@@ -14291,6 +14393,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
     ]
   ],
   "evacuar": [
@@ -14799,6 +14907,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuesta final de medidas normativas para"
     ]
   ],
   "evaluables": [
@@ -16179,6 +16293,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Evaluación de la protección del puerto."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title3",
+      "art-11",
+      "Artículo 11. Información genética, asesoramiento y cons"
     ]
   ],
   "evitarla": [
@@ -16855,6 +16975,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title23",
       "art-552",
       "Artículo 552."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "evaluarle": [
@@ -17827,6 +17953,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Articulo 8. Procedimiento de revisión de los botiquines"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-21",
+      "Artículo 21. Ejecución del programa de certificación y "
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-23",
+      "Artículo 23. Validez de los certificados de tipo restri"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-26",
+      "Artículo 26. Validez de las declaraciones de cumplimien"
     ]
   ],
   "evolucionar": [
@@ -18175,6 +18331,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-42",
       "Artículo 42. Habilitación al Consejo de Ministros para "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "evaluativas": [
@@ -19817,6 +19979,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-51",
       "Artículo 51. Seguimiento de las declaraciones ambiental"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-15",
+      "Artículo 15. Análisis de riesgo y registro y análisis d"
     ]
   ],
   "evacuada": [

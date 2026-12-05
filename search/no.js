@@ -8979,6 +8979,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-28",
       "Artículo 28. Designación de los Peritos."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
     ]
   ],
   "notificara": [
@@ -11517,6 +11535,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-14",
+      "Artículo 14. Silencio administrativo y recursos."
     ]
   ],
   "normativas": [
@@ -12667,6 +12691,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-90",
+      "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title3",
+      "art-10",
+      "Artículo 10. Personas Académicas Correspondientes Extra"
     ]
   ],
   "notorio": [
@@ -17723,6 +17765,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-46",
       "Artículo 46. Cambio de modalidad."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "notificacion": [
@@ -28099,6 +28147,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites al derecho de acceso."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación del programa de certificación."
     ]
   ],
   "normalizada": [
@@ -31125,6 +31179,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Bienes y servicios de carácter sanitario y"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title3",
+      "art-16",
+      "Artículo 16. Tasas consulares."
     ]
   ],
   "nominativamente": [
@@ -33489,6 +33549,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-68",
       "Artículo 68. Obligaciones estadísticas respecto de los "
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-5",
+      "Artículo 5. Fecha de aplicación de la CNAE-2025 en las "
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividades del Instituto Nacional de Estad"
     ]
   ],
   "normativos": [
@@ -35511,6 +35589,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2025-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución de las Oficinas de Justicia en"
     ]
   ],
   "nota": [
@@ -38823,6 +38907,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title8",
+      "art-30",
+      "Artículo 30. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones a realizar para dar cumplimient"
     ]
   ],
   "normalizados": [
@@ -39783,6 +39879,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Resoluciones y recursos."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité mixto de los Ministerios e Industria"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de revocación."
     ]
   ],
   "notoriamente": [
@@ -41433,6 +41541,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-61",
       "Artículo 61. Principio general."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-15",
+      "Artículo 15. Análisis de riesgo y registro y análisis d"
     ]
   ],
   "norte": [
@@ -41765,6 +41879,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-52",
       "Artículo 52. Levantamiento de secreto."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "noches": [
@@ -42615,6 +42747,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Declaraciones de variación."
+    ],
+    [
+      "BOE-A-2025-587",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividades del Instituto Nacional de Estad"
     ]
   ],
   "nominativo": [
@@ -44147,6 +44285,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Los Agregados."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición, funcionamiento y adopción de "
     ]
   ],
   "nombradas": [
@@ -44629,6 +44773,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15237",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Comité Interministerial."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de las personas titulares de la"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida de la condición de vocal."
     ]
   ],
   "noticias": [
@@ -45685,6 +45847,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-11",
       "Artículo 11. La Dirección."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-4",
+      "Artículo 4. Persona titular de la Intervención General "
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de las personas titulares de la"
     ]
   ],
   "nombrarlos": [
@@ -46071,6 +46245,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "notificandolo": [
@@ -46605,6 +46785,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-100",
       "Artículo 100. Procedimiento para la protección provisio"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
     ]
   ],
   "notificarla": [
@@ -48087,6 +48273,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16-ter",
       "Artículo 16 ter. Formalización en escritura pública de "
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ],
   "nomina": [
@@ -48839,6 +49031,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-54",
       "Artículo 54. Limitaciones del buceo extractivo."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-13",
+      "Artículo 13. Validez del salvoconducto."
     ]
   ],
   "novedosos": [
@@ -49375,6 +49573,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Modalidades e instrumentos de actuación."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "nociones": [
@@ -49977,6 +50199,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Censos por caladero y modalidad."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las estrategias marinas de se"
     ]
   ],
   "novilleros": [
@@ -50747,6 +50981,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-15",
       "Artículo 15. Secretaría General de Política de Defensa."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "nobiliarias": [

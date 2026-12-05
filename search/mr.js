@@ -80,5 +80,13 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "art-11",
       "Artículo 11. Tipos de productores."
     ]
+  ],
+  "mrz": [
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Contenido del Documento Nacional de Identi"
+    ]
   ]
 };

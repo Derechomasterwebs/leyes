@@ -3339,6 +3339,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-110",
       "Artículo 110. Ejercicio de la actividad profesional y R"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-16",
+      "Artículo 16. Matrícula definitiva."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de los preparados estandarizados d"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-19",
+      "Artículo 19. Aprobación de las bases de certificación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación del programa de certificación."
     ]
   ],
   "hipoteca": [
@@ -4753,6 +4783,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-22",
+      "Artículo 22. Dirección General de Españoles en el Exter"
     ]
   ],
   "hijos": [
@@ -7053,6 +7089,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-66",
       "Artículo 66. Relaciones con las regiones europeas."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "historicos": [
@@ -8191,6 +8239,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Limitación general de emisiones para buques"
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-26",
+      "Artículo 26. Cancelación de la matrícula de oficio."
     ]
   ],
   "hidraulicos": [
@@ -8607,6 +8661,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-75",
       "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hierbas": [
@@ -10427,6 +10487,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title22",
       "art-456",
       "Art. 456."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-7",
+      "Artículo 7. Publicidad."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-7",
+      "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-7",
+      "Artículo 7. Información al paciente."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "hidraulica": [
@@ -14717,6 +14813,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de las estrategias marinas."
+    ],
+    [
+      "BOE-A-2025-13413",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación y cooperación en la aplicación"
     ]
   ],
   "hipotecarios": [
@@ -15801,6 +15909,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "hicieron": [
@@ -19017,6 +19131,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-75",
+      "Artículo 75. Secretaría."
     ]
   ],
   "hipotecar": [
@@ -20675,6 +20795,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "art-304",
       "Artículo 304."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuestión de confianza."
     ]
   ],
   "hicieran": [
@@ -20935,6 +21061,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-32",
       "Artículo 32. Delegados y delegadas de clase."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title6",
+      "art-94",
+      "Artículo 94. Candidaturas."
     ]
   ],
   "hitos": [
@@ -21339,6 +21471,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-25",
       "Artículo 25. Declaración ambiental estratégica."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "hidroelectricos": [
@@ -22377,6 +22515,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-26",
       "Artículo 26. Bienes y servicios de carácter medioambien"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "hidrologico": [
@@ -25849,6 +25993,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "hibridada": [
@@ -26119,6 +26281,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "hibridos": [
@@ -27361,6 +27529,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-15",
       "Artículo 15. Secretaría General de Política de Defensa."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "hileras": [
@@ -27603,6 +27777,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-18",
       "Artículo 18. Efectos de la designación de ZAR."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-6",
+      "Artículo 6. Simplificación de la tramitación en el alma"
     ]
   ],
   "hibidraciones": [
@@ -28631,6 +28811,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-36",
       "Artículo 36. Catálogo de símbolos y elementos contrario"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de datos por comunidades autónom"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
     ]
   ],
   "hidroenergeticos": [
@@ -30255,6 +30447,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ]
+  ],
+  "hispana": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ]
 };

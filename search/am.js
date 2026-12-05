@@ -933,6 +933,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title16",
       "art-302",
       "Artículo 302. Buques abandonados."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "amarre": [
@@ -7817,6 +7823,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-17",
       "Art. 17. Desempleo e incapacidad laboral transitoria."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas urgentes para hacer frente a las pe"
     ]
   ],
   "ambientales": [
@@ -10181,6 +10199,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los productores y poseedor"
     ]
   ],
   "ampliar": [
@@ -14193,6 +14217,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos agrícolas."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-11",
+      "Artículo 11. Expedición de salvoconducto a nacionales d"
     ]
   ],
   "amortizacion": [
@@ -15591,6 +15627,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title13",
       "art-277",
       "Artículo 277."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-21",
+      "Artículo 21. Ejecución del programa de certificación y "
     ]
   ],
   "amortizar": [
@@ -16843,6 +16885,120 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias especificas en materia de modi"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-6",
+      "Artículo 6. Sección de productores de neumáticos en el "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-7",
+      "Artículo 7. Inscripción de los productores de neumático"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de información en materia de n"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-11",
+      "Artículo 11. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantías financieras de los sistemas de r"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los productores y poseedor"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title3",
+      "art-18",
+      "Artículo 18. Recogida excepcional de neumáticos al fina"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-22",
+      "Artículo 22. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title5",
+      "art-25",
+      "Artículo 25. Control, seguimiento y supervisión por las"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title5",
+      "art-26",
+      "Artículo 26. Inspección y control."
     ]
   ],
   "amplio": [
@@ -17133,6 +17289,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-57",
       "Artículo 57. Consecuencias jurídicas de la declaración "
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "amparandose": [
@@ -17779,6 +17941,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
     ]
   ],
   "amplie": [
@@ -17895,6 +18063,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Disposiciones generales sobre las moratoria"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "amortizada": [
@@ -18101,6 +18275,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-10",
       "Artículo 10. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "amueblar": [
@@ -18601,6 +18781,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-23",
+      "Artículo 23. Validez de los certificados de tipo restri"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-24",
+      "Artículo 24. Cambios al certificado de tipo restringido"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-26",
+      "Artículo 26. Validez de las declaraciones de cumplimien"
     ]
   ],
   "amparara": [
@@ -18711,6 +18909,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-149",
       "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
     ]
   ],
   "amortizado": [
@@ -18815,6 +19019,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Régimen contable, presupuestario y fiscal."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-11",
+      "Artículo 11. Ajustes para determinar las ganancias o pé"
     ]
   ],
   "ampliatorio": [
@@ -19383,6 +19593,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura presupuestaria de las ejecuciones"
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de una línea de avales para la c"
     ]
   ],
   "amenazados": [
@@ -19517,6 +19733,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-33",
       "Artículo 33. Legitimación activa."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-5",
+      "Artículo 5. Análisis de riesgo y zonificación del terri"
     ]
   ],
   "amojonamiento": [
@@ -19793,6 +20015,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-19",
+      "Artículo 19. Distribución y venta."
     ]
   ],
   "amenazada": [
@@ -21285,6 +21513,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Actos de imitación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza."
     ]
   ],
   "amplios": [
@@ -22089,6 +22323,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aminorar": [
@@ -22841,6 +23081,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-78",
       "Artículo 78. Anticipos de Tesorería."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "amperios": [
@@ -23847,6 +24105,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "amparan": [
@@ -24417,6 +24681,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-29",
       "Artículo 29. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-8",
+      "Artículo 8. Autorizaciones administrativas de proyectos"
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas de buenas prácticas a desempeñar p"
     ]
   ],
   "amplificacion": [
@@ -24659,6 +24935,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Exención temporal del requisito de formació"
+    ],
+    [
+      "BOE-A-2025-11070",
+      "title1",
+      "art-3",
+      "Artículo 3. Amortización de excedentes."
     ]
   ],
   "amosita": [
@@ -25265,6 +25547,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Programa de actividades."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación, seguimiento y notificación "
     ]
   ],
   "amenazase": [
@@ -25679,6 +25967,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-16",
+      "Artículo 16. Matrícula definitiva."
     ]
   ],
   "amaranto": [
@@ -25813,6 +26107,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Prácticas agresivas."
+    ]
+  ],
+  "amortiguamiento": [
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ]
+  ],
+  "americanos": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ]
+  ],
+  "amueblamientos": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ]
 };

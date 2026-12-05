@@ -3911,6 +3911,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Bienes y servicios de naturaleza turística"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "tuvieran": [
@@ -9595,6 +9601,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "turno": [
@@ -11665,6 +11677,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-35",
       "Artículo 35. Prescripción."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "tuviesen": [
@@ -12965,6 +12983,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-96",
       "Artículo 96. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "tumultuosos": [
@@ -14371,6 +14395,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Bienes y servicios de naturaleza turística"
+    ],
+    [
+      "BOE-A-2025-15749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tuberia": [
@@ -15371,6 +15401,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "tutorial": [
@@ -15685,6 +15721,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "tubos": [

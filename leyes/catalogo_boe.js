@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T07:38:05.008279+00:00",
-  "totalNormas": 1182,
+  "actualizado": "2026-12-05T08:05:47.676009+00:00",
+  "totalNormas": 1230,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -31853,7 +31853,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820810",
       "fechaPublicacion": "19820816",
-      "fechaActualizacionBoe": "20261120T095817Z",
+      "fechaActualizacionBoe": "20261205T061529Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -31861,171 +31861,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19820817",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/1982/08/10/9",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1982-20820/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": false,
       "totalArticulos": 54,
       "totalBloques": 7,
       "articulosConHistorial": 17,
-      "modificadosUltimaPasada": 54,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Se modifica el apartado 1 por el art. único.1 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Se modifica el apartado 1 por el art. único.2 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Se modifica el apartado 2.e) por el art. único.3 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Se modifica el párrafo segundo del apartado 2 por el artículo único de la Ley Orgánica 2/2014, de 21 de mayo. Ref. BOE-A-2014-5395.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Se modifica el apartado 3 por el art. único.8 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Se modifican los apartados 2 a 4 por el art. único.9 a 11 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Se modifica el apartado 2 por el art. único.12 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Se modifica por el art. único.13 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Se modifica por el art. único.14 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Se modifica por el art. único.15 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Se modifica por el art. único.16 de la Ley Orgánica 3/1997, de 3 de julio. Ref. BOE-A-1997-14848",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25.",
-          "nota": "Ref. BOE-A-1982-20820 (vigencia 1982-08-17)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
-      "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "busquedaIndexada": true
     },
     "BOE-A-2026-23603": {
       "idBoe": "BOE-A-2026-23603",
@@ -37429,7 +37278,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110128",
       "fechaPublicacion": "20110129",
-      "fechaActualizacionBoe": "20261118T081057Z",
+      "fechaActualizacionBoe": "20261205T061530Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -37437,171 +37286,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20110129",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2011/01/28/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-1638/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": false,
       "totalArticulos": 92,
       "totalBloques": 9,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 92,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico",
-          "titulo": "Artículo único.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Comunidad Autónoma de Extremadura.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Territorio.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Extremeñas y extremeños.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Símbolos.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Capitalidad.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Derechos y deberes de los extremeños.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Principios rectores de los poderes públicos extremeños.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Disposiciones generales.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Competencias exclusivas.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Competencias de desarrollo normativo y ejecución.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Competencias de ejecución.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Desarrollo y ejecución de normas supranacionales.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Otras facultades asociadas a las competencias.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Homogeneidad competencial.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Instituciones de autogobierno y otras instituciones estatutarias.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Carácter y atribuciones.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Elecciones.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Estatuto de los diputados.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Órganos.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Grupos parlamentarios.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Régimen de funcionamiento.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Potestad legislativa.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Iniciativa legislativa.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Carácter y funciones.",
-          "nota": "Ref. BOE-A-2011-1638 (vigencia 2011-01-29)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
-      "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "busquedaIndexada": true
     },
     "BOE-A-2026-24003": {
       "idBoe": "BOE-A-2026-24003",
@@ -164764,6 +164462,5117 @@ window.BOE_CATALOGO = {
           "slug": "art-24",
           "titulo": "Artículo 24. Régimen retributivo.",
           "nota": "Ref. BOE-A-2025-23372 (vigencia 2025-12-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-23422": {
+      "idBoe": "BOE-A-2025-23422",
+      "titulo": "Real Decreto 1040/2025, de 19 de noviembre, por el que se establece el procedimiento para la confección del Catálogo de símbolos y elementos contrarios a la memoria democrática y se crea la Comisión técnica sobre símbolos y elementos contrarios a la memoria democrática.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251119",
+      "fechaPublicacion": "20251120",
+      "fechaActualizacionBoe": "20251220T190005Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/11/19/1040",
+      "indiceScript": "leyes/BOE-A-2025-23422/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito material.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y adscripción del Catálogo de símbolos y elementos contrarios a la memoria democrática.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Suministro de datos por comunidades autónomas, comunicaciones y solicitudes de inclusión de símbolos y elementos en el catálogo.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento para la inclusión de símbolos y elementos en el catálogo.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido del catálogo.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objeto, naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición y funcionamiento.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones.",
+          "nota": "Ref. BOE-A-2025-23422 (vigencia 2025-11-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-23423": {
+      "idBoe": "BOE-A-2025-23423",
+      "titulo": "Real Decreto 1046/2025, de 19 de noviembre, por el que se crea la Comisión Interministerial de seguimiento e impulso del Plan de Acción Estatal para la Implementación de la Garantía Infantil Europea y se establece su composición y funcionamiento.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251119",
+      "fechaPublicacion": "20251120",
+      "fechaActualizacionBoe": "20251220T190005Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/11/19/1046",
+      "indiceScript": "leyes/BOE-A-2025-23423/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-23423 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Creación y adscripción de la Comisión Interministerial de seguimiento e impulso del Plan de Acción Estatal para la Implementación de la Garantía Infantil Europea.",
+          "nota": "Ref. BOE-A-2025-23423 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2025-23423 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2025-23423 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2025-23423 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2025-23423 (vigencia 2025-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2025-23423 (vigencia 2025-11-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-22950": {
+      "idBoe": "BOE-A-2025-22950",
+      "titulo": "Real Decreto 1029/2025, de 12 de noviembre, por el que se aprueba el Reglamento de matriculación de aeronaves civiles y por el que se modifica el Real Decreto 765/2022, de 20 de septiembre, por el que se regula el uso de aeronaves motorizadas ultraligeras (ULM).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251112",
+      "fechaPublicacion": "20251113",
+      "fechaActualizacionBoe": "20251220T190004Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/11/12/1029",
+      "indiceScript": "leyes/BOE-A-2025-22950/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-matriculacion-de",
+          "titulo": "Artículo único. Aprobación del Reglamento de matriculación de aeronaves civiles.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2025-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2025-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2025-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aeronaves obligadas a matricularse en el Registro de Matrícula de Aeronaves Civiles.",
+          "nota": "Redactada la letra b) del apartado 2 conforme a la corrección de errores publicada en BOE núm. 301, de 16 de diciembre de 2025. Ref. BOE-A-2025-25696",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Marcas de nacionalidad y matrícula.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2025-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sede.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Naturaleza.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Publicidad.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen registral único.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tipos de asientos y efectos.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencia para practicar los asientos registrales y la emisión de certificaciones.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Coordinación con el Registro de Bienes Muebles.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Iniciación del procedimiento.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Títulos jurídicos.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Silencio administrativo y recursos.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reserva de matrícula.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Matrícula definitiva.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Certificado de Matrícula definitivo.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 301, de 16 de diciembre de 2025. Ref. BOE-A-2025-25696",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Vigencia del Certificado de Matrícula.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Efectos del Certificado de Matrícula.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Matricula provisional.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Emisión de certificado de aeronavegabilidad.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cambio de titularidad registral.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Vicisitudes técnicas.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cancelación de la matrícula.",
+          "nota": "Ref. BOE-A-2025-22950 (vigencia 2026-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-22434": {
+      "idBoe": "BOE-A-2025-22434",
+      "titulo": "Real Decreto 997/2025, de 5 de noviembre, por el que se aprueban medidas urgentes para el refuerzo del sistema eléctrico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251105",
+      "fechaPublicacion": "20251106",
+      "fechaActualizacionBoe": "20251220T190003Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251107",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/11/05/997",
+      "indiceScript": "leyes/BOE-A-2025-22434/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Mandatos a la Comisión Nacional de los Mercados y la Competencia en relación con la crisis de electricidad del 28 de abril de 2025.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Mandatos al operador del sistema en relación con la crisis de electricidad del 28 de abril.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definición de potencia instalada a efectos de autorización administrativa.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Simplificación de la tramitación en el almacenamiento electroquímico hibridado en instalaciones competencia de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Repotenciación de instalaciones de producción y almacenamiento de energía eléctrica.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autorizaciones administrativas de proyectos tipo de generación en plataformas de I+D+i.",
+          "nota": "Ref. BOE-A-2025-22434 (vigencia 2025-11-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-21729": {
+      "idBoe": "BOE-A-2025-21729",
+      "titulo": "Real Decreto 969/2025, de 28 de octubre, por el que se establecen los criterios que definen los procesos irreversibles y de alta complejidad de cuidados que conforman el ámbito de aplicación de la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251028",
+      "fechaPublicacion": "20251029",
+      "fechaActualizacionBoe": "20251220T190002Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/10/28/969",
+      "indiceScript": "leyes/BOE-A-2025-21729/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-21729 (vigencia 2025-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Criterios generales y operativos de definición del ámbito de aplicación de la Ley 3/2024, de 30 de octubre.",
+          "nota": "Ref. BOE-A-2025-21729 (vigencia 2025-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento para solicitar el reconocimiento del cumplimiento de los criterios operativos.",
+          "nota": "Ref. BOE-A-2025-21729 (vigencia 2025-11-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-20696": {
+      "idBoe": "BOE-A-2025-20696",
+      "titulo": "Real Decreto 919/2025, de 15 de octubre, por el que se establece el coeficiente reductor de la edad de jubilación en favor de agentes forestales y medioambientales al servicio de las administraciones públicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251015",
+      "fechaPublicacion": "20251016",
+      "fechaActualizacionBoe": "20251220T190000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/10/15/919",
+      "indiceScript": "leyes/BOE-A-2025-20696/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito subjetivo de aplicación.",
+          "nota": "",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reducción de la edad de jubilación.",
+          "nota": "",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cómputo del tiempo trabajado.",
+          "nota": "",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Consideración como cotizado del tiempo de reducción.",
+          "nota": "",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Efectos del coeficiente reductor.",
+          "nota": "",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cotización adicional.",
+          "nota": "",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-21298": {
+      "idBoe": "BOE-A-2025-21298",
+      "titulo": "Real Decreto 942/2025, de 21 de octubre, por el que se regulan los productos sanitarios para diagnóstico in vitro.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251021",
+      "fechaPublicacion": "20251023",
+      "fechaActualizacionBoe": "20251220T190000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251024",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/10/21/942",
+      "indiceScript": "leyes/BOE-A-2025-21298/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autoridad competente.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Garantías sanitarias de los productos.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cooperación administrativa.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Licencia previa de funcionamiento de instalaciones.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos para el otorgamiento de la licencia previa de funcionamiento.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fabricación de productos por centros sanitarios para su uso exclusivo por el propio centro.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pruebas genéticas.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información genética, asesoramiento y consentimiento informado.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Laboratorios de referencia.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organismos notificados.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de los organismos notificados establecidos en España.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Registro de comercialización.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Identificación y trazabilidad de los productos.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reetiquetado, reembalado y traducciones.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones de los agentes económicos.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Distribución y venta.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actividad de distribución.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Exhibiciones.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Circulación en el mercado de la Unión Europea e importación.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Exportación.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Estudios intervencionistas del funcionamiento clínico y otros estudios del funcionamiento que entrañen riesgos para los sujetos de ensayo.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento para la autorización de los estudios intervencionistas del funcionamiento clínico y otros estudios del funcionamiento que entrañen riesgos para los sujetos de ensayo.",
+          "nota": "Ref. BOE-A-2025-21298 (vigencia 2025-10-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-20077": {
+      "idBoe": "BOE-A-2025-20077",
+      "titulo": "Real Decreto 903/2025, de 7 de octubre, por el que se establecen las condiciones para la elaboración y dispensación de fórmulas magistrales tipificadas de preparados estandarizados de cannabis.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251007",
+      "fechaPublicacion": "20251009",
+      "fechaActualizacionBoe": "20251220T185959Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251010",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/10/07/903",
+      "indiceScript": "leyes/BOE-A-2025-20077/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones de fiscalización de los preparados estandarizados de cannabis.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Monografías del Formulario Nacional de fórmulas magistrales tipificadas de preparados estandarizados de cannabis.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de los laboratorios farmacéuticos fabricantes de los preparados estandarizados de cannabis.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro de los preparados estandarizados de cannabis.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prescripción de fórmulas magistrales tipificadas de preparados estandarizados de cannabis.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Elaboración de fórmulas magistrales tipificadas de preparados estandarizados de cannabis por servicios de farmacia hospitalaria.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones de dispensación y seguimiento farmacoterapéutico.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Farmacovigilancia.",
+          "nota": "Ref. BOE-A-2025-20077 (vigencia 2025-10-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-20204": {
+      "idBoe": "BOE-A-2025-20204",
+      "titulo": "Real Decreto 898/2025, de 8 de octubre, por el que se regula el Consejo Superior de Cooperación para el Desarrollo Sostenible y la Solidaridad Global.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20251008",
+      "fechaPublicacion": "20251010",
+      "fechaActualizacionBoe": "20251220T185959Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251011",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/10/08/898",
+      "indiceScript": "leyes/BOE-A-2025-20204/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Adscripción y régimen jurídico.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La presidencia.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Las vicepresidencias.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Las vocalías.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La secretaría.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición y funciones de la Comisión Permanente.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Comisión de Seguimiento.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Los grupos de trabajo.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen económico.",
+          "nota": "Ref. BOE-A-2025-20204 (vigencia 2025-10-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-17186": {
+      "idBoe": "BOE-A-2025-17186",
+      "titulo": "Real Decreto 712/2025, de 26 de agosto, de neumáticos al final de su vida útil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250826",
+      "fechaPublicacion": "20250827",
+      "fechaActualizacionBoe": "20251220T185956Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250828",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/08/26/712",
+      "indiceScript": "leyes/BOE-A-2025-17186/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Instrumentos de planificación.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos de gestión.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sección de productores de neumáticos en el Registro de Productores de Productos.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Inscripción de los productores de neumáticos en el Registro de Productores de Productos.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones de información en materia de neumáticos de reposición.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones del productor de neumáticos.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Planes empresariales de prevención de residuos.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Constitución, comunicación y funcionamiento de los sistemas individuales de responsabilidad ampliada del productor.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Constitución, autorización y funcionamiento de los sistemas colectivos de responsabilidad ampliada del productor.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones generales de los sistemas de responsabilidad ampliada del productor.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones adicionales de los sistemas colectivos de responsabilidad ampliada del productor.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Alcance de la contribución financiera de los productores a la financiación de los sistemas de responsabilidad ampliada del productor.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Garantías financieras de los sistemas de responsabilidad ampliada del productor de neumáticos.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones de los productores y poseedores de neumáticos al final de su vida útil.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Recogida excepcional de neumáticos al final de su vida útil en puntos limpios.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Obligaciones generales de los gestores de neumáticos al final de su vida útil.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tratamiento de neumáticos al final de su vida útil.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Almacenamiento y traslado de neumáticos al final de su vida útil.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Información a las administraciones públicas.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Sistema unificado de información sectorial sobre neumáticos y la gestión de sus residuos.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Información a los consumidores, usuarios, público en general, organizaciones no gubernamentales y otros.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Control, seguimiento y supervisión por las administraciones públicas.",
+          "nota": "Ref. BOE-A-2025-17186 (vigencia 2025-08-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-17312": {
+      "idBoe": "BOE-A-2025-17312",
+      "titulo": "Real Decreto 716/2025, de 26 de agosto, por el que se aprueban las directrices y criterios comunes de los planes anuales para la prevención, vigilancia y extinción de incendios forestales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250826",
+      "fechaPublicacion": "20250829",
+      "fechaActualizacionBoe": "20251220T185956Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250830",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/08/26/716",
+      "indiceScript": "leyes/BOE-A-2025-17312/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-las-directrices-y-criterios-com",
+          "titulo": "Artículo único. Aprobación de las directrices y criterios comunes de los planes anuales para la prevención, vigilancia y extinción de incendios forestales.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad de los planes anuales para la prevención, vigilancia y extinción de incendios forestales.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información contenida en los planes anuales.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Análisis territorial.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Análisis de riesgo y zonificación del territorio.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Puntos estratégicos de gestión y áreas de actuación singularizada.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Zonificación unificada.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Épocas de peligro.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Catálogo de medios y recursos.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De las medidas preventivas.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De los programas de concienciación y sensibilización para la prevención de incendios forestales.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De las modalidades de ejecución de los trabajos.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De los indicadores de medidas preventivas.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De la elaboración de la estadística definitiva de incendios forestales.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Regulación de usos que puedan dar lugar a riesgo de incendios forestales, en relación con los distintos niveles de riesgo y de las prohibiciones o limitaciones.",
+          "nota": "Ref. BOE-A-2025-17312 (vigencia 2025-08-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-15749": {
+      "idBoe": "BOE-A-2025-15749",
+      "titulo": "Real Decreto 686/2025, de 29 de julio, por el que se crea la Comisión Interministerial para la preparación, organización y coordinación de actuaciones relacionadas con el Trío de Eclipses 2026-2027-2028, y se establece su composición y funcionamiento.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250729",
+      "fechaPublicacion": "20250730",
+      "fechaActualizacionBoe": "20251220T185953Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250731",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/07/29/686",
+      "indiceScript": "leyes/BOE-A-2025-15749/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-15749 (vigencia 2025-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2025-15749 (vigencia 2025-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2025-15749 (vigencia 2025-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2025-15749 (vigencia 2025-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2025-15749 (vigencia 2025-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2025-15749 (vigencia 2025-07-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-14693": {
+      "idBoe": "BOE-A-2025-14693",
+      "titulo": "Real Decreto 633/2025, de 15 de julio, por el que se aprueba la Estrategia Española de Apoyo Activo al Empleo 2025-2028.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250715",
+      "fechaPublicacion": "20250716",
+      "fechaActualizacionBoe": "20251220T185952Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250717",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/07/15/633",
+      "indiceScript": "leyes/BOE-A-2025-14693/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-estrategia-espanola-de-apoyo",
+          "titulo": "Artículo único. Aprobación de la Estrategia Española de Apoyo Activo al Empleo 2025-2028.",
+          "nota": "Ref. BOE-A-2025-14693 (vigencia 2025-07-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-15229": {
+      "idBoe": "BOE-A-2025-15229",
+      "titulo": "Real Decreto 658/2025, de 22 de julio, por el que se regulan las medidas a adoptar en situaciones de contingencia migratoria extraordinaria para la protección del interés superior de la infancia y la adolescencia migrante no acompañada.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250722",
+      "fechaPublicacion": "20250723",
+      "fechaActualizacionBoe": "20251220T185952Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250724",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/07/22/658",
+      "indiceScript": "leyes/BOE-A-2025-15229/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-15229 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico y principios generales de aplicación.",
+          "nota": "Ref. BOE-A-2025-15229 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órgano competente para la declaración de la situación de contingencia migratoria extraordinaria para la protección del interés superior de la infancia y adolescencia migrante no acompañada.",
+          "nota": "Ref. BOE-A-2025-15229 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Mecanismos de coordinación.",
+          "nota": "Ref. BOE-A-2025-15229 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento para la reubicación y el traslado de personas menores de edad en el marco de una situación de contingencia migratoria extraordinaria.",
+          "nota": "Ref. BOE-A-2025-15229 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actuaciones a realizar para dar cumplimiento a las previsiones del Plan de respuesta solidaria.",
+          "nota": "Ref. BOE-A-2025-15229 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Seguimiento e incumplimientos.",
+          "nota": "Ref. BOE-A-2025-15229 (vigencia 2025-07-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-15237": {
+      "idBoe": "BOE-A-2025-15237",
+      "titulo": "Real Decreto 664/2025, de 22 de julio, por el que se crea el Comité Interministerial de seguimiento de la Estrategia de la Industria Farmacéutica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250722",
+      "fechaPublicacion": "20250723",
+      "fechaActualizacionBoe": "20251220T185952Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250724",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/07/22/664",
+      "indiceScript": "leyes/BOE-A-2025-15237/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Comité Interministerial de seguimiento de la Estrategia de la Industria Farmacéutica.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Adscripción.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición del Comité Interministerial.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones del Comité Interministerial.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión Técnica Interministerial.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Grupos de Trabajo.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comité mixto de los Ministerios e Industria Farmacéutica.",
+          "nota": "Ref. BOE-A-2025-15237 (vigencia 2025-07-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-12861": {
+      "idBoe": "BOE-A-2025-12861",
+      "titulo": "Real Decreto 530/2025, de 24 de junio, por el que se adoptan las disposiciones organizativas y estatutarias del personal de la Administración de Justicia necesarias para implementar en las Oficinas judiciales y en las Oficinas de Justicia en los municipios el modelo de organización judicial establecido por la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250624",
+      "fechaPublicacion": "20250625",
+      "fechaActualizacionBoe": "20251220T185949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250626",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/06/24/530",
+      "indiceScript": "leyes/BOE-A-2025-12861/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-12861 (vigencia 2025-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Constitución de las Oficinas de Justicia en los municipios y Agrupaciones de Oficinas de Justicia en los municipios servidas por personal al servicio de la Administración de Justicia.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 184, de 1 de agosto de 2025. Ref. BOE-A-2025-15941",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Dotación de personal que presta servicio en las Oficinas de Justicia en el municipio y en las Agrupaciones de Oficinas de Justicia en los municipios.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 184, de 1 de agosto de 2025. Ref. BOE-A-2025-15941",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de funcionamiento de las Agrupaciones de Oficinas de Justicia en los municipios.",
+          "nota": "Ref. BOE-A-2025-12861 (vigencia 2025-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Indemnizaciones por razón de servicio.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 184, de 1 de agosto de 2025. Ref. BOE-A-2025-15941",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Dependencia funcional del personal destinado en Oficinas de Justicia y Agrupaciones de Oficinas de Justicia en los municipios.",
+          "nota": "Ref. BOE-A-2025-12861 (vigencia 2025-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Agrupación de municipios para la prestación colaborativa de servicios por el personal municipal en las Oficinas de Justicia en los municipios.",
+          "nota": "Ref. BOE-A-2025-12861 (vigencia 2025-06-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-12862": {
+      "idBoe": "BOE-A-2025-12862",
+      "titulo": "Real Decreto 536/2025, de 24 de junio, por el que se aprueban los Estatutos del Consejo General de Colegios Oficiales de Farmacéuticos de España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250624",
+      "fechaPublicacion": "20250625",
+      "fechaActualizacionBoe": "20251220T185949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250715",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/06/24/536",
+      "indiceScript": "leyes/BOE-A-2025-12862/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+          "titulo": "Artículo único. Aprobación de los Estatutos del Consejo General de Colegios Oficiales de Farmacéuticos de España.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias generales.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones de representación e informe.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de ordenación.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de coordinación.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones de organización.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición del Consejo General.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación de la voluntad a distancia de los órganos colegiados.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Composición de la Asamblea General.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias de la Asamblea General.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reglas básicas de funcionamiento.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencias del Pleno.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reglas básicas de funcionamiento.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Composición del Comité Directivo.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias del Comité Directivo.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La Presidencia.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Vicepresidencias.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Secretaría General y Vicesecretaría.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tesorería y Vicetesorería.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Vocalías Nacionales de Sección.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Elección y procedimiento.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Duración de los mandatos, reelección limitada y vacantes.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Condiciones de elegibilidad.",
+          "nota": "Ref. BOE-A-2025-12862 (vigencia 2025-07-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-13413": {
+      "idBoe": "BOE-A-2025-13413",
+      "titulo": "Real Decreto 486/2025, de 17 de junio, por el que se aprueban las estrategias marinas de segundo ciclo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250617",
+      "fechaPublicacion": "20250702",
+      "fechaActualizacionBoe": "20251220T185949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/06/17/486",
+      "indiceScript": "leyes/BOE-A-2025-13413/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-13413 (vigencia 2025-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-13413 (vigencia 2025-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aprobación de las estrategias marinas de segundo ciclo de las cinco demarcaciones marinas españolas.",
+          "nota": "Ref. BOE-A-2025-13413 (vigencia 2025-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aplicación de las estrategias marinas.",
+          "nota": "Ref. BOE-A-2025-13413 (vigencia 2025-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Coordinación y cooperación en la aplicación de las estrategias marinas.",
+          "nota": "Ref. BOE-A-2025-13413 (vigencia 2025-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-14087": {
+      "idBoe": "BOE-A-2025-14087",
+      "titulo": "Real Decreto 611/2025, de 8 de julio, por el que se establece el calendario de implantación de la Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250708",
+      "fechaPublicacion": "20250709",
+      "fechaActualizacionBoe": "20251220T185949Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250710",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/07/08/611",
+      "indiceScript": "leyes/BOE-A-2025-14087/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación del calendario.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Consejo Superior de Enseñanzas Artísticas.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registro Estatal de Enseñanzas Artísticas Superiores.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ordenación de las enseñanzas de grado y máster.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Titulaciones de Grado y Máster.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Centros que imparten enseñanzas artísticas superiores.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estatuto Básico del estudiante de Enseñanzas Artísticas Superiores.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formación para el desempeño de la función directiva.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Máster de especialización en investigación y didáctica.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Profesorado emérito.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Función pública docente.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Enseñanzas artísticas profesionales.",
+          "nota": "Ref. BOE-A-2025-14087 (vigencia 2025-07-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-11070": {
+      "idBoe": "BOE-A-2025-11070",
+      "titulo": "Real Decreto 423/2025, de 3 de junio, por el que se fija la plantilla de la Guardia Civil para el periodo 2025-2029.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250603",
+      "fechaPublicacion": "20250604",
+      "fechaActualizacionBoe": "20251220T185946Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/06/03/423",
+      "indiceScript": "leyes/BOE-A-2025-11070/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Plantilla reglamentaria.",
+          "nota": "Ref. BOE-A-2025-11070 (vigencia 2025-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personal de plantilla.",
+          "nota": "Ref. BOE-A-2025-11070 (vigencia 2025-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Amortización de excedentes.",
+          "nota": "Ref. BOE-A-2025-11070 (vigencia 2025-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-10490": {
+      "idBoe": "BOE-A-2025-10490",
+      "titulo": "Real Decreto 409/2025, de 27 de mayo, por el que se regula la actividad y bienestar de los perros de asistencia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250527",
+      "fechaPublicacion": "20250528",
+      "fechaActualizacionBoe": "20251220T185945Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250617",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/05/27/409",
+      "indiceScript": "leyes/BOE-A-2025-10490/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Unidades de vinculación.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clasificación de los perros de asistencia.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formación del perro de asistencia.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reconocimiento, suspensión y pérdida de la condición de perro de asistencia.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Condiciones mínimas del derecho de acceso, circulación y permanencia.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Toma de conciencia y de respeto a los perros de asistencia.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Vigilancia, inspección y régimen sancionador.",
+          "nota": "Ref. BOE-A-2025-10490 (vigencia 2025-06-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-10493": {
+      "idBoe": "BOE-A-2025-10493",
+      "titulo": "Real Decreto 412/2025, de 27 de mayo, por el que se determina la naturaleza, estructura y funciones de la Intervención General de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250527",
+      "fechaPublicacion": "20250528",
+      "fechaActualizacionBoe": "20251220T185945Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250528",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/05/27/412",
+      "indiceScript": "leyes/BOE-A-2025-10493/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones y competencias.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura y dependencia.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Persona titular de la Intervención General de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estructura central.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones de la Subdirección General de Intervención y Fiscalización del sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones de la Subdirección General de Dirección, Planificación y Gestión de la Contabilidad del sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones de la Subdirección General de Auditoría Pública y Control de Subvenciones y Ayudas del sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones de la Subdirección General de Control Financiero Permanente del sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de la Subdirección General de Organización, Planificación y Gestión de los Recursos.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estructura periférica.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Intervenciones delegadas y Unidades territoriales de control financiero.",
+          "nota": "Ref. BOE-A-2025-10493 (vigencia 2025-05-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-9963": {
+      "idBoe": "BOE-A-2025-9963",
+      "titulo": "Real Decreto 396/2025, de 20 de mayo, por el que se regula el pasaporte de servicio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250520",
+      "fechaPublicacion": "20250521",
+      "fechaActualizacionBoe": "20251220T185944Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250522",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/05/20/396",
+      "indiceScript": "leyes/BOE-A-2025-9963/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Pasaporte de servicio.",
+          "nota": "Ref. BOE-A-2025-9963 (vigencia 2025-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencia.",
+          "nota": "Ref. BOE-A-2025-9963 (vigencia 2025-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Supuestos en que cabe la expedición.",
+          "nota": "Ref. BOE-A-2025-9963 (vigencia 2025-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto y acreditación de la pareja de hecho.",
+          "nota": "Ref. BOE-A-2025-9963 (vigencia 2025-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Período de validez.",
+          "nota": "Ref. BOE-A-2025-9963 (vigencia 2025-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Devolución de pasaportes.",
+          "nota": "Ref. BOE-A-2025-9963 (vigencia 2025-05-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-9151": {
+      "idBoe": "BOE-A-2025-9151",
+      "titulo": "Real Decreto 352/2025, de 30 de abril, por el que se aprueban los Estatutos Generales de los Colegios Oficiales de la Arquitectura Técnica y de su Consejo General.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250430",
+      "fechaPublicacion": "20250510",
+      "fechaActualizacionBoe": "20251220T185943Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250511",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/04/30/352",
+      "indiceScript": "leyes/BOE-A-2025-9151/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 98,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 98,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y naturaleza.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines esenciales.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ventanilla única.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Servicio de atención a personas colegiadas.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Servicios de atención a personas consumidoras y usuarias.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comunicaciones con la organización colegial.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Memoria anual.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Marco normativo.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Naturaleza y estructura.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Fines y funciones.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Registro central de personas colegiadas y sociedades profesionales.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Buen gobierno.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Naturaleza.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Composición, funcionamiento y adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Naturaleza.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Composición, funcionamiento y adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Obligatoriedad de los acuerdos.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Enumeración y designación.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Presidencia y Vicepresidencia.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Secretaría General.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Vocalía de asuntos económicos.",
+          "nota": "Ref. BOE-A-2025-9151 (vigencia 2025-05-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-9388": {
+      "idBoe": "BOE-A-2025-9388",
+      "titulo": "Real Decreto 391/2025, de 13 de mayo, por el que se establecen los criterios de calidad y seguridad de las unidades asistenciales de radioterapia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250513",
+      "fechaPublicacion": "20250514",
+      "fechaActualizacionBoe": "20251220T185943Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/05/13/391",
+      "indiceScript": "leyes/BOE-A-2025-9388/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto, ámbito de aplicación y definiciones.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Programa de garantía de calidad y seguridad en radioterapia.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones de la persona titular del centro sanitario.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comisión de garantía de calidad y seguridad en radioterapia.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimientos en radioterapia.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema de información oncológica de radioterapia.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información al paciente.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Responsabilidad del médico especialista o la médica especialista en oncología radioterápica.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Responsabilidad del especialista o de la especialista en radiofísica hospitalaria.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Responsabilidad del técnico superior en radioterapia y dosimetría.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Pruebas de aceptación del equipamiento, estado de referencia inicial y puesta en marcha para uso clínico.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Programa de control de calidad de las etapas clínicas.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Programa de control de calidad del equipamiento.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Programa de mantenimiento.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Análisis de riesgo y registro y análisis de incidentes.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Auditoría.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formación continuada de los profesionales.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Investigación clínica.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Archivo de la documentación.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Vigilancia.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2025-9388 (vigencia 2025-05-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-8649": {
+      "idBoe": "BOE-A-2025-8649",
+      "titulo": "Real Decreto 267/2025, de 8 de abril, por el que se modifica la denominación de la Real Academia Nacional de Farmacia y se aprueban sus Estatutos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250408",
+      "fechaPublicacion": "20250501",
+      "fechaActualizacionBoe": "20251220T185942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/04/08/267",
+      "indiceScript": "leyes/BOE-A-2025-8649/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Denominación.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Aprobación de los Estatutos de la Real Academia Nacional de Farmacia de España.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Denominación, naturaleza jurídica y sede.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Relación con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivo y fines.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de las personas Académicas.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Elegibilidad.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Personas Académicas Numerarias.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Personas Académicas Correspondientes.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Personas Académicas Correspondientes Extranjeras.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Personas Académicas Supernumerarias.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Personas Académicas de Honor.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Personas Académicas Correspondientes Institucionales.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Instituciones protectoras y cátedras extraordinarias.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El Pleno.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cargos directivos.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Las Secciones.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Las Juntas de Sección.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Planificación de la actividad.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actividad de las Secciones.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación de los Estatutos.",
+          "nota": "Ref. BOE-A-2025-8649 (vigencia 2025-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-7439": {
+      "idBoe": "BOE-A-2025-7439",
+      "titulo": "Real Decreto 214/2025, de 18 de marzo, por el que se crea el registro de huella de carbono, compensación y proyectos de absorción de dióxido de carbono y por el que se establece la obligación del cálculo de la huella de carbono y de la elaboración y publicación de planes de reducción de emisiones de gases de efecto invernadero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250318",
+      "fechaPublicacion": "20250412",
+      "fechaActualizacionBoe": "20251220T185941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250612",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/03/18/214",
+      "indiceScript": "leyes/BOE-A-2025-7439/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Estructura del registro.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sujetos inscribibles.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Difusión.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Coordinación y seguimiento con las comunidades autónomas e interoperabilidad con los registros de huella autonómicos y otros repositorios de información.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actos sujetos a inscripción de la Sección a) «Sección de huella de carbono y de compromisos de reducción de emisiones de gases de efecto invernadero».",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actos sujetos a inscripción de la Sección b) «Sección de proyectos de absorción de dióxido de carbono».",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actos sujetos a inscripción de la Sección c) «Sección de compensación de huella de carbono».",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Inscripción, actualización y baja en el registro de huella de carbono, compensación y proyectos de absorción de dióxido de carbono.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consideración de la Huella de Carbono en la contratación pública.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligación del cálculo de la huella de carbono y de la elaboración de un plan de reducción y de su publicación.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inscripción en el registro de huella de carbono, compensación y proyectos de absorción de dióxido de carbono de las huellas de carbono y planes de reducción de las organizaciones obligadas por el artículo 11.",
+          "nota": "Ref. BOE-A-2025-7439 (vigencia 2025-06-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-8160": {
+      "idBoe": "BOE-A-2025-8160",
+      "titulo": "Real Decreto 346/2025, de 22 de abril, por el que se establecen las bases de desarrollo de la normativa de la Unión Europea de sanidad animal, en lo relativo a las obligaciones de vigilancia del titular de la explotación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250422",
+      "fechaPublicacion": "20250423",
+      "fechaActualizacionBoe": "20251220T185941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250601",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/04/22/346",
+      "indiceScript": "leyes/BOE-A-2025-8160/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Responsabilidades del titular de la explotación.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido y frecuencia de las visitas zoosanitarias.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Resultado de las visitas zoosanitarias.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Determinación del riesgo zoosanitario.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones del titular de la explotación respecto al profesional veterinario de explotación.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones y responsabilidades del profesional veterinario de explotación.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de la autoridad competente.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Controles sobre el terreno y mecanismos de coordinación entre autoridades competentes.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2025-8160 (vigencia 2025-06-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-7093": {
+      "idBoe": "BOE-A-2025-7093",
+      "titulo": "Real Decreto-ley 4/2025, de 8 de abril, de medidas urgentes de respuesta a la amenaza arancelaria y de relanzamiento comercial.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250408",
+      "fechaPublicacion": "20250409",
+      "fechaActualizacionBoe": "20251220T185940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250409",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2025/04/08/4",
+      "indiceScript": "leyes/BOE-A-2025-7093/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación de una línea de avales para la cobertura por cuenta del Estado de la financiación otorgada por entidades financieras para atender necesidades de liquidez o de inversión derivadas de la imposición por Estados Unidos de aranceles a la importación.",
+          "nota": "Ref. BOE-A-2025-7093 (vigencia 2025-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen de cobranza y garantías.",
+          "nota": "Ref. BOE-A-2025-7093 (vigencia 2025-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del artículo 56 de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
+          "nota": "Ref. BOE-A-2025-7093 (vigencia 2025-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Suspensión de la causa de disolución por pérdidas provocada por diversos acontecimientos naturales.",
+          "nota": "Ref. BOE-A-2025-7093 (vigencia 2025-04-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-7156": {
+      "idBoe": "BOE-A-2025-7156",
+      "titulo": "Real Decreto 275/2025, de 8 de abril, por el que se crea la medalla conmemorativa de las operaciones con motivo de la DANA 2024.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250408",
+      "fechaPublicacion": "20250409",
+      "fechaActualizacionBoe": "20251220T185940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250410",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/04/08/275",
+      "actualizadoLocal": "2026-12-05",
+      "totalArticulos": 0,
+      "sinArticulado": true,
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-7190": {
+      "idBoe": "BOE-A-2025-7190",
+      "titulo": "Real Decreto 164/2025, de 4 de marzo, por el que se aprueba el Reglamento de seguridad contra incendios en los establecimientos industriales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250304",
+      "fechaPublicacion": "20250410",
+      "fechaActualizacionBoe": "20251220T185940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250510",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/03/04/164",
+      "indiceScript": "leyes/BOE-A-2025-7190/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Compatibilidad reglamentaria.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cumplimiento de las prescripciones.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Exigencias básicas de seguridad en caso de incendio.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Caracterización.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos constructivos y determinación de las instalaciones de protección contra incendios necesarias.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los productos de construcción y de las instalaciones de protección contra incendios.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Proyectos de construcción e implantación.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Puesta en servicio.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funcionamiento, mantenimiento y modificaciones.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Inspecciones periódicas.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Programas especiales de inspección.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas correctoras.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comunicación de incendios.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Investigación de incendios.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2025-7190 (vigencia 2025-05-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-6597": {
+      "idBoe": "BOE-A-2025-6597",
+      "titulo": "Ley 1/2025, de 1 de abril, de prevención de las pérdidas y el desperdicio alimentario.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250401",
+      "fechaPublicacion": "20250402",
+      "fechaActualizacionBoe": "20251220T185939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2025/04/01/1",
+      "indiceScript": "leyes/BOE-A-2025-6597/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines de la ley.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Jerarquía de prioridades de los agentes de la cadena alimentaria.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones generales para todos los agentes de la cadena alimentaria.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2026-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido mínimo de los convenios o acuerdos de donación.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones específicas para las empresas de hostelería y restauración.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones específicas para las empresas y las entidades de iniciativa social y otras organizaciones sin ánimo de lucro que se dedican a la distribución de alimentos para la donación de alimentos aptos para el consumo humano.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos de los consumidores.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones específicas para las administraciones públicas.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de buenas prácticas a desempeñar por las empresas que venden alimentos al consumidor final.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medidas de buenas prácticas para el sector de la hostelería y otros proveedores de servicios alimentarios.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Racionalización de las fechas de consumo preferente.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Incentivos a las buenas prácticas.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Fomento de la autorregulación.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Planificación de la política de prevención y reducción de las pérdidas y el desperdicio alimentario.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Plan Nacional de control de las pérdidas y el desperdicio alimentario.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Informe anual.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sanciones.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Subsanación.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prescripción de las infracciones.",
+          "nota": "Ref. BOE-A-2025-6597 (vigencia 2025-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-6598": {
+      "idBoe": "BOE-A-2025-6598",
+      "titulo": "Real Decreto 252/2025, de 1 de abril, por el que se aprueba el Reglamento del Impuesto Complementario para garantizar un nivel mínimo global de imposición para los grupos multinacionales y los grupos nacionales de gran magnitud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250401",
+      "fechaPublicacion": "20250402",
+      "fechaActualizacionBoe": "20251220T185939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250403",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/04/01/252",
+      "indiceScript": "leyes/BOE-A-2025-6598/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-del-impuesto-comple",
+          "titulo": "Artículo único. Aprobación del Reglamento del Impuesto Complementario para garantizar un nivel mínimo global de imposición para los grupos multinacionales y los grupos nacionales de gran magnitud.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Actividades auxiliares a las realizadas por organizaciones sin ánimo de lucro.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Mutua de seguros regulada.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Desajuste en los ejercicios económicos o fiscales de la entidad matriz última y de las entidades constitutivas del grupo multinacional o nacional de gran magnitud.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ajustes por cobertura de la inversión neta en negocios en el extranjero y por ingresos derivados de quitas.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Exclusión de rentas vinculadas a la sustancia económica.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tratamiento de créditos fiscales.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Importe total del ajuste por impuestos diferidos.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tratamiento de los impuestos cubiertos ajustados negativos del periodo impositivo en una jurisdicción en la que se obtengan ganancias admisibles netas.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Opción por la inclusión de ganancias o pérdidas de capital y tratamiento de las participaciones cualificadas en entidades transparentes.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ajuste por ganancias o pérdidas de capital excluidas y dividendos excluidos.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ajustes para determinar las ganancias o pérdidas admisibles de las entidades aseguradoras.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Exclusión de la renta derivada del transporte marítimo internacional.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Entidad matriz última transparente.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sistemas tributarios de distribución admisibles.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Aplicación de la regla de inclusión de rentas en el supuesto de entidades constitutivas que se incluyen y excluyen de un grupo multinacional o nacional de gran magnitud.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Habilitación.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Contenido.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comunicación de la entidad declarante y plazo para la presentación de la declaración informativa y demás comunicaciones.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Intercambio de información en caso de grupos multinacionales.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Identificación de la entidad declarante e información general del grupo.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Información sobre la estructura del grupo e identificación de las entidades constitutivas del grupo.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Información resumida de cada jurisdicción.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Puertos seguros y otros supuestos de no exigibilidad del impuesto complementario para los grupos multinacionales y grupos nacionales de gran magnitud.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Otros supuestos de no exigibilidad transitoria del impuesto complementario para los grupos multinacionales y los grupos nacionales de gran magnitud.",
+          "nota": "Ref. BOE-A-2025-6598 (vigencia 2025-04-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-6601": {
+      "idBoe": "BOE-A-2025-6601",
+      "titulo": "Real Decreto 255/2025, de 1 de abril, por el que se regula el Documento Nacional de Identidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250401",
+      "fechaPublicacion": "20250402",
+      "fechaActualizacionBoe": "20251220T185939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250402",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/04/01/255",
+      "indiceScript": "leyes/BOE-A-2025-6601/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y funciones.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos y obligaciones.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órgano competente para la tramitación.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tramitación y requisitos.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Validez.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Renovación.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Expedición de duplicados.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Entrega del Documento Nacional de Identidad.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Características de la tarjeta soporte.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contenido del Documento Nacional de Identidad.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Versión digital del Documento Nacional de Identidad.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tratamiento de los datos personales.",
+          "nota": "Ref. BOE-A-2025-6601 (vigencia 2025-04-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-4409": {
+      "idBoe": "BOE-A-2025-4409",
+      "titulo": "Real Decreto 104/2025, de 18 de febrero, por el que se crea la especialidad de Trikitixa en las enseñanzas profesionales de música y se establecen los aspectos básicos del currículo de esta especialidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250218",
+      "fechaPublicacion": "20250306",
+      "fechaActualizacionBoe": "20251220T185933Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250326",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/02/18/104",
+      "indiceScript": "leyes/BOE-A-2025-4409/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-4409 (vigencia 2025-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asignaturas que constituyen el currículo.",
+          "nota": "Ref. BOE-A-2025-4409 (vigencia 2025-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Enseñanzas mínimas.",
+          "nota": "Ref. BOE-A-2025-4409 (vigencia 2025-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tiempos lectivos mínimos.",
+          "nota": "Ref. BOE-A-2025-4409 (vigencia 2025-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titulación.",
+          "nota": "Ref. BOE-A-2025-4409 (vigencia 2025-03-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-3781": {
+      "idBoe": "BOE-A-2025-3781",
+      "titulo": "Real Decreto 141/2025, de 25 de febrero, por el que se establecen los requisitos esenciales de aeronavegabilidad de las aeronaves ultraligeras motorizadas (ULM) y por el que se modifica tanto la Orden de 31 de mayo de 1982 por la que se aprueba un nuevo Reglamento para la Construcción de Aeronaves por Aficionados, como el propio reglamento.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250225",
+      "fechaPublicacion": "20250226",
+      "fechaActualizacionBoe": "20251220T185932Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/02/25/141",
+      "indiceScript": "leyes/BOE-A-2025-3781/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 41,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 41,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos y obligaciones de las organizaciones de diseño.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Manual de Diseño.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sistema de gestión del diseño.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Recursos de la organización de diseño.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de las organizaciones de diseño.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos y obligaciones de las organizaciones de producción o fabricantes.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Manual de Producción.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sistema de gestión de la producción.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recursos de la organización de producción.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de las organizaciones de producción.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de los titulares de una declaración de cumplimiento del diseño registrada.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos esenciales de aeronavegabilidad.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Determinación de las bases de certificación aplicables.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Solicitud de un certificado de tipo restringido.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Declaración de capacidad de diseño.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Declaración de capacidad de producción.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Aprobación de las bases de certificación.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aprobación del programa de certificación.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ejecución del programa de certificación y demostración de las bases de certificación.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Resolución.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Validez de los certificados de tipo restringidos.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cambios al certificado de tipo restringido.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Declaraciones de cumplimiento del diseño.",
+          "nota": "Ref. BOE-A-2025-3781 (vigencia 2025-02-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-3188": {
+      "idBoe": "BOE-A-2025-3188",
+      "titulo": "Real Decreto 100/2025, de 18 de febrero, por el que se desarrollan la regulación del Fondo de Reserva de la Seguridad Social y los informes de evaluación de la Autoridad Independiente de Responsabilidad Fiscal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250218",
+      "fechaPublicacion": "20250219",
+      "fechaActualizacionBoe": "20251220T185931Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/02/18/100",
+      "indiceScript": "leyes/BOE-A-2025-3188/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Determinación de los excedentes de las entidades gestoras y servicios comunes y de las mutuas colaboradoras con la Seguridad Social a efectos de la constitución del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Determinación de la cotización finalista.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actuaciones de la Intervención General de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dotaciones del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Disposiciones de activos del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Gestión financiera del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comité de Gestión del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisión Asesora de Inversiones del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisión de Seguimiento del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 del Real Decreto 561/2025, de 1 de julio. Ref. BOE-A-2025-13408",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Carácter de las operaciones de gestión. Imputación presupuestaria y control financiero interno.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Informe de Evaluación de las medidas para fortalecer los ingresos del sistema público de pensiones.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 561/2025, de 1 de julio. Ref. BOE-A-2025-13408",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe de impacto de las posibles medidas para eliminar el exceso de gasto neto estimado en pensiones.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 561/2025, de 1 de julio. Ref. BOE-A-2025-13408",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Propuesta final de medidas normativas para reducir el exceso de gasto neto estimado en pensiones.",
+          "nota": "Ref. BOE-A-2025-3188 (vigencia 2025-02-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-3189": {
+      "idBoe": "BOE-A-2025-3189",
+      "titulo": "Real Decreto 101/2025, de 18 de febrero, por el que se establece el título de especialista en Laboratorio Clínico y se suprimen los títulos de especialista en Ciencias de la Salud en Análisis Clínicos y Bioquímica Clínica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250218",
+      "fechaPublicacion": "20250219",
+      "fechaActualizacionBoe": "20251220T185931Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/02/18/101",
+      "indiceScript": "leyes/BOE-A-2025-3189/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-3189 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Perfil profesional de la persona especialista en Laboratorio Clínico.",
+          "nota": "Ref. BOE-A-2025-3189 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación de la persona especialista en Laboratorio Clínico.",
+          "nota": "Ref. BOE-A-2025-3189 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Programa formativo y unidades docentes.",
+          "nota": "Ref. BOE-A-2025-3189 (vigencia 2025-02-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órgano asesor.",
+          "nota": "Ref. BOE-A-2025-3189 (vigencia 2025-02-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-3191": {
+      "idBoe": "BOE-A-2025-3191",
+      "titulo": "Real Decreto 103/2025, de 18 de febrero, por el que se crea la Orden del Mérito a la Seguridad del Ministerio del Interior.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250218",
+      "fechaPublicacion": "20250219",
+      "fechaActualizacionBoe": "20251220T185931Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250311",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/02/18/103",
+      "indiceScript": "leyes/BOE-A-2025-3191/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modalidades y categorías.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Descripción de las condecoraciones.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos inherentes.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Méritos y criterios de concesión.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos competentes para la concesión.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Periodicidad e imposición de la condecoración.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registro de Concesiones de la Orden del Mérito a la Seguridad del Ministerio del Interior.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Revocación de condecoraciones.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento de revocación.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Efectos de la revocación.",
+          "nota": "Ref. BOE-A-2025-3191 (vigencia 2025-03-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-3560": {
+      "idBoe": "BOE-A-2025-3560",
+      "titulo": "Real Decreto 91/2025, de 11 de febrero, por el que se establece el mecanismo de gobernanza en materia de energía, cambio climático y calidad del aire.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250211",
+      "fechaPublicacion": "20250222",
+      "fechaActualizacionBoe": "20251220T185931Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/02/11/91",
+      "indiceScript": "leyes/BOE-A-2025-3560/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Elaboración y aprobación del Inventario Nacional y las proyecciones de emisiones y absorciones de gases de efecto invernadero y otros contaminantes atmosféricos.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Identificación, seguimiento y notificación de las políticas y medidas en materia de reducción de emisiones de gases de efecto invernadero y otros contaminantes atmosféricos y de fomento de los sumideros de carbono y elaboración de los Informes de situación nacionales integrados de energía y clima.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Seguimiento y notificación adicional del sector del uso de la tierra, el cambio de uso de la tierra y la silvicultura.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Seguimiento y notificación de las políticas y medidas en materia de adaptación al cambio climático.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Seguimiento y notificación del apoyo financiero, tecnológico y de capacitación a países en desarrollo.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación Nacional de España e Informe bienal de transparencia ante la Convención Marco de Naciones Unidas sobre el Cambio Climático.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Mecanismos de información a la Comisión Europea y los organismos internacionales.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acceso a la información.",
+          "nota": "Ref. BOE-A-2025-3560 (vigencia 2025-02-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2025-587": {
+      "idBoe": "BOE-A-2025-587",
+      "titulo": "Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025 (CNAE-2025).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20250114",
+      "fechaPublicacion": "20250115",
+      "fechaActualizacionBoe": "20251220T185925Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2025/01/14/10",
+      "indiceScript": "leyes/BOE-A-2025-587/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Estructura de la CNAE-2025.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aplicación de la CNAE-2025 en las operaciones estadísticas del Plan Estadístico Nacional.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aplicación de la CNAE-2025 en los registros administrativos.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Fecha de aplicación de la CNAE-2025 en las estadísticas oficiales para fines estatales.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Fecha de aplicación para fines estadísticos de la CNAE-2025 en los registros administrativos.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actividades del Instituto Nacional de Estadística para facilitar el uso de la CNAE-2025.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cambios en la estructura de la CNAE-2025.",
+          "nota": "Ref. BOE-A-2025-587 (vigencia 2025-01-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-24852": {
+      "idBoe": "BOE-A-2024-24852",
+      "titulo": "Real Decreto 1184/2024, de 28 de noviembre, por el que se desarrolla la estructura orgánica básica del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241128",
+      "fechaPublicacion": "20241129",
+      "fechaActualizacionBoe": "20251220T181325Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/11/28/1184",
+      "indiceScript": "leyes/BOE-A-2024-24852/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Organización general del Departamento.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Secretaría de Estado de Asuntos Exteriores y Globales.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Dirección General de Política Exterior y de Seguridad.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dirección General de Naciones Unidas, Organismos Internacionales y Derechos Humanos.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dirección General para el Magreb, Mediterráneo y Oriente Próximo.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Dirección General para África.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Dirección General para América del Norte, Europa Oriental, Asia y Pacífico.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Secretaría de Estado para la Unión Europea.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Secretaría General para la Unión Europea.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Dirección General de Integración y Coordinación de Asuntos Generales de la Unión Europea.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Dirección General de Coordinación del Mercado Interior y otras Políticas Comunitarias.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Dirección General de Europa Occidental, Central y Sudeste de Europa.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Secretaría de Estado para Iberoamérica y el Caribe y el Español en el Mundo.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Dirección General para Iberoamérica y el Caribe.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Dirección General del Español en el Mundo.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Secretaría de Estado de Cooperación Internacional.",
+          "nota": "Se modifican las letras e) e i) del apartado 2 por la disposición final 3.1 del Real Decreto 412/2025, de 27 de mayo. Ref. BOE-A-2025-10493#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Dirección General de Políticas de Desarrollo Sostenible.",
+          "nota": "Se modifican las letras a) y e) del apartado 2 por la disposición final 3.2 del Real Decreto 412/2025, de 27 de mayo. Ref. BOE-A-2025-10493#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Oficina de Evaluación de la Cooperación Española.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión Europea y Cooperación.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Secretaría General Técnica.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Dirección General del Servicio Exterior.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Dirección General de Españoles en el Exterior y de Asuntos Consulares.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Dirección General de Protocolo, Cancillería y Órdenes.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Dirección General de Comunicación, Diplomacia Pública y Redes.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Dirección General de Diplomacia Económica.",
+          "nota": "Ref. BOE-A-2024-24852 (vigencia 2024-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-25788": {
+      "idBoe": "BOE-A-2024-25788",
+      "titulo": "Real Decreto 1138/2024, de 11 de noviembre, por el que se regula el Foro Nacional de Empresas Emergentes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241111",
+      "fechaPublicacion": "20241211",
+      "fechaActualizacionBoe": "20251220T181325Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241212",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/11/11/1138",
+      "indiceScript": "leyes/BOE-A-2024-25788/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Designación de las personas titulares de las vocalías.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Pérdida de la condición de vocal.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de sustituciones.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Pleno.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisión Permanente.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2024-25788 (vigencia 2024-12-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-24098": {
+      "idBoe": "BOE-A-2024-24098",
+      "titulo": "Real Decreto 1154/2024, de 19 de noviembre, por el que se regula la expedición del pasaporte provisional y del salvoconducto.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241119",
+      "fechaPublicacion": "20241120",
+      "fechaActualizacionBoe": "20251220T181323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20251209",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/11/19/1154",
+      "indiceScript": "leyes/BOE-A-2024-24098/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza del pasaporte provisional y funciones.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derecho a la obtención del pasaporte provisional.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos competentes para la gestión y expedición del pasaporte provisional.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento de expedición.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Validez del pasaporte provisional.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Características y descripción del pasaporte provisional.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Definiciones.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Naturaleza del salvoconducto y funciones.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho a la obtención del salvoconducto por parte de las personas de nacionalidad española y procedimiento de expedición.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Expedición de salvoconducto a nacionales de Estados miembros de la Unión Europea y sus familiares.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Expedición de salvoconducto a nacionales de terceros Estados no miembros de la Unión Europea.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Validez del salvoconducto.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Características y descripción de salvoconducto.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Devolución del salvoconducto.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tasas consulares.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Protección de datos.",
+          "nota": "Ref. BOE-A-2024-24098 (vigencia 2025-12-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-24103": {
+      "idBoe": "BOE-A-2024-24103",
+      "titulo": "Real Decreto 1158/2024, de 19 de noviembre, por el que se desarrollan determinadas disposiciones de la Unión Europea que establecen medidas para responder a problemas específicos en el sector vitivinícola provocados por los fenómenos meteorológicos adversos y las perturbaciones del mercado vitivinícola de la Unión.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241119",
+      "fechaPublicacion": "20241120",
+      "fechaActualizacionBoe": "20251220T181323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/11/19/1158",
+      "indiceScript": "leyes/BOE-A-2024-24103/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-24103 (vigencia 2024-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Medidas urgentes para resolver problemas específicos del sector del vino causados por fenómenos meteorológicos adversos.",
+          "nota": "Ref. BOE-A-2024-24103 (vigencia 2024-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas urgentes para hacer frente a las perturbaciones del mercado vitivinícola de la Unión.",
+          "nota": "Ref. BOE-A-2024-24103 (vigencia 2024-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comunicaciones.",
+          "nota": "Ref. BOE-A-2024-24103 (vigencia 2024-11-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-23630": {
+      "idBoe": "BOE-A-2024-23630",
+      "titulo": "Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241111",
+      "fechaPublicacion": "20241114",
+      "fechaActualizacionBoe": "20251220T181322Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241204",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2024/11/11/5",
+      "indiceScript": "leyes/BOE-A-2024-23630/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenido del derecho de defensa.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho a la asistencia jurídica.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho a la elección, renuncia y sustitución en la asistencia jurídica.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho de información.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho a ser oídas.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho a la calidad de la asistencia jurídica.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho a un lenguaje claro en los actos, resoluciones y comunicaciones procesales.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos ante los tribunales y en sus relaciones con la Administración de Justicia.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho a intérprete y/o traductor.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Protección del derecho de defensa.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Garantía de la prestación del servicio por los profesionales de la abogacía.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Garantías del profesional de la abogacía.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Garantías del encargo profesional.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Garantía de confidencialidad de las comunicaciones y secreto profesional.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Garantías de la libertad de expresión del profesional de la abogacía.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Garantías del profesional de la abogacía con discapacidad.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Deberes de actuación de los profesionales de la abogacía.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deberes deontológicos de los profesionales de la abogacía.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Garantías de la institución colegial.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Garantías de protección de los titulares de derechos en su condición de clientes de servicios jurídicos.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Garantías de las circulares deontológicas.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Garantías de procedimiento en casos especiales.",
+          "nota": "Ref. BOE-A-2024-23630 (vigencia 2024-12-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-23272": {
+      "idBoe": "BOE-A-2024-23272",
+      "titulo": "Ley 5/2024, de 8 de noviembre, básica de bomberos forestales.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241108",
+      "fechaPublicacion": "20241109",
+      "fechaActualizacionBoe": "20251220T181321Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2024/11/08/5",
+      "indiceScript": "leyes/BOE-A-2024-23272/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y alcance.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Prestación del Servicio de extinción de incendios forestales.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de los bomberos forestales adscritos a los operativos de extinción de incendios forestales.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clasificación profesional.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formación.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Salud laboral y Prevención de Riesgos Laborales.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos específicos.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Jornada de trabajo.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Mantenimiento de plantillas en caso de sucesión empresarial.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De la igualdad de género.",
+          "nota": "Ref. BOE-A-2024-23272 (vigencia 2024-11-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-23425": {
+      "idBoe": "BOE-A-2024-23425",
+      "titulo": "Real Decreto 1139/2024, de 11 de noviembre, por el que se regulan el límite máximo de las ayudas de minimis en el sector agrícola y pesquero y el procedimiento para garantizar que no se sobrepasan los topes nacional y sectorial establecidos en la normativa europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241111",
+      "fechaPublicacion": "20241112",
+      "fechaActualizacionBoe": "20251220T181321Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/11/11/1139",
+      "indiceScript": "leyes/BOE-A-2024-23425/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2024-23425 (vigencia 2024-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-23425 (vigencia 2024-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Límite individual de las ayudas de minimis en el sector agrario y en sector de la pesca y de la acuicultura.",
+          "nota": "Ref. BOE-A-2024-23425 (vigencia 2024-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento para garantizar que no se sobrepasan los topes nacional y sectorial.",
+          "nota": "Ref. BOE-A-2024-23425 (vigencia 2024-12-02)",
           "derogado": false
         }
       ],

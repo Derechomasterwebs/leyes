@@ -748,5 +748,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
     ]
+  ],
+  "stabilizer": [
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-4",
+      "Artículo 4. Mandatos al operador del sistema en relació"
+    ]
   ]
 };

@@ -77,6 +77,12 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y Naturaleza del Fondo para la Inter"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "aotds": [

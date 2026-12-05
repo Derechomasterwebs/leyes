@@ -134,5 +134,21 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-16",
       "Artículo 16. Aprobación de los currículos."
     ]
+  ],
+  "egifweb": [
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-14",
+      "Artículo 14. De la elaboración de la estadística defini"
+    ]
+  ],
+  "egif": [
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-14",
+      "Artículo 14. De la elaboración de la estadística defini"
+    ]
   ]
 };

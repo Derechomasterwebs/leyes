@@ -2471,6 +2471,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a ser oídas."
     ]
   ],
   "oidas": [
@@ -3187,6 +3193,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-26",
       "Artículo 26. Sistemas de peritación."
+    ],
+    [
+      "BOE-A-2025-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución de las Oficinas de Justicia en"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a ser oídas."
     ]
   ],
   "oicvm": [

@@ -184,5 +184,25 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "cmnucc": [
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ]
   ]
 };

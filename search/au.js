@@ -21319,6 +21319,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-5",
       "Artículo 5. Jefatura de Régimen Interior."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "autoempleo": [
@@ -22555,6 +22561,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Fomento de los códigos de conducta."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
     ]
   ],
   "automatico": [
@@ -23145,6 +23157,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Obtención de información."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-19",
+      "Artículo 19. Intercambio de información en caso de grup"
     ]
   ],
   "auditoria": [
@@ -30991,6 +31009,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Bienes y servicios de carácter financiero,"
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "audiovisual": [
@@ -32171,6 +32195,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de ordenación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligatoriedad de los acuerdos."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-21",
+      "Artículo 21. Dirección General del Servicio Exterior."
     ]
   ],
   "aulas": [
@@ -36309,6 +36351,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-8",
+      "Artículo 8. Formación de la voluntad a distancia de los"
     ]
   ],
   "autenticidad": [
@@ -37561,6 +37609,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-27",
       "Artículo 27. Otras prácticas engañosas."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title4",
+      "art-13",
+      "Artículo 13. Versión digital del Documento Nacional de "
     ]
   ],
   "auditadas": [
@@ -38199,6 +38259,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-34",
       "Artículo 34. Contabilidad."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantías financieras de los sistemas de r"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura central."
     ]
   ],
   "autoricen": [
@@ -42961,6 +43033,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-5",
       "Artículo 5. Gestión."
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Subdirección General de Con"
     ]
   ],
   "aumentar": [
@@ -44941,6 +45019,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los laboratorios farmacéuti"
     ]
   ],
   "automoviles": [
@@ -49063,6 +49147,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "autoconsumos": [
@@ -50133,6 +50223,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Presentación de la declaración del Impuest"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title7",
+      "art-32",
+      "Artículo 32. Autoliquidación."
     ]
   ],
   "autoturismos": [
@@ -50413,6 +50509,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento y notificación adicional del se"
     ]
   ],
   "autorizarla": [
@@ -52373,6 +52475,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Ajustes para personas con discapacidad."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "aumentandose": [
@@ -52437,6 +52545,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title9",
+      "art-32",
+      "Artículo 32. Inspección."
     ]
   ],
   "ausente": [
@@ -53539,6 +53653,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-29",
       "Artículo 29. Variantes."
+    ],
+    [
+      "BOE-A-2024-24103",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas urgentes para hacer frente a las pe"
     ]
   ],
   "auditada": [
@@ -54105,6 +54225,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "aumentando": [
@@ -55169,6 +55295,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Art. 1. Acreditación de la situación legal de desempleo"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-25",
+      "Artículo 25. Procedimiento para la autorización de los "
     ]
   ],
   "autocartera": [
@@ -55443,6 +55575,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-6",
+      "Artículo 6. Suspensión de la causa de disolución por pé"
     ]
   ],
   "auna": [
@@ -57851,6 +57989,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento, mantenimiento y modificaci"
     ]
   ],
   "autoestima": [
@@ -58445,6 +58589,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Fomento de los códigos de conducta."
+    ],
+    [
+      "BOE-A-2025-6597",
+      "title5",
+      "art-16",
+      "Artículo 16. Fomento de la autorregulación."
     ]
   ],
   "autoctonos": [
@@ -59355,6 +59505,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Otras medidas de transparencia."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General para América del Norte, E"
     ]
   ],
   "autoadministrara": [
@@ -59767,6 +59923,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "aumentados": [
@@ -60887,6 +61055,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-56-bis-8",
       "Artículo 56 bis 8."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "aumentativos": [
@@ -62077,6 +62251,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-117",
       "Artículo 117. Publicación y cesión de datos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-71",
+      "Artículo 71. Actas."
     ]
   ],
   "autotaxi": [
@@ -62195,6 +62375,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por centros sanita"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-19",
+      "Artículo 19. Distribución y venta."
     ]
   ],
   "autonomicamente": [
@@ -62659,6 +62851,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaraciones de cumplimiento del diseño."
     ]
   ],
   "austrias": [
@@ -62733,6 +62937,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-21",
       "Artículo 21. De las personas sujetas a la jurisdicción "
+    ]
+  ],
+  "authorisation": [
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ]
+  ],
+  "austral": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General para África."
     ]
   ]
 };

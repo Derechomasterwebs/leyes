@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-48",
       "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ceuta": [
@@ -12583,6 +12589,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-117",
       "Artículo 117. Reordenación de Organismos Autónomos y En"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title8",
+      "art-30",
+      "Artículo 30. Sistema de vigilancia."
     ]
   ],
   "cerdas": [
@@ -17933,6 +17945,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "celebradas": [
@@ -18507,6 +18531,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Transmisión de la explotación."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-4",
+      "Artículo 4. Difusión."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Inscripción, actualización y baja en el reg"
     ]
   ],
   "celebrar": [
@@ -22825,6 +22867,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-20",
       "Artículo 20. De otras formas de cooperación con la Cort"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-9",
+      "Artículo 9. Pleno."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
     ]
   ],
   "cedida": [
@@ -25663,6 +25735,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-23",
+      "Artículo 23. Secretaría General."
     ]
   ],
   "celebrada": [
@@ -27235,6 +27313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-13",
       "Art. 13. Reanudación del derecho."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición, funcionamiento y adopción de "
     ]
   ],
   "cerradas": [
@@ -27465,6 +27549,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección y procedimiento."
     ]
   ],
   "cerrado": [
@@ -29179,6 +29269,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-24",
       "Artículo 24. Reequilibrio económico de los contratos de"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinación de los excedentes de las enti"
     ]
   ],
   "cesados": [
@@ -31837,6 +31933,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. Disolución anticipada de las Cortes."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-25",
+      "Artículo 25. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-32",
+      "Artículo 32. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos de los colegiados y colegiadas."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-69",
+      "Artículo 69. Funciones."
     ]
   ],
   "cesara": [
@@ -32589,6 +32715,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-23",
       "Artículo 23. Dependencia académica del alumnado en los "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-32",
+      "Artículo 32. Moción de censura."
     ]
   ],
   "cesante": [
@@ -33029,6 +33161,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-57",
       "Artículo 57. Consecuencias jurídicas de la declaración "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-64",
+      "Artículo 64. Sustitución del Arquitecto/a Técnico/a."
     ]
   ],
   "cesa": [
@@ -34053,6 +34191,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-86",
       "Artículo 86. Organización y competencias de la Hacienda"
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-4",
+      "Artículo 4. Difusión."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "cede": [
@@ -34427,6 +34577,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "certificaran": [
@@ -35615,6 +35771,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-58",
       "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title5",
+      "art-18",
+      "Artículo 18. Obligaciones de los agentes económicos."
     ]
   ],
   "certificada": [
@@ -36139,6 +36301,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Partes omitidas de la descripción o dibujo"
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones."
     ]
   ],
   "celebrando": [
@@ -38223,6 +38391,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-26",
       "Artículo 26. Comunicaciones de los centros de certifica"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Subdirección General de Dir"
     ]
   ],
   "centralizacion": [
@@ -38727,6 +38901,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "cedulas": [
@@ -39981,6 +40161,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones de baja."
+    ],
+    [
+      "BOE-A-2025-20696",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos del coeficiente reductor."
     ]
   ],
   "cerramientos": [
@@ -40617,6 +40803,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-462",
       "Art. 462."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ],
   "cementerios": [
@@ -43407,6 +43599,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-25",
+      "Artículo 25. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-31",
+      "Artículo 31. Calendario electoral."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-34",
+      "Artículo 34. Congresos profesionales."
     ]
   ],
   "censal": [
@@ -44585,6 +44801,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría de Estado para Iberoamérica y e"
     ]
   ],
   "certificando": [
@@ -44871,6 +45093,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-12",
       "Artículo 12. Toma de posesión."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "cesaron": [
@@ -45351,6 +45579,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de información."
     ]
   ],
   "censales": [
@@ -47715,6 +47949,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title16",
       "art-352",
       "Art. 352."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
     ]
   ],
   "cercarlo": [
@@ -48107,6 +48347,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "cerrarse": [
@@ -48151,6 +48397,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-103",
       "Artículo 103. Enmiendas."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad del equipam"
     ]
   ],
   "centrada": [
@@ -48521,6 +48773,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-63",
       "Artículo 63. Obligados a promover la inscripción de fal"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title4",
+      "art-24",
+      "Artículo 24. Información a los consumidores, usuarios, "
     ]
   ],
   "certificat": [
@@ -48663,6 +48921,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-56",
       "Artículo 56. Derechos de los menores internados."
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales y operativos de definic"
     ]
   ],
   "certificable": [
@@ -48999,6 +49263,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Formación de la matrícula."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
     ]
   ],
   "cesadas": [
@@ -49241,6 +49511,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-66",
       "Artículo 66. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la obtención del pasaporte provis"
     ]
   ],
   "cederlas": [
@@ -49485,6 +49761,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title3",
+      "art-5",
+      "Artículo 5. Definición de potencia instalada a efectos "
     ]
   ],
   "cerciorara": [
@@ -49653,6 +49935,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title18",
       "art-32-10",
       "Artículo 32. Protección de riberas."
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión de Seguimiento."
     ]
   ],
   "cebos": [
@@ -49855,6 +50143,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-24",
+      "Artículo 24. Cambios al certificado de tipo restringido"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
     ]
   ],
   "centesimas": [
@@ -51899,6 +52211,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de gestión."
     ]
   ],
   "cebra": [
@@ -52323,6 +52641,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "certificativos": [
@@ -53427,6 +53751,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-18",
       "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General para Iberoamérica y el C"
     ]
   ],
   "celebrasen": [
@@ -53659,6 +53989,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-457",
       "Art. 457."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Protocolo, Cancillerí"
     ]
   ],
   "censuales": [
@@ -53762,6 +54098,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
   "cepe": [
     [
       "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-17186",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -54145,6 +54487,46 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
+    ]
+  ],
+  "certified": [
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ]
+  ],
+  "cesarlas": [
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-28",
+      "Artículo 28. Elección de la Presidencia."
+    ]
+  ],
+  "cesarles": [
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-69",
+      "Artículo 69. Funciones."
+    ]
+  ],
+  "cebadas": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "cebras": [
+    [
+      "BOE-A-2025-8160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

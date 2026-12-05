@@ -5842,5 +5842,25 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "ignifuga": [
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ]
   ]
 };

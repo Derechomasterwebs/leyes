@@ -5263,6 +5263,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-57",
       "Artículo 57. Normas para la distribución."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "lavado": [
@@ -6709,6 +6721,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-72",
       "Artículo 72. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "laudos": [
@@ -7613,6 +7631,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-20696",
+      "title1",
+      "art-3",
+      "Artículo 3. Cómputo del tiempo trabajado."
     ]
   ],
   "lactante": [
@@ -11139,6 +11163,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-48",
+      "Artículo 48. Ámbito territorial."
     ]
   ],
   "lanzamientos": [
@@ -11497,6 +11527,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-45",
       "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "lateral": [
@@ -11745,6 +11781,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-21729",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "laminados": [
@@ -12389,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y descripción del pasaporte"
     ]
   ],
   "lapso": [
@@ -14907,6 +14955,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad reglamentaria."
     ]
   ],
   "ladrillo": [

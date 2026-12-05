@@ -3655,6 +3655,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-56",
+      "Artículo 56. Denegación de la solicitud de colegiación."
     ]
   ],
   "durara": [
@@ -4717,6 +4723,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-9",
+      "Artículo 9. Expedición de duplicados."
     ]
   ],
   "duda": [
@@ -5187,6 +5199,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-108",
       "Artículo 108. Acreditación de la representación en inve"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "duren": [
@@ -6977,6 +6995,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title3",
+      "art-9",
+      "Artículo 9. Expedición de duplicados."
     ]
   ],
   "duodecimo": [
@@ -7541,6 +7571,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2025-15229",
+      "title1",
+      "art-4",
+      "Artículo 4. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2025-14087",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
     ]
   ],
   "duplicadas": [
@@ -8625,6 +8667,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15. Efectos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2024-24098",
+      "title2",
+      "art-14",
+      "Artículo 14. Características y descripción de salvocond"
     ]
   ],
   "dudosos": [
@@ -9275,6 +9323,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title36",
       "art-610",
       "Artículo 610."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "duales": [

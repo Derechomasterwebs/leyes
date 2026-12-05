@@ -3511,6 +3511,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-86",
       "Artículo 86. Organización y competencias de la Hacienda"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición y funciones de la Comisión Per"
     ]
   ],
   "ejercera": [
@@ -11239,6 +11245,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-11",
       "Artículo 11. La Dirección."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "ejecutar": [
@@ -16043,6 +16061,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura presupuestaria de las ejecuciones"
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de una línea de avales para la c"
     ]
   ],
   "ejercido": [
@@ -20211,6 +20235,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-40",
       "Artículo 40. Concurrencia de procedimiento judicial y d"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
     ]
   ],
   "ejercitarse": [
@@ -21217,6 +21247,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-27",
+      "Artículo 27. Información sobre el ejercicio de opciones"
     ]
   ],
   "ejercerlos": [
@@ -22797,6 +22833,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas básicas de funcionamiento."
     ]
   ],
   "ejercicios": [
@@ -24235,6 +24289,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-27",
       "Artículo 27. Retracto."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "ejemplo": [
@@ -26083,6 +26143,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción por la inclusión de ganancias o pérd"
     ]
   ],
   "ejecutoriedad": [
@@ -26375,6 +26441,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-110-bis",
       "Artículo 110 bis. Control de la política de inversiones"
+    ],
+    [
+      "BOE-A-2025-20204",
+      "title1",
+      "art-8",
+      "Artículo 8. Las vocalías."
     ]
   ],
   "ejercerse": [
@@ -27663,6 +27735,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencia para contratar."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-17",
+      "Artículo 17. La Presidencia."
     ]
   ],
   "ejecutado": [
@@ -29287,6 +29365,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Reintegro, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyectos de construcción e implantación."
     ]
   ],
   "ejecutara": [
@@ -29679,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-47",
       "Artículo 47. Organización de la Comisión Asesora."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "ejecutarla": [
@@ -30317,6 +30407,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title14",
       "art-317",
       "Artículo 317."
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-10",
+      "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
   ],
   "ejecutarlas": [
@@ -31695,6 +31791,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-48",
       "Artículo 48. Competencia de la Entidad Estatal de Segur"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-27",
+      "Artículo 27. Información sobre el ejercicio de opciones"
     ]
   ],
   "ejercio": [
@@ -33127,6 +33229,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-54",
+      "Artículo 54. Clases de personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía de la prestación del servicio por"
     ]
   ],
   "ejerciente": [
@@ -33285,6 +33399,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones de elegibilidad."
     ]
   ],
   "ejercitando": [
@@ -35187,6 +35307,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-13",
       "Artículo 13. Seguimiento del estado de cumplimiento y c"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "ejerciere": [

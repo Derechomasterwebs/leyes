@@ -1155,6 +1155,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "areas": [
@@ -8143,6 +8149,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Registros administrativos de empresas de in"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y notificación del apoyo financ"
     ]
   ],
   "articule": [
@@ -8201,6 +8213,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-6",
       "Artículo 6. Condiciones de manejo para los animales que"
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis territorial."
     ]
   ],
   "arboles": [
@@ -11515,6 +11533,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-49",
       "Artículo 49. Misión y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "arbitraje": [
@@ -12935,6 +12959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-30",
       "Artículo 30. Habilitación a los Presidentes de las Junt"
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
     ]
   ],
   "archivados": [
@@ -13033,6 +13063,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-49",
       "Artículo 49. Informes de investigación."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en radioterapia."
     ]
   ],
   "artistas": [
@@ -16307,6 +16343,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de sustituciones."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección del derecho de defensa."
     ]
   ],
   "arbitros": [
@@ -17203,6 +17263,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2024-23630",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de actuación de los profesionales "
     ]
   ],
   "arancel": [
@@ -19197,6 +19269,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Integración y Coordin"
     ]
   ],
   "arriben": [
@@ -20489,6 +20567,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2025-10493",
+      "title1",
+      "art-5",
+      "Artículo 5. Estructura central."
+    ],
+    [
+      "BOE-A-2024-25788",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aran": [
@@ -23677,6 +23767,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2025-7093",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de una línea de avales para la c"
     ]
   ],
   "arbitrarse": [
@@ -24517,6 +24613,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Remisión a normas."
+    ],
+    [
+      "BOE-A-2025-7190",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos de los productos de construcción"
     ]
   ],
   "arbitrar": [
@@ -25247,6 +25349,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "armadas": [
@@ -26717,6 +26831,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ],
   "aritmetico": [
@@ -26985,6 +27105,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. Bienes y servicios de carácter educativo."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-52",
+      "Artículo 52. Deber de colegiación."
     ]
   ],
   "arquitectura": [
@@ -27467,6 +27593,138 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-46",
       "Artículo 46. Composición de la Comisión Asesora."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines esenciales."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-3",
+      "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicaciones con la organización colegial"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza y estructura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-10",
+      "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-11",
+      "Artículo 11. Registro central de personas colegiadas y "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-36",
+      "Artículo 36. Código deontológico de actuación profesion"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-44",
+      "Artículo 44. Régimen económico del Consejo General."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-47",
+      "Artículo 47. Naturaleza."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-48",
+      "Artículo 48. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-49",
+      "Artículo 49. Marco normativo."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-50",
+      "Artículo 50. Fines."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-52",
+      "Artículo 52. Deber de colegiación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-53",
+      "Artículo 53. Sociedades profesionales."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-55",
+      "Artículo 55. Requisitos de la colegiación."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-57",
+      "Artículo 57. Pérdida de la condición de persona colegia"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-93",
+      "Artículo 93. Deontología profesional."
     ]
   ],
   "art": [
@@ -30873,6 +31131,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-21",
       "Artículo 21. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "arquitecto": [
@@ -31337,6 +31601,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Creaciones, reclasificación e integracione"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-64",
+      "Artículo 64. Sustitución del Arquitecto/a Técnico/a."
     ]
   ],
   "arrendamientos": [
@@ -32641,6 +32911,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-42",
       "Artículo 42. Certificado de instalación y conexión a ce"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Catálogo de sí"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2025-23422",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "arrendada": [
@@ -33791,6 +34085,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-53",
+      "Artículo 53. Sociedades profesionales."
     ]
   ],
   "arrendatarios": [
@@ -35089,6 +35395,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Momento y plazo para el ejercicio de la fu"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de información oncológica de radiot"
     ]
   ],
   "armonia": [
@@ -35205,6 +35517,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2025-4409",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
     ]
   ],
   "arco": [
@@ -35435,6 +35759,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-19",
+      "Artículo 19. Archivo de la documentación."
     ]
   ],
   "archivarse": [
@@ -35927,6 +36257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-7",
+      "Artículo 7. Información al paciente."
     ]
   ],
   "arbitrariedad": [
@@ -35971,6 +36307,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-37",
+      "Artículo 37. Comisión de deontología profesional."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-85",
+      "Artículo 85. Órgano Instructor."
     ]
   ],
   "armonizandolas": [
@@ -38487,6 +38835,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-54",
       "Artículo 54. Adjudicación de los contratos basados en u"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "articulen": [
@@ -40349,6 +40703,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2025-22434",
+      "title2",
+      "art-3",
+      "Artículo 3. Mandatos a la Comisión Nacional de los Merc"
     ]
   ],
   "armonizara": [
@@ -42269,6 +42629,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-20",
       "Artículo 20. Obras y mejoras a cargo del arrendatario."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-5",
+      "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
     ]
   ],
   "arrendaticia": [
@@ -43667,6 +44033,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Marcado y Declaración de Conformidad CE."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-15",
+      "Artículo 15. Alcance de la contribución financiera de l"
     ]
   ],
   "arquitectonica": [
@@ -48231,6 +48609,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "arbitrarias": [
@@ -51193,6 +51577,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "articulo26": [
@@ -51451,6 +51841,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Art. 6. Suspensión y extinción del derecho."
+    ]
+  ],
+  "arquitectas": [
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-60",
+      "Artículo 60. Régimen general."
+    ]
+  ],
+  "arriende": [
+    [
+      "BOE-A-2025-3781",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ]
+  ],
+  "armamentos": [
+    [
+      "BOE-A-2024-24852",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Exterior y de"
     ]
   ]
 };

@@ -9189,6 +9189,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7",
       "Artículo 7. Composición y funcionamiento de la Comisión"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-8",
+      "Artículo 8. Formación de la voluntad a distancia de los"
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-32",
+      "Artículo 32. Moción de censura."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title4",
+      "art-77",
+      "Artículo 77. Régimen de funcionamiento."
     ]
   ],
   "quejas": [
@@ -13289,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-13",
       "Artículo 13. Cometidos de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de atención a personas consumidor"
     ]
   ],
   "quinto": [
@@ -14339,6 +14381,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones de aplicación de la ayuda para"
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title5",
+      "art-27",
+      "Artículo 27. Información sobre el ejercicio de opciones"
     ]
   ],
   "quintos": [
@@ -15039,6 +15093,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-44",
       "Artículo 44. Suministro."
+    ],
+    [
+      "BOE-A-2025-8649",
+      "title7",
+      "art-25",
+      "Artículo 25. Fondos de la Academia."
     ]
   ],
   "quebrantos": [
@@ -19659,6 +19719,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
     ]
   ],
   "quimica": [
@@ -20135,6 +20201,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-20077",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quimico": [
@@ -20611,6 +20683,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de los titulares de una decla"
     ]
   ],
   "quiebra": [
@@ -20901,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title7",
+      "art-24",
+      "Artículo 24. Estudios intervencionistas del funcionamie"
     ]
   ],
   "quieres": [
@@ -22041,6 +22131,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-60",
       "Art. 60."
+    ],
+    [
+      "BOE-A-2025-6598",
+      "title3",
+      "art-4",
+      "Artículo 4. Ajustes por cobertura de la inversión neta "
     ]
   ],
   "quebrantare": [
@@ -22087,6 +22183,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2025-10490",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones mínimas del derecho de acceso, "
     ]
   ],
   "qualifications": [
@@ -22159,6 +22261,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-15",
+      "Artículo 15. Regulación de usos que puedan dar lugar a "
     ]
   ],
   "quieren": [
@@ -22275,6 +22383,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title21",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2025-9151",
+      "title5",
+      "art-87",
+      "Artículo 87. Resolución."
     ]
   ],
   "quirurgico": [
@@ -23951,6 +24065,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2025-17312",
+      "title1",
+      "art-10",
+      "Artículo 10. De las medidas preventivas."
     ]
   ],
   "quinquenios": [

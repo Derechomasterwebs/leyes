@@ -793,6 +793,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-5",
       "Artículo 5. Compatibilidad de ayudas."
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos de gestión."
     ]
   ],
   "otorgado": [
@@ -6457,6 +6463,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-6",
+      "Artículo 6. Naturaleza."
+    ],
+    [
+      "BOE-A-2025-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title3",
+      "art-23",
+      "Artículo 23. Validez de los certificados de tipo restri"
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-30",
+      "Artículo 30. Validez de los certificados de aeronavegab"
     ]
   ],
   "otorgue": [
@@ -9485,6 +9515,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-34",
       "Artículo 34. Tramitación de las modificaciones de insta"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de revocación."
     ]
   ],
   "otorgaron": [
@@ -9771,6 +9819,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-79",
       "Artículo 79. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2025-17186",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "otorgandole": [
@@ -10177,6 +10231,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-153-bis",
       "Artículo 153 bis."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title4",
+      "art-13",
+      "Artículo 13. Títulos jurídicos."
     ]
   ],
   "otorgaran": [
@@ -10929,6 +10989,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-39",
       "Artículo 39. Examen de las oposiciones y resolución."
+    ],
+    [
+      "BOE-A-2025-3781",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorizaciones de vuelo."
     ]
   ],
   "otorgarlos": [
@@ -11665,6 +11731,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-27",
       "Artículo 27. Otras prácticas engañosas."
+    ],
+    [
+      "BOE-A-2025-22950",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Asesora de Inversiones del Fondo d"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-8",
+      "Artículo 8. Periodicidad e imposición de la condecoraci"
+    ],
+    [
+      "BOE-A-2025-3191",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de Concesiones de la Orden del Mér"
+    ],
+    [
+      "BOE-A-2024-23425",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento para garantizar que no se sob"
     ]
   ],
   "otorgable": [

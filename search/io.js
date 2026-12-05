@@ -433,6 +433,18 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title4",
       "art-9",
       "Artículo 9. En relación con el seguro de riesgos nuclea"
+    ],
+    [
+      "BOE-A-2025-21298",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-9388",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y definiciones"
     ]
   ],
   "ion": [

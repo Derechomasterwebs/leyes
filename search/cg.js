@@ -90,5 +90,153 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "art-5",
       "Artículo 5. Instrucción."
     ]
+  ],
+  "cgcof": [
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias generales."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones de representación e informe."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de ordenación."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de organización."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-8",
+      "Artículo 8. Formación de la voluntad a distancia de los"
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición de la Asamblea General."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias del Comité Directivo."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-17",
+      "Artículo 17. La Presidencia."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-19",
+      "Artículo 19. Secretaría General y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-20",
+      "Artículo 20. Tesorería y Vicetesorería."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-21",
+      "Artículo 21. Vocalías Nacionales de Sección."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección y procedimiento."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-26",
+      "Artículo 26. Normas aplicables."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-27",
+      "Artículo 27. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-31",
+      "Artículo 31. Retribuciones y dietas de los cargos."
+    ]
+  ],
+  "cgof": [
+    [
+      "BOE-A-2025-12862",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos económicos."
+    ]
   ]
 };

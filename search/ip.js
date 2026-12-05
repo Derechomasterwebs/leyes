@@ -625,6 +625,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones de adaptación."
+    ],
+    [
+      "BOE-A-2025-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Actos sujetos a inscripción de la Sección b"
     ]
   ],
   "ipso": [

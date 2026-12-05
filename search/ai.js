@@ -3093,6 +3093,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-35",
       "Artículo 35. Contenido."
+    ],
+    [
+      "BOE-A-2025-12862",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección y procedimiento."
     ]
   ],
   "aisladas": [
@@ -4193,6 +4199,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Presupuestos."
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe de Evaluación de las medidas para "
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe de impacto de las posibles medidas"
+    ],
+    [
+      "BOE-A-2025-3188",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuesta final de medidas normativas para"
     ]
   ],
   "aislamientos": [
@@ -4439,6 +4463,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2025-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación del Inventario Nac"
     ]
   ],
   "aip": [
