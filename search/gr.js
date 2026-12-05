@@ -9231,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-15",
       "Artículo 15. Bonificaciones en los precios de los centr"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-8",
+      "Artículo 8. Supervisión del cumplimiento de los códigos"
     ]
   ],
   "gratuita": [
@@ -15445,6 +15451,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-3",
+      "Artículo 3. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title7",
+      "art-21",
+      "Artículo 21. Devengo de retribuciones."
     ]
   ],
   "gratificaciones": [
@@ -16305,6 +16323,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-73",
       "Artículo 73. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "gran": [
@@ -17833,6 +17857,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-112",
       "Artículo 112. Servicio de atención a los consumidores o"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "grabarse": [
@@ -25865,6 +25895,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
+      "Artículo tercero. Modificación de los tipos impositivos"
     ]
   ],
   "grasas": [
@@ -29069,6 +29105,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-24",
       "Artículo 24. Periodo de prácticas o curso selectivo."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
     ]
   ],
   "grabado": [
@@ -31801,6 +31843,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "graciable": [
@@ -31983,6 +32031,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-5",
       "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title4",
+      "art-13",
+      "Artículo 13. Publicidad del distintivo."
     ]
   ],
   "granallas": [
@@ -35241,6 +35295,38 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "granulocitarios": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "granulocitos": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "granulocitoferesis": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "gripadas": [
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ]
 };

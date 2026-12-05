@@ -5637,6 +5637,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y deberes de los abogados."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-20",
+      "Artículo 20. Órganos colegiales."
     ]
   ],
   "etnologico": [
@@ -7883,6 +7889,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los colegiados."
     ]
   ],
   "etnicas": [
@@ -9335,6 +9347,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-25",
       "Artículo 25. Exportación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-26",
+      "Artículo 26. Etiquetado."
     ]
   ],
   "etnica": [

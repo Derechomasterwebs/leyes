@@ -22503,6 +22503,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de las Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
     ]
   ],
   "ordenadora": [
@@ -23823,6 +23829,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "organolepticas": [
@@ -26421,6 +26433,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "organizativas": [
@@ -33691,6 +33709,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Directrices Estratégicas Territoriales de "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-74",
+      "Artículo 74. Expediente de revocación de la licencia."
     ]
   ],
   "originado": [
@@ -36153,6 +36177,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
     ]
   ],
   "ordenarle": [
@@ -36631,6 +36661,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-75",
       "Artículo 75. Efecto de las resoluciones de las autorida"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
     ]
   ],
   "origino": [
@@ -37511,6 +37553,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-noveno-aprobacion-de-modificaciones-a-la-orden-de-1",
+      "Artículo noveno. Aprobación de modificaciones a la Orde"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-primero-restricciones-tecnicas",
+      "Artículo primero. Restricciones técnicas."
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "art-4",
+      "Artículo décimo. Modificación del primer párrafo del ar"
     ]
   ],
   "organicas": [
@@ -43281,6 +43359,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-12",
       "Artículo 12. El Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2005-654",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "originarios": [
@@ -44005,6 +44089,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-55",
+      "Artículo 55. Clases de recompensas."
     ]
   ],
   "originen": [
@@ -47545,6 +47635,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Normas relacionadas con el medio ambiente."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "ordenadores": [
@@ -51355,6 +51451,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-76",
       "Artículo 76. Tesorería Municipal."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-57",
+      "Artículo 57. Ejecución del presupuesto."
     ]
   ],
   "ordenandose": [
@@ -51715,6 +51817,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-13",
       "Artículo 13. Contraseña identificativa y registro de en"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-3",
+      "Artículo 3. Retribuciones complementarias."
     ]
   ],
   "originariamente": [
@@ -51933,6 +52041,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
     ]
   ],
   "ordenaran": [
@@ -52373,6 +52487,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-71",
       "Artículo 71. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicidad de la apertura de los procedimi"
     ]
   ],
   "ornamentacion": [
@@ -53151,6 +53271,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-94",
       "Artículo 94. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title7",
+      "art-21",
+      "Artículo 21. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "originan": [
@@ -53453,6 +53585,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-15",
+      "Artículo 15. Presentación y tramitación de las quejas y"
     ]
   ],
   "ortopedias": [
@@ -59625,6 +59763,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-12",
+      "Artículo 12. Información y confidencialidad."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "orense": [
@@ -60643,6 +60793,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-24",
       "Artículo 24. Informes."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-22",
+      "Artículo 22. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación de las actuaciones."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido del pliego de cargos y proposici"
     ]
   ],
   "originaran": [
@@ -62761,6 +62929,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "ornamentales": [
@@ -64097,6 +64271,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-47",
       "Artículo 47. Personal empleado y dependiente."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
     ]
   ],
   "orquestas": [
@@ -65281,6 +65461,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Solicitud de reconocimiento de periodos."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "ortodoxo": [

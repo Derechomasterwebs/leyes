@@ -13437,6 +13437,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-89",
       "Artículo 89. Faltas leves."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "normalidad": [
@@ -13847,6 +13853,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Administrador "
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "notificado": [
@@ -35265,6 +35283,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-31",
       "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "nombraran": [
@@ -35597,6 +35621,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-12",
       "Artículo 12. Tribunales."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
     ]
   ],
   "nominativas": [
@@ -42151,6 +42181,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-54",
+      "Artículo 54. Competencia."
     ]
   ],
   "notificarlo": [
@@ -43825,6 +43867,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "nominados": [
@@ -45047,6 +45095,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-37",
+      "Artículo 37. Régimen general de funcionamiento de los ó"
     ]
   ],
   "notificados": [
@@ -47759,6 +47813,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión y pago."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-17",
+      "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-76",
+      "Artículo 76. Iniciación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-62",
+      "Artículo 62. Requisitos generales."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-82",
+      "Artículo 82. Requisitos para la obtención de la habilit"
     ]
   ],
   "noniesdecies": [
@@ -48441,6 +48519,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-noveno-aprobacion-de-modificaciones-a-la-orden-de-1",
+      "Artículo noveno. Aprobación de modificaciones a la Orde"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-segundo-objeto",
+      "Artículo segundo. Objeto."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-noveno-derechos-de-sustitucion-y-disposicion-del-ob",
+      "Artículo noveno. Derechos de sustitución y disposición "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-noveno-distribucion-de-gas-natural",
+      "Artículo vigésimo noveno. Distribución de gas natural."
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-noveno-modificacion-de-la-disposicion-transitoria-c",
+      "Artículo noveno. Modificación de la disposición transit"
     ]
   ],
   "nonies": [
@@ -50643,6 +50757,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-85-bis",
       "Artículo 85 bis. Sistemas de información para apoyo a l"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-55",
+      "Artículo 55. Relaciones con otras Academias."
     ]
   ],
   "nombro": [
@@ -53851,6 +53971,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-53",
       "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de las donaciones."
     ]
   ],
   "notifica": [
@@ -54957,6 +55083,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "notoriedad": [
@@ -56281,6 +56413,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Mercado secundario de capacidad."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "nominar": [
@@ -56375,6 +56513,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Validez del salvoconducto."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "novedosos": [
@@ -57399,6 +57543,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-36",
       "Artículo 36. Votaciones y deliberaciones en el Pleno."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "nordeste": [
@@ -57499,6 +57649,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "novatorios": [

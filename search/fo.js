@@ -13611,6 +13611,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura del registro."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "formulados": [
@@ -26537,6 +26543,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "articulo-cuarto-modificacion-de-la-ley-22-1993-de-29-de-dici",
       "Artículo cuarto. Modificación de la Ley 22/1993, de 29 "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "formados": [
@@ -27807,6 +27819,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y objeto."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de unidades docentes."
     ]
   ],
   "fomentaran": [
@@ -33977,6 +34001,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Documentos Reconocidos y Registro General d"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-40",
+      "Artículo 40. Comités de transfusión."
     ]
   ],
   "for": [
@@ -39403,6 +39433,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-28",
       "Artículo 28. Lugar y plazo de presentación de las decla"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-23",
+      "Artículo 23. Iniciación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-43",
+      "Artículo 43. Suspensión automática."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento de la autori"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "formalizarse": [
@@ -44281,6 +44359,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "formadas": [
@@ -44769,6 +44853,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-29",
+      "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
     ]
   ],
   "formal": [
@@ -46141,6 +46237,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "formularan": [
@@ -47037,6 +47139,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-60",
       "Artículo 60. Planificación de las actuaciones de inspec"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-38",
+      "Artículo 38. Censo electoral."
     ]
   ],
   "formulan": [
@@ -47213,6 +47321,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-60",
       "Artículo 60. Moneda de presentación."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-15",
+      "Artículo 15. Presentación y tramitación de las quejas y"
     ]
   ],
   "fomente": [
@@ -47949,6 +48063,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "foral": [
@@ -55867,6 +55987,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-16",
       "Artículo 16. Beneficios generales en materia de viviend"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "formalizaran": [
@@ -56385,6 +56511,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-20",
       "Artículo 20. Modelos de certificados."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento del régimen de recursos."
     ]
   ],
   "formulasen": [
@@ -57019,6 +57157,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-22",
       "Artículo 22. Retirada de los vehículos."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-10",
+      "Artículo 10. Inspecciones periódicas de los contenedore"
     ]
   ],
   "formularse": [
@@ -59911,6 +60055,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Administración del Fondo para Operaciones "
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "forzoso": [
@@ -60735,6 +60885,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-65",
       "Artículo 65. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title6",
+      "art-20",
+      "Artículo 20. Comisión Superior de Retribuciones Militar"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-12",
+      "Artículo 12. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-13",
+      "Artículo 13. Faltas y sanciones."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-15",
+      "Artículo 15. Órganos competentes."
     ]
   ],
   "fotocopias": [
@@ -62207,6 +62387,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-24",
       "Artículo 24. Personal auxiliar de la guardia urbana."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "formulase": [
@@ -63547,6 +63733,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-38",
       "Artículo 38. Promoción interna para acceso a diferente "
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "formasen": [
@@ -65265,6 +65457,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-48",
       "Artículo 48. Méritos."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-11",
+      "Artículo 11. Daños sufridos accidentalmente por los con"
     ]
   ],
   "fortalecimiento": [
@@ -65723,6 +65927,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "fortalezas": [
@@ -66257,6 +66467,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "formalidad": [
@@ -66493,6 +66709,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Notificación previa a la llegada a puerto d"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación del discurso."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "forzosas": [
@@ -67189,6 +67417,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-35",
       "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "forestalmente": [
@@ -69181,6 +69421,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
     ]
   ],
   "foco": [
@@ -69795,6 +70041,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-41",
       "Artículo 41. Elevación del expediente."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-31",
+      "Artículo 31. Práctica de las pruebas."
     ]
   ],
   "foliados": [
@@ -74091,6 +74343,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-14",
       "Artículo 14. Principios."
+    ]
+  ],
+  "fotodinamica": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

@@ -8563,6 +8563,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras retribuciones e indemnizaciones."
     ]
   ],
   "edificio": [
@@ -11881,6 +11887,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Lista positiva de materias básicas."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ],
   "edicion": [
@@ -13767,6 +13779,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-77",
       "Artículo 77. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-51",
+      "Artículo 51. Publicaciones."
     ]
   ],
   "editaran": [
@@ -16339,6 +16357,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-18",
       "Artículo 18. Actividades subvencionables."
+    ]
+  ],
+  "educacionales": [
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-40",
+      "Artículo 40. Comités de transfusión."
     ]
   ]
 };

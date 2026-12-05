@@ -14865,6 +14865,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-52",
       "Artículo 52. Terminación convencional."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la adopción de las medidas de"
     ]
   ],
   "plenamente": [
@@ -17753,6 +17771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-37",
+      "Artículo 37. Resolución."
     ]
   ],
   "plurianuales": [
@@ -19619,6 +19643,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-103",
       "Artículo 103. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-38",
+      "Artículo 38. Interesados."
     ]
   ],
   "planteara": [
@@ -20181,6 +20211,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-23",
       "Artículo 23. Incidente de ejecución."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito y contenido de los códigos."
     ]
   ],
   "plantearse": [
@@ -21307,6 +21343,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-17",
       "Artículo 17. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Cuestión prejudicial."
     ]
   ],
   "planteada": [
@@ -21819,6 +21861,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Cuestión prejudicial."
     ]
   ],
   "pluralidad": [
@@ -23987,6 +24035,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objeto."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-27",
+      "Artículo 27. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58",
+      "Artículo 58. Plazo para plantear cuestiones incidentale"
     ]
   ],
   "plenitud": [
@@ -24915,6 +24975,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-109",
       "Artículo 109. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-30",
+      "Artículo 30. Elección de miembros."
     ]
   ],
   "plenas": [
@@ -28755,6 +28821,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-17",
       "Artículo 17. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Cuestión prejudicial."
     ]
   ],
   "planos": [
@@ -29827,6 +29899,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-55",
+      "Artículo 55. Clases de recompensas."
     ]
   ],
   "platino": [
@@ -30687,6 +30765,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-46",
       "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de altruismo."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de calidad de la sangre y compo"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-20",
+      "Artículo 20. Seguridad del plasma."
     ]
   ],
   "plasmaticas": [
@@ -31333,6 +31435,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-15",
       "Artículo 15. Otros requisitos que deben cumplir las ent"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-10",
+      "Artículo 10. Inspecciones periódicas de los contenedore"
     ]
   ],
   "plastico": [
@@ -32905,6 +33019,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "plantaciones": [
@@ -33789,6 +33909,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "plantas": [
@@ -37239,6 +37365,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-15",
       "Artículo 15. Otros requisitos que deben cumplir las ent"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-3",
+      "Artículo 3. Certificado de conformidad y placa de aprob"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
     ]
   ],
   "pleito": [
@@ -40725,6 +40875,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-52",
       "Artículo 52. Medidas para prevenir o reducir las reperc"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "planificaciones": [
@@ -41453,6 +41609,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "plancha": [
@@ -42209,6 +42371,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen de las autorizaciones."
     ]
   ],
   "placenta": [
@@ -44897,6 +45065,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "pluridisciplinares": [
@@ -46233,6 +46407,38 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "plaquetarios": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "plasmaticos": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "plasmatico": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "plaquetas": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

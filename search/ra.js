@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-99",
       "Artículo 99. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-82",
+      "Artículo 82. Requisitos para la obtención de la habilit"
     ]
   ],
   "razon": [
@@ -15361,6 +15367,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Honores y recompensas."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso a la formación en especialidades de "
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-24",
+      "Artículo 24. Adopción excepcional de acuerdos."
     ]
   ],
   "razonablemente": [
@@ -17497,6 +17515,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Participación en beneficios y pérdidas."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-7",
+      "Artículo 7. Programas de formación."
     ]
   ],
   "ratificar": [
@@ -17865,6 +17889,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-60",
       "Artículo 60. Tramitación de las oposiciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title2",
+      "art-3",
+      "Artículo 3. Representación."
     ]
   ],
   "rastrojeras": [
@@ -21941,6 +21971,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-27",
+      "Artículo 27. Aprobación de las actas."
     ]
   ],
   "ratifican": [
@@ -23857,6 +23893,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
       "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Conservación de eficacia de la licencia de"
     ]
   ],
   "razonadamente": [
@@ -26965,6 +27007,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "razonamiento": [
@@ -29069,6 +29117,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-38",
       "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "racionales": [
@@ -29683,6 +29737,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-22",
+      "Artículo 22. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "razonar": [
@@ -30981,6 +31053,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Organización administrativa."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-28",
+      "Artículo 28. El Consejo General y sus funciones."
     ]
   ],
   "radioelectrico": [
@@ -33213,6 +33291,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-25",
       "Artículo 25. Informaciones a los trabajadores."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
     ]
   ],
   "racionalmente": [
@@ -33553,6 +33637,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-33",
       "Artículo 33. Funciones del Decano Territorial."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-57",
+      "Artículo 57. Pruebas e informes."
     ]
   ],
   "radicada": [
@@ -33855,6 +33945,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Cálculo del volumen de negocios."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "ratificarla": [
@@ -37129,6 +37225,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
+      "Artículo quinto. Definición de las instalaciones del su"
     ]
   ],
   "rastreo": [
@@ -37289,6 +37391,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de determinación de la línea"
     ]
   ],
   "railes": [
@@ -37407,6 +37521,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "rampas": [
@@ -43193,6 +43313,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Actividades reguladas."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "radiofaros": [
@@ -46933,6 +47059,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-104",
       "Artículo 104. Impuesto sobre Transmisiones Patrimoniale"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rasff": [

@@ -469,6 +469,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "yacentes": [

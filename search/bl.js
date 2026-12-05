@@ -4974,5 +4974,13 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
     ]
+  ],
+  "blamientos": [
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del estudio informativo."
+    ]
   ]
 };

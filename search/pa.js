@@ -38573,6 +38573,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-84",
       "Artículo 84. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Administrador "
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "parametros": [
@@ -40945,6 +40957,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-18",
       "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación del Consejo de Consumidores y"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "pasara": [
@@ -47245,6 +47275,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimo-garantias-complementarias",
+      "Artículo décimo. Garantías complementarias."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-93",
+      "Artículo 93. Responsabilidad de la empresa ferroviaria."
     ]
   ],
   "pactada": [
@@ -47793,6 +47841,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-9",
       "Artículo 9. Compensación por riesgo de tipo de interés."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "padres": [
@@ -55551,6 +55605,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "pagas": [
@@ -57229,6 +57289,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-6",
+      "Artículo 6. Servicios especiales."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-9",
+      "Artículo 9. Reserva."
     ]
   ],
   "pagar": [
@@ -58761,6 +58839,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-11",
       "Artículo 11. El pacto de permanencia."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimo-garantias-complementarias",
+      "Artículo décimo. Garantías complementarias."
     ]
   ],
   "paliativos": [
@@ -62325,6 +62409,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-14",
       "Artículo 14. Jornada y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimo-garantias-complementarias",
+      "Artículo décimo. Garantías complementarias."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "papeletas": [
@@ -62741,6 +62843,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-64",
       "Artículo 64. Votaciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-44",
+      "Artículo 44. Escrutinio, actas y proclamación de electo"
     ]
   ],
   "paralizada": [
@@ -63839,6 +63953,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-104",
       "Artículo 104. Prescripción."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-18",
+      "Artículo 18. Prescripción de las faltas y cómputo de pl"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-38",
+      "Artículo 38. Duración del procedimiento disciplinario."
     ]
   ],
   "padrones": [
@@ -64833,6 +64959,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y deberes de los miembros de los "
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal militar que participe en operacio"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los vocales."
     ]
   ],
   "patrocinios": [
@@ -65461,6 +65605,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas alternativas."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los centros especiales de e"
     ]
   ],
   "pase": [
@@ -72597,6 +72753,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-11",
+      "Artículo 11. Daños sufridos accidentalmente por los con"
     ]
   ],
   "parques": [
@@ -77213,6 +77381,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "parlamentarios": [
@@ -81201,6 +81375,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Tribunales."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title7",
+      "art-26",
+      "Artículo 26. Creación y fines."
     ]
   ],
   "paisajistico": [
@@ -83655,6 +83835,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "paradores": [
@@ -87085,6 +87271,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-66",
       "Artículo 66. Duración del procedimiento."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento de la autori"
     ]
   ],
   "paraiso": [
@@ -87629,6 +87821,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Conceptos de inversión incentivables."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title7",
+      "art-35",
+      "Artículo 35. Operaciones financieras."
     ]
   ],
   "paginas": [
@@ -88841,6 +89039,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-76",
       "Artículo 76. Tesorería Municipal."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-7",
+      "Artículo 7. Baja colegial por morosidad."
     ]
   ],
   "participada": [
@@ -89677,6 +89881,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
       "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
+      "Artículo sexto. Modificación del Real Decreto 436/2004,"
     ]
   ],
   "pagaderas": [
@@ -91715,6 +91925,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos y actividades del Fondo para Oper"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "paladio": [
@@ -94143,6 +94359,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "partituras": [
@@ -94701,6 +94923,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "particiones": [
@@ -95015,6 +95243,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-7",
+      "Artículo 7. Sede."
     ]
   ],
   "paliar": [
@@ -96633,6 +96867,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "pasaportes": [
@@ -100555,6 +100801,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestación por sustitución."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-17",
+      "Artículo 17. Personal que disfrute de permiso por mater"
     ]
   ],
   "participase": [
@@ -100801,6 +101053,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-28",
       "Artículo 28. Obligación de sigilo."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los colegiados."
     ]
   ],
   "parar": [
@@ -108293,6 +108551,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen de las autorizaciones."
     ]
   ],
   "participativa": [
@@ -110719,6 +110983,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-26",
       "Artículo 26. Autorizaciones exigidas por otros organism"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "partidor": [
@@ -110939,6 +111209,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Técnicas terapéuticas en el preembrión."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "paralisis": [
@@ -111749,6 +112025,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-32",
       "Artículo 32. Limitación de la actuación del oferente."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "pagando": [
@@ -112777,6 +113059,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Nivel de remuneración."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "padecida": [
@@ -113677,6 +113965,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Fechas de aplicación."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pala": [
@@ -114563,6 +114857,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Pagos de las ayudas a la reestructuración."
+    ],
+    [
+      "BOE-A-2004-21266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pagaran": [
@@ -114775,6 +115075,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Reclamaciones por daños a las personas, a "
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "pagare": [
@@ -116085,6 +116391,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
     ]
   ],
   "pactaren": [
@@ -116465,6 +116777,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-131",
       "Artículo 131. Condicionados y aprobación de proyecto."
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-cuarto-inicio-de-las-obras-preparatorias-de-acondic",
+      "Artículo cuarto. Inicio de las obras preparatorias de a"
     ]
   ],
   "parametrizados": [
@@ -117135,6 +117453,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-24",
       "Artículo 24. Personal auxiliar de la guardia urbana."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "paliativas": [
@@ -118311,6 +118641,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "paralelas": [
@@ -118433,6 +118769,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "paneles": [
@@ -119047,6 +119389,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
     ]
   ],
   "paisajistica": [
@@ -122763,6 +123111,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2004-21266",
+      "title1",
+      "art-2",
+      "Artículo 2. Organismo competente para la resolución y p"
     ]
   ],
   "pasto": [
@@ -123123,6 +123477,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-24",
       "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
     ]
   ],
   "pasten": [
@@ -123377,6 +123737,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "pavimentos": [
@@ -124707,6 +125073,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "palinurus": [
@@ -125421,6 +125793,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-6",
+      "Artículo 6. Servicios especiales."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-8",
+      "Artículo 8. Situaciones de suspenso de empleo y de susp"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-9",
+      "Artículo 9. Reserva."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-10",
+      "Artículo 10. Pérdida o renuncia de la condición militar"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-15",
+      "Artículo 15. Comisiones de servicio en puestos vacantes"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-16",
+      "Artículo 16. Licencia por asuntos propios."
     ]
   ],
   "pantallas": [
@@ -126081,6 +126489,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-52",
       "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del proyecto básico."
     ]
   ],
   "participare": [
@@ -126617,6 +127031,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Presidente del Pleno."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "paperia": [
@@ -128681,6 +129101,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "patrimonializar": [
@@ -130743,6 +131169,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "panaderia": [
@@ -131979,6 +132411,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "pancarta": [
@@ -133747,6 +134185,32 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ]
+  ],
+  "patriarcado": [
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones empresariales."
     ]
   ]
 };

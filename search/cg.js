@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
     ]
   ],
   "cgu": [

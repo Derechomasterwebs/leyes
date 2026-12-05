@@ -17501,6 +17501,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-66",
+      "Artículo 66. Documentación justificativa de la capacida"
     ]
   ],
   "haciendo": [
@@ -27921,6 +27927,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
     ]
   ],
   "hardware": [
@@ -29439,6 +29451,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-78",
       "Artículo 78. Iniciación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "habilidades": [
@@ -31619,6 +31637,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
     ]
   ],
   "haberla": [
@@ -33509,6 +33533,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-81",
+      "Artículo 81. Clases de habilitación."
     ]
   ],
   "hacersele": [
@@ -39305,6 +39335,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-38",
       "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "hallados": [
@@ -44081,6 +44117,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-9",
       "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
     ]
   ],
   "habilitara": [
@@ -46611,6 +46653,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-71",
       "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-81",
+      "Artículo 81. Clases de habilitación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-82",
+      "Artículo 82. Requisitos para la obtención de la habilit"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-130",
+      "Artículo 130. La Sección de licencias de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-133",
+      "Artículo 133. La Sección personal ferroviario."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "haberlos": [
@@ -54069,6 +54147,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-95",
       "Artículo 95. Valoración de la prescripción."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-transparencia-de-la-informacion-en-el-merc",
+      "Artículo vigésimo. Transparencia de la información en e"
     ]
   ],
   "hablantes": [

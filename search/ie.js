@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title5",
       "art-60",
       "Artículo 60. Zona de navegación 5."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios oficiales."
     ]
   ],
   "iet": [

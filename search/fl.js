@@ -4951,6 +4951,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "flagrante": [
@@ -9267,6 +9273,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
+      "Artículo quinto. Definición de las instalaciones del su"
     ]
   ],
   "flexibilizarse": [
@@ -12035,6 +12047,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "flamencas": [

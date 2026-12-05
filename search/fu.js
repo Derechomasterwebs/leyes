@@ -22901,6 +22901,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-84",
       "Artículo 84. Efectos de los certificados catastrales."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-19",
+      "Artículo 19. Convocatoria y quórum del Consejo de Admin"
     ]
   ],
   "fundamentada": [
@@ -25343,6 +25349,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "funcionalmente": [
@@ -33721,6 +33733,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-8",
       "Artículo 8. Pleno, Comisión Permanente, subcomisiones y"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title6",
+      "art-20",
+      "Artículo 20. Comisión Superior de Retribuciones Militar"
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-29",
+      "Artículo 29. El Tribunal Económico-administrativo Centr"
     ]
   ],
   "fuesen": [
@@ -37313,6 +37343,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Resolución."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "funde": [
@@ -38609,6 +38645,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-104",
       "Artículo 104. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los vocales."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-46",
+      "Artículo 46. Suspensión por el tribunal económico-admin"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de colegiación."
     ]
   ],
   "fundacionales": [
@@ -40657,6 +40711,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "fundamentara": [
@@ -41191,6 +41257,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-56",
+      "Artículo 56. Recursos económicos."
     ]
   ],
   "fundicion": [
@@ -42443,6 +42515,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Constitución, cometidos y funcionamiento de"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
     ]
   ],
   "fundamentaran": [
@@ -42771,6 +42849,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-46",
+      "Artículo 46. Suspensión por el tribunal económico-admin"
     ]
   ],
   "fundamentadas": [
@@ -44367,6 +44451,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-objeto-de-la-ley-concepto-de-deuda-externa",
       "Artículo primero. Objeto de la ley. Concepto de deuda e"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación del Consejo de Consumidores y"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de otorgamiento de las autor"
     ]
   ],
   "funcionado": [
@@ -45533,6 +45629,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-47",
       "Artículo 47. Medidas provisionales anteriores al proced"
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
     ]
   ],
   "fusiones": [
@@ -47425,6 +47527,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
     ]
   ],
   "fugas": [
@@ -49809,6 +49917,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-35",
       "Artículo 35. Tarifas, y primas para instalaciones de la"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-septimo-modificacion-de-los-valores-de-las-primas-d",
+      "Artículo séptimo. Modificación de los valores de las pr"
     ]
   ],
   "fueleu": [

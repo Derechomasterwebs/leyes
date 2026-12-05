@@ -9743,6 +9743,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "urbanisticos": [
@@ -11811,6 +11817,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "urbanas": [
@@ -12865,6 +12877,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-41",
+      "Artículo 41. Mesa electoral."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "urgencias": [
@@ -13703,6 +13727,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "urbanizarse": [
@@ -14189,6 +14219,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "urola": [

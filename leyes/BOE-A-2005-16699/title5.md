@@ -1,0 +1,4 @@
+<!-- ART:art-14 -->
+# Artículo 14. Actuaciones de control.
+
+Cuando la utilización del «distintivo público de confianza en línea», contraviniendo lo dispuesto en este real decreto, constituya publicidad ilícita, el Instituto Nacional del Consumo y los órganos competentes en materia de consumo de las comunidades autónomas podrán iniciar el procedimiento sancionador o promover el ejercicio de las acciones judiciales que procedan, de conformidad con lo previsto en la Ley 26/1984, de 19 de julio, General para la Defensa de los Consumidores y Usuarios, en el Real Decreto 1945/1983, de 22 de junio, por el que se regulan las infracciones y sanciones en materia defensa del consumidor y de la producción agroalimentaria, en la Ley 34/1988, de 11 de noviembre, General de Publicidad, o en las respectivas leyes autonómicas.

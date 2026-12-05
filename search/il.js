@@ -535,6 +535,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-31",
+      "Artículo 31. Locales, material e instrumental."
     ]
   ],
   "ilicitas": [
@@ -819,6 +825,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno. Sesiones. Funciones."
     ]
   ],
   "ilegal": [
@@ -2379,6 +2391,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-23",
       "Artículo 23. Ejercicio de acciones individuales y colec"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title5",
+      "art-14",
+      "Artículo 14. Actuaciones de control."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "ilicito": [
@@ -3185,6 +3209,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-102",
       "Artículo 102. Sanciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "ilegalidad": [
@@ -4125,6 +4167,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "ilustrisima": [
@@ -5619,6 +5667,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "ilegitimamente": [
@@ -6283,6 +6349,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-46",
       "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "ilimitado": [
@@ -7257,6 +7329,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-18",
       "Artículo 18. Canje del certificado de registro español "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "iluminancias": [

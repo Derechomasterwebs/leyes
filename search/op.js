@@ -4031,6 +4031,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Comité Nacional de Seguridad "
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
+      "Artículo vigésimo primero. Racionalización de los coste"
     ]
   ],
   "operen": [
@@ -21185,6 +21197,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Discapacidades."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas alternativas."
     ]
   ],
   "opte": [
@@ -27231,6 +27255,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-92",
       "Artículo 92. Resistencia, excusa o negativa a las actua"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-80",
+      "Artículo 80. Título habilitante necesario para solicita"
     ]
   ],
   "operar": [
@@ -30769,6 +30805,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Tope máximo."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "opcionalmente": [
@@ -30933,6 +30975,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22",
       "Artículo 22. Talleres de fabricación de artículos pirot"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "oponer": [
@@ -31217,6 +31265,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de la reclamación."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "oportunamente": [
@@ -31819,6 +31873,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title6",
+      "art-23",
+      "Artículo 23. Reconocimiento a la excelencia."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los colegiados."
     ]
   ],
   "optase": [
@@ -31899,6 +31971,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Efectos de la incorporación al Sistema Espe"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "opticos": [
@@ -32311,6 +32389,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-104",
+      "Artículo 104. Rótulo."
     ]
   ],
   "opalo": [
@@ -33819,6 +33903,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-53",
       "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicaciones a los órganos de representac"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-70",
+      "Artículo 70. Ejecución de resoluciones judiciales."
     ]
   ],
   "oponen": [
@@ -33911,6 +34007,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-51",
       "Artículo 51. Acumulación de expedientes."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-27",
+      "Artículo 27. Distancias."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de determinación de la línea"
     ]
   ],
   "opusiere": [
@@ -35291,6 +35399,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
     ]
   ],
   "operatividad": [
@@ -35827,6 +35941,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-41",
+      "Artículo 41. Administración de las infraestructuras fer"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-10",
+      "Articulo 10. Mantenimiento de la infraestructura ferrov"
     ]
   ],
   "optimicen": [
@@ -36029,6 +36155,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Criterios de valoración de los proyectos o"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "operadora": [
@@ -36349,6 +36481,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-62",
+      "Artículo 62. Requisitos generales."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-4",
+      "Artículo 4. Convenios o contratos-programa."
     ]
   ],
   "optima": [
@@ -36615,6 +36759,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación del Sistema nacional para la segu"
     ]
   ],
   "oponible": [
@@ -36731,6 +36881,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-332",
       "Artículo 332. Exclusión de la responsabilidad solidaria"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "opondra": [
@@ -37335,6 +37491,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-40",
+      "Artículo 40. Comités de transfusión."
     ]
   ],
   "opusieron": [
@@ -39503,6 +39665,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-205",
       "Artículo 205. Caducidad de la acción de impugnación."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-7",
+      "Artículo 7. Ley aplicable. Regla general."
     ]
   ],
   "oponente": [
@@ -40865,6 +41033,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "opine": [

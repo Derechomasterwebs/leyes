@@ -12157,6 +12157,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-4",
+      "Artículo 4. Suelos contaminados."
     ]
   ],
   "ecr": [
@@ -14349,6 +14355,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title12",
       "art-296",
       "Art. 296."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-41",
+      "Artículo 41. Denominación de las comisiones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-42",
+      "Artículo 42. Denominación de las secciones."
     ]
   ],
   "ectima": [
@@ -14573,6 +14591,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ecotoxicologicas": [
@@ -14655,6 +14679,22 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ]
+  ],
+  "ecais": [
+    [
+      "BOE-A-2005-9534",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ]
+  ],
+  "econo": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

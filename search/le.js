@@ -337,6 +337,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias autonómicas."
     ]
   ],
   "lecho": [
@@ -657,6 +663,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "les": [
@@ -15737,6 +15755,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Constancia registral de los protocolos."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
+      "Artículo vigésimo tercero. Modificación de los límites "
     ]
   ],
   "lesiona": [
@@ -20649,6 +20679,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-76",
       "Artículo 76. Aplicación a los fines previstos en la sol"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del procedimiento."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-10",
+      "Artículo 10. Renovación de la solicitud."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-11",
+      "Artículo 11. Situaciones posteriores a la extensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
     ]
   ],
   "legitima": [
@@ -22339,6 +22399,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-29",
       "Artículo 29. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "legislativas": [
@@ -24935,6 +25001,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-7",
+      "Artículo 7. Iniciación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "legados": [
@@ -29367,6 +29445,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Fechas de aplicación."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
     ]
   ],
   "leve": [
@@ -32499,6 +32583,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-81",
       "Artículo 81. Terminación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
     ]
   ],
   "leyendas": [
@@ -37525,6 +37615,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-49",
+      "Artículo 49. Apertura de curso académico."
     ]
   ],
   "legitimas": [
@@ -38039,6 +38135,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-106",
       "Artículo 106. Acción de cesación."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-59",
+      "Artículo 59. Actos nulos de pleno derecho y actos anula"
     ]
   ],
   "legitime": [
@@ -39089,6 +39197,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Residencia superior a tres meses con tarjet"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-20",
+      "Artículo 20. Acreditación del nombramiento de las perso"
     ]
   ],
   "leerse": [
@@ -39133,6 +39247,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-51",
       "Artículo 51. Secretario."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "leida": [
@@ -39275,6 +39395,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-104",
+      "Artículo 104. Rótulo."
     ]
   ],
   "levantada": [
@@ -42155,6 +42281,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Finalidad de las sanciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
     ]
   ],
   "lento": [
@@ -42591,6 +42723,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "legatario": [
@@ -43185,6 +43323,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-12",
+      "Artículo 12. Toma de posesión."
     ]
   ],
   "leyenda": [
@@ -44217,6 +44361,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
     ]
   ],
   "lecciones": [
@@ -44255,6 +44405,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Experiencia operativa."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
     ]
   ],
   "legalizaciones": [
@@ -47227,6 +47383,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "lera": [
@@ -48363,6 +48525,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción de la industria editorial y del c"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-104",
+      "Artículo 104. Rótulo."
     ]
   ],
   "leishmaniosis": [
@@ -49055,6 +49223,38 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "leucodeplecionados": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "leucocitos": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "leucocitaria": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "leucodeplecionadas": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

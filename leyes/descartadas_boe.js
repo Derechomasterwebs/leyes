@@ -2499,5 +2499,81 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2005-18769": {
     "fechaAct": "20251218T210607Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-18356": {
+    "fechaAct": "20251218T210605Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-15049": {
+    "fechaAct": "20251218T210547Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-13336": {
+    "fechaAct": "20251218T210541Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-12378": {
+    "fechaAct": "20251218T210537Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-13113": {
+    "fechaAct": "20251218T210530Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-13120": {
+    "fechaAct": "20251218T210530Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-12752": {
+    "fechaAct": "20251218T210529Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-11750": {
+    "fechaAct": "20251218T210524Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-9874": {
+    "fechaAct": "20251218T210512Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-8781": {
+    "fechaAct": "20251218T210510Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-8782": {
+    "fechaAct": "20251218T210508Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-7612": {
+    "fechaAct": "20251218T210503Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-7426": {
+    "fechaAct": "20251218T210502Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-6564": {
+    "fechaAct": "20251218T210456Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-6122": {
+    "fechaAct": "20251218T210454Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-5271": {
+    "fechaAct": "20251218T210450Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-1790": {
+    "fechaAct": "20251218T210426Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-1154": {
+    "fechaAct": "20251218T210419Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-21216": {
+    "fechaAct": "20251218T204033Z",
+    "motivo": "sin fecha informada"
   }
 };

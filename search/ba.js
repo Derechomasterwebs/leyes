@@ -19977,6 +19977,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-54",
       "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "bay": [
@@ -21239,6 +21245,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
+      "Artículo trigésimo segundo. Regulación de cambio de sum"
     ]
   ],
   "bancaria": [
@@ -22961,6 +22973,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Revisión de tarifas y precios regulados."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "barcelona": [
@@ -24941,6 +24959,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-14",
       "Artículo 14. Procedimiento de solicitud de excepción."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitud de transfusión."
     ]
   ],
   "bastaran": [
@@ -26345,6 +26369,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-26",
+      "Artículo 26. Tesorero y Contador."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-28",
+      "Artículo 28. El Consejo General y sus funciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-45",
+      "Artículo 45. Régimen contable."
     ]
   ],
   "bancarias": [
@@ -27139,6 +27187,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-76",
       "Artículo 76. Tesorería Municipal."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-8",
+      "Artículo 8. Ajuste contable a fin de ejercicio."
     ]
   ],
   "bancario": [
@@ -27915,6 +27975,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Reglas aplicables a los cálculos necesarios"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "basaran": [
@@ -29525,6 +29597,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-59",
       "Artículo 59. Orden del día."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title2",
+      "art-3",
+      "Artículo 3. Representación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-43",
+      "Artículo 43. Suspensión automática."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-13",
+      "Artículo 13. Aprobación de los proyectos. Expropiación."
     ]
   ],
   "basen": [
@@ -29821,6 +29917,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Participación del público en la elaboració"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "bandas": [
@@ -30585,6 +30687,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido mínimo del Reglamento técnico y d"
     ]
   ],
   "banda": [
@@ -36311,6 +36419,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para la creación de las Capitaní"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bateas": [
@@ -38075,6 +38189,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-33",
       "Artículo 33. Operador del mercado."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "bajar": [
@@ -39295,6 +39421,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-25",
       "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "baremada": [
@@ -40381,6 +40513,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "ballesteros": [
@@ -43665,6 +43803,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-40",
       "Artículo 40. Sacrificio."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de calidad de la sangre y compo"
     ]
   ],
   "barra": [
@@ -43843,6 +43987,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "baix": [
@@ -44769,6 +44919,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "barometrica": [

@@ -7911,6 +7911,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-9-5",
       "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "ultrajare": [

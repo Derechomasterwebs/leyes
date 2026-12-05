@@ -5087,6 +5087,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la adquisición y acreditaci"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "situadas": [
@@ -26093,6 +26099,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "simultanea": [
@@ -29863,6 +29875,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-21",
+      "Artículo 21. Consecuencias de la simultaneidad."
     ]
   ],
   "significativa": [
@@ -32057,6 +32075,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
     ]
   ],
   "sindicato": [
@@ -32713,6 +32737,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-29",
       "Artículo 29. Designación de los representantes de los t"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicaciones a los órganos de representac"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-28",
+      "Artículo 28. Primeras actuaciones instructoras."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "sindicacion": [
@@ -33451,6 +33499,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
     ]
   ],
   "singularmente": [
@@ -41019,6 +41073,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Método de cálculo alternativo."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "singularidad": [
@@ -46629,6 +46695,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "simbolico": [
@@ -47571,6 +47643,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Enajenación de especímenes CITES."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-25",
+      "Artículo 25. Iniciación del procedimiento."
     ]
   ],
   "simplificados": [
@@ -50183,6 +50261,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
     ]
   ],
   "significativo": [
@@ -55051,6 +55135,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-47",
       "Artículo 47. Resolución final del procedimiento."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-37",
+      "Artículo 37. Resolución."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "siga": [
@@ -56481,6 +56577,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sistematizada": [
@@ -59317,6 +59419,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-10",
       "Artículo 10. Reglas aplicables a denominaciones comunes"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "situen": [
@@ -59553,6 +59673,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
     ]
   ],
   "simplificada": [
@@ -61149,6 +61281,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "sintomas": [
@@ -62145,6 +62283,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-15",
       "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-128",
+      "Artículo 128. Planes de actuación."
     ]
   ],
   "simplificara": [
@@ -63719,6 +63863,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-1988-de-3-de-mayo",
+      "Artículo segundo. Modificación de la Ley 10/1988, de 3 "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
     ]
   ],
   "sintesis": [
@@ -64301,6 +64463,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-7",
+      "Artículo 7. Sede."
     ]
   ],
   "situarles": [
@@ -64913,6 +65081,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
+      "Artículo vigésimo tercero. Modificación de los límites "
     ]
   ],
   "situara": [
@@ -65695,6 +65869,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
+      "Artículo sexto. Modificación del Real Decreto 436/2004,"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
+      "Artículo quinto. Definición de las instalaciones del su"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-sexto-instalaciones-acogidas-a-la-disposicion-trans",
+      "Artículo sexto. Instalaciones acogidas a la disposición"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-septimo-modificacion-de-los-valores-de-las-primas-d",
+      "Artículo séptimo. Modificación de los valores de las pr"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-octavo-modificacion-del-apartado-4-de-la-disposicio",
+      "Artículo octavo. Modificación del apartado 4 de la disp"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-noveno-modificacion-de-la-disposicion-transitoria-c",
+      "Artículo noveno. Modificación de la disposición transit"
     ]
   ],
   "sistematicas": [
@@ -66331,6 +66541,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "sincronizacion": [
@@ -67913,6 +68129,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8. Renuncia a la oferta pública de sometimient"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-15",
+      "Artículo 15. Comisiones de servicio en puestos vacantes"
     ]
   ],
   "situarlas": [
@@ -68545,6 +68767,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-segundo-objeto",
+      "Artículo segundo. Objeto."
     ]
   ],
   "simultanee": [
@@ -70443,6 +70671,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "sisal": [
@@ -72541,6 +72775,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-21",
       "Artículo 21. Entidades de dinero electrónico híbridas."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de valoración."
     ]
   ],
   "sinac": [

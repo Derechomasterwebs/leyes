@@ -3747,6 +3747,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title8",
+      "art-41",
+      "Artículo 41. Sistema de hemovigilancia."
     ]
   ],
   "epresa": [

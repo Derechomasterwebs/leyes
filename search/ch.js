@@ -301,6 +301,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión y pago."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-17",
+      "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-76",
+      "Artículo 76. Iniciación."
     ]
   ],
   "cheques": [
@@ -865,6 +877,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-8",
       "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "chocolaterias": [
@@ -2143,6 +2161,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-8",
       "Artículo 8. Objeto de las inspecciones técnicas en carr"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "chorro": [
@@ -3469,6 +3493,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "charnelas": [
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ]
 };

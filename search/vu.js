@@ -1003,6 +1003,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
     ]
   ],
   "vulnera": [
@@ -6237,6 +6243,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
     ]
   ],
   "vulnerada": [
@@ -6631,6 +6643,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-5",
       "Artículo 5. Situación legal de cese de actividad."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
+      "Artículo trigésimo segundo. Regulación de cambio de sum"
     ]
   ],
   "vuelen": [
@@ -7609,6 +7627,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-19",
       "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y objeto."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno. Sesiones. Funciones."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente. Composición. Sesiones."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretariado Permanente."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "vulnerando": [

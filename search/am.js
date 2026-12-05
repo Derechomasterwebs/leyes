@@ -10889,6 +10889,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-59",
+      "Artículo 59. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-60",
+      "Artículo 60. Declaración de actividad."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-74",
+      "Artículo 74. Expediente de revocación de la licencia."
     ]
   ],
   "ampliar": [
@@ -12141,6 +12159,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-42",
+      "Artículo 42. Denominación de las secciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-31",
+      "Artículo 31. Locales, material e instrumental."
     ]
   ],
   "ampliando": [
@@ -17643,6 +17673,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-77",
+      "Artículo 77. Tramitación."
     ]
   ],
   "amortizar": [
@@ -20259,6 +20295,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Cancelación, rectificación y acceso a los d"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los vocales."
     ]
   ],
   "amparandose": [
@@ -21205,6 +21247,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-102",
       "Artículo 102. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-7",
+      "Artículo 7. Representación y participación de los miemb"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-24",
+      "Artículo 24. Conceptos básicos."
     ]
   ],
   "amplie": [
@@ -24671,6 +24725,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-prorroga-de-las-concesiones-otorgadas-al-am",
       "Artículo segundo. Prórroga de las concesiones otorgadas"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "amateur": [
@@ -25257,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones y sanciones en el ámbito del "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "amparada": [
@@ -25769,6 +25835,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y personalidad jurídica."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "amortizadas": [
@@ -26553,6 +26631,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimosexto-liquidacion-anticipada",
+      "Artículo decimosexto. Liquidación anticipada."
     ]
   ],
   "amplios": [
@@ -26693,6 +26777,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Ayudas a proyectos culturales y de formaci"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
     ]
   ],
   "ambulatorio": [
@@ -26871,6 +26961,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16",
       "Artículo 16. Terminación mediante acuerdo entre las aut"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Suspensión del procedimiento de revisió"
     ]
   ],
   "amistoso": [
@@ -27053,6 +27149,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-54",
       "Artículo 54. Acuerdo entre las autoridades competentes."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Suspensión del procedimiento de revisió"
     ]
   ],
   "ambulantes": [
@@ -28977,6 +29079,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Excepciones a la obligación de facilitar l"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
     ]
   ],
   "america": [
@@ -29363,6 +29471,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-185",
       "Artículo 185. Suspensión de la ejecución de una resoluc"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-16",
+      "Artículo 16. Extinción de la responsabilidad disciplina"
     ]
   ],
   "amplias": [
@@ -33135,6 +33249,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "amenazando": [

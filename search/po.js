@@ -28335,6 +28335,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistemas de resolución extrajudicial de con"
     ]
   ],
   "potenciales": [
@@ -30387,6 +30393,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "porcinos": [
@@ -36073,6 +36085,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-20",
+      "Artículo 20. Acreditación del nombramiento de las perso"
     ]
   ],
   "pondran": [
@@ -46937,6 +46955,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "portador": [
@@ -51509,6 +51533,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
       "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "populares": [
@@ -55131,6 +55161,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "ponderara": [
@@ -55451,6 +55493,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "ponerse": [
@@ -59879,6 +59927,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-45",
       "Artículo 45. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
     ]
   ],
   "ponderado": [
@@ -60511,6 +60565,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "poliza": [
@@ -63165,6 +63225,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-6",
+      "Artículo 6. Clausura de líneas o tramos de la infraestr"
     ]
   ],
   "podrian": [
@@ -67445,6 +67511,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Servicios complementarios."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "posibilitara": [
@@ -68435,6 +68507,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-89-bis",
       "Artículo 89 bis. Criterios fundamentales de inclusión e"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de valoración."
     ]
   ],
   "postor": [
@@ -71453,6 +71531,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-74-bis",
       "Artículo 74 bis. Definición."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-18",
+      "Artículo 18. Servicios."
     ]
   ],
   "portatiles": [
@@ -72055,6 +72139,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
     ]
   ],
   "portes": [
@@ -73973,6 +74063,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1435/200"
     ]
   ],
   "portugues": [
@@ -74101,6 +74215,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas a cumplir en el establecimiento de i"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "polivalente": [
@@ -81293,6 +81413,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo de Consumidores y Usu"
     ]
   ],
   "postura": [
@@ -81993,6 +82119,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
+      "Artículo vigésimo tercero. Modificación de los límites "
     ]
   ],
   "poseidas": [
@@ -83175,6 +83307,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de adecuación de capital adicion"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones de los centros de transfusión."
     ]
   ],
   "portamerica": [
@@ -83257,6 +83395,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-48",
       "Artículo 48. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "posesorias": [
@@ -83413,6 +83557,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-37",
       "Artículo 37. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "poblados": [
@@ -85155,6 +85305,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-68",
       "Artículo 68. Ejercicio de la recuperación de la posesió"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-41",
+      "Artículo 41. Administración de las infraestructuras fer"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio de la entidad."
     ]
   ],
   "poseyera": [
@@ -87819,6 +87981,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-10",
+      "Artículo 10. Convocatoria, constitución y régimen de ad"
     ]
   ],
   "potencialidad": [
@@ -88837,6 +89011,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-65",
       "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-decimoctavo-definicion-de-operador-principal",
+      "Artículo decimoctavo. Definición de operador principal."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "postautorizacion": [
@@ -89027,6 +89213,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-29",
+      "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
     ]
   ],
   "posidonia": [
@@ -92585,6 +92783,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "polilla": [
@@ -94683,6 +94887,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Número de concesiones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-55",
+      "Artículo 55. Clases de recompensas."
     ]
   ],
   "ponderables": [
@@ -94771,6 +94981,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title15",
       "art-23-11",
       "Artículo 23. Sistema Marina Alta."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "politecnicos": [
@@ -95907,6 +96123,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "posparto": [
@@ -98965,6 +99187,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-12",
       "Artículo 12. Diagnóstico preimplantacional."
+    ]
+  ],
+  "posito": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

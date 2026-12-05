@@ -6409,6 +6409,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. Locales."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-1",
+      "Artículo 1. Libertad de horarios."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "fenomenos": [
@@ -12115,6 +12127,186 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-5",
+      "Artículo 5. Inclusión y exclusión de la Red Ferroviaria"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del estudio informativo."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-14",
+      "Artículo 14. Construcción de infraestructuras ferroviar"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de determinación de la línea"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento de la autori"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-59",
+      "Artículo 59. Licencia de empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-64",
+      "Artículo 64. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-65",
+      "Artículo 65. Documentación de la solicitud de licencia "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-67",
+      "Artículo 67. Documentación justificativa de la capacida"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-69",
+      "Artículo 69. Documentación justificativa de la cobertur"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-70",
+      "Artículo 70. Otorgamiento de la licencia de empresa fer"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Conservación de eficacia de la licencia de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-73",
+      "Artículo 73. Suspensión de la licencia de empresa ferro"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-74",
+      "Artículo 74. Expediente de revocación de la licencia."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-75",
+      "Artículo 75. Fase de instrucción del procedimiento de r"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-80",
+      "Artículo 80. Título habilitante necesario para solicita"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-82",
+      "Artículo 82. Requisitos para la obtención de la habilit"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-83",
+      "Artículo 83. Solicitud de la habilitación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-84",
+      "Artículo 84. La resolución de otorgamiento, modificació"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-85",
+      "Artículo 85. Suspensión y revocación de la habilitación"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-117",
+      "Artículo 117. La inspección de los servicios ferroviari"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-129",
+      "Artículo 129. Objeto y estructura."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-130",
+      "Artículo 130. La Sección de licencias de empresa ferrov"
     ]
   ],
   "fedatarios": [
@@ -14903,6 +15095,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-28",
       "Artículo 28. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-74",
+      "Artículo 74. Determinación del coste de las garantías p"
     ]
   ],
   "federal": [
@@ -18381,6 +18591,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "ferreas": [
@@ -18539,6 +18755,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "ferrea": [
@@ -18631,6 +18853,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "fecales": [
@@ -22797,6 +23031,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-6",
       "Artículo 6. Retribución de la actividad de transporte d"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
     ]
   ],
   "feoga": [
@@ -22853,6 +23093,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-19",
       "Artículo 19. Normas de gestión de créditos relativos a "
+    ],
+    [
+      "BOE-A-2004-21266",
+      "title1",
+      "art-2",
+      "Artículo 2. Organismo competente para la resolución y p"
     ]
   ],
   "fepyme": [
@@ -23463,6 +23709,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-4",
+      "Artículo 4. La Red Ferroviaria de Interés General."
     ]
   ],
   "ferratas": [

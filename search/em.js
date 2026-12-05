@@ -10833,6 +10833,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen general."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-33",
+      "Artículo 33. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-33",
+      "Artículo 33. El Presidente."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
     ]
   ],
   "emergencias": [
@@ -15711,6 +15735,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización y registro."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-39",
+      "Artículo 39. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-40",
+      "Artículo 40. Recurso potestativo de reposición."
     ]
   ],
   "emanadas": [
@@ -16235,6 +16271,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-28",
       "Artículo 28. Sistema de cooperación en materia de Prote"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación del Sistema nacional para la segu"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen Electoral de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-32",
+      "Artículo 32. La Comisión Permanente."
     ]
   ],
   "embargo": [
@@ -25443,6 +25509,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-106",
       "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de fiabilidad y seguridad."
     ]
   ],
   "embutida": [
@@ -29267,6 +29339,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Solicitud de autorización de taller."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
     ]
   ],
   "emplean": [
@@ -30959,6 +31037,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de realización del método instrum"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-1988-de-3-de-mayo",
+      "Artículo segundo. Modificación de la Ley 10/1988, de 3 "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "empleara": [
@@ -31771,6 +31861,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Lenguas."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1435/200"
     ]
   ],
   "emitidos": [
@@ -34051,6 +34147,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-57",
+      "Artículo 57. Concepto, clases y régimen jurídico del tr"
     ]
   ],
   "emitio": [
@@ -41717,6 +41825,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía."
     ]
   ],
   "emitan": [
@@ -46505,6 +46625,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "emplazamientos": [
@@ -49157,6 +49283,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-14",
       "Artículo 14. Gestión indirecta por personas físicas o j"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "emisor": [
@@ -53305,6 +53443,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-70",
       "Artículo 70. Intervención del Consejo de Ministros."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
+      "Artículo sexto. Modificación del Real Decreto 436/2004,"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-duodecimo-procedimiento-de-ejecucion-de-las-garanti",
+      "Artículo duodécimo. Procedimiento de ejecución de las g"
     ]
   ],
   "emano": [
@@ -55701,6 +55851,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "empezando": [
@@ -57413,6 +57569,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-47",
       "Artículo 47. Emblema de los Agentes de la Propiedad Inm"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los colegiados."
     ]
   ],
   "emprestito": [
@@ -57567,6 +57729,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-8",
+      "Artículo 8. Categorías de Académicos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
     ]
   ],
   "embalses": [
@@ -58379,6 +58559,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-transparencia-de-la-informacion-en-el-merc",
+      "Artículo vigésimo. Transparencia de la información en e"
     ]
   ],
   "embalse": [
@@ -59383,6 +59569,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
     ]
   ],
   "embarazada": [
@@ -59577,6 +59769,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-18",
+      "Artículo 18. Pruebas en la sangre del receptor."
     ]
   ],
   "empadronado": [
@@ -61623,6 +61821,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-21",
+      "Artículo 21. Donación autóloga y autotransfusión."
     ]
   ],
   "empoderamiento": [
@@ -62469,6 +62673,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación del plazo de justificación."
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión."
     ]
   ],
   "ema": [
@@ -67491,6 +67701,22 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Venta y suministro de los productos del tab"
+    ]
+  ],
+  "empenar": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "empezo": [
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ]
 };

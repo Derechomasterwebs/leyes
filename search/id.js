@@ -3577,6 +3577,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
     ]
   ],
   "identificara": [
@@ -10679,6 +10685,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del proyecto básico."
     ]
   ],
   "idioma": [
@@ -17237,6 +17249,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-58-bis",
       "Artículo 58 bis. Composición integra del expediente adm"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-12",
+      "Artículo 12. Toma de posesión."
     ]
   ],
   "identificativa": [
@@ -18303,6 +18321,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Promotores de proyectos de empleo con apoyo"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-37",
+      "Artículo 37. Régimen general de funcionamiento de los ó"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "ideologicas": [
@@ -19473,6 +19503,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Idoneidad de los adoptantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-31",
+      "Artículo 31. Locales, material e instrumental."
     ]
   ],
   "identifique": [
@@ -23499,6 +23535,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-14",
+      "Artículo 14. Personal militar reservista voluntario."
     ]
   ],
   "idoneamente": [
@@ -23525,6 +23567,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ],
   "identificando": [
@@ -25323,6 +25371,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-7",
+      "Artículo 7. Expropiaciones."
     ]
   ],
   "ideales": [
@@ -26871,6 +26931,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ideado": [
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ]
 };

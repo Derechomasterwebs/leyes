@@ -2857,6 +2857,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-67",
       "Artículo 67. Reasignación forzosa."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen Electoral de la Junta de Gobierno."
     ]
   ],
   "gozar": [
@@ -3267,6 +3273,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-11",
       "Artículo 11. Sistemas integrados de gestión de aceites "
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "gobiernos": [
@@ -5783,6 +5801,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-31",
       "Artículo 31. Protección de los representantes de los tr"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
     ]
   ],
   "goza": [
@@ -6091,6 +6115,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen especial de Barcelona."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "gocen": [
@@ -6789,6 +6819,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-32",
+      "Artículo 32. La Comisión Permanente."
     ]
   ],
   "gob": [
@@ -10095,6 +10137,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ]
+  ],
+  "goznes": [
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ]
 };

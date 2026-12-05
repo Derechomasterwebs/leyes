@@ -1443,6 +1443,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-21",
       "Artículo 21. Identificación del material de multiplicac"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "azudes": [

@@ -15423,6 +15423,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "capitan": [
@@ -19225,6 +19231,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-79",
+      "Artículo 79. Clasificación y definición de otros candid"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-80",
+      "Artículo 80. Título habilitante necesario para solicita"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-81",
+      "Artículo 81. Clases de habilitación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-84",
+      "Artículo 84. La resolución de otorgamiento, modificació"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-91",
+      "Artículo 91. Acceso a los servicios de transporte de me"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-117",
+      "Artículo 117. La inspección de los servicios ferroviari"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-119",
+      "Artículo 119. Iniciación del procedimiento de inspecció"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-125",
+      "Artículo 125. Obligaciones de los titulares de licencia"
     ]
   ],
   "causar": [
@@ -23141,6 +23201,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
     ]
   ],
   "capaces": [
@@ -45391,6 +45457,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "campo": [
@@ -51277,6 +51355,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Registros de los datos."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-55",
+      "Artículo 55. Prescripción de infracciones y sanciones."
     ]
   ],
   "categoria": [
@@ -53347,6 +53431,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Cese, revocación y suspensión de la autoriz"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-44",
+      "Artículo 44. Suspensión con prestación de otras garantí"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-46",
+      "Artículo 46. Suspensión por el tribunal económico-admin"
     ]
   ],
   "cargan": [
@@ -55883,6 +55979,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-45",
       "Artículo 45. Estructura y contenido del boletín."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-42",
+      "Artículo 42. Cancelación de la anotación de las sancion"
     ]
   ],
   "campos": [
@@ -57465,6 +57585,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Cancelación de datos del Registro."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-18",
+      "Artículo 18. Inscripción de las transferencias y reflej"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "cariz": [
@@ -62217,6 +62349,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-55",
       "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-80",
+      "Artículo 80. Título habilitante necesario para solicita"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-85",
+      "Artículo 85. Suspensión y revocación de la habilitación"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "capaciten": [
@@ -67821,6 +67971,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
     ]
   ],
   "cancer": [
@@ -68141,6 +68297,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "catorce": [
@@ -81171,6 +81333,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-60",
       "Artículo 60. Inscripción."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido de la resolución."
     ]
   ],
   "carentes": [
@@ -82135,6 +82303,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-73",
       "Artículo 73. Responsabilidad conjunta y solidaria."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-60",
+      "Artículo 60. Recurso de anulación."
     ]
   ],
   "carpetas": [
@@ -86525,6 +86705,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-97",
+      "Artículo 97. Obligaciones de los usuarios."
     ]
   ],
   "cajeros": [
@@ -91535,6 +91721,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Inscripción en el registro."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-32-2003-de-3-de-novie",
+      "Artículo cuarto. Modificación de la Ley 32/2003, de 3 d"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
+      "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
     ]
   ],
   "carreteras": [
@@ -93195,6 +93393,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "caza": [
@@ -97471,6 +97687,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-64",
       "Artículo 64. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "calificarse": [
@@ -102991,6 +103213,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "capitalizacion": [
@@ -104473,6 +104707,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Aplicación a miembros de la familia del ciu"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "calculen": [
@@ -109621,6 +109861,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title1",
+      "art-3",
+      "Artículo 3. Programas de calidad."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-7",
+      "Artículo 7. Resultados."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-10",
+      "Artículo 10. Elaboración y gestión de la carta de servi"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-11",
+      "Artículo 11. Aprobación y difusión de la carta de servi"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento de las cartas de servicios."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-13",
+      "Artículo 13. Cartas de servicios electrónicos."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
     ]
   ],
   "calculado": [
@@ -111379,6 +111673,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-17",
+      "Artículo 17. Incidencia de las infraestructuras ferrovi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-23",
+      "Artículo 23. Consideración urbanística de las zonas de "
     ]
   ],
   "cautelares": [
@@ -113989,6 +114295,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-14",
       "Artículo 14. Jornada y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-41",
+      "Artículo 41. Garantías de la suspensión."
     ]
   ],
   "capitalizar": [
@@ -114515,6 +114833,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-42",
+      "Artículo 42. Cancelación de la anotación de las sancion"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-54",
+      "Artículo 54. Correspondencia entre infracciones y sanci"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "catastroficos": [
@@ -119349,6 +119685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-23",
       "Artículo 23. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "cancelen": [
@@ -123119,6 +123461,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "carbon": [
@@ -124003,6 +124351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
     ]
   ],
   "carburante": [
@@ -127543,6 +127897,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-decimoctavo-definicion-de-operador-principal",
+      "Artículo decimoctavo. Definición de operador principal."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-decimonoveno-definicion-de-operador-dominante",
+      "Artículo decimonoveno. Definición de operador dominante"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-septimo-creacion-de-una-base-de-datos-de-d",
+      "Artículo vigésimo séptimo. Creación de una base de dato"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "catalogos": [
@@ -128795,6 +129173,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-71",
       "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos adicionales."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen sancionador."
     ]
   ],
   "carton": [
@@ -129483,6 +129873,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la Ley 3/2001, de 26 de ma"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguimiento de los ingresos y fondos pendie"
     ]
   ],
   "capturaron": [
@@ -131345,6 +131741,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-7",
+      "Artículo 7. Sede."
     ]
   ],
   "caldera": [
@@ -133327,6 +133729,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "canario": [
@@ -137189,6 +137597,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-58-bis",
       "Artículo 58 bis. Composición integra del expediente adm"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
     ]
   ],
   "capitalizable": [
@@ -139231,6 +139645,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-46",
       "Artículo 46. Recursos contra los actos de aplicación de"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-cuarto-sujetos",
+      "Artículo cuarto. Sujetos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-102",
+      "Artículo 102. Procedimiento."
     ]
   ],
   "cardinal": [
@@ -141193,6 +141625,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Profesores asociados y visitantes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "causarse": [
@@ -141577,6 +142015,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Duración, transmisión y cancelación de la a"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-42",
+      "Artículo 42. Cancelación de la anotación de las sancion"
     ]
   ],
   "cabecera": [
@@ -142195,6 +142639,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-31",
       "Artículo 31. Presentación de denuncias."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
     ]
   ],
   "caserios": [
@@ -144165,6 +144615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "castillo": [
@@ -149073,6 +149529,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Aparcamiento y elementos de control y prot"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "canones": [
@@ -151671,6 +152133,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Reintegros de cantidades: mandamientos de "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-76",
+      "Artículo 76. Finalización del procedimiento de revocaci"
     ]
   ],
   "capitalizandolas": [
@@ -152177,6 +152645,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "captaciones": [
@@ -152915,6 +153389,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
+      "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
     ]
   ],
   "caducadas": [
@@ -153021,6 +153501,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominación social."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
     ]
   ],
   "cambiado": [
@@ -156543,6 +157029,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-72",
       "Artículo 72. Procedimiento de comprobación."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación de las actuaciones."
     ]
   ],
   "cambien": [
@@ -160085,6 +160577,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-sexto-instalaciones-acogidas-a-la-disposicion-trans",
+      "Artículo sexto. Instalaciones acogidas a la disposición"
     ]
   ],
   "calentamiento": [
@@ -161345,6 +161843,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-61",
       "Artículo 61. Inscripción de la separación, nulidad y di"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-41",
+      "Artículo 41. Denominación de las comisiones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-42",
+      "Artículo 42. Denominación de las secciones."
     ]
   ],
   "cambiaran": [
@@ -162645,6 +163155,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "caras": [
@@ -162761,6 +163277,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-64",
       "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "cajetillas": [
@@ -164727,6 +165249,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-dos-consideracion-de-los-derechos-de-emision-de-gas",
       "Artículo dos. Consideración de los derechos de emisión "
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-transparencia-de-la-informacion-en-el-merc",
+      "Artículo vigésimo. Transparencia de la información en e"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "carl": [
@@ -164893,6 +165433,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
+      "Artículo sexto. Modificación del Real Decreto 436/2004,"
     ]
   ],
   "card": [
@@ -167809,6 +168355,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-31",
       "Artículo 31. Participación en el mercado."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "cardiovasculares": [
@@ -167921,6 +168473,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "cancilleria": [
@@ -168384,6 +168942,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-17345",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -169887,6 +170451,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
     ]
   ],
   "caminero": [
@@ -171957,6 +172527,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "canalizan": [
@@ -174229,6 +174805,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "canalizarse": [
@@ -174261,6 +174843,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-36",
       "Artículo 36. Inspección y evaluación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "cantil": [
@@ -179625,6 +180213,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "caudillo": [
@@ -188163,6 +188757,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-7-4",
       "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "canadiense": [
@@ -190549,6 +191149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title16",
       "art-338",
       "Art. 338."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "capote": [
@@ -192351,6 +192957,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Colaboración en la conservación de las pub"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
     ]
   ],
   "cantera": [
@@ -193089,6 +193701,14 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "cantoneras": [
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ]
 };

@@ -21373,6 +21373,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "publicitarias": [
@@ -27825,6 +27831,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title7",
+      "art-28",
+      "Artículo 28. Información y participación social."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "publicitaria": [
@@ -31633,6 +31651,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Integración de la prevención de riesgos lab"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-29",
+      "Artículo 29. Autorización de los centros de transfusión"
     ]
   ],
   "publicarlos": [
@@ -35533,6 +35557,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-38",
+      "Artículo 38. Interesados."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
     ]
   ],
   "publicarlas": [
@@ -37307,6 +37343,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-74",
+      "Artículo 74. Expediente de revocación de la licencia."
     ]
   ],
   "publicandolos": [
@@ -37871,6 +37913,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
     ]
   ],
   "publicitarios": [
@@ -39591,6 +39645,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-2",
       "Artículo 2. Accesos a los edificios."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "puntuales": [
@@ -40797,6 +40857,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-32",
       "Artículo 32. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-14",
+      "Artículo 14. Intercambio de datos con el administrador "
     ]
   ],
   "pudiere": [
@@ -42795,6 +42861,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "publicitadas": [
@@ -43519,6 +43591,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "publiciten": [
@@ -44233,6 +44311,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-20",
       "Artículo 20. Información oficial."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los colegiados."
     ]
   ],
   "puntuaciones": [
@@ -46127,6 +46211,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "publicitara": [

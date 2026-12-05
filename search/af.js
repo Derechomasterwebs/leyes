@@ -12111,6 +12111,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "afinidad": [
@@ -15233,6 +15239,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-41",
       "Artículo 41. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "afiliado": [
@@ -16135,6 +16147,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-124",
       "Artículo 124. Libros de actas del Consejo General."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "afectarse": [
@@ -16907,6 +16925,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicaciones a los órganos de representac"
     ]
   ],
   "afectarles": [
@@ -17023,6 +17047,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-12",
+      "Artículo 12. Información y confidencialidad."
     ]
   ],
   "afronta": [
@@ -17635,6 +17665,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-25",
+      "Artículo 25. El Secretario."
     ]
   ],
   "afectaran": [
@@ -19969,6 +20011,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "afirmada": [
@@ -22969,6 +23023,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-17",
       "Artículo 17. Gestión operativa de las empresas objeto d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
     ]
   ],
   "afirma": [
@@ -23507,6 +23567,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de Defensa Nacional."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "afianzar": [
@@ -24903,6 +24969,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-213",
       "Artículo 213."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-88",
+      "Artículo 88. Responsabilidad de la empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "afirmado": [
@@ -26077,6 +26161,20 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "aferesis": [
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-11",
+      "Artículo 11. Donación de componentes: aféresis."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

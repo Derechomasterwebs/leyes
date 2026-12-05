@@ -533,6 +533,102 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title2",
       "art-16",
       "Art. 16. Admisión de contenedores."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-3",
+      "Artículo 3. Certificado de conformidad y placa de aprob"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenedores fabricados en otros Estados mi"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-9",
+      "Artículo 9. Placa de aprobación (CSC) de contenedores."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-10",
+      "Artículo 10. Inspecciones periódicas de los contenedore"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-11",
+      "Artículo 11. Daños sufridos accidentalmente por los con"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios oficiales."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-13",
+      "Artículo 13. Organismos de control."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-15",
+      "Artículo 15. Defectos importantes en contenedores de cu"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
     ]
   ],
   "csae": [

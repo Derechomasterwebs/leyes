@@ -3609,6 +3609,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "jornales": [

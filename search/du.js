@@ -2723,6 +2723,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de adecuación de capital adicion"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "duplicidad": [
@@ -3055,6 +3061,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-6",
+      "Artículo 6. Servicios especiales."
     ]
   ],
   "duplicidades": [
@@ -8633,6 +8645,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "duodecimo": [
@@ -8815,6 +8839,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-duodecimo-procedimiento-de-ejecucion-de-las-garanti",
+      "Artículo duodécimo. Procedimiento de ejecución de las g"
     ]
   ],
   "duraran": [
@@ -8889,6 +8919,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-32",
+      "Artículo 32. La Comisión Permanente."
     ]
   ],
   "duodecima": [
@@ -9443,6 +9491,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
+      "Artículo séptimo. Modificación del Real Decreto 2392/20"
     ]
   ],
   "duplicadas": [
@@ -9965,6 +10025,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dudar": [

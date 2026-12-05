@@ -1551,6 +1551,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-38",
+      "Artículo 38. Interesados."
     ]
   ],
   "piensos": [
@@ -2659,6 +2671,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
     ]
   ],
   "pierda": [
@@ -3117,6 +3135,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title7",
+      "art-21",
+      "Artículo 21. Devengo de retribuciones."
     ]
   ],
   "pierdan": [
@@ -3925,6 +3955,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-132",
       "Artículo 132. Prenda de participaciones o de acciones."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
     ]
   ],
   "pidiendole": [
@@ -4253,6 +4289,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-25",
       "Artículo 25. Pérdida."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de colegiado."
     ]
   ],
   "pignoracion": [
@@ -4393,6 +4435,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-25",
       "Artículo 25. Responsabilidad cubierta por la garantía."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
     ]
   ],
   "pignorase": [
@@ -4477,6 +4525,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "pinacotecas": [
@@ -6059,6 +6113,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-67",
       "Artículo 67. Condiciones aplicables a las operaciones f"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-noveno-derechos-de-sustitucion-y-disposicion-del-ob",
+      "Artículo noveno. Derechos de sustitución y disposición "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoseptimo-determinacion-de-la-ley-aplicable",
+      "Artículo decimoséptimo. Determinación de la ley aplicab"
     ]
   ],
   "piensa": [
@@ -7217,6 +7301,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-19",
       "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
+      "Artículo tercero. Modificación de los tipos impositivos"
     ]
   ],
   "piloto": [
@@ -8733,6 +8823,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-70",
       "Artículo 70. Aprobación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "pilas": [
@@ -9805,6 +9901,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title12",
       "art-407",
       "Artículo 407. Escritura pública."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-segundo-objeto",
+      "Artículo segundo. Objeto."
     ]
   ],
   "pidiere": [
@@ -10113,6 +10215,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "pii": [
@@ -10147,6 +10261,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-cuarto-inicio-de-las-obras-preparatorias-de-acondic",
+      "Artículo cuarto. Inicio de las obras preparatorias de a"
     ]
   ],
   "pid": [
@@ -11153,6 +11273,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title12",
       "art-468",
       "Artículo 468. Presentación del informe final de liquida"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoseptimo-determinacion-de-la-ley-aplicable",
+      "Artículo decimoséptimo. Determinación de la ley aplicab"
     ]
   ],
   "pignorarse": [
@@ -14405,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-33",
       "Artículo 33. Cobertura del seguro para la demostración "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "piezometrica": [
@@ -16249,6 +16387,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-noveno-derechos-de-sustitucion-y-disposicion-del-ob",
+      "Artículo noveno. Derechos de sustitución y disposición "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-duodecimo-procedimiento-de-ejecucion-de-las-garanti",
+      "Artículo duodécimo. Procedimiento de ejecución de las g"
     ]
   ],
   "pignorables": [
@@ -17387,6 +17537,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ]
+  ],
+  "piquetes": [
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ]
 };

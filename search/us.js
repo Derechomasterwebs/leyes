@@ -10577,6 +10577,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "usual": [
@@ -11273,6 +11279,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-34",
+      "Artículo 34. Secretario General."
     ]
   ],
   "usurarios": [

@@ -16241,6 +16241,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "tiendan": [
@@ -18765,6 +18771,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-35",
       "Artículo 35. Operaciones financieras."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title7",
+      "art-35",
+      "Artículo 35. Operaciones financieras."
     ]
   ],
   "titulizacion": [
@@ -19999,6 +20011,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-40",
       "Artículo 40. Modificación del Texto Refundido de Tasas "
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-15",
+      "Artículo 15. Supuestos de devolución."
     ]
   ],
   "tierras": [
@@ -20745,6 +20763,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "tirada": [
@@ -21059,6 +21089,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-10",
       "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-11",
+      "Artículo 11. Sanciones."
     ]
   ],
   "tinta": [
@@ -21965,6 +22001,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del registro."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipificarse": [
@@ -23639,6 +23681,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-51",
+      "Artículo 51. Ejercicio de la función disciplinaria."
     ]
   ],
   "titularidades": [
@@ -24667,6 +24715,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
     ]
   ],
   "titeres": [
@@ -24963,6 +25017,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-61",
       "Artículo 61. Igualdad jurídica."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-136",
+      "Artículo 136. Sección de centros médicos."
     ]
   ],
   "timones": [
@@ -25651,6 +25711,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Cooperativas del Mar."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "tiflotecnico": [
@@ -26023,6 +26089,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-68",
       "Artículo 68. Expedientes disciplinarios."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
     ]
   ],
   "tirfaa": [

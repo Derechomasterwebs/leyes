@@ -3657,6 +3657,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-8",
+      "Artículo 8. Supervisión del cumplimiento de los códigos"
     ]
   ],
   "ajustadas": [
@@ -14063,6 +14069,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-96",
+      "Artículo 96. Derechos de los usuarios."
     ]
   ],
   "ajeno": [
@@ -14869,6 +14887,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-6",
       "Artículo 6. Origen."
+    ],
+    [
+      "BOE-A-2005-9877",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-c",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "ajuar": [
@@ -15429,6 +15453,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-36",
+      "Artículo 36. Obras e instalaciones permitidas."
     ]
   ],
   "ajos": [

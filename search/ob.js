@@ -17801,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-85",
       "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "obligacion": [
@@ -30863,6 +30869,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-54",
       "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-43",
+      "Artículo 43. Suspensión automática."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-44",
+      "Artículo 44. Suspensión con prestación de otras garantí"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-46",
+      "Artículo 46. Suspensión por el tribunal económico-admin"
     ]
   ],
   "obrantes": [
@@ -40313,6 +40343,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los colegiados."
     ]
   ],
   "obsta": [
@@ -46671,6 +46707,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-69",
       "Artículo 69. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
     ]
   ],
   "obtenerla": [
@@ -49825,6 +49867,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Normas relacionadas con el medio ambiente."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-5",
+      "Artículo 5. Actos de subsanación y preparación del proc"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "obre": [
@@ -50505,6 +50559,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Suministro parcial de la información."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los vocales."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "obstara": [
@@ -52357,6 +52423,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-15",
       "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "obrase": [
@@ -52555,6 +52627,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-39",
       "Artículo 39. Elección de cargos de la Junta de Gobierno"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso a la formación en especialidades de "
     ]
   ],
   "obligara": [
@@ -52881,6 +52959,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-24",
       "Artículo 24. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos y confidencialidad."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
     ]
   ],
   "obstaculizada": [
@@ -54343,6 +54439,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-65",
       "Artículo 65. Exención del pago de la multa."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "obstaculicen": [
@@ -55945,6 +56047,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
     ]
   ],
   "obstaculizado": [
@@ -56387,6 +56495,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "obligacionistas": [
@@ -56737,6 +56851,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-11",
       "Artículo 11. Excepciones a la oferta pública de exclusi"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "obraran": [
@@ -57863,6 +57983,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Métodos de evaluación de los índices de rui"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "obrante": [
@@ -59641,6 +59767,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación, instrucción e impulso del proce"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades de Enfermería."
     ]
   ],
   "obstetricia": [
@@ -63101,6 +63233,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido de la resolución."
     ]
   ],
   "obstruirla": [

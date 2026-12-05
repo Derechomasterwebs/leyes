@@ -63589,6 +63589,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "esfuerzo": [
@@ -67891,6 +67903,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ],
   "establece": [
@@ -71433,6 +71451,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de altruismo."
     ]
   ],
   "estimada": [
@@ -77655,6 +77679,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-18",
       "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-51",
+      "Artículo 51. Costas del procedimiento."
     ]
   ],
   "especificara": [
@@ -88783,6 +88813,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-80",
       "Artículo 80. Criterios para la formulación de la propue"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "escuelas": [
@@ -109311,6 +109347,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-65",
       "Artículo 65. Escrutinio."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-41",
+      "Artículo 41. Mesa electoral."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-42",
+      "Artículo 42. Celebración de las elecciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-44",
+      "Artículo 44. Escrutinio, actas y proclamación de electo"
     ]
   ],
   "estimase": [
@@ -109883,6 +109937,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-23",
+      "Artículo 23. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-37",
+      "Artículo 37. Resolución."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "estimaciones": [
@@ -125331,6 +125403,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de realización del método instrum"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title7",
+      "art-27",
+      "Artículo 27. Recogida y análisis de datos."
     ]
   ],
   "escolarizacion": [
@@ -127457,6 +127535,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "establecieron": [
@@ -128159,6 +128243,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. De las obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y deberes."
     ]
   ],
   "estipulado": [
@@ -130903,6 +130993,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-22",
       "Artículo 22. Inscripción en el Catastro Inmobiliario."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "escritas": [
@@ -131595,6 +131691,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-5",
       "Artículo 5. Promoción de los autores."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "estructurara": [
@@ -131837,6 +131939,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
     ]
   ],
   "estimarse": [
@@ -133449,6 +133557,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-33",
+      "Artículo 33. Documentación y registro."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-45",
+      "Artículo 45. Inspección y medidas de control."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-65",
+      "Artículo 65. Documentación de la solicitud de licencia "
     ]
   ],
   "estructurados": [
@@ -133993,6 +134119,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-17",
+      "Artículo 17. Actuaciones de las unidades responsables."
     ]
   ],
   "estimar": [
@@ -136563,6 +136695,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-15",
       "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-4",
+      "Artículo 4. Elementos de la supervisión adicional."
     ]
   ],
   "escindida": [
@@ -138447,6 +138585,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-20",
+      "Artículo 20. Contenido del proyecto de delimitación y u"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "estipulaciones": [
@@ -139499,6 +139649,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-3",
       "Artículo 3. Aprobación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
     ]
   ],
   "esteticas": [
@@ -140335,6 +140491,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "estacionamientos": [
@@ -142715,6 +142889,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Verificación de la aplicación de los recurs"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
+      "Artículo sexto. Modificación del Real Decreto 436/2004,"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
+      "Artículo trigésimo segundo. Regulación de cambio de sum"
     ]
   ],
   "estimable": [
@@ -143627,6 +143813,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2005-1156",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2005-1156",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
     ]
   ],
   "estomatologos": [
@@ -151637,6 +151835,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-41",
+      "Artículo 41. Denominación de las comisiones."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Comisión Permanente."
     ]
   ],
   "esposa": [
@@ -153763,6 +153979,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Organización."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguimiento de los ingresos y fondos pendie"
     ]
   ],
   "estructuralmente": [
@@ -153807,6 +154029,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-15",
+      "Artículo 15. Defectos importantes en contenedores de cu"
     ]
   ],
   "escolaridad": [
@@ -155879,6 +156107,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "estamentos": [
@@ -156839,6 +157073,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-25",
       "Artículo 25. Preparación de las propuestas de concesión"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "esgrimir": [
@@ -156871,6 +157111,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Transmisión."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "estructurada": [
@@ -160435,6 +160681,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "estabulado": [
@@ -161623,6 +161875,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-30",
+      "Artículo 30. Requisitos del personal sanitario."
     ]
   ],
   "estimatorias": [
@@ -162543,6 +162801,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la adopción de medidas d"
     ]
   ],
   "estrictas": [
@@ -162755,6 +163019,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-56",
       "Artículo 56. Medidas para masas de agua con pocas proba"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
     ]
   ],
   "estilos": [
@@ -163625,6 +163895,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "espumas": [
@@ -164355,6 +164631,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-25",
       "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del estudio informativo."
     ]
   ],
   "estipular": [
@@ -169747,6 +170029,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estimarlo": [
@@ -170527,6 +170815,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "estigmatizacion": [
@@ -170705,6 +170999,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "estatica": [
@@ -173143,6 +173443,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "especuladores": [
@@ -175673,6 +175985,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "espdef": [
@@ -175995,6 +176313,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title19",
       "art-499",
       "Artículo 499."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "escribiran": [
@@ -178375,6 +178699,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "estorbe": [
@@ -179603,6 +179933,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "estaca": [
@@ -180061,6 +180397,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
       "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "especiali": [
@@ -182639,6 +182981,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
     ]
   ],
   "escafandrismo": [
@@ -182783,6 +183131,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "estimulada": [

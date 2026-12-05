@@ -5137,6 +5137,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-7",
       "Artículo 7. Subdelegado de Defensa."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "ubica": [
@@ -6527,6 +6533,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencia."
     ]
   ],
   "ubicarla": [
@@ -6645,6 +6657,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-40",
       "Artículo 40. Prima complementaria por vaca nodriza."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
     ]
   ],
   "ubicado": [
@@ -7833,6 +7851,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "ubicara": [
@@ -8069,6 +8093,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "ubrique": [
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ]
 };

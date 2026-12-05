@@ -302,5 +302,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-111",
       "Artículo 111. Cuantía."
     ]
+  ],
+  "mte": [
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-sexto-instalaciones-acogidas-a-la-disposicion-trans",
+      "Artículo sexto. Instalaciones acogidas a la disposición"
+    ]
   ]
 };

@@ -4539,6 +4539,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "ignorancia": [
@@ -5407,6 +5413,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "igualen": [

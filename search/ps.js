@@ -1899,6 +1899,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. De la Comisión de seguridad y salud labora"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "psicologos": [
@@ -1979,6 +1985,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-33",
       "Artículo 33. La zona de asistencia sanitaria, social y "
+    ],
+    [
+      "BOE-A-2005-7873",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Consejo General."
+    ],
+    [
+      "BOE-A-2005-7873",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "psicologico": [
@@ -3281,6 +3299,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-60",
       "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "psicotecnicas": [

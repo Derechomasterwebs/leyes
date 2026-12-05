@@ -2485,6 +2485,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-14",
       "Artículo 14. Normas específicas de seguridad."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "fresco": [
@@ -2649,6 +2661,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-16",
       "Artículo 16. Disposiciones sobre el mecanismo de almace"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "frondosas": [
@@ -3789,6 +3807,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos frescos y perecederos."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ],
   "frontera": [
@@ -7485,6 +7521,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-159",
       "Artículo 159. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "fraudulentas": [
@@ -8945,6 +8993,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-94",
       "Artículo 94. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones de los centros de transfusión."
     ]
   ],
   "fraccionadas": [
@@ -14523,6 +14577,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Entrada."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "fronterizo": [
@@ -14741,6 +14807,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5. Salida."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
     ]
   ],
   "fraudulentamente": [
@@ -15261,6 +15339,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Mapas estratégicos de ruido limítrofes."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "fraudulenta": [
@@ -16473,6 +16557,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
     ]
   ],
   "fraccionado": [
@@ -17347,6 +17437,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
     ]
   ],
   "frustrar": [
@@ -18339,6 +18435,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-39",
       "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía."
     ]
   ],
   "fraccionables": [
@@ -19045,6 +19147,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-21",
       "Artículo 21. La zona de conservación y custodia de cadá"
+    ],
+    [
+      "BOE-A-2005-17345",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frigorificas": [
@@ -20013,6 +20121,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-73",
       "Artículo 73. Importe de la ayuda base por hectárea."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
     ]
   ],
   "fracturacion": [
@@ -23471,6 +23585,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Períodos de actividad operacional y descans"
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía."
     ]
   ],
   "franquear": [
@@ -23999,6 +24119,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas de apoyo en relación con las deuda"
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía."
     ]
   ],
   "fraccionadores": [
@@ -24171,6 +24297,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-53",
       "Artículo 53. Contribuciones especiales."
+    ]
+  ],
+  "fruitivos": [
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ]
 };

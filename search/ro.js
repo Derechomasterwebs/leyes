@@ -1459,6 +1459,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-19",
       "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2005-9534",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "roles": [
@@ -3027,6 +3045,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "rotulacion": [
@@ -4463,6 +4487,66 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte en ferrocarril metropolitano."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title3",
+      "art-55",
+      "Artículo 55. Servicios auxiliares."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Conservación de eficacia de la licencia de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-74",
+      "Artículo 74. Expediente de revocación de la licencia."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-129",
+      "Artículo 129. Objeto y estructura."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-130",
+      "Artículo 130. La Sección de licencias de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title7",
+      "art-34",
+      "Artículo 34. Afectación del importe de las tasas y los "
     ]
   ],
   "rodado": [
@@ -4995,6 +5079,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-104",
+      "Artículo 104. Rótulo."
     ]
   ],
   "rotaciones": [
@@ -5689,6 +5779,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2005-8384",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "robustos": [
@@ -6137,6 +6233,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rosarios": [
@@ -6177,6 +6279,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "rotos": [
@@ -7373,6 +7481,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "robaron": [
@@ -8483,6 +8597,28 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Corte de hojas y numeración de cartografía "
+    ]
+  ],
+  "rogacion": [
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-9",
+      "Artículo 9. Rogación del titular."
+    ]
+  ],
+  "romano": [
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-41",
+      "Artículo 41. Denominación de las comisiones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-42",
+      "Artículo 42. Denominación de las secciones."
     ]
   ]
 };

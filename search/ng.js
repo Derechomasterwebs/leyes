@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ng"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "ngr": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

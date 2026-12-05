@@ -6027,6 +6027,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-56",
       "Artículo 56. Sistema de planificación del Ayuntamiento "
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretariado Permanente."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-34",
+      "Artículo 34. Moción de censura."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title10",
+      "art-62",
+      "Artículo 62. Disolución del colegio."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-13",
+      "Artículo 13. Aprobación de los proyectos. Expropiación."
     ]
   ],
   "aprobar": [
@@ -15463,6 +15487,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
+      "Artículo vigésimo primero. Racionalización de los coste"
     ]
   ],
   "aprecie": [
@@ -26709,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Concesiones de dominio público radioeléctri"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "apoyen": [
@@ -33547,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligación de conservar datos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "aparezca": [
@@ -34407,6 +34449,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidades familiares."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-37",
+      "Artículo 37. Resolución."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "aparecera": [
@@ -34945,6 +34999,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-62",
       "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos frescos y perecederos."
     ]
   ],
   "apertura": [
@@ -46169,6 +46229,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de terceros Estados."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
     ]
   ],
   "aprecien": [
@@ -53983,6 +54055,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-57",
       "Artículo 57. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "aplicarse": [
@@ -58153,6 +58231,54 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-25",
       "Artículo 25. Inscripciones catastrales provisionales."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-41",
+      "Artículo 41. Garantías de la suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-57",
+      "Artículo 57. Pruebas e informes."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-67",
+      "Artículo 67. Reducción proporcional de garantías aporta"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-72",
+      "Artículo 72. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "apoderado": [
@@ -58707,6 +58833,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-17",
       "Artículo 17. Gestión operativa de las empresas objeto d"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "aplicandolos": [
@@ -63693,6 +63825,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-3",
       "Artículo 3. Misión y fines."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "aportandose": [
@@ -64291,6 +64429,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Condición de representante aduanero."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "apoderadas": [
@@ -68429,6 +68579,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-12",
       "Artículo 12. Control oficial de los productores."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de calidad de la sangre y compo"
     ]
   ],
   "apta": [
@@ -68767,6 +68923,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
     ]
   ],
   "apreciada": [
@@ -69315,6 +69477,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-60",
       "Artículo 60. Nombramientos."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-51",
+      "Artículo 51. Costas del procedimiento."
     ]
   ],
   "aplazadas": [
@@ -71015,6 +71183,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-33",
       "Artículo 33. Control y contabilidad de los materiales n"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "aparicion": [
@@ -71797,6 +71971,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-12",
       "Artículo 12. Diagnóstico preimplantacional."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aprobando": [
@@ -73869,6 +74049,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Conductas colusorias."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicios adicionales."
     ]
   ],
   "aperitivos": [
@@ -75207,6 +75393,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-36",
+      "Artículo 36. Obras e instalaciones permitidas."
     ]
   ],
   "aparceria": [
@@ -76805,6 +77003,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-72",
       "Artículo 72. Modificación de la Ley 20/1987, de 7 de oc"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Empresa ferroviaria."
     ]
   ],
   "apreciados": [
@@ -80423,6 +80627,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-3",
+      "Artículo 3. Retribuciones complementarias."
     ]
   ],
   "apartandose": [
@@ -83165,6 +83375,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "aparecen": [
@@ -84161,6 +84377,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-10",
+      "Artículo 10. Pérdida o renuncia de la condición militar"
     ]
   ],
   "aproxime": [
@@ -84511,6 +84733,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-107",
       "Artículo 107. Régimen de las sucursales de entidades do"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "aplicarsela": [
@@ -85493,6 +85721,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
       "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos frescos y perecederos."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
     ]
   ],
   "aplicabilidad": [
@@ -86777,6 +87023,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "aplicandolo": [
@@ -90251,6 +90503,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-165",
       "Artículo 165. Prescripción de las faltas y cómputo de p"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-18",
+      "Artículo 18. Prescripción de las faltas y cómputo de pl"
     ]
   ],
   "apremiar": [
@@ -91223,6 +91481,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "aprehendidas": [
@@ -92243,6 +92507,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-16",
       "Artículo 16. Condiciones de licenciamiento aplicables."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "aprovecharan": [
@@ -93513,6 +93783,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "aparejos": [
@@ -97003,6 +97279,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización para conectar con la Red Ferr"
     ]
   ],
   "aparado": [
@@ -97663,6 +97945,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-57",
       "Artículo 57. Validación de ensayos."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-noveno-derechos-de-sustitucion-y-disposicion-del-ob",
+      "Artículo noveno. Derechos de sustitución y disposición "
     ]
   ],
   "app": [
@@ -98913,6 +99201,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title40",
       "art-1859",
       "Artículo 1859."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "apologia": [
@@ -100703,6 +100997,38 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ]
+  ],
+  "apirogeno": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "aprendidos": [
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
+    ]
+  ],
+  "apartandolos": [
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
+    ]
+  ],
+  "apeen": [
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-96",
+      "Artículo 96. Derechos de los usuarios."
     ]
   ]
 };

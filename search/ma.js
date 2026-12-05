@@ -20101,6 +20101,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas complementarias de protección."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-19",
+      "Artículo 19. Personal militar que participe en navegaci"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title3",
+      "art-54",
+      "Artículo 54. Servicios complementarios."
     ]
   ],
   "maniobra": [
@@ -20847,6 +20865,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-4-2",
       "Artículo 4. Emplazamientos."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "maquinas": [
@@ -25589,6 +25619,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-15",
       "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-6",
+      "Artículo 6. Información a facilitar a los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-22",
+      "Artículo 22. Información."
     ]
   ],
   "matricula": [
@@ -46489,6 +46531,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Transferencias a la Cuenta de Fondos Provi"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-79",
+      "Artículo 79. Ejecución."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-124",
+      "Artículo 124. Facultades de los servicios de inspección"
     ]
   ],
   "matriz": [
@@ -52477,6 +52531,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de colegiado."
     ]
   ],
   "marcados": [
@@ -53019,6 +53079,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-15",
       "Artículo 15. Otros requisitos que deben cumplir las ent"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "mantenga": [
@@ -57747,6 +57813,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-29",
       "Artículo 29. Designación de los representantes de los t"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
     ]
   ],
   "mandatarios": [
@@ -70531,6 +70603,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-6",
+      "Artículo 6. Clausura de líneas o tramos de la infraestr"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "manifestado": [
@@ -75537,6 +75621,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-15",
       "Artículo 15. Ingresos de derecho público y privado."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "margen": [
@@ -77565,6 +77655,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Inscripción registral del régimen de protec"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "materialice": [
@@ -78853,6 +78955,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
     ]
   ],
   "magnitud": [
@@ -80371,6 +80479,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
     ]
   ],
   "materializarse": [
@@ -81537,6 +81651,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-25",
       "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "maestranzas": [
@@ -83907,6 +84027,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Excepciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-124",
+      "Artículo 124. Facultades de los servicios de inspección"
     ]
   ],
   "maremotos": [
@@ -84807,6 +84933,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Equipos de trabajo."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-33",
+      "Artículo 33. Documentación y registro."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
     ]
   ],
   "mantenido": [
@@ -85511,6 +85649,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-71",
       "Artículo 71. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "man": [
@@ -88315,6 +88465,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-108",
       "Artículo 108. Hecho imponible."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos frescos y perecederos."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
     ]
   ],
   "mantenedora": [
@@ -89405,6 +89573,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "manutencion": [
@@ -90085,6 +90259,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
     ]
   ],
   "manifestase": [
@@ -93445,6 +93625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-173",
       "Artículo 173. Requisitos y sustitución en el cargo."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "magistratura": [
@@ -95107,6 +95293,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "marisco": [
@@ -99965,6 +100157,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-33",
       "Artículo 33. Desistimiento y cese de efectos de la ofer"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "mariscadores": [
@@ -101537,6 +101735,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "malta": [
@@ -103289,6 +103493,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "manifestare": [
@@ -103727,6 +103937,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "maximetro": [
@@ -103753,6 +103975,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "mallada": [
@@ -104407,6 +104635,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
     ]
   ],
   "manejen": [
@@ -108003,6 +108237,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-15",
       "Artículo 15. Acreditación del reconocimiento y efectos."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades de Enfermería."
     ]
   ],
   "mandibulas": [
@@ -110695,6 +110935,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-114",
       "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-10",
+      "Artículo 10. Convocatoria, constitución y régimen de ad"
     ]
   ],
   "matroneria": [
@@ -111173,6 +111419,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "marismas": [
@@ -111613,6 +111865,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos en que procede la expedición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "maximice": [
@@ -113623,6 +113881,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "marroquineria": [
@@ -115267,6 +115531,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-107",
       "Artículo 107. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "mazonado": [
@@ -118299,6 +118569,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-7",
+      "Artículo 7. Sede."
     ]
   ],
   "martin": [
@@ -119567,6 +119843,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorizaciones para otras actuaciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "maniobrabilidad": [
@@ -120821,6 +121103,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ],
   "mascotas": [
@@ -123331,6 +123619,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades preventivas."
+    ],
+    [
+      "BOE-A-2005-9877",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-c",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "mandase": [
@@ -124957,6 +125251,14 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ]
+  ],
+  "manivelas": [
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ]
 };

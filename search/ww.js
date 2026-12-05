@@ -853,6 +853,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-11",
+      "Artículo 11. Aprobación y difusión de la carta de servi"
     ]
   ],
   "wwwx": [

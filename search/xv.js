@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-15",
       "Artículo 15. Autorización para adquirir compromisos de "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "xvi": [
@@ -399,6 +405,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-51",
       "Artículo 51. Asunción de deuda del Ente Público Radiote"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-12",
+      "Artículo 12. Información y confidencialidad."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "xviii": [
@@ -533,6 +551,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-52",
       "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ]
 };

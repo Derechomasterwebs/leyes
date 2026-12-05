@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias clave y Perfil de salida del a"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "xxii": [
@@ -261,6 +267,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "xxiii": [
@@ -317,6 +329,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Sustitución parcial del Decreto 2484/1967, "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "xxiv": [

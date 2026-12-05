@@ -325,6 +325,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title5",
       "art-52",
       "Artículo 52. Medidas para el cumplimiento de la legalid"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "iprem": [
@@ -873,6 +885,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-1",
       "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas alternativas."
     ]
   ],
   "ipeem": [
@@ -1343,6 +1361,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
       "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2005-6793",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+      "Artículo único. Aprobación de la Instrucción técnica co"
     ]
   ],
   "ipyme": [
@@ -1379,6 +1403,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
       "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ],
   "ip03": [
@@ -1387,6 +1417,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
       "Artículo sexto. Modificación del Real Decreto 1427/1997"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ],
   "iprin": [

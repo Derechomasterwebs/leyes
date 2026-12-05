@@ -3303,6 +3303,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-13",
       "Artículo 13. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-40",
+      "Artículo 40. Comités de transfusión."
     ]
   ],
   "ayuntamiento": [
@@ -4591,6 +4597,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ayudarse": [

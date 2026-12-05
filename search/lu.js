@@ -8681,6 +8681,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "lunch": [

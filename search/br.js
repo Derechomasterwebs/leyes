@@ -4589,6 +4589,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "bruta": [
@@ -7569,6 +7575,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-55",
+      "Artículo 55. Clases de recompensas."
     ]
   ],
   "bravura": [

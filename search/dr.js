@@ -1585,6 +1585,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "dragados": [
@@ -2121,6 +2127,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas para la valoración de las centrales"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "drogodependencias": [
@@ -2485,6 +2497,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "drogadiccion": [

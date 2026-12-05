@@ -963,6 +963,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Balances, asignación y reserva de recursos"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "homologaciones": [
@@ -2961,6 +2967,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Entidades y talleres que pueden ser autori"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la colegiación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "hospital": [
@@ -16331,6 +16349,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-28",
+      "Artículo 28. Definiciones."
     ]
   ],
   "hospitalizado": [
@@ -18929,6 +18953,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
     ]
   ],
   "honorabilidad": [
@@ -20331,6 +20361,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-97-bis",
       "Artículo 97 bis. Fundamentos de los sistemas de informa"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-28",
+      "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-40",
+      "Artículo 40. Comités de transfusión."
     ]
   ],
   "honorables": [
@@ -22101,6 +22143,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "horizontal": [
@@ -25439,6 +25487,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de los transformadores."
+    ],
+    [
+      "BOE-A-2004-21266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hospedaje": [
@@ -25615,6 +25669,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
     ]
   ],
   "homologables": [
@@ -26423,6 +26483,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
     ]
   ],
   "horarias": [
@@ -26941,6 +27007,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
     ]
   ],
   "honorifica": [
@@ -27693,6 +27765,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-127",
       "Artículo 127. Recompensas."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
     ]
   ],
   "homologas": [
@@ -28715,6 +28793,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-91",
       "Artículo 91. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-13",
+      "Artículo 13. Personal militar médico y sanitario."
     ]
   ],
   "hospederia": [
@@ -29211,6 +29295,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-26",
       "Artículo 26. Tribunal competente para la ejecución de l"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-18",
+      "Artículo 18. Pruebas en la sangre del receptor."
     ]
   ],
   "horariamente": [
@@ -29465,6 +29555,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-78",
       "Artículo 78. Homologaciones en el ámbito de la enseñanz"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-27",
+      "Artículo 27. Destino."
     ]
   ],
   "homologar": [
@@ -29735,6 +29831,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title41",
       "art-24-6",
       "Artículo 24. Cálculo de las distancias de seguridad."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "hormigon": [
@@ -30517,6 +30619,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-43",
       "Artículo 43. Autoridad notificante y cooperación e inte"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-24",
+      "Artículo 24. Identificación de la donación autóloga."
     ]
   ],
   "homofobico": [

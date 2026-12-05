@@ -7435,6 +7435,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-28",
       "Artículo 28. Forma, contenido y notificación del laudo."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-18",
+      "Artículo 18. Servicios."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "laudos": [
@@ -9195,6 +9207,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-3",
+      "Artículo 3. Horario global."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
     ]
   ],
   "laborable": [
@@ -13519,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lateral": [
@@ -14867,6 +14897,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-2",
       "Artículo 2. Accesos a los edificios."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "lapso": [
@@ -20001,6 +20037,22 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ]
+  ],
+  "labiles": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "largueras": [
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ]
 };

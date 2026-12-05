@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-5",
+      "Artículo 5. Inclusión y exclusión de la Red Ferroviaria"
     ]
   ],
   "evaluacion": [
@@ -7607,6 +7613,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-129",
+      "Artículo 129. Objeto y estructura."
     ]
   ],
   "evaluara": [
@@ -16483,6 +16495,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de otorgamiento de las autor"
     ]
   ],
   "evaluen": [
@@ -17305,6 +17323,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-28",
+      "Artículo 28. Primeras actuaciones instructoras."
     ]
   ],
   "evaluadas": [
@@ -17679,6 +17703,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Tramitación."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
     ]
   ],
   "evaluables": [
@@ -18121,6 +18151,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-17",
       "Artículo 17. Tramitación."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de informe del órgano consultivo "
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "evacuara": [
@@ -18683,6 +18725,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-38",
+      "Artículo 38. Interesados."
     ]
   ],
   "evaporada": [
@@ -20399,6 +20447,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
     ]
   ],
   "evitarse": [
@@ -22081,6 +22135,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-57",
       "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-5",
+      "Artículo 5. Contaminación de las aguas subterráneas."
     ]
   ],
   "evolucionar": [
@@ -23475,6 +23541,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-90-bis",
       "Artículo 90 bis. Del Comité Asesor para la Financiación"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
     ]
   ],
   "evaluarlos": [
@@ -25051,6 +25123,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Planes y programas de producción cartográf"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-23",
+      "Artículo 23. Trámite de audiencia."
     ]
   ],
   "evaluativa": [

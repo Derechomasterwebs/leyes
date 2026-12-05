@@ -7869,6 +7869,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestación por sustitución."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "nula": [
@@ -14301,6 +14307,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura del registro."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido del pliego de cargos y proposici"
     ]
   ],
   "numismatico": [
@@ -15727,6 +15739,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-34",
+      "Artículo 34. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-100",
+      "Artículo 100. Formalidades."
     ]
   ],
   "numericas": [
@@ -19627,6 +19651,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación del Centro Documental de la Memori"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "nube": [
@@ -19799,6 +19829,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-96",
       "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "nutrientes": [
@@ -20715,6 +20751,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-40",
       "Artículo 40. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-26",
+      "Artículo 26. Composición."
     ]
   ],
   "numeran": [
@@ -21271,6 +21313,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "nutricionales": [

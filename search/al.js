@@ -16043,6 +16043,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-59",
       "Artículo 59. Deberes para con los otros profesionales d"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "alimentaria": [
@@ -18413,6 +18419,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Masas de agua artificiales y muy modificada"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-28",
+      "Artículo 28. Definiciones."
     ]
   ],
   "aleatoriedad": [
@@ -23265,6 +23277,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-103",
       "Artículo 103. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "alegado": [
@@ -23615,6 +23633,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-57",
       "Artículo 57. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-28",
+      "Artículo 28. Primeras actuaciones instructoras."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-5",
+      "Artículo 5. Actos de subsanación y preparación del proc"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-38",
+      "Artículo 38. Interesados."
     ]
   ],
   "alternativa": [
@@ -28857,6 +28893,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-15",
       "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-34",
+      "Artículo 34. Remisión a la autoridad competente."
     ]
   ],
   "alertas": [
@@ -30169,6 +30211,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "alcanzados": [
@@ -31541,6 +31589,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-9",
+      "Artículo 9. Reserva."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
     ]
   ],
   "alterara": [
@@ -44785,6 +44845,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title32",
       "art-14-6",
       "Artículo 14. Distancias entre recipientes."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title6",
+      "art-24",
+      "Artículo 24. Premios a la calidad e innovación en la ge"
     ]
   ],
   "alicuota": [
@@ -46449,6 +46515,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "alusiones": [
@@ -48143,6 +48215,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras retribuciones e indemnizaciones."
     ]
   ],
   "alzado": [
@@ -48925,6 +49003,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Prestaciones familiares en su modalidad no "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-27",
+      "Artículo 27. Distancias."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de determinación de la línea"
     ]
   ],
   "alterando": [
@@ -49381,6 +49471,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-42",
       "Artículo 42. Interesados."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-57",
+      "Artículo 57. Pruebas e informes."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Cuestión prejudicial."
     ]
   ],
   "alzara": [
@@ -51379,6 +51481,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Animales de compañía en espacios abiertos."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-19",
+      "Artículo 19. Personal militar que participe en navegaci"
     ]
   ],
   "alojarlos": [
@@ -52755,6 +52863,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2018-1997-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2018/199"
     ]
   ],
   "alojamiento": [
@@ -56203,6 +56317,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-40",
       "Artículo 40. Competencias en materia de seguridad vial."
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ],
   "albumina": [
@@ -56303,6 +56429,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Recursos materiales."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2018-1997-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2018/199"
     ]
   ],
   "alquile": [
@@ -57561,6 +57699,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-11",
+      "Artículo 11. Situaciones posteriores a la extensión."
     ]
   ],
   "aliviar": [
@@ -58413,6 +58557,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "alimento": [
@@ -62381,6 +62531,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-58",
       "Artículo 58. Especialidades en las actuaciones de compr"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-18",
+      "Artículo 18. Admisión."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-32",
+      "Artículo 32. Traslado al interesado para formular alega"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-33",
+      "Artículo 33. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-36",
+      "Artículo 36. Devolución del expediente al instructor."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "alegando": [
@@ -65821,6 +66001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "alcantarillado": [
@@ -66245,6 +66431,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Suspensión del procedimiento de revisió"
     ]
   ],
   "aljaferia": [
@@ -66779,6 +66971,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-6",
+      "Artículo 6. Clausura de líneas o tramos de la infraestr"
     ]
   ],
   "alquilen": [
@@ -71955,6 +72153,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "alquitranes": [
@@ -72231,6 +72435,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimosexto-liquidacion-anticipada",
+      "Artículo decimosexto. Liquidación anticipada."
     ]
   ],
   "alzaran": [
@@ -73043,6 +73253,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alienables": [
@@ -73211,6 +73427,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición y condiciones de aplicación de l"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2018-1997-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2018/199"
     ]
   ],
   "alimentaciones": [
@@ -78303,6 +78531,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "almadraba": [
@@ -80195,6 +80429,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-69",
       "Artículo 69. Suministro de información a la Dirección G"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title2",
+      "art-2",
+      "Artículo 2. Contenido de la solicitud o del escrito de "
     ]
   ],
   "algodon": [
@@ -80687,6 +80927,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ],
   "aluden": [
@@ -81621,6 +81867,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas trabajadoras en inserción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
     ]
   ],
   "alicuotas": [
@@ -83215,6 +83467,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Declaración de instalaciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "aloja": [
@@ -83339,6 +83597,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-24",
+      "Artículo 24. Conceptos básicos."
     ]
   ],
   "ala": [
@@ -83471,6 +83735,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-33",
       "Artículo 33. Cobertura del seguro para la demostración "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-62",
+      "Artículo 62. Requisitos generales."
     ]
   ],
   "alacha": [
@@ -84923,6 +85193,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen económico."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-3",
+      "Artículo 3. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "alquilada": [
@@ -88713,6 +88995,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de altruismo."
     ]
   ],
   "altruistas": [
@@ -88745,6 +89033,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-46",
       "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de altruismo."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación del Sistema nacional para la segu"
     ]
   ],
   "alogenicas": [
@@ -90885,6 +91185,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2018-1997-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2018/199"
     ]
   ],
   "almenas": [
@@ -91005,6 +91317,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de altruismo."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "alces": [
@@ -91677,6 +92001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "alargadera": [
@@ -91817,6 +92147,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ]
+  ],
+  "alfereces": [
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ]
 };

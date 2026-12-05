@@ -12101,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
     ]
   ],
   "vayan": [
@@ -23387,6 +23393,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-23",
+      "Artículo 23. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-75",
+      "Artículo 75. Fase de instrucción del procedimiento de r"
     ]
   ],
   "valoraciones": [
@@ -26605,6 +26623,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-12",
       "Artículo 12. De los programas de deshabituación tabáqui"
+    ],
+    [
+      "BOE-A-2005-654",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "vagones": [
@@ -27045,6 +27069,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
     ]
   ],
   "vascuence": [
@@ -29019,6 +29055,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-35",
       "Artículo 35. Investigación, Desarrollo e Innovación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "valoren": [
@@ -29791,6 +29833,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-44",
       "Artículo 44. Publicidad de las solicitudes."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "valorativas": [
@@ -32269,6 +32323,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "variaran": [
@@ -34741,6 +34801,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-37",
       "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "valencia": [
@@ -35415,6 +35481,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-107",
       "Artículo 107. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "valenciana": [
@@ -36119,6 +36191,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "valenciano": [
@@ -40853,6 +40931,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-26",
       "Artículo 26. Discriminación horaria."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "vallado": [
@@ -41095,6 +41179,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-cuarto-inicio-de-las-obras-preparatorias-de-acondic",
+      "Artículo cuarto. Inicio de las obras preparatorias de a"
     ]
   ],
   "valorizar": [
@@ -45497,6 +45587,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Composición del Patronato del Museo Naciona"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "valoran": [
@@ -47543,6 +47639,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de colaboración de las ADSG con la Ad"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras excepciones."
     ]
   ],
   "vaga": [
@@ -49187,6 +49289,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
     ]
   ],
   "vacunado": [
@@ -50279,6 +50387,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ]
 };

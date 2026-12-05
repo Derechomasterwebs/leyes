@@ -228,5 +228,13 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
+  ],
+  "tmr": [
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-sexto-instalaciones-acogidas-a-la-disposicion-trans",
+      "Artículo sexto. Instalaciones acogidas a la disposición"
+    ]
   ]
 };

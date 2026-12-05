@@ -11271,6 +11271,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "garantizando": [
@@ -25695,6 +25701,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificaciones de la cobertura durante la v"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-noveno-derechos-de-sustitucion-y-disposicion-del-ob",
+      "Artículo noveno. Derechos de sustitución y disposición "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimotercero-salvaguarda-de-los-intereses-de-las-p",
+      "Artículo decimotercero. Salvaguarda de los intereses de"
     ]
   ],
   "garantes": [
@@ -25859,6 +25895,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-13",
       "Artículo 13. Coordinación archivística."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "gaciones": [
@@ -27065,6 +27107,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo segundo. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "galvanicos": [
@@ -29059,6 +29107,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-107",
       "Artículo 107. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "gallego": [
@@ -33575,6 +33629,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
+      "Artículo trigésimo segundo. Regulación de cambio de sum"
     ]
   ],
   "gane": [
@@ -33621,6 +33681,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-53",
       "Artículo 53. Incumplimiento de la obligación de depósit"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-35",
+      "Artículo 35. El Presidente."
     ]
   ],
   "gastados": [
@@ -34717,6 +34783,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "gatos": [
@@ -35025,6 +35097,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitación de alturas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "gaseros": [
@@ -35309,6 +35387,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "gallocanta": [
@@ -36737,6 +36821,22 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ]
+  ],
+  "galardonar": [
+    [
+      "BOE-A-2005-14836",
+      "title6",
+      "art-24",
+      "Artículo 24. Premios a la calidad e innovación en la ge"
+    ]
+  ],
+  "gays": [
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ]
 };

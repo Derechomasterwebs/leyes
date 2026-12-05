@@ -18049,6 +18049,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "certificara": [
@@ -18513,6 +18519,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-11",
+      "Artículo 11. Daños sufridos accidentalmente por los con"
     ]
   ],
   "certificar": [
@@ -19831,6 +19843,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. De la secretaría permanente."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "cedidas": [
@@ -20397,6 +20415,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-58",
+      "Artículo 58. Bienes de la Academia."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
+      "Artículo vigésimo primero. Racionalización de los coste"
     ]
   ],
   "celebrar": [
@@ -25877,6 +25913,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Tramitación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-8",
+      "Artículo 8. Supervisión del cumplimiento de los códigos"
     ]
   ],
   "cesionaria": [
@@ -28695,6 +28737,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-109",
       "Artículo 109. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-18",
+      "Artículo 18. Admisión."
     ]
   ],
   "cesar": [
@@ -30001,6 +30049,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Tomas de posesión y ceses."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-32",
+      "Artículo 32. Provisión en los supuestos de ceses o vaca"
     ]
   ],
   "cerradas": [
@@ -30393,6 +30447,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-39",
+      "Artículo 39. Presentación de las candidaturas."
     ]
   ],
   "cerrado": [
@@ -35545,6 +35605,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-30",
+      "Artículo 30. Duración del mandato."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-34",
+      "Artículo 34. Moción de censura."
     ]
   ],
   "cesara": [
@@ -40091,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-22",
       "Artículo 22. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-124",
+      "Artículo 124. Facultades de los servicios de inspección"
     ]
   ],
   "certificada": [
@@ -43697,6 +43775,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "celebro": [
@@ -45127,6 +45211,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
     ]
   ],
   "cesen": [
@@ -45735,6 +45825,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Protección por desempleo de los trabajadore"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones nacionales de especialidad."
     ]
   ],
   "cerramientos": [
@@ -46043,6 +46139,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "cerveza": [
@@ -47711,6 +47813,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-48",
+      "Artículo 48. Obtención de copias certificadas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "cesionarios": [
@@ -49437,6 +49551,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-20",
       "Artículo 20. Asignación de destinos en ausencia de peti"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
+      "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
     ]
   ],
   "certifique": [
@@ -50883,6 +51003,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Sesiones del Patronato."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-26",
+      "Artículo 26. Celebración de las sesiones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-42",
+      "Artículo 42. Celebración de las elecciones."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-7",
+      "Artículo 7. Sesiones del Patronato."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-49",
+      "Artículo 49. Convenios relativos a la conexión de las i"
     ]
   ],
   "censal": [
@@ -52407,6 +52551,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Efectos económicos, nacimiento, modificaci"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-5",
+      "Artículo 5. Mandato y cese."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones nacionales de especialidad."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-32",
+      "Artículo 32. La Comisión Permanente."
     ]
   ],
   "cervantes": [
@@ -53775,6 +53937,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
     ]
   ],
   "censales": [
@@ -54085,6 +54253,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-42",
       "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-6",
+      "Artículo 6. Niveles genéricos de referencia."
     ]
   ],
   "cementerio": [
@@ -54299,6 +54473,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Censura, moción de confianza y cese de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-85",
+      "Artículo 85. Suspensión y revocación de la habilitación"
     ]
   ],
   "centralizara": [
@@ -54531,6 +54711,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de altruismo."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-11",
+      "Artículo 11. Donación de componentes: aféresis."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "cesce": [
@@ -54929,6 +55127,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios de cercanías y regionales traspas"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
     ]
   ],
   "cef": [
@@ -55519,6 +55723,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Uso y cesión de los datos contenidos en la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
     ]
   ],
   "cercanas": [
@@ -57387,6 +57597,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "cercarlo": [
@@ -57771,6 +57987,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "celestes": [
@@ -58579,6 +58801,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "certificadoras": [
@@ -60347,6 +60575,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-septimo-modificacion-de-los-valores-de-las-primas-d",
+      "Artículo séptimo. Modificación de los valores de las pr"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "centralizando": [
@@ -60485,6 +60737,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Revisión y revocación de las concesiones d"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
     ]
   ],
   "cepas": [
@@ -62083,6 +62341,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-18",
+      "Artículo 18. Pruebas en la sangre del receptor."
     ]
   ],
   "ceguera": [
@@ -62267,6 +62537,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "certifican": [
@@ -62349,6 +62625,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "cem": [
@@ -63573,6 +63855,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y dependencia orgánica."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-47",
+      "Artículo 47. Designación de Delegados."
     ]
   ],
   "certificante": [
@@ -65311,6 +65599,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-130",
       "Artículo 130. Enumeración de medidas de seguridad."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "ceim": [
@@ -67877,6 +68171,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-46",
       "Artículo 46. Régimen de sustitución de los cargos direc"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-35",
+      "Artículo 35. Censor."
     ]
   ],
   "cesi": [
@@ -68837,6 +69143,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de protección de la maternidad."
+    ]
+  ],
+  "cedel": [
+    [
+      "BOE-A-2005-6562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "certificase": [
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
+    ]
+  ],
+  "cepillado": [
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ]
 };

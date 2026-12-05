@@ -8247,6 +8247,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Pleno y de las Subcomisiones."
+    ],
+    [
+      "BOE-A-2005-654",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "anuales": [
@@ -14245,6 +14257,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Cancelación de las inscripciones de rebeld"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-9",
+      "Artículo 9. Rogación del titular."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-18",
+      "Artículo 18. Inscripción de las transferencias y reflej"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "anulacion": [
@@ -15939,6 +15969,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-14",
       "Artículo 14. Normas específicas de seguridad."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "analizar": [
@@ -18845,6 +18881,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
     ]
   ],
   "anticipar": [
@@ -21697,6 +21739,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Excepción de venta de bienes del caudal he"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-7",
+      "Artículo 7. Transferencia de fondos de los servicios de"
     ]
   ],
   "anomalias": [
@@ -22395,6 +22449,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-10",
       "Artículo 10. Exigencias básicas de seguridad estructura"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "anuncios": [
@@ -24791,6 +24851,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-19",
+      "Artículo 19. Suspensión de la capacidad de transmitir."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-41",
+      "Artículo 41. Anotación de las sanciones."
     ]
   ],
   "anuncio": [
@@ -26087,6 +26159,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-117",
       "Artículo 117. Sustitución de títulos."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
     ]
   ],
   "aneca": [
@@ -33331,6 +33409,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de valoración."
     ]
   ],
   "anulabilidad": [
@@ -33525,6 +33609,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-106",
       "Artículo 106. Nulidad."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title4",
+      "art-58",
+      "Artículo 58. Anulabilidad de los actos."
     ]
   ],
   "aneja": [
@@ -33787,6 +33877,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-1988-de-3-de-mayo",
+      "Artículo segundo. Modificación de la Ley 10/1988, de 3 "
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
+      "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
     ]
   ],
   "anormal": [
@@ -36069,6 +36189,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-32",
       "Artículo 32. Cumplimiento de la ejecución del proyecto "
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-7",
+      "Artículo 7. Representación y participación de los miemb"
     ]
   ],
   "analogas": [
@@ -39829,6 +39955,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "anuncien": [
@@ -39987,6 +40119,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-62",
       "Artículo 62. Cese."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-41",
+      "Artículo 41. Mesa electoral."
     ]
   ],
   "anejo": [
@@ -42369,6 +42507,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-29",
+      "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-15",
+      "Articulo 15. El Consejo de Administración."
     ]
   ],
   "analoga": [
@@ -44621,6 +44783,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
     ]
   ],
   "analogo": [
@@ -49275,6 +49449,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-86",
       "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-77",
+      "Artículo 77. Ejecutividad de la resolución de suspensió"
     ]
   ],
   "anejas": [
@@ -49535,6 +49715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-2",
+      "Artículo 2. Retribuciones básicas."
     ]
   ],
   "anotaciones": [
@@ -51351,6 +51537,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-106",
       "Artículo 106. Nulidad."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-59",
+      "Artículo 59. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-7",
+      "Artículo 7. Iniciación."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title4",
+      "art-58",
+      "Artículo 58. Anulabilidad de los actos."
     ]
   ],
   "anormalmente": [
@@ -51889,6 +52093,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrucción del procedimiento."
     ]
   ],
   "anadido": [
@@ -53275,6 +53491,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-46",
       "Artículo 46. Derecho de prioridad."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "anormales": [
@@ -54317,6 +54539,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-21",
       "Artículo 21. Personas responsables."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
     ]
   ],
   "antecedente": [
@@ -54613,6 +54841,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-91",
       "Artículo 91. Incumplimiento del deber de suministrar al"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-42",
+      "Artículo 42. Cancelación de la anotación de las sancion"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación."
     ]
   ],
   "anonimato": [
@@ -56543,6 +56801,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-8",
+      "Artículo 8. Selección de los donantes."
     ]
   ],
   "analizada": [
@@ -57577,6 +57841,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Entidades financieras y sector financiero."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anatomia": [
@@ -59001,6 +59271,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Contabilidad analítica."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-83",
+      "Artículo 83. Solicitud de la habilitación."
     ]
   ],
   "angulo": [
@@ -59325,6 +59601,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Exenciones y bonificaciones en tasas o prec"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "antisemitas": [
@@ -60259,6 +60541,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-29",
       "Artículo 29. Anotaciones contractuales y judiciales."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "anotada": [
@@ -60827,6 +61121,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-71",
       "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-28",
+      "Artículo 28. El Consejo General y sus funciones."
     ]
   ],
   "andalucia": [
@@ -63481,6 +63781,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-13",
       "Artículo 13. Expedición de certificado por el Registro."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "anular": [
@@ -63909,6 +64215,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-23",
       "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-29",
+      "Artículo 29. Autorización de los centros de transfusión"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "ancianidad": [
@@ -63983,6 +64301,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía."
     ]
   ],
   "ancha": [
@@ -66087,6 +66417,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "antecesor": [
@@ -66133,6 +66469,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido del folleto."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "anticiclico": [
@@ -67171,6 +67513,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-16",
       "Artículo 16. Métodos de análisis y toma de muestras."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title7",
+      "art-28",
+      "Artículo 28. Información y participación social."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-34",
+      "Artículo 34. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de determinación de la línea"
     ]
   ],
   "anticipaciones": [
@@ -68305,6 +68665,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-25",
       "Artículo 25. Retribución del Agente Gestor."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1435/200"
     ]
   ],
   "analiticos": [
@@ -69591,6 +69957,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-4",
+      "Artículo 4. La Red Ferroviaria de Interés General."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "anclajes": [
@@ -70381,6 +70759,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-36",
+      "Artículo 36. Obras e instalaciones permitidas."
     ]
   ],
   "antivertido": [
@@ -71287,6 +71671,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de las donaciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-25",
+      "Artículo 25. Análisis de las donaciones autólogas."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anestesia": [
@@ -74241,6 +74643,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "animadores": [
@@ -76223,6 +76631,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-1988-de-3-de-mayo",
+      "Artículo segundo. Modificación de la Ley 10/1988, de 3 "
     ]
   ],
   "anticipe": [
@@ -77593,6 +78007,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-22",
       "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title6",
+      "art-20",
+      "Artículo 20. Comisión Superior de Retribuciones Militar"
     ]
   ],
   "anejamiento": [
@@ -77749,6 +78175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title25",
       "art-997",
       "Artículo 997."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "anticiparle": [
@@ -78011,6 +78443,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
     ]
   ],
   "anastomosado": [
@@ -78163,6 +78601,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Fase de intervención."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
     ]
   ],
   "antiterrorista": [
@@ -78537,6 +78981,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
     ]
   ],
   "antipanico": [
@@ -79955,6 +80405,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "antiaparcamiento": [
@@ -79969,6 +80425,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Aparcamiento y elementos de control y prot"
+    ]
+  ],
+  "anticoagulantes": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "antece": [
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-55",
+      "Artículo 55. Prescripción de infracciones y sanciones."
+    ]
+  ],
+  "anticipa": [
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ]
 };

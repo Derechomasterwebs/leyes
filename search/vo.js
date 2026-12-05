@@ -11931,6 +11931,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-14",
       "Artículo 14. De los Vocales."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title10",
+      "art-62",
+      "Artículo 62. Disolución del colegio."
     ]
   ],
   "volviendo": [
@@ -12853,6 +12865,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "vote": [
@@ -13963,6 +13981,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría."
     ]
   ],
   "vocalias": [
@@ -15635,6 +15665,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-66",
       "Artículo 66. Reordenación de efectivos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "volado": [
@@ -15879,6 +15915,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "volvera": [
@@ -16187,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-18",
+      "Artículo 18. Prescripción de las faltas y cómputo de pl"
     ]
   ],
   "voluntarios": [
@@ -17663,6 +17711,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-18",
       "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-29",
+      "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
     ]
   ],
   "votarse": [
@@ -17915,6 +17987,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-34",
       "Artículo 34. Elección de cargos directivos."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-34",
+      "Artículo 34. Moción de censura."
     ]
   ],
   "votaron": [
@@ -18087,6 +18165,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-21",
       "Artículo 21. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la interposición respecto al ej"
     ]
   ],
   "votantes": [
@@ -18275,6 +18359,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-41",
+      "Artículo 41. Mesa electoral."
     ]
   ],
   "volantes": [
@@ -19851,6 +19941,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "vocalia": [
@@ -21389,6 +21485,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-21",
       "Artículo 21. Elección y duración de los miembros del Co"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
     ]
   ],
   "votasen": [
@@ -21525,6 +21627,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del proyecto básico."
     ]
   ],
   "voladizos": [
@@ -22049,6 +22157,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-36",
       "Artículo 36. Segregación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "volando": [

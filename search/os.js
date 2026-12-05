@@ -6359,6 +6359,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-50",
       "Artículo 50. El Secretario."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-11",
+      "Artículo 11. Daños sufridos accidentalmente por los con"
     ]
   ],
   "ostentaria": [
@@ -7319,6 +7331,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la condición de reservista volunt"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
     ]
   ],
   "oscuridad": [

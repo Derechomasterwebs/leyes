@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-6",
       "Artículo 6. Aplicación de la CNAE-2009 en el ámbito est"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cnig": [

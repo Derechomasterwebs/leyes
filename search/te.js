@@ -27013,6 +27013,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-22",
       "Artículo 22. Relación de aprobados."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-49",
+      "Artículo 49. Presentación, desglose y devolución de doc"
     ]
   ],
   "terminacion": [
@@ -40915,6 +40921,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligatoriedad de la utilización de los sis"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-12",
+      "Artículo 12. La gestión de un registro telemático por e"
     ]
   ],
   "temporalidad": [
@@ -42557,6 +42575,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento."
     ]
   ],
   "tercio": [
@@ -51629,6 +51653,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-43",
       "Artículo 43. Condiciones generales de participación."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-42",
+      "Artículo 42. Cancelación de la anotación de las sancion"
     ]
   ],
   "temas": [
@@ -54469,6 +54499,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-101",
+      "Artículo 101. Formulación de reclamaciones."
     ]
   ],
   "tenerla": [
@@ -57939,6 +57975,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "terminando": [
@@ -63671,6 +63719,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-decimoctavo-definicion-de-operador-principal",
+      "Artículo decimoctavo. Definición de operador principal."
     ]
   ],
   "tenerse": [
@@ -65027,6 +65081,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
     ]
   ],
   "telematicamente": [
@@ -68427,6 +68487,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-51",
+      "Artículo 51. Costas del procedimiento."
     ]
   ],
   "telefono": [
@@ -75835,6 +75901,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title3",
+      "articulo-trigesimo-tercero-modificacion-de-la-ley-1-2005-de-",
+      "Artículo trigésimo tercero. Modificación de la Ley 1/20"
     ]
   ],
   "termico": [
@@ -76515,6 +76587,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "tesorero": [
@@ -77099,6 +77177,66 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-38",
+      "Artículo 38. Tesorero."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-57",
+      "Artículo 57. Ejecución del presupuesto."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-22",
+      "Artículo 22. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-24",
+      "Artículo 24. El Presidente y el Vicepresidente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-26",
+      "Artículo 26. Tesorero y Contador."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-32",
+      "Artículo 32. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-33",
+      "Artículo 33. El Presidente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-34",
+      "Artículo 34. Otros cargos de la Comisión Permanente."
     ]
   ],
   "terdecies": [
@@ -78185,6 +78323,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de conservación y transporte."
     ]
   ],
   "temperatura": [
@@ -79847,6 +79991,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación del proyecto de delimitación"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-91",
+      "Artículo 91. Acceso a los servicios de transporte de me"
     ]
   ],
   "teu": [
@@ -80025,6 +80181,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-37",
       "Artículo 37. Fases del proceso selectivo."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la colegiación."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-28",
+      "Artículo 28. El Consejo General y sus funciones."
     ]
   ],
   "temarios": [
@@ -80493,6 +80661,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-9",
+      "Artículo 9. Reserva."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "templo": [
@@ -81897,6 +82083,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "temporero": [
@@ -84111,6 +84303,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-3",
+      "Artículo 3. Retribuciones complementarias."
     ]
   ],
   "telepresencia": [
@@ -85707,6 +85905,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-11",
+      "Artículo 11. Explotación de la infraestructura ferrovia"
     ]
   ],
   "terrenales": [
@@ -89107,6 +89311,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de las donaciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "telefonico": [
@@ -89565,6 +89781,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
+      "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
     ]
   ],
   "temeraria": [
@@ -90379,6 +90601,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-15",
+      "Artículo 15. Administración de sangre y componentes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-21",
+      "Artículo 21. Donación autóloga y autotransfusión."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "terrazas": [
@@ -90575,6 +90827,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "tendidos": [
@@ -90721,6 +90985,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "tendria": [
@@ -91629,6 +91899,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "termotratamientos": [
@@ -92689,6 +92965,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-59",
       "Artículo 59. Inscripción de resoluciones judiciales ext"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-37",
+      "Artículo 37. Régimen general de funcionamiento de los ó"
     ]
   ],
   "testifical": [
@@ -92871,6 +93153,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-23",
+      "Artículo 23. Trámite de audiencia."
     ]
   ],
   "temporaneamente": [
@@ -95107,6 +95395,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
     ]
   ],
   "telegestion": [
@@ -95469,6 +95763,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "telemandado": [
@@ -95911,6 +96217,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso a la formación en especialidades de "
     ]
   ],
   "teleformacion": [
@@ -97739,6 +98051,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "termia": [
@@ -97811,6 +98129,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-17",
       "Artículo 17. Programación horaria final."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "teoricamente": [
@@ -98529,6 +98853,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-23",
       "Artículo 23. Ejercicio de acciones individuales y colec"
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico básico."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
     ]
   ],
   "terapias": [
@@ -99187,6 +99523,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Conceptos de inversión incentivables."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "teniendola": [
@@ -99911,6 +100253,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "tejados": [
@@ -100419,6 +100767,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Evaluación anual de la calidad de las agua"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "telescopicas": [
@@ -102101,6 +102455,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-1988-de-3-de-mayo",
+      "Artículo segundo. Modificación de la Ley 10/1988, de 3 "
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
     ]
   ],
   "telemandos": [

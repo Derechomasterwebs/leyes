@@ -12027,6 +12027,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-31",
       "Artículo 31. Cultura de Defensa."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-73",
+      "Artículo 73. Garantías cuyo coste es objeto de reembols"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-74",
+      "Artículo 74. Determinación del coste de las garantías p"
     ]
   ],
   "solicitudes": [
@@ -32863,6 +32875,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "soporta": [
@@ -36663,6 +36681,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-11",
       "Artículo 11. Participación de la sociedad."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
     ]
   ],
   "solidarias": [
@@ -45383,6 +45419,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Laboratorios."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title6",
+      "art-20",
+      "Artículo 20. Comisión Superior de Retribuciones Militar"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funcionamiento de la Asambl"
     ]
   ],
   "solucionado": [
@@ -53641,6 +53701,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Ayudas generales para la producción de lar"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de valoración."
     ]
   ],
   "sordera": [
@@ -54041,6 +54107,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "sostenimiento": [
@@ -58685,6 +58757,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-14",
+      "Artículo 14. Legitimados para instar el procedimiento d"
     ]
   ],
   "soportara": [
@@ -60029,6 +60107,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Cese, revocación y suspensión de la autoriz"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-55",
+      "Artículo 55. Clases de recompensas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento de la autori"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-75",
+      "Artículo 75. Fase de instrucción del procedimiento de r"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-85",
+      "Artículo 85. Suspensión y revocación de la habilitación"
     ]
   ],
   "sobrevaloracion": [
@@ -60825,6 +60927,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Concentración de riesgos."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-14",
+      "Artículo 14. Legitimados para instar el procedimiento d"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del derecho a la devolución de i"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-135",
+      "Artículo 135. Sección de centros de formación del perso"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-136",
+      "Artículo 136. Sección de centros médicos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "someterlas": [
@@ -60917,6 +61049,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-25",
+      "Artículo 25. Convocatoria."
     ]
   ],
   "sobrepase": [
@@ -63133,6 +63271,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-11",
       "Artículo 11. El pacto de permanencia."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-14",
+      "Artículo 14. Legitimados para instar el procedimiento d"
     ]
   ],
   "solicitarlo": [
@@ -63663,6 +63807,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Garantías."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las medidas alternativas q"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la colegiación."
     ]
   ],
   "societarios": [
@@ -64203,6 +64365,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Gratuidad de las donaciones."
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-9",
+      "Artículo 9. Asistencia Técnica a la Comisión Nacional d"
     ]
   ],
   "sociolaboral": [
@@ -64559,6 +64727,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-11",
+      "Artículo 11. Situaciones posteriores a la extensión."
     ]
   ],
   "solitario": [
@@ -65079,6 +65253,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "solicito": [
@@ -65537,6 +65717,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-35",
+      "Artículo 35. Cuantía de la reclamación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-43",
+      "Artículo 43. Suspensión automática."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-44",
+      "Artículo 44. Suspensión con prestación de otras garantí"
     ]
   ],
   "sondeos": [
@@ -65851,6 +66049,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de fiabilidad y seguridad."
     ]
   ],
   "solicitase": [
@@ -66365,6 +66569,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones de la Dirección General del Inst"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-12",
+      "Artículo 12. Información y confidencialidad."
     ]
   ],
   "solar": [
@@ -66751,6 +66961,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Tarifas y primas para instalaciones de la "
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
+      "Artículo quinto. Definición de las instalaciones del su"
     ]
   ],
   "sobrante": [
@@ -67239,6 +67461,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-67",
       "Artículo 67. Desistimiento y renuncia."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimotercero-salvaguarda-de-los-intereses-de-las-p",
+      "Artículo decimotercero. Salvaguarda de los intereses de"
     ]
   ],
   "soportaron": [
@@ -70443,6 +70671,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Entrega de la Orden de las Artes y las Letr"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-12",
+      "Artículo 12. Toma de posesión."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-49",
+      "Artículo 49. Apertura de curso académico."
     ]
   ],
   "solemnes": [
@@ -75187,6 +75427,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-60-bis",
       "Artículo 60 bis. Actuaciones específicas."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title7",
+      "art-26",
+      "Artículo 26. Creación y fines."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title7",
+      "art-28",
+      "Artículo 28. Información y participación social."
     ]
   ],
   "sobreexplotados": [
@@ -78077,6 +78329,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Instalación subterránea de las redes de se"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "soldaduras": [
@@ -78157,6 +78415,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-110",
       "Artículo 110. Actividades y ocupaciones sujetas a autor"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
     ]
   ],
   "sovietica": [
@@ -80629,6 +80893,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
+      "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
     ]
   ],
   "sostenido": [
@@ -81027,6 +81303,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de fiabilidad y seguridad."
     ]
   ],
   "sostenibiiidad": [
@@ -81165,6 +81447,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-57",
       "Artículo 57. Régimen de personal de los reservistas obl"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "soltero": [
@@ -83011,6 +83299,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-61",
       "Artículo 61. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "sobrevuelo": [
@@ -83333,6 +83627,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "someterlos": [
@@ -83419,6 +83719,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-48",
       "Artículo 48. El Presidente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias de la Junta de Gobierno."
     ]
   ],
   "solventes": [
@@ -84493,6 +84799,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "sobordo": [
@@ -90759,6 +91071,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "sobrenadante": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

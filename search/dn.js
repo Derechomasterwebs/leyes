@@ -589,6 +589,30 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-133",
+      "Artículo 133. La Sección personal ferroviario."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-135",
+      "Artículo 135. Sección de centros de formación del perso"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-136",
+      "Artículo 136. Sección de centros médicos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "dnsh": [

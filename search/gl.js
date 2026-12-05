@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-3",
       "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-15",
+      "Artículo 15. Comisiones de servicio en puestos vacantes"
     ]
   ],
   "globales": [

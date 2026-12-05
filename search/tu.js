@@ -6023,6 +6023,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones del profesorado titular."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
     ]
   ],
   "tutoria": [
@@ -13789,6 +13795,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
     ]
   ],
   "tuviesen": [
@@ -14589,6 +14601,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-89",
       "Artículo 89. Faltas leves."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-7",
+      "Artículo 7. Excedencia."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-9",
+      "Artículo 9. Reserva."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "tutelado": [
@@ -15881,6 +15911,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-83",
       "Artículo 83. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y objeto."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "tumultuosos": [
@@ -16287,6 +16335,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "turisticas": [
@@ -16667,6 +16739,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de las Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y objeto."
     ]
   ],
   "tumbas": [
@@ -17099,6 +17177,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-14",
       "Artículo 14. Procedimiento de solicitud de excepción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "turquesa": [
@@ -18121,6 +18205,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de las Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y objeto."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "tuberia": [
@@ -20953,6 +21067,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen de personal."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "tuy": [
@@ -21239,6 +21359,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Técnicas de reproducción humana asistida."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
     ]
   ],
   "turnada": [

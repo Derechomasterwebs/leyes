@@ -2331,6 +2331,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-59",
       "Artículo 59. Orden del día."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los vocales."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
     ]
   ],
   "rubrica": [
@@ -6719,6 +6731,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-14",
       "Artículo 14. Información a la Comisión Europea."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen de las autorizaciones."
     ]
   ],
   "rumores": [
@@ -8233,6 +8251,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a sectores agrarios en virtud del R"
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "ruecas": [

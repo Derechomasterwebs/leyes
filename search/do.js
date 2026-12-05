@@ -6011,6 +6011,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-31",
       "Artículo 31. Participación en el mercado."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
+      "Artículo sexto. Modificación del Real Decreto 436/2004,"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-decimonoveno-definicion-de-operador-dominante",
+      "Artículo decimonoveno. Definición de operador dominante"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
+      "Artículo vigésimo primero. Racionalización de los coste"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "documentos": [
@@ -14017,6 +14047,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title7",
+      "art-43",
+      "Artículo 43. Aplicación de resultados."
     ]
   ],
   "dotaran": [
@@ -16269,6 +16305,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Profesores asociados y visitantes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "doctora": [
@@ -19659,6 +19707,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-61",
       "Artículo 61. Vehículos adaptados."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
     ]
   ],
   "documental": [
@@ -22235,6 +22295,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Cálculo del período de ocupación cotizada."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "domingo": [
@@ -22369,6 +22435,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "domiciliario": [
@@ -24983,6 +25055,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "dolor": [
@@ -26321,6 +26399,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-33",
+      "Artículo 33. Sala Especial para la Unificación de Doctr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-50",
+      "Artículo 50. Notificaciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
     ]
   ],
   "documentales": [
@@ -27641,6 +27737,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-51",
       "Artículo 51. Boletín de la Ciudad de Madrid y tablón de"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1435/200"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
+      "Artículo vigésimo primero. Racionalización de los coste"
     ]
   ],
   "documentar": [
@@ -28743,6 +28857,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-69",
       "Artículo 69. Control administrativo de la distribución "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
     ]
   ],
   "domiciliados": [
@@ -30173,6 +30299,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
       "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title4",
+      "art-10",
+      "Artículo 10. Órgano competente para la concesión y reti"
     ]
   ],
   "documentaran": [
@@ -31419,6 +31551,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-81",
       "Artículo 81. Terminación."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-5",
+      "Artículo 5. Mandato y cese."
     ]
   ],
   "dominadas": [
@@ -35213,6 +35351,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
     ]
   ],
   "donativos": [
@@ -35533,6 +35683,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-48",
       "Artículo 48. Beneficios fiscales por razón de mecenazgo"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title7",
+      "art-47",
+      "Artículo 47. Recursos económicos."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-43",
+      "Artículo 43. Otras fuentes de financiación."
     ]
   ],
   "documenten": [
@@ -35721,6 +35883,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "dominante": [
@@ -37255,6 +37423,84 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos y confidencialidad."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-8",
+      "Artículo 8. Selección de los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de las donaciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-11",
+      "Artículo 11. Donación de componentes: aféresis."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-21",
+      "Artículo 21. Donación autóloga y autotransfusión."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-26",
+      "Artículo 26. Etiquetado."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-31",
+      "Artículo 31. Locales, material e instrumental."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-33",
+      "Artículo 33. Documentación y registro."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación del Sistema nacional para la segu"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title8",
+      "art-42",
+      "Artículo 42. Trazabilidad."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "domestica": [
@@ -38159,6 +38405,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso por los ciudadanos a los servicios "
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-50",
+      "Artículo 50. Notificaciones."
     ]
   ],
   "doctrinal": [
@@ -38185,6 +38437,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "dotarlos": [
@@ -40325,6 +40583,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
+      "Artículo vigésimo tercero. Modificación de los límites "
     ]
   ],
   "dominada": [
@@ -40429,6 +40693,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
+      "Artículo vigésimo tercero. Modificación de los límites "
     ]
   ],
   "doctorados": [
@@ -40655,6 +40925,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "doctoras": [
@@ -44953,6 +45229,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos y confidencialidad."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-6",
+      "Artículo 6. Información a facilitar a los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-7",
+      "Artículo 7. Información a solicitar a los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-8",
+      "Artículo 8. Selección de los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento de donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-22",
+      "Artículo 22. Información."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-23",
+      "Artículo 23. Criterios de exclusión para donaciones aut"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-31",
+      "Artículo 31. Locales, material e instrumental."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-33",
+      "Artículo 33. Documentación y registro."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-38",
+      "Artículo 38. Comisión Nacional de Hemoterapia."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title8",
+      "art-41",
+      "Artículo 41. Sistema de hemovigilancia."
     ]
   ],
   "dote": [
@@ -46223,6 +46571,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "dops": [
@@ -48755,6 +49109,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-46",
       "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-8",
+      "Artículo 8. Selección de los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-33",
+      "Artículo 33. Documentación y registro."
     ]
   ],
   "dolores": [
@@ -50197,6 +50563,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-61",
       "Artículo 61. Carácter de las condecoraciones y tratamie"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de altruismo."
     ]
   ],
   "donarse": [
@@ -51093,6 +51465,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-9",
       "Artículo 9. Caracterización del agente causante del dañ"
+    ]
+  ],
+  "donadores": [
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-56",
+      "Artículo 56. Recursos económicos."
     ]
   ]
 };

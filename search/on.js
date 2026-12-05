@@ -3247,6 +3247,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico básico."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "ondeara": [
@@ -3667,6 +3685,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
     ]
   ],
   "onobrychis": [
@@ -3869,6 +3899,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "ondulada": [
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ]
 };

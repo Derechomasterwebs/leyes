@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2004-21421 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2004-21421"] = {
+  "idBoe": "BOE-A-2004-21421",
+  "titulo": "Ley 1/2004, de 21 de diciembre, de Horarios Comerciales.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20041221",
+  "fechaPublicacion": "20041222",
+  "fechaVigencia": "20050101",
+  "fechaActualizacionBoe": "20251218T204034Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2004/12/21/1",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Libertad de horarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-21421/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Competencias autonómicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-21421/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Horario global.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-21421/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Domingos y festivos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-21421/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Establecimientos con régimen especial de horarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-21421/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Régimen sancionador.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-21421/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -10053,6 +10053,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-28",
       "Artículo 28. Derecho de negociación y de acción colecti"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -11027,6 +11033,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-15",
       "Artículo 15. Misiones."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal militar que participe en operacio"
     ]
   ],
   "huelgas": [
@@ -12631,6 +12649,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "humillen": [
@@ -14703,6 +14727,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido del acuerdo de incoación y su no"
     ]
   ],
   "huecos": [

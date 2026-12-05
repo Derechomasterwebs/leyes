@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
     ]
+  ],
+  "rra": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

@@ -14775,6 +14775,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas, conjuntos y equipos para procedi"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
     ]
   ],
   "agilidad": [
@@ -17179,6 +17185,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-40",
+      "Artículo 40. Ejecución de las sanciones."
     ]
   ],
   "agrupacion": [
@@ -21273,6 +21285,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Reglas aplicables a los cálculos necesarios"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
     ]
   ],
   "agravamiento": [
@@ -22141,6 +22159,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Sujetos de la relación laboral especial."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "agiles": [
@@ -22427,6 +22451,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Reglas aplicables a los cálculos necesarios"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agilizacion": [
@@ -27445,6 +27475,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción del derecho a la protección."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "agresion": [
@@ -27753,6 +27789,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-16",
       "Artículo 16. Tipos de operaciones."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "agrupado": [
@@ -27973,6 +28015,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-107",
       "Artículo 107. Recurso contencioso-administrativo."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos corporativos."
     ]
   ],
   "agregarla": [
@@ -30115,6 +30163,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-15",
       "Artículo 15. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-75",
+      "Artículo 75. Fase de instrucción del procedimiento de r"
     ]
   ],
   "agrarios": [
@@ -31313,6 +31367,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos corporativos."
     ]
   ],
   "agruparan": [
@@ -31489,6 +31549,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Caracterización de las demandas de agua."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-41",
+      "Artículo 41. Denominación de las comisiones."
     ]
   ],
   "agilizara": [
@@ -34959,6 +35025,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-161",
       "Artículo 161. Criterios para la determinación de la san"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
     ]
   ],
   "agroforestales": [

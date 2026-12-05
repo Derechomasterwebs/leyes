@@ -1551,6 +1551,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-74",
       "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-27",
+      "Artículo 27. Distancias."
     ]
   ],
   "oceanografia": [
@@ -3441,6 +3453,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-74",
       "Artículo 74. Plazo para el ejercicio de las acciones de"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "octubre": [
@@ -4915,6 +4945,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-30",
       "Artículo 30. Competencias del Ayuntamiento de Barcelona"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "ocasion": [
@@ -6449,6 +6485,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "ocupada": [
@@ -7003,6 +7045,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de las rentas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "ocasione": [
@@ -7833,6 +7881,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen económico."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-27",
+      "Artículo 27. Distancias."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
     ]
   ],
   "ocupabilidad": [
@@ -15063,6 +15129,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "ocurra": [
@@ -15293,6 +15365,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestor del túnel."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación del discurso."
     ]
   ],
   "octavo": [
@@ -18903,6 +18981,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-22",
       "Artículo 22. Confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "ocurridas": [
@@ -20041,6 +20125,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-63",
       "Artículo 63. Traslado por causa de violencia sobre la m"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "oculten": [
@@ -22465,6 +22555,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-61",
       "Artículo 61. Financiación de la rehabilitación de vivie"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
     ]
   ],
   "ocde": [
@@ -23069,6 +23165,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "ocultas": [
@@ -23495,6 +23597,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
     ]
   ],
   "octiesdecies": [
@@ -26825,6 +26933,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-78",
       "Artículo 78. Iniciación."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "ocurrido": [
@@ -27313,6 +27427,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-32",
       "Artículo 32. Limitaciones del ámbito temporal de la gar"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Empresa ferroviaria."
     ]
   ],
   "octanaje": [
@@ -29715,6 +29835,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14",
       "Artículo 14. Escala temporal del daño."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de determinación de la línea"
     ]
   ],
   "oct": [

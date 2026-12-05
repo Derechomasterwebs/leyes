@@ -5635,6 +5635,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición de las Unidades de Apoyo a la A"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del procedimiento."
     ]
   ],
   "equidad": [
@@ -6581,6 +6587,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo de Consumidores y Usu"
     ]
   ],
   "equivalgan": [
@@ -6777,6 +6789,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las medidas alternativas q"
     ]
   ],
   "eqar": [
@@ -9831,6 +9849,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-22",
       "Artículo 22. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-96",
+      "Artículo 96. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-99",
+      "Artículo 99. Acceso de los usuarios."
     ]
   ],
   "equipamiento": [
@@ -13959,6 +14001,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-2",
+      "Artículo 2. Retribuciones básicas."
     ]
   ],
   "equiparable": [
@@ -16145,6 +16193,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-88",
+      "Artículo 88. Responsabilidad de la empresa ferroviaria."
     ]
   ],
   "equipan": [
@@ -17439,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las medidas alternativas q"
     ]
   ],
   "equinoccial": [
@@ -17855,6 +17927,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "equiparse": [
@@ -19403,6 +19481,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-1",
       "Artículo 1. Concepto y ámbito de los incentivos regiona"
+    ]
+  ],
+  "equipamien": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

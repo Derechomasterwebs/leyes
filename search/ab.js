@@ -6519,6 +6519,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitudes de ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "abandonado": [
@@ -6983,6 +6989,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-21",
       "Artículo 21. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
     ]
   ],
   "abandono": [
@@ -22701,6 +22713,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10. Procesos electorales y de referéndum."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-33",
+      "Artículo 33. Funcionamiento."
     ]
   ],
   "abonada": [
@@ -26879,6 +26897,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Transformación de los incentivos regionale"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-35",
+      "Artículo 35. Cuantía de la reclamación."
     ]
   ],
   "abarcar": [
@@ -31789,6 +31813,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-25",
       "Artículo 25. De la ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-7",
+      "Artículo 7. Baja colegial por morosidad."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "abstractas": [
@@ -32015,6 +32051,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-21",
       "Artículo 21. Relaciones con el Tesoro Público."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-8",
+      "Articulo 8. Puesta en funcionamiento de la infraestruct"
     ]
   ],
   "abonarsele": [
@@ -32667,6 +32709,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones generales."
     ]
   ],
   "abonables": [
@@ -34171,6 +34219,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-21",
       "Artículo 21. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-32",
+      "Artículo 32. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-35",
+      "Artículo 35. Cuantía de la reclamación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-41",
+      "Artículo 41. Garantías de la suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-64",
+      "Artículo 64. Reclamaciones económico-administrativas qu"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-65",
+      "Artículo 65. Procedimiento abreviado."
     ]
   ],
   "abusivo": [
@@ -35657,6 +35741,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-52",
+      "Artículo 52. Envío del expediente administrativo objeto"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "absolutoria": [
@@ -37959,6 +38055,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-32",
+      "Artículo 32. Sistema de calidad."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Administrador "
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "abreviados": [
@@ -38781,6 +38907,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-106",
       "Artículo 106. Nulidad."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-59",
+      "Artículo 59. Actos nulos de pleno derecho y actos anula"
     ]
   ],
   "abastezca": [
@@ -39955,6 +40087,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la regulación del convenio "
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
     ]
   ],
   "abogadas": [
@@ -41071,6 +41209,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de colegiado."
     ]
   ],
   "abrazaderas": [
@@ -41561,6 +41705,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-60-bis",
       "Artículo 60 bis. Actuaciones específicas."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-7",
+      "Artículo 7. Resultados."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-5",
+      "Artículo 5. Contaminación de las aguas subterráneas."
     ]
   ],
   "absolvire": [
@@ -42029,6 +42185,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "abordando": [
@@ -45063,6 +45225,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "abortos": [

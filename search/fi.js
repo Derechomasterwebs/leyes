@@ -48801,6 +48801,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-5",
       "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenedores fabricados en otros Estados mi"
     ]
   ],
   "firmado": [
@@ -51977,6 +51989,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-55",
       "Artículo 55. Incorporación y activación de reservistas "
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-34",
+      "Artículo 34. Actas de las sesiones."
     ]
   ],
   "fijo": [
@@ -56727,6 +56745,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación de instalaciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-18",
+      "Artículo 18. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-77",
+      "Artículo 77. Tramitación."
     ]
   ],
   "finiquito": [
@@ -57995,6 +58025,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-22",
       "Artículo 22. Competencia en relación con las diversas s"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
     ]
   ],
   "finaliza": [
@@ -62541,6 +62589,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-62",
       "Artículo 62. Convocatoria de Juntas extraordinarias."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-25",
+      "Artículo 25. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-duodecimo-procedimiento-de-ejecucion-de-las-garanti",
+      "Artículo duodécimo. Procedimiento de ejecución de las g"
     ]
   ],
   "fiscalizacion": [
@@ -64783,6 +64849,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-28",
       "Artículo 28. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-15",
+      "Artículo 15. Presentación y tramitación de las quejas y"
     ]
   ],
   "fiscalizador": [
@@ -67671,6 +67743,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-76",
       "Artículo 76. Tesorería Municipal."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-73",
+      "Artículo 73. Garantías cuyo coste es objeto de reembols"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-74",
+      "Artículo 74. Determinación del coste de las garantías p"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-74",
+      "Artículo 74. Expediente de revocación de la licencia."
     ]
   ],
   "firman": [
@@ -69867,6 +69957,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-14",
+      "Artículo 14. Intercambio de datos con el administrador "
     ]
   ],
   "fiabilidad": [
@@ -73357,6 +73453,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen Electoral de la Junta de Gobierno."
     ]
   ],
   "fidelizacion": [
@@ -73617,6 +73719,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-6",
+      "Artículo 6. Apertura de cuenta."
     ]
   ],
   "fincas": [
@@ -77243,6 +77351,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-39",
       "Artículo 39. Información sobre rectificaciones del suje"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-50",
+      "Artículo 50. Notificaciones."
     ]
   ],
   "figurado": [
@@ -78971,6 +79085,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-10",
+      "Artículo 10. Reintegro."
     ]
   ],
   "finca": [
@@ -82263,6 +82389,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Competencias del órgano de representación "
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-6",
+      "Artículo 6. Apertura de cuenta."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios oficiales."
     ]
   ],
   "filatelico": [
@@ -82395,6 +82533,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
       "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-41",
+      "Artículo 41. Denominación de las comisiones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-42",
+      "Artículo 42. Denominación de las secciones."
     ]
   ],
   "fijandose": [
@@ -82553,6 +82703,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "finalizada": [
@@ -85285,6 +85441,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-24",
       "Artículo 24. La responsabilidad disciplinaria de los ab"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "ficticios": [
@@ -86297,6 +86471,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
     ]
   ],
   "fijase": [
@@ -88123,6 +88303,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Del contenido de la función interventora."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-57",
+      "Artículo 57. Ejecución del presupuesto."
     ]
   ],
   "filtro": [
@@ -89461,6 +89647,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos adicionales."
     ]
   ],
   "fisiologicas": [
@@ -90791,6 +90983,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Validez de los RCE y URE a efectos de cumpl"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructura."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares de cuenta."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-8",
+      "Artículo 8. Cierre de cuentas."
     ]
   ],
   "fideicomitente": [
@@ -93783,6 +93993,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Articulo 27. Mozos Arrumbadores"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "firmarla": [
@@ -97147,6 +97363,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "fig": [

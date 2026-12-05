@@ -3365,6 +3365,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "clase": [
@@ -12387,6 +12393,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-15",
+      "Artículo 15. Presentación y tramitación de las quejas y"
     ]
   ],
   "clases": [
@@ -18057,6 +18069,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos de los administradores de las s"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "clave": [
@@ -19323,6 +19341,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-15",
+      "Artículo 15. Defectos importantes en contenedores de cu"
     ]
   ],
   "clasificaciones": [
@@ -22505,6 +22535,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito y contenido de los códigos."
     ]
   ],
   "claro": [
@@ -23173,6 +23209,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido del pliego de cargos y proposici"
     ]
   ],
   "clinicos": [
@@ -25297,6 +25339,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-18",
       "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-40",
+      "Artículo 40. Comités de transfusión."
     ]
   ],
   "cliches": [
@@ -29029,6 +29077,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-12",
       "Artículo 12. Bonificaciones por la utilización de línea"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-61",
+      "Artículo 61. Clases de actividad de las empresas ferrov"
     ]
   ],
   "clasifiquen": [
@@ -30501,6 +30555,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-58",
       "Artículo 58. Régimen de los reservistas obligatorios qu"
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
     ]
   ],
   "clausuraran": [
@@ -30709,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo segundo. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "clausurar": [
@@ -32369,6 +32441,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ]
+  ],
+  "clerigo": [
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ]
+  ],
+  "clasi": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

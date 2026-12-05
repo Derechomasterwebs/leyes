@@ -1485,6 +1485,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "lograr": [
@@ -2701,6 +2707,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de la Presidencia del Go"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos de funcionamiento."
     ]
   ],
   "localizada": [
@@ -13083,6 +13095,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "lograre": [
@@ -13273,6 +13291,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-19",
       "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
     ]
   ],
   "longitudinal": [
@@ -15173,6 +15197,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "losas": [
@@ -15193,6 +15223,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "locomotora": [
@@ -16727,6 +16763,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "longitudes": [

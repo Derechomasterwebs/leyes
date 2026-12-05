@@ -783,6 +783,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "gire": [
@@ -1307,6 +1313,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación, instrucción e impulso del proce"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades de Enfermería."
     ]
   ],
   "ginecologia": [
@@ -1669,6 +1681,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-18",
       "Artículo 18. Derecho de asilo."
+    ],
+    [
+      "BOE-A-2005-17345",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "ginecologicas": [
@@ -2161,6 +2185,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "gibraltar": [
@@ -2857,6 +2887,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-76",
       "Artículo 76. Tesorería Municipal."
+    ]
+  ],
+  "gitanos": [
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ]
 };

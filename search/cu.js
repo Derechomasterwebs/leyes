@@ -10031,6 +10031,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-6",
+      "Artículo 6. Apertura de cuenta."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-32",
+      "Artículo 32. Traslado al interesado para formular alega"
     ]
   ],
   "cuenten": [
@@ -25343,6 +25355,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-35",
       "Artículo 35. Causas de denegación, suspensión o revocac"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "cualitativa": [
@@ -28159,6 +28177,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos frescos y perecederos."
     ]
   ],
   "cubierto": [
@@ -32601,6 +32625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-5",
+      "Artículo 5. Actos de subsanación y preparación del proc"
     ]
   ],
   "cumpliendo": [
@@ -43909,6 +43939,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de las convalidaciones o exen"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "cuentan": [
@@ -48695,6 +48731,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras retribuciones e indemnizaciones."
     ]
   ],
   "culminara": [
@@ -49337,6 +49379,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-20",
       "Artículo 20. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-100",
+      "Artículo 100. Formalidades."
     ]
   ],
   "cumplimentacion": [
@@ -51557,6 +51605,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-15",
+      "Artículo 15. Presentación y tramitación de las quejas y"
     ]
   ],
   "cumplimentados": [
@@ -51823,6 +51877,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-74",
       "Artículo 74. Medicamentos destinados al tratamiento de "
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ],
   "cuantificables": [
@@ -53353,6 +53413,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-29",
       "Artículo 29. Garantías de eficacia."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-30",
+      "Artículo 30. Requisitos del personal sanitario."
     ]
   ],
   "cumpliran": [
@@ -58117,6 +58183,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Otorgamiento de los títulos habilitantes."
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico básico."
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido mínimo del Reglamento técnico y d"
     ]
   ],
   "cubrira": [
@@ -60885,6 +60975,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. La interoperabilidad como cualidad integral"
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de trabajo."
     ]
   ],
   "culpa": [
@@ -66299,6 +66395,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-82",
       "Artículo 82. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-35",
+      "Artículo 35. El Secretario General."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-26",
+      "Artículo 26. El Secretario."
     ]
   ],
   "cuadros": [
@@ -66841,6 +66949,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "cuantitativos": [
@@ -70211,6 +70325,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "custodiara": [
@@ -70447,6 +70573,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-34",
+      "Artículo 34. Secretario General."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-38",
+      "Artículo 38. Tesorero."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-20",
+      "Artículo 20. Adopción de acuerdos."
     ]
   ],
   "cualitativos": [
@@ -71145,6 +71289,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Disposiciones comunes a las operaciones in"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-7",
+      "Artículo 7. Programas de formación."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-4",
+      "Artículo 4. Elementos de la supervisión adicional."
     ]
   ],
   "culmina": [
@@ -74519,6 +74675,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-98",
       "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title10",
+      "art-62",
+      "Artículo 62. Disolución del colegio."
     ]
   ],
   "curador": [
@@ -76243,6 +76405,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos técnicos que deben cumplir las "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-96",
+      "Artículo 96. Derechos de los usuarios."
     ]
   ],
   "cuantifique": [
@@ -77885,6 +78053,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación del discurso."
     ]
   ],
   "curva": [
@@ -78073,6 +78247,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-12",
       "Artículo 12. Cálculos."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "cursara": [
@@ -78603,6 +78783,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-10",
       "Artículo 10. Libramientos a las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-19",
+      "Artículo 19. Convocatoria y quórum del Consejo de Admin"
     ]
   ],
   "cuantitativas": [
@@ -78875,6 +79061,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenido del CTE."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición."
     ]
   ],
   "cualitativas": [
@@ -79075,6 +79267,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenido del CTE."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición."
     ]
   ],
   "cumplimente": [
@@ -81595,6 +81793,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-64",
       "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Comisión Permanente."
     ]
   ],
   "cumpliera": [
@@ -82323,6 +82533,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-92",
+      "Artículo 92. El título de transporte."
     ]
   ],
   "curve": [
@@ -86981,6 +87197,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Locales."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ],
   "cumplidamente": [
@@ -87785,6 +88007,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-32",
+      "Artículo 32. Provisión en los supuestos de ceses o vaca"
     ]
   ],
   "cubre": [
@@ -88177,6 +88405,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-7",
       "Artículo 7. Residencia superior a tres meses de ciudada"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
     ]
   ],
   "custodiaran": [
@@ -92073,6 +92307,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "cubrirla": [
@@ -92087,6 +92327,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Recepción de nuevos académicos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación del discurso."
     ]
   ],
   "cuidadora": [
@@ -92429,6 +92675,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-7",
+      "Artículo 7. Sede."
     ]
   ],
   "cuantificada": [
@@ -95115,6 +95367,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "cultivado": [
@@ -95449,6 +95707,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-49",
       "Artículo 49. Nuevas especies."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento de donantes."
     ]
   ],
   "cultivada": [
@@ -99219,6 +99483,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-99",
       "Artículo 99. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-20",
+      "Artículo 20. Seguridad del plasma."
     ]
   ],
   "cultivando": [
@@ -99731,6 +100007,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-58",
+      "Artículo 58. Bienes de la Academia."
     ]
   ],
   "cubicados": [
@@ -104055,6 +104337,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "culminan": [
@@ -104211,6 +104499,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-9",
       "Artículo 9. Generalidades."
+    ]
+  ],
+  "cumplimentarlos": [
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-101",
+      "Artículo 101. Formulación de reclamaciones."
     ]
   ]
 };

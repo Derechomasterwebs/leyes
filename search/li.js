@@ -5665,6 +5665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-19",
       "Artículo 19. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2005-654",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "libremente": [
@@ -17261,6 +17267,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Entidades y talleres que pueden ser autori"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
     ]
   ],
   "libertades": [
@@ -18477,6 +18489,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-26",
       "Artículo 26. Notificación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-6",
+      "Artículo 6. Información a remitir a los servicios del e"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos de funcionamiento."
     ]
   ],
   "listado": [
@@ -26853,6 +26889,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-12",
       "Artículo 12. Mapas estratégicos de ruido limítrofes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones de los centros de transfusión."
     ]
   ],
   "litigios": [
@@ -28251,6 +28293,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-43",
+      "Artículo 43. Composición."
     ]
   ],
   "limiten": [
@@ -29141,6 +29207,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-51",
       "Artículo 51. Actuaciones de comprobación e investigació"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "liquidador": [
@@ -29467,6 +29539,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-379",
       "Artículo 379. Poder de representación."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de los conceptos empleados."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-7",
+      "Artículo 7. Ley aplicable. Regla general."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos y publicidad en España de la adopc"
     ]
   ],
   "liquidables": [
@@ -29673,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-70",
       "Artículo 70. Suministro de información por la Dirección"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
     ]
   ],
   "liquidado": [
@@ -30125,6 +30221,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
     ]
   ],
   "limitativo": [
@@ -37551,6 +37653,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-52",
       "Artículo 52. Gases medicinales."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-decimoctavo-definicion-de-operador-principal",
+      "Artículo decimoctavo. Definición de operador principal."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-decimonoveno-definicion-de-operador-dominante",
+      "Artículo decimonoveno. Definición de operador dominante"
     ]
   ],
   "liquidarlos": [
@@ -38311,6 +38425,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
     ]
   ],
   "liquidadores": [
@@ -43191,6 +43311,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-15",
       "Artículo 15. Normas aplicables a la solución del litigi"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del nombramiento de la administraci"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-20",
+      "Artículo 20. Acreditación del nombramiento de las perso"
     ]
   ],
   "ligada": [
@@ -46765,6 +46897,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-22",
       "Artículo 22. Publicación de la oferta por el oferente."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title10",
+      "art-62",
+      "Artículo 62. Disolución del colegio."
     ]
   ],
   "liberales": [
@@ -48853,6 +48991,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "lingotes": [
@@ -51085,6 +51229,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "liquidadas": [
@@ -52633,6 +52795,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-58-bis",
       "Artículo 58 bis. Composición integra del expediente adm"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "limitativas": [
@@ -56271,6 +56445,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios objetivos de otorgamiento de la s"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "libramientos": [
@@ -56801,6 +56981,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. La Subdirección General de Gestión Financie"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguimiento de los ingresos y fondos pendie"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-7",
+      "Artículo 7. Transferencia de fondos de los servicios de"
     ]
   ],
   "librados": [
@@ -56989,6 +57199,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-11",
       "Artículo 11. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
     ]
   ],
   "limita": [
@@ -57393,6 +57609,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Empresa ferroviaria."
     ]
   ],
   "limpias": [
@@ -58027,6 +58249,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-12",
+      "Artículo 12. Información y confidencialidad."
     ]
   ],
   "ligas": [
@@ -59177,6 +59405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-76",
       "Artículo 76. Patrimonio mínimo de los fondos de inversi"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "liquidable": [
@@ -59959,6 +60193,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-59",
       "Artículo 59. Escala autonómica o complementaria del Imp"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "liquidaran": [
@@ -60429,6 +60669,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title7",
+      "art-21",
+      "Artículo 21. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-42",
+      "Artículo 42. Efectos de la concesión o de la denegación"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "litigiosos": [
@@ -61949,6 +62213,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2005-9877",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-c",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "libren": [
@@ -62279,6 +62549,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
       "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "limito": [
@@ -63547,6 +63823,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-19",
       "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
+      "Artículo tercero. Modificación de los tipos impositivos"
     ]
   ],
   "ligaduras": [
@@ -65453,6 +65735,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "line": [
@@ -66103,6 +66391,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo segundo. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la colegiación."
     ]
   ],
   "liberaliza": [
@@ -68253,6 +68547,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen jurídico de los consumidores con de"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-decimo-instalacion-de-elementos-de-control-de-poten",
+      "Artículo décimo. Instalación de elementos de control de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-consumidores-cualificados",
+      "Artículo trigésimo. Consumidores cualificados."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
+      "Artículo trigésimo segundo. Regulación de cambio de sum"
     ]
   ],
   "litorales": [

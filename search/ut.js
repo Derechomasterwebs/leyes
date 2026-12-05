@@ -15359,6 +15359,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-45",
       "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos adicionales."
     ]
   ],
   "utensilios": [
@@ -18183,6 +18189,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title20",
       "art-384",
       "Artículo 384."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "utif": [

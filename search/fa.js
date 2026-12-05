@@ -8709,6 +8709,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "facultada": [
@@ -9269,6 +9281,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Honores y recompensas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "facturar": [
@@ -9535,6 +9553,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-18",
       "Artículo 18. Retribuciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
     ]
   ],
   "facultativo": [
@@ -13607,6 +13637,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "facultado": [
@@ -14467,6 +14509,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-comprobacion-de-datos-de-identidad-en-los-pro",
       "Artículo único. Comprobación de datos de identidad en l"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-45",
+      "Artículo 45. Inspección y medidas de control."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-41",
+      "Artículo 41. Administración de las infraestructuras fer"
     ]
   ],
   "faciliten": [
@@ -28565,6 +28625,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos adicionales."
     ]
   ],
   "facilitado": [
@@ -31501,6 +31567,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "facultativa": [
@@ -32325,6 +32403,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-47",
+      "Artículo 47. Designación de Delegados."
     ]
   ],
   "facultadas": [
@@ -32681,6 +32765,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de los conceptos empleados."
     ]
   ],
   "fabricacion": [
@@ -43641,6 +43737,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Relación nacional de productores y laborat"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "favoritismo": [
@@ -47437,6 +47539,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Constitución de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "favorecera": [
@@ -48553,6 +48667,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "facturacion": [
@@ -51499,6 +51619,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-17",
       "Artículo 17. Presentación de la oferta."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "facture": [
@@ -55907,6 +56045,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-88",
       "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-85",
+      "Artículo 85. Suspensión y revocación de la habilitación"
     ]
   ],
   "farmaceuticas": [
@@ -56443,6 +56593,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "faltando": [
@@ -57181,6 +57337,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Verificación."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "facilitados": [
@@ -59671,6 +59833,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-724",
+      "title1",
+      "articulo-unico-aprobacion-del-protocolo",
+      "Artículo único. Aprobación del Protocolo."
     ]
   ],
   "falsedades": [
@@ -59871,6 +60039,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "facultara": [
@@ -60137,6 +60311,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-6",
       "Artículo 6. Competencias de producción cartográfica."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-80",
+      "Artículo 80. Título habilitante necesario para solicita"
     ]
   ],
   "facilitan": [
@@ -60971,6 +61157,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-135",
+      "Artículo 135. Sección de centros de formación del perso"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-136",
+      "Artículo 136. Sección de centros médicos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "farmacologicos": [
@@ -61825,6 +62029,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-83",
       "Artículo 83. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ],
   "fallecimientos": [
@@ -63633,6 +63843,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fabricación y puesta en el mercado de aceit"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
     ]
   ],
   "fabricados": [
@@ -64699,6 +64915,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "fallido": [
@@ -66073,6 +66295,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
     ]
   ],
   "facturando": [
@@ -66105,6 +66333,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-39",
       "Artículo 39. Facturación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "facturada": [
@@ -66167,6 +66401,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Cálculo."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "facturadas": [
@@ -66235,6 +66475,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-16",
       "Artículo 16. Dispensación y facturación de las recetas "
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "facturado": [
@@ -66501,6 +66747,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-16",
       "Artículo 16. Dispensación y facturación de las recetas "
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
     ]
   ],
   "faltan": [
@@ -66655,6 +66913,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "farmacologico": [
@@ -67225,6 +67489,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10. Excepciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "fabrique": [
@@ -72383,6 +72659,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. De los derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-28",
+      "Artículo 28. El Consejo General y sus funciones."
     ]
   ],
   "factibilidad": [
@@ -73593,6 +73881,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-53",
       "Artículo 53. Farmacovigilancia y obligación de declarar"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
     ]
   ],
   "farmacologos": [
@@ -74453,6 +74747,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-10",
       "Artículo 10. Exigencias básicas de seguridad estructura"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "farming": [
@@ -74917,6 +75217,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title13",
       "art-251",
       "Artículo 251."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "faxes": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2005-6308 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2005-6308"] = {
+  "idBoe": "BOE-A-2005-6308",
+  "titulo": "Real Decreto 364/2005, de 8 de abril, por el que se regula el cumplimiento alternativo con carácter excepcional de la cuota de reserva en favor de los trabajadores con discapacidad.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20050408",
+  "fechaPublicacion": "20050420",
+  "fechaVigencia": "20050421",
+  "fechaActualizacionBoe": "20251218T210456Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2005/04/08/364",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Cumplimiento alternativo de la obligación de reserva de plantilla en favor de los trabajadores con discapacidad. Supuestos excepcionales para la exención.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-6308/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Medidas alternativas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-6308/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Determinación de las medidas alternativas que se deban adoptar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-6308/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Obligaciones de los centros especiales de empleo y de las fundaciones y asociaciones de utilidad pública.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-6308/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Seguimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-6308/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Competencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-6308/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

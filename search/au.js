@@ -21493,6 +21493,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Procedimientos de recaudación y embargo."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-15",
+      "Artículo 15. Clases de funciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-19",
+      "Artículo 19. Autoorganización."
     ]
   ],
   "autoempleo": [
@@ -33551,6 +33563,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
     ]
   ],
   "aulas": [
@@ -35239,6 +35263,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Normas de diseño, construcción y mantenimie"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-14",
+      "Artículo 14. Intercambio de datos con el administrador "
     ]
   ],
   "auxiliar": [
@@ -37299,6 +37329,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos y confidencialidad."
     ]
   ],
   "automaticamente": [
@@ -40719,6 +40755,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-100",
       "Artículo 100. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-67",
+      "Artículo 67. Documentación justificativa de la capacida"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Conservación de eficacia de la licencia de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-83",
+      "Artículo 83. Solicitud de la habilitación."
     ]
   ],
   "autoricen": [
@@ -43183,6 +43237,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de incorporación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación del ejercicio profesional."
     ]
   ],
   "autentican": [
@@ -45321,6 +45387,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-39-bis",
       "Artículo 39 bis. Relaciones de puestos de los servicios"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "autorizante": [
@@ -46183,6 +46255,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "aumentar": [
@@ -48289,6 +48367,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-265",
       "Artículo 265. Competencia para el nombramiento de audit"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
     ]
   ],
   "automoviles": [
@@ -49613,6 +49697,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-primero-excepcion-a-la-obligacion-de-acce",
+      "Artículo trigésimo primero. Excepción a la obligación d"
     ]
   ],
   "auditores": [
@@ -50619,6 +50709,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Cuestión prejudicial."
     ]
   ],
   "autores": [
@@ -54411,6 +54525,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-42",
       "Artículo 42. La autoliquidación en tributos locales."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-14",
+      "Artículo 14. Legitimados para instar el procedimiento d"
     ]
   ],
   "autoturismos": [
@@ -55147,6 +55267,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-22",
       "Artículo 22. Del funcionamiento del Pleno y las Comisio"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del nombramiento de la administraci"
     ]
   ],
   "autorizase": [
@@ -55955,6 +56081,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "autorizo": [
@@ -60359,6 +60497,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title6",
+      "art-23",
+      "Artículo 23. Reconocimiento a la excelencia."
     ]
   ],
   "autosuficiencia": [
@@ -60445,6 +60601,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-35",
+      "Artículo 35. Red nacional de centros y servicios de tra"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación del Sistema nacional para la segu"
     ]
   ],
   "automatizacion": [
@@ -64199,6 +64367,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "autorizandose": [
@@ -64279,6 +64459,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "auditable": [
@@ -65661,6 +65847,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-18",
       "Artículo 18. El libro del residente. Concepto, caracter"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
     ]
   ],
   "automatizado": [
@@ -69255,6 +69447,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
     ]
   ],
   "auricular": [
@@ -70689,6 +70887,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-23",
+      "Artículo 23. Criterios de exclusión para donaciones aut"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-25",
+      "Artículo 25. Análisis de las donaciones autólogas."
     ]
   ],
   "autoprohibicion": [
@@ -71069,6 +71279,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-67",
       "Artículo 67. Otra documentación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación del ejercicio profesional."
     ]
   ],
   "automotrices": [
@@ -71251,6 +71467,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Prescripciones generales sobre los represe"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-15",
+      "Artículo 15. Presentación y tramitación de las quejas y"
     ]
   ],
   "automovilisticos": [
@@ -72107,6 +72329,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-15",
       "Artículo 15. Autoevaluaciones periódicas."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
     ]
   ],
   "auspiciados": [
@@ -72275,6 +72509,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-34",
       "Artículo 34. Intercambios de energía."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "automatas": [
@@ -72683,6 +72923,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-27",
       "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-22",
+      "Artículo 22. Información."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-23",
+      "Artículo 23. Criterios de exclusión para donaciones aut"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-24",
+      "Artículo 24. Identificación de la donación autóloga."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-26",
+      "Artículo 26. Etiquetado."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-27",
+      "Artículo 27. Destino."
     ]
   ],
   "auxiliandole": [
@@ -72823,6 +73093,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-27",
       "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-21",
+      "Artículo 21. Donación autóloga y autotransfusión."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-24",
+      "Artículo 24. Identificación de la donación autóloga."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-26",
+      "Artículo 26. Etiquetado."
     ]
   ],
   "autologo": [
@@ -73299,6 +73587,28 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ]
+  ],
+  "autotransfusion": [
+    [
+      "BOE-A-2005-15514",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-21",
+      "Artículo 21. Donación autóloga y autotransfusión."
+    ]
+  ],
+  "autoevaluadas": [
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
     ]
   ]
 };

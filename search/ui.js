@@ -403,6 +403,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ]
 };

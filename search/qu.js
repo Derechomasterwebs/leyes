@@ -9747,6 +9747,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-26",
+      "Artículo 26. Celebración de las sesiones."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-19",
+      "Artículo 19. Convocatoria y quórum del Consejo de Admin"
     ]
   ],
   "quejas": [
@@ -16575,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "quebrantos": [
@@ -20345,6 +20363,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-18",
       "Artículo 18. Notificación de la solicitud."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-39",
+      "Artículo 39. Supuestos de suspensión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-48",
+      "Artículo 48. Obtención de copias certificadas."
     ]
   ],
   "quaterdecies": [
@@ -21123,6 +21159,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-21",
       "Artículo 21. Identificación del material de multiplicac"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-6",
+      "Artículo 6. Apertura de cuenta."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del nombramiento de la administraci"
     ]
   ],
   "quisiera": [
@@ -23525,6 +23573,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-33",
       "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-6",
+      "Artículo 6. Niveles genéricos de referencia."
     ]
   ],
   "quimico": [
@@ -25399,6 +25453,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades de Enfermería."
     ]
   ],
   "quirurgicas": [
@@ -25765,6 +25825,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-septimo-creacion-de-una-base-de-datos-de-d",
+      "Artículo vigésimo séptimo. Creación de una base de dato"
     ]
   ],
   "querosenos": [
@@ -26455,6 +26521,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "quieren": [
@@ -26599,6 +26671,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-161",
       "Artículo 161. Criterios para la determinación de la san"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
     ]
   ],
   "quepan": [
@@ -26649,6 +26727,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-31",
       "Artículo 31. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-37",
+      "Artículo 37. Resolución."
     ]
   ],
   "quirurgico": [
@@ -27973,6 +28057,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
     ]
   ],
   "quedarian": [

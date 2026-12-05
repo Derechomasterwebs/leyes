@@ -2121,6 +2121,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title10",
       "art-39",
       "Artículo 39. Cálculo del valor del incentivo a la mejor"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-tercero-consecuencias-del-incumplimiento-de-la-cali",
+      "Artículo tercero. Consecuencias del incumplimiento de l"
     ]
   ],
   "zonificacion": [
@@ -3041,6 +3047,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "zootecnicas": [
@@ -3845,6 +3857,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-141",
       "Artículo 141. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
     ]
   ],
   "zoogeneticos": [
@@ -4353,6 +4371,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-3",
+      "Artículo 3. Terceros países autorizados y condiciones z"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-7",
+      "Artículo 7. Certificados veterinarios."
     ]
   ],
   "zone": [

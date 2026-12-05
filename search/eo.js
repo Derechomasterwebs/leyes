@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-38",
       "Artículo 38. Tarifas para instalaciones de la categoría"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "eolicidad": [

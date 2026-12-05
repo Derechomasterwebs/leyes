@@ -4213,6 +4213,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Informe sobre el estado del Patrimonio Natu"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento de las cartas de servicios."
     ]
   ],
   "ritmo": [
@@ -6915,6 +6921,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-45",
       "Artículo 45. Impulso y tramitación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen electoral."
     ]
   ],
   "riego": [
@@ -8259,6 +8271,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas especiales de aplicación de la ley "
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "rite": [
@@ -12957,6 +12993,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "rico": [
@@ -13375,6 +13417,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-177",
       "Artículo 177. Regulación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
     ]
   ],
   "rivera": [
@@ -14263,6 +14323,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ]
+  ],
+  "rior": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ]
 };

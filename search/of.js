@@ -9907,6 +9907,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
     ]
   ],
   "ofertados": [
@@ -10425,6 +10443,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-68",
       "Artículo 68. Adscripción provisional."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title7",
+      "art-28",
+      "Artículo 28. Información y participación social."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "oficina": [
@@ -12527,6 +12557,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Oferta de canales."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-22",
+      "Artículo 22. Información."
     ]
   ],
   "ofertadas": [
@@ -13135,6 +13171,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso a la formación en especialidades de "
     ]
   ],
   "ofertada": [
@@ -13329,6 +13371,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "ofertar": [
@@ -14437,6 +14485,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-32",
       "Artículo 32. Limitación de la actuación del oferente."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title1",
+      "art-2",
+      "Artículo 2. Marco general para la mejora de la calidad "
     ]
   ],
   "ofensas": [
@@ -16057,6 +16111,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-45",
+      "Artículo 45. Constitución de las garantías."
     ]
   ],
   "ofrecen": [
@@ -16857,6 +16917,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-13",
       "Artículo 13. Bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito y contenido de los códigos."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "oferentes": [
@@ -16961,6 +17045,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-46",
       "Artículo 46. Igualdad informativa."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "ofrecera": [
@@ -17623,6 +17713,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-110",
       "Artículo 110. Ventanilla única."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-6",
+      "Artículo 6. Clausura de líneas o tramos de la infraestr"
     ]
   ],
   "ofertado": [
@@ -19091,6 +19187,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-47",
+      "Artículo 47. Tramitación y resolución por el tribunal e"
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "oficinales": [
@@ -21189,6 +21297,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title11",
       "art-49",
       "Artículo 49. Supervisión, inspección y sanción."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "ofreciese": [
@@ -23101,6 +23215,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "oficioal": [

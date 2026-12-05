@@ -7367,6 +7367,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-11",
       "Artículo 11. Solicitud."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "nie": [
@@ -7729,6 +7735,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-18",
       "Artículo 18. Normas generales de cancelación o rectific"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-133",
+      "Artículo 133. La Sección personal ferroviario."
     ]
   ],
   "nietos": [
@@ -11565,6 +11577,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación requerida."
+    ]
+  ],
+  "nido": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

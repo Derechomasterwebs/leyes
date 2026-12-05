@@ -5806,5 +5806,29 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "art-1",
       "Artículo 1. Ámbito de aplicación."
     ]
+  ],
+  "eritroaferesis": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "eritrocitarios": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "eritrocitario": [
+    [
+      "BOE-A-2005-15514",
+      "title4",
+      "art-18",
+      "Artículo 18. Pruebas en la sangre del receptor."
+    ]
   ]
 };

@@ -6413,6 +6413,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-31",
       "Artículo 31. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title10",
+      "art-62",
+      "Artículo 62. Disolución del colegio."
     ]
   ],
   "benefico": [
@@ -8099,6 +8105,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-52",
       "Artículo 52. Tasas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-70",
+      "Artículo 70. Otorgamiento de la licencia de empresa fer"
     ]
   ],
   "bebidas": [
@@ -10991,6 +11003,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "belico": [
@@ -13245,6 +13263,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-27",
+      "Artículo 27. Asistentes."
     ]
   ],
   "beneficiosas": [
@@ -13373,6 +13397,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-49",
       "Artículo 49. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "belleza": [
@@ -14641,6 +14671,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-177",
       "Artículo 177. Regulación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "beneficiaron": [

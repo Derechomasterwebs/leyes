@@ -6795,6 +6795,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría."
     ]
   ],
   "asistencia": [
@@ -9405,6 +9411,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-90",
       "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
     ]
   ],
   "asignados": [
@@ -14573,6 +14597,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-38",
+      "Artículo 38. Eficacia de los actos y acuerdos."
     ]
   ],
   "asegurar": [
@@ -25855,6 +25885,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y deberes de los abogados."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito y contenido de los códigos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
     ]
   ],
   "asistencial": [
@@ -39733,6 +39775,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del nombramiento de la administraci"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-20",
+      "Artículo 20. Acreditación del nombramiento de las perso"
     ]
   ],
   "asumiendo": [
@@ -47811,6 +47865,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-35",
       "Artículo 35. Validez de la constitución de la Comisión "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-34",
+      "Artículo 34. Moción de censura."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del nombramiento de la administraci"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-20",
+      "Artículo 20. Acreditación del nombramiento de las perso"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-21",
+      "Artículo 21. Dietas por asistencia a las reuniones del "
     ]
   ],
   "asamblea": [
@@ -49369,6 +49447,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de Defensa Nacional."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-4",
+      "Artículo 4. Convocatoria, deliberaciones y adopción de "
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-6",
+      "Artículo 6. Convocatoria, deliberaciones y adopción de "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
     ]
   ],
   "asunto": [
@@ -53543,6 +53645,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Dependencia."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-1",
+      "Artículo 1. Título de Enfermero Especialista."
     ]
   ],
   "asistentes": [
@@ -60505,6 +60619,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-33",
       "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "ascensores": [
@@ -61193,6 +61313,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-54",
       "Artículo 54. Actuaciones de informe y asesoramiento."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-39",
+      "Artículo 39. Interventor."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-21",
+      "Artículo 21. Desarrollo."
     ]
   ],
   "asesoria": [
@@ -61945,6 +62077,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-28",
       "Artículo 28. Asesoría Jurídica."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title6",
+      "art-20",
+      "Artículo 20. Comisión Superior de Retribuciones Militar"
     ]
   ],
   "aspira": [
@@ -62163,6 +62301,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-83",
+      "Artículo 83. Solicitud de la habilitación."
     ]
   ],
   "asignen": [
@@ -66309,6 +66453,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Técnica de Valoración de las Cons"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-24",
+      "Artículo 24. Órganos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-46",
+      "Artículo 46. Composición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-57",
+      "Artículo 57. Ejecución del presupuesto."
     ]
   ],
   "asociarse": [
@@ -67775,6 +67943,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-25",
+      "Artículo 25. Atribuciones y deberes."
     ]
   ],
   "asimilada": [
@@ -69087,6 +69261,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. El Ministro de Defensa."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title1",
+      "art-3",
+      "Artículo 3. Programas de calidad."
     ]
   ],
   "asamblearios": [
@@ -70905,6 +71085,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos de los administradores de las s"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-33",
+      "Artículo 33. El Presidente."
     ]
   ],
   "asegurado": [
@@ -76361,6 +76547,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
     ]
   ],
   "asegurables": [
@@ -77509,6 +77701,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-74",
       "Artículo 74. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "asimilara": [
@@ -77685,6 +77883,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-22",
       "Artículo 22. Inscripción en el Catastro Inmobiliario."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "ascendera": [
@@ -78257,6 +78461,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía."
     ]
   ],
   "astillado": [
@@ -78807,6 +79017,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-5",
       "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "asentadas": [
@@ -81565,6 +81781,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-31",
       "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-10",
+      "Artículo 10. Convocatoria, constitución y régimen de ad"
     ]
   ],
   "asistieren": [
@@ -82039,6 +82261,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title7",
+      "art-47",
+      "Artículo 47. Recursos económicos."
     ]
   ],
   "ascienda": [
@@ -83461,6 +83689,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso a la formación en especialidades de "
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-7",
+      "Artículo 7. Programas de formación."
     ]
   ],
   "aspiren": [
@@ -84207,6 +84453,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title1",
+      "art-2",
+      "Artículo 2. Configuración del Renade."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title3",
+      "articulo-trigesimo-tercero-modificacion-de-la-ley-1-2005-de-",
+      "Artículo trigésimo tercero. Modificación de la Ley 1/20"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
     ]
   ],
   "asequible": [
@@ -85051,6 +85315,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-quinto-la-conversion-de-deuda",
       "Artículo quinto. La conversión de deuda."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y fines."
     ]
   ],
   "aseguramientos": [
@@ -85415,6 +85685,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-64",
       "Artículo 64. Votaciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "asemejaran": [
@@ -86637,6 +86913,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
     ]
   ],
   "aseos": [
@@ -87009,6 +87291,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Compartimentos."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición."
     ]
   ],
   "asumieran": [
@@ -87017,6 +87305,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Clausura de líneas o tramos de la infraest"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-6",
+      "Artículo 6. Clausura de líneas o tramos de la infraestr"
     ]
   ],
   "asimilan": [
@@ -88749,6 +89043,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimo-garantias-complementarias",
+      "Artículo décimo. Garantías complementarias."
     ]
   ],
   "asistiendoles": [
@@ -92509,6 +92809,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Medios de identificación de los cérvidos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "asfaltar": [
@@ -93603,6 +93909,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-76",
+      "Artículo 76. Iniciación."
     ]
   ],
   "astrologos": [
@@ -94233,6 +94545,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "asfaltos": [
@@ -94255,6 +94573,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "asepsia": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

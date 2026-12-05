@@ -4633,6 +4633,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-septimo-modificacion-de-los-valores-de-las-primas-d",
+      "Artículo séptimo. Modificación de los valores de las pr"
     ]
   ],
   "oirles": [

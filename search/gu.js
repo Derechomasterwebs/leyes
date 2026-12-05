@@ -13141,6 +13141,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios y garantías del procedimiento di"
     ]
   ],
   "guardadas": [

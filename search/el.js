@@ -6423,6 +6423,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicaciones a los órganos de representac"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen electoral."
     ]
   ],
   "elaborando": [
@@ -10452,6 +10470,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2013-13727",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2004-21913",
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
@@ -25773,6 +25797,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-10",
+      "Artículo 10. Elaboración y gestión de la carta de servi"
     ]
   ],
   "elegir": [
@@ -27175,6 +27205,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de adecuación de capital adicion"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "elegiran": [
@@ -28951,6 +28987,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Planes empresariales de prevención de los e"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "electoral": [
@@ -33089,6 +33137,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Elección y duración de los miembros del Co"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los colegiados."
     ]
   ],
   "elige": [
@@ -33903,6 +33957,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen especial de Barcelona."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación del discurso."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-35",
+      "Artículo 35. Censor."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-28",
+      "Artículo 28. Definición y composición."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-44",
+      "Artículo 44. Escrutinio, actas y proclamación de electo"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-46",
+      "Artículo 46. Toma de posesión."
     ]
   ],
   "electronicamente": [
@@ -39035,6 +39119,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Aplicación de remanentes de tesorería en e"
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "eleven": [
@@ -39777,6 +39873,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen Electoral de la Junta de Gobierno."
     ]
   ],
   "elevaran": [
@@ -40403,6 +40511,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Relación de aprobados."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-37",
+      "Artículo 37. Comité Científico para la Seguridad Transf"
     ]
   ],
   "elevado": [
@@ -41693,6 +41807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Derecho de defensa."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
     ]
   ],
   "electivos": [
@@ -42121,6 +42241,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen electoral."
+    ],
+    [
+      "BOE-A-2005-654",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramientos."
     ]
   ],
   "elaborarlo": [
@@ -45133,6 +45277,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del proyecto básico."
     ]
   ],
   "elevados": [
@@ -45717,6 +45867,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Enajenación de especímenes CITES."
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "elevando": [
@@ -46323,6 +46485,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-69",
       "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación del discurso."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
     ]
   ],
   "eliminatorias": [
@@ -46543,6 +46723,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicios adicionales."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "electrico": [
@@ -49527,6 +49731,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Administración del Fondo para Operaciones "
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "elusion": [
@@ -50853,6 +51075,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
+      "Artículo séptimo. Modificación del Real Decreto 2392/20"
     ]
   ],
   "electrodependencia": [
@@ -51625,6 +51853,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de adecuación de capital adicion"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "elor": [
@@ -54733,6 +54967,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "eligio": [
@@ -56011,6 +56251,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-25",
       "Artículo 25. Subdirección General de Movilidad Oficial."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "electrolinera": [
@@ -56057,6 +56303,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "electrogeno": [
@@ -56227,6 +56479,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-cuarto-modificacion-del-real-decreto-2017-",
+      "Artículo vigésimo cuarto. Modificación del Real Decreto"
     ]
   ],
   "electrocuciones": [

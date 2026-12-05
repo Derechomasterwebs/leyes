@@ -8099,6 +8099,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "crean": [
@@ -8941,6 +8947,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Documentos Reconocidos y Registro General d"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "crudo": [
@@ -9895,6 +9907,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "cruces": [
@@ -10329,6 +10353,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "cria": [
@@ -12273,6 +12309,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "creadas": [
@@ -15317,6 +15359,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-110",
       "Artículo 110. Ventanilla única."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-5",
+      "Artículo 5. Contaminación de las aguas subterráneas."
     ]
   ],
   "crearse": [
@@ -16099,6 +16153,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-25",
       "Artículo 25. Ordenación del tráfico."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-31",
+      "Artículo 31. Participación de las comunidades autónomas"
     ]
   ],
   "creen": [
@@ -16863,6 +16923,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-39",
       "Artículo 39. Centros de destino."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "cree": [
@@ -22823,6 +22895,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-54",
       "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-8",
+      "Artículo 8. Selección de los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-33",
+      "Artículo 33. Documentación y registro."
     ]
   ],
   "crisis": [
@@ -24087,6 +24171,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Entrada."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "criminales": [
@@ -25557,6 +25647,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentación de la subcontratación."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-10",
+      "Artículo 10. Prioridad."
     ]
   ],
   "creciente": [
@@ -26513,6 +26609,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-72",
       "Artículo 72. Control de legalidad."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "crecidas": [
@@ -27403,6 +27505,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-17",
+      "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-76",
+      "Artículo 76. Iniciación."
     ]
   ],
   "crucetas": [
@@ -28317,6 +28431,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "creativa": [
@@ -30907,6 +31027,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "creativos": [
@@ -30921,6 +31047,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
     ]
   ],
   "crien": [
@@ -34285,6 +34417,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-15",
       "Artículo 15. Utilización de preembriones con fines de i"
+    ]
+  ],
+  "crioprecipitado": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

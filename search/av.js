@@ -4065,6 +4065,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-64",
       "Artículo 64. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title6",
+      "art-57",
+      "Artículo 57. Ejecución del presupuesto."
     ]
   ],
   "avocado": [
@@ -4443,6 +4449,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-12",
       "Artículo 12. De los programas de deshabituación tabáqui"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos."
     ]
   ],
   "avalados": [
@@ -4989,6 +5007,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-29",
       "Artículo 29. Anticipo de las subvenciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-25",
+      "Artículo 25. Convocatoria."
     ]
   ],
   "avalar": [
@@ -7231,6 +7255,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-29",
       "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "aviones": [
@@ -13883,6 +13931,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "avanzaran": [
@@ -13923,6 +13977,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "avicultura": [
@@ -15173,6 +15233,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "avise": [
@@ -15439,6 +15505,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "averiguando": [

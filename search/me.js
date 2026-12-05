@@ -21795,6 +21795,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito y contenido de los códigos."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-3",
+      "Artículo 3. Horario global."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
     ]
   ],
   "mecanismos": [
@@ -36381,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Índices de ruido y su aplicación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-73",
+      "Artículo 73. Garantías cuyo coste es objeto de reembols"
     ]
   ],
   "metodos": [
@@ -41847,6 +41877,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-35",
       "Artículo 35. Análisis de riesgos medioambientales secto"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión Delegada de Enfermería del Consejo"
     ]
   ],
   "memorias": [
@@ -55359,6 +55401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
     ]
   ],
   "medicos": [
@@ -58029,6 +58077,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios finales."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades de Enfermería."
     ]
   ],
   "metropolitanas": [
@@ -68731,6 +68785,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de calidad de la sangre y compo"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "metro": [
@@ -69779,6 +69851,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
     ]
   ],
   "mediando": [
@@ -70003,6 +70081,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Registro."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración del mandato de los representantes "
     ]
   ],
   "mencionar": [
@@ -70227,6 +70311,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la adopción de las medidas de"
     ]
   ],
   "mensurables": [
@@ -71019,6 +71109,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-17",
+      "Artículo 17. Personal que disfrute de permiso por mater"
     ]
   ],
   "mencionaran": [
@@ -78755,6 +78851,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-12",
+      "Artículo 12. Toma de posesión."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-54",
+      "Artículo 54. Medalla de Honor."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-55",
+      "Artículo 55. Clases de recompensas."
     ]
   ],
   "merecer": [
@@ -78847,6 +78985,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-38",
       "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-4",
+      "Artículo 4. Concurrencia de responsabilidad patrimonial"
     ]
   ],
   "merecen": [
@@ -84145,6 +84289,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "mecanizacion": [
@@ -89147,6 +89297,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-26",
       "Artículo 26. Correcciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-57",
+      "Artículo 57. Pruebas e informes."
     ]
   ],
   "menoscabara": [
@@ -89617,6 +89773,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "metodologico": [
@@ -89829,6 +89991,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de fiabilidad y seguridad."
     ]
   ],
   "mentol": [
@@ -93871,6 +94039,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-38",
       "Artículo 38. Correspondencia entre infracciones y sanci"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones."
     ]
   ],
   "mercator": [
@@ -94733,6 +94907,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-4",
+      "Artículo 4. La Red Ferroviaria de Interés General."
     ]
   ],
   "mejoradas": [
@@ -97669,6 +97849,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "metalurgia": [
@@ -99945,6 +100131,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-10",
       "Artículo 10. Entidades y talleres que pueden ser autori"
+    ]
+  ],
+  "metileno": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ]
 };

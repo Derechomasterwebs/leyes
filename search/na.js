@@ -4393,6 +4393,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-19",
+      "Artículo 19. Personal militar que participe en navegaci"
     ]
   ],
   "nacionales": [
@@ -14539,6 +14545,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "natividad": [
@@ -16673,6 +16685,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión Permanente."
     ]
   ],
   "nauticos": [
@@ -21139,6 +21169,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-25",
       "Artículo 25. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-7",
+      "Artículo 7. Ley aplicable. Regla general."
     ]
   ],
   "nacionalizado": [
@@ -24865,6 +24901,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "nar": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ]
 };

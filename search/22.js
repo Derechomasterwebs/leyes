@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["22"] = {
       "art-26",
       "Artículo 26. Discriminación horaria."
     ]
+  ],
+  "220v": [
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
+      "Artículo séptimo. Modificación del Real Decreto 2392/20"
+    ]
   ]
 };

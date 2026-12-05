@@ -9447,6 +9447,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "concepto": [
@@ -36109,6 +36121,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "concesion": [
@@ -43169,6 +43187,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-14",
+      "Artículo 14. Legitimados para instar el procedimiento d"
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidades."
     ]
   ],
   "contados": [
@@ -45677,6 +45713,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-27",
       "Artículo 27. Información sobre los resultados."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-8",
+      "Artículo 8. Resolución."
     ]
   ],
   "conjuntamente": [
@@ -73539,6 +73587,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Ingresos de los Fondos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-45",
+      "Artículo 45. Régimen contable."
     ]
   ],
   "concurran": [
@@ -77461,6 +77515,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-6",
       "Artículo 6. Efectos de la protección."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "composicion": [
@@ -88201,6 +88261,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "contraidos": [
@@ -88707,6 +88773,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad de la política de defensa."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-55",
+      "Artículo 55. Clases de recompensas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-130",
+      "Artículo 130. La Sección de licencias de empresa ferrov"
     ]
   ],
   "contra": [
@@ -99981,6 +100059,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-63",
       "Artículo 63. Tramitación de los convenios de colaboraci"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias del Consejo de Administración"
     ]
   ],
   "cobro": [
@@ -104251,6 +104335,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-93",
+      "Artículo 93. Responsabilidad de la empresa ferroviaria."
     ]
   ],
   "conforme": [
@@ -110235,6 +110325,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
     ]
   ],
   "concedida": [
@@ -111553,6 +111649,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-16",
       "Artículo 16. Oferta motivada de indemnización."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-101",
+      "Artículo 101. Formulación de reclamaciones."
     ]
   ],
   "codigo": [
@@ -119593,6 +119695,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "convenidas": [
@@ -127975,6 +128083,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
     ]
   ],
   "contemplaran": [
@@ -129209,6 +129323,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación con otros organismos y entidad"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-35",
+      "Artículo 35. Red nacional de centros y servicios de tra"
     ]
   ],
   "consideradas": [
@@ -135567,6 +135687,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-32",
       "Artículo 32. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-15",
+      "Artículo 15. Comisiones de servicio en puestos vacantes"
     ]
   ],
   "concertar": [
@@ -149415,6 +149547,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-48",
       "Artículo 48. Méritos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-31",
+      "Artículo 31. Efectos de las autorizaciones."
     ]
   ],
   "constituyen": [
@@ -152377,6 +152515,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
     ]
   ],
   "consignados": [
@@ -161719,6 +161863,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "conducta": [
@@ -166707,6 +166857,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-52",
       "Artículo 52. Toma de posesión."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos de la interposición respecto al ej"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-60",
+      "Artículo 60. Recurso de anulación."
     ]
   ],
   "constitutiva": [
@@ -170399,6 +170561,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "constitutivas": [
@@ -189679,6 +189847,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-7",
       "Artículo 7. Constitución de la Comisión Nacional de inf"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "compatible": [
@@ -202241,6 +202421,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. El Embajador Extraordinario y Plenipotencia"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de fiabilidad y seguridad."
     ]
   ],
   "coherencia": [
@@ -205363,6 +205549,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-77",
       "Artículo 77. Celebración."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del estudio informativo."
     ]
   ],
   "comienzo": [
@@ -208887,6 +209079,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-68",
+      "Artículo 68. Documentación justificativa de la competen"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Conservación de eficacia de la licencia de"
     ]
   ],
   "concertadas": [
@@ -215169,6 +215385,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-24",
       "Artículo 24. Incumplimiento del equilibrio financiero p"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-35",
+      "Artículo 35. Red nacional de centros y servicios de tra"
     ]
   ],
   "contenidos": [
@@ -228947,6 +229169,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-26",
+      "Artículo 26. Composición."
     ]
   ],
   "continuacion": [
@@ -232305,6 +232539,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-20",
       "Artículo 20. Listas de admitidos y excluidos."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title7",
+      "art-21",
+      "Artículo 21. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-39",
+      "Artículo 39. Presentación de las candidaturas."
     ]
   ],
   "comercialicen": [
@@ -234969,6 +235215,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-21",
       "Artículo 21. Identificación del material de multiplicac"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "consumidor": [
@@ -241409,6 +241661,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Instalación y comprobación del funcionamien"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-97",
+      "Artículo 97. Obligaciones de los usuarios."
     ]
   ],
   "constancia": [
@@ -255389,6 +255647,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Trámites que pueden ser realizados con el D"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización para conectar con la Red Ferr"
     ]
   ],
   "concurso": [
@@ -263355,6 +263619,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-61",
       "Artículo 61. Tramitación de las actuaciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-23",
+      "Artículo 23. Pérdida de la condición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-46",
+      "Artículo 46. Composición."
     ]
   ],
   "copia": [
@@ -264613,6 +264895,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de los conceptos empleados."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "contengan": [
@@ -276497,6 +276791,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos frescos y perecederos."
     ]
   ],
   "componente": [
@@ -281867,6 +282167,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-15",
       "Artículo 15. Otros requisitos que deben cumplir las ent"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-primero-excepcion-a-la-obligacion-de-acce",
+      "Artículo trigésimo primero. Excepción a la obligación d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-4",
+      "Artículo 4. La Red Ferroviaria de Interés General."
     ]
   ],
   "comportamiento": [
@@ -285067,6 +285379,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de los conceptos empleados."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Empresa ferroviaria."
     ]
   ],
   "contestacion": [
@@ -286865,6 +287195,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "conservado": [
@@ -287065,6 +287401,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-23",
       "Artículo 23. Registro de salidas."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-30",
+      "Artículo 30. Requisitos del personal sanitario."
     ]
   ],
   "confidencialidad": [
@@ -292167,6 +292515,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-2",
+      "Artículo 2. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-6",
+      "Artículo 6. Apertura de cuenta."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación del Sistema nacional para la segu"
     ]
   ],
   "comprensibilidad": [
@@ -294203,6 +294569,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-19",
       "Artículo 19. Notificación y ejecución de las resolucion"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de terceros Estados."
     ]
   ],
   "contabilizacion": [
@@ -294949,6 +295321,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
+      "Artículo trigésimo segundo. Regulación de cambio de sum"
     ]
   ],
   "configuran": [
@@ -295551,6 +295929,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Constitución, cometidos y funcionamiento de"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los colegiados."
     ]
   ],
   "complementar": [
@@ -296291,6 +296675,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "covid": [
@@ -297315,6 +297705,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización para conectar con la Red Ferr"
     ]
   ],
   "complementarse": [
@@ -307531,6 +307927,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-56",
       "Artículo 56. Sistema de planificación del Ayuntamiento "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-20",
+      "Artículo 20. Órganos colegiales."
     ]
   ],
   "comporta": [
@@ -310905,6 +311307,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Gratuidad."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-primero-restricciones-tecnicas",
+      "Artículo primero. Restricciones técnicas."
     ]
   ],
   "concluira": [
@@ -311851,6 +312265,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-101",
+      "Artículo 101. Formulación de reclamaciones."
     ]
   ],
   "confundirse": [
@@ -317271,6 +317691,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "constituira": [
@@ -338445,6 +338871,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title7",
+      "art-59",
+      "Artículo 59. Modificación de los estatutos y del reglam"
     ]
   ],
   "conservara": [
@@ -340719,6 +341151,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-38",
       "Artículo 38. Promoción interna para acceso a diferente "
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "contemplen": [
@@ -360207,6 +360645,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "concierten": [
@@ -369441,6 +369897,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-17",
       "Artículo 17. Actuaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de ejecución."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "consolidable": [
@@ -370247,6 +370733,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-17",
       "Artículo 17. Actuaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinador y entidad obligada."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "computables": [
@@ -376257,6 +376773,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-73",
       "Artículo 73. Procedimiento de extinción."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
     ]
   ],
   "compensadas": [
@@ -377393,6 +377915,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "continuos": [
@@ -377569,6 +378097,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "continuo": [
@@ -378569,6 +379103,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "continuado": [
@@ -381203,6 +381743,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-38",
       "Artículo 38. Solicitud."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-24",
+      "Artículo 24. Conceptos básicos."
     ]
   ],
   "conviva": [
@@ -382905,6 +383457,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-92",
       "Artículo 92. Declaración de situación excepcional por s"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "contraiga": [
@@ -384315,6 +384879,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-20",
       "Artículo 20. Designación del colegio arbitral."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funcionamiento de la Asambl"
     ]
   ],
   "convengan": [
@@ -384593,6 +385163,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-19",
       "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-37",
+      "Artículo 37. Bibliotecario."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación o suspensión de la autorizaci"
     ]
   ],
   "computar": [
@@ -389983,6 +390565,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "compartan": [
@@ -391831,6 +392419,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-112",
       "Artículo 112. Servicio de atención a los consumidores o"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "contraten": [
@@ -394995,6 +395589,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
     ]
   ],
   "condenatoria": [
@@ -396777,6 +397377,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Reglas aplicables a los cálculos necesarios"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-47",
+      "Artículo 47. Designación de Delegados."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-33",
+      "Artículo 33. El Presidente."
     ]
   ],
   "concedera": [
@@ -402697,6 +403309,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-9",
+      "Artículo 9. Placa de aprobación (CSC) de contenedores."
     ]
   ],
   "condenara": [
@@ -403847,6 +404477,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-65",
       "Artículo 65. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-18",
+      "Artículo 18. Prescripción de las faltas y cómputo de pl"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-11",
+      "Artículo 11. Situaciones posteriores a la extensión."
     ]
   ],
   "consideraciones": [
@@ -409735,6 +410377,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13. Plazos de permanencia de los funcionarios "
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "concurriendo": [
@@ -414957,6 +415605,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Transferencias al Tesoro Público."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "conocida": [
@@ -418021,6 +418675,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de informe a las organizaciones s"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-10",
+      "Artículo 10. Renovación de la solicitud."
     ]
   ],
   "concretamente": [
@@ -418791,6 +419457,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicios adicionales."
     ]
   ],
   "convalidara": [
@@ -419553,6 +420225,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantías de la oferta."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title4",
+      "art-12",
+      "Artículo 12. Retirada del distintivo público de confian"
     ]
   ],
   "consistan": [
@@ -420299,6 +420977,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Conductas colusorias."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
     ]
   ],
   "constituyendose": [
@@ -423465,6 +424149,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Mapas estratégicos de ruido limítrofes."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicaciones a los órganos de representac"
     ]
   ],
   "contravenir": [
@@ -426505,6 +427195,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "colegios": [
@@ -428111,6 +428807,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "corresponderia": [
@@ -429207,6 +429915,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-24",
       "Artículo 24. Seguimiento de los Planes de ejecución de "
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-27",
+      "Artículo 27. Aprobación de las actas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-100",
+      "Artículo 100. Formalidades."
     ]
   ],
   "correcciones": [
@@ -430873,6 +431599,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-62",
       "Artículo 62. Garantías de transparencia."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de otorgamiento de las autor"
     ]
   ],
   "comparezcan": [
@@ -438161,6 +438899,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistemas de resolución extrajudicial de con"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-96",
+      "Artículo 96. Derechos de los usuarios."
     ]
   ],
   "complementariedad": [
@@ -441713,6 +442463,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
     ]
   ],
   "contestar": [
@@ -442363,6 +443119,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Autorización de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-102",
+      "Artículo 102. Procedimiento."
     ]
   ],
   "comprobaran": [
@@ -442965,6 +443727,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Limitación de exposición."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "conculca": [
@@ -444291,6 +445059,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-17",
+      "Artículo 17. Representación y defensa."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "conferido": [
@@ -444677,6 +445463,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-22",
       "Artículo 22. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
     ]
   ],
   "conociendo": [
@@ -446193,6 +446985,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12. Tribunales."
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-12",
+      "Artículo 12. Carácter de los órganos de la Comisión Nac"
     ]
   ],
   "considerandose": [
@@ -447643,6 +448441,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido del Libro de Subcontratación."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
     ]
   ],
   "conductas": [
@@ -454153,6 +454957,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidades familiares."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
     ]
   ],
   "conlleva": [
@@ -454935,6 +455745,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "comprometan": [
@@ -455693,6 +456515,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-6",
+      "Artículo 6. Clausura de líneas o tramos de la infraestr"
     ]
   ],
   "comprometidos": [
@@ -461999,6 +462827,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantía de la autonomía municipal."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos adicionales."
     ]
   ],
   "confiera": [
@@ -462433,6 +463267,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title4",
+      "art-12",
+      "Artículo 12. Retirada del distintivo público de confian"
     ]
   ],
   "concerniente": [
@@ -465563,6 +466403,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Participación del Ayuntamiento de Barcelon"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-75",
+      "Artículo 75. Fase de instrucción del procedimiento de r"
     ]
   ],
   "compartirlos": [
@@ -475283,6 +476129,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Técnica de Valoración de las Cons"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-30",
+      "Artículo 30. Duración del mandato."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-34",
+      "Artículo 34. Moción de censura."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-37",
+      "Artículo 37. Régimen general de funcionamiento de los ó"
     ]
   ],
   "comunique": [
@@ -481713,6 +482577,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y fines."
     ]
   ],
   "comiso": [
@@ -482841,6 +483711,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-100",
       "Artículo 100. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "corretaje": [
@@ -484077,6 +484953,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-49",
       "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title1",
+      "art-2",
+      "Artículo 2. Configuración del Renade."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares de cuenta."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-14",
+      "Artículo 14. Intercambio de datos con el administrador "
     ]
   ],
   "consumos": [
@@ -485557,6 +486457,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Entidades y talleres que pueden ser autori"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "conveniencia": [
@@ -488747,6 +489653,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno. Sesiones. Funciones."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente. Composición. Sesiones."
     ]
   ],
   "consistente": [
@@ -491709,6 +492627,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-16",
       "Artículo 16. Conservación y utilización de los preembri"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-64",
+      "Artículo 64. Presentación de la solicitud."
     ]
   ],
   "congreso": [
@@ -493469,6 +494393,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
     ]
   ],
   "contratantes": [
@@ -495033,6 +495963,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "colecciones": [
@@ -497033,6 +497969,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-81",
       "Artículo 81. Acceso a documentos que formen parte de ex"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-56",
+      "Artículo 56. Personación en las reclamaciones derivadas"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-83",
+      "Artículo 83. Solicitud de la habilitación."
     ]
   ],
   "compilacion": [
@@ -504033,6 +504987,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-22",
       "Artículo 22. Tramitación de las licencias obligatorias "
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones nacionales de especialidad."
     ]
   ],
   "convocaran": [
@@ -504791,6 +505751,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-44",
       "Artículo 44. Convocatoria de concursos para puestos gen"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title6",
+      "art-25",
+      "Artículo 25. Características de los premios."
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Otorgamiento de los títulos habilitantes."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-32",
+      "Artículo 32. Provisión en los supuestos de ceses o vaca"
     ]
   ],
   "conteniendose": [
@@ -512379,6 +513363,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Información a los sujetos participantes en"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-cuarto-sujetos",
+      "Artículo cuarto. Sujetos."
     ]
   ],
   "contributivos": [
@@ -526457,6 +527447,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2005-654",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "cooperativos": [
@@ -526675,6 +527671,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-4",
+      "Artículo 4. Elementos de la supervisión adicional."
     ]
   ],
   "colegiacion": [
@@ -536521,6 +537523,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "confirmados": [
@@ -542321,6 +543335,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-46",
       "Artículo 46. Prejudicialidad del proceso penal."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "comuniquen": [
@@ -543187,6 +544207,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-29",
       "Artículo 29. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-13",
+      "Artículo 13. Información a los acreedores de los Estado"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
     ]
   ],
   "cotidiano": [
@@ -549015,6 +550047,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-72",
       "Artículo 72. Control de legalidad."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-26",
+      "Artículo 26. Tesorero y Contador."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
     ]
   ],
   "comercializadores": [
@@ -550575,6 +551643,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1435/200"
     ]
   ],
   "concurriese": [
@@ -553529,6 +554609,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title5",
+      "art-14",
+      "Artículo 14. Actuaciones de control."
     ]
   ],
   "coincidira": [
@@ -559335,6 +560421,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-42",
       "Artículo 42. Variedades modificadas genéticamente."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "corresponderse": [
@@ -559953,6 +561051,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-4",
       "Artículo 4. Normas generales."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "coeficiente": [
@@ -563115,6 +564219,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-31",
       "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-29",
+      "Artículo 29. Autorización de los centros de transfusión"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-37",
+      "Artículo 37. Comité Científico para la Seguridad Transf"
     ]
   ],
   "configurar": [
@@ -564003,6 +565119,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-42",
       "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
     ]
   ],
   "controlan": [
@@ -565973,6 +567095,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-20",
       "Artículo 20. Repuestos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-69",
+      "Artículo 69. Documentación justificativa de la cobertur"
     ]
   ],
   "compartimento": [
@@ -568063,6 +569191,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-73",
       "Artículo 73. Responsabilidad conjunta y solidaria."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "correspondiese": [
@@ -570425,6 +571565,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de adecuación de capital adicion"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de terceros Estados."
     ]
   ],
   "confiada": [
@@ -571585,6 +572731,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title14",
       "art-480",
       "Artículo 480. Modos de organizar la dirección."
+    ],
+    [
+      "BOE-A-2005-12705",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento."
     ]
   ],
   "conseguida": [
@@ -572413,6 +573565,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-18",
       "Artículo 18. Aplicación del régimen disciplinario a los"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title5",
+      "art-20",
+      "Artículo 20. Definición y objeto."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "considerase": [
@@ -573159,6 +574323,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-33",
       "Artículo 33. Pliego de concreción de hechos."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "compraventas": [
@@ -573299,6 +574469,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-48",
       "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
     ]
   ],
   "colocador": [
@@ -575205,6 +576381,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-63",
       "Artículo 63. Acceso a la información de expedientes en "
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-8",
+      "Artículo 8. Supervisión del cumplimiento de los códigos"
     ]
   ],
   "consultarla": [
@@ -575617,6 +576799,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-45-bis",
       "Artículo 45 bis. Medidas para aplicar el planteamiento "
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "compras": [
@@ -576225,6 +577431,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "consultoria": [
@@ -576623,6 +577841,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title4",
+      "articulo-trigesimo-cuarto-modificacion-del-texto-refundido-d",
+      "Artículo trigésimo cuarto. Modificación del texto refun"
     ]
   ],
   "contrapartida": [
@@ -580071,6 +581295,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-59",
       "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-70",
+      "Artículo 70. Otorgamiento de la licencia de empresa fer"
     ]
   ],
   "controladas": [
@@ -581791,6 +583039,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-30",
       "Artículo 30. Incorporación de información a un expedien"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-75",
+      "Artículo 75. Fase de instrucción del procedimiento de r"
     ]
   ],
   "congruente": [
@@ -586539,6 +587793,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestor del túnel."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-10-1988-de-3-de-mayo",
+      "Artículo segundo. Modificación de la Ley 10/1988, de 3 "
     ]
   ],
   "competitivo": [
@@ -588069,6 +589329,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-58-bis",
       "Artículo 58 bis. Composición integra del expediente adm"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-11",
+      "Artículo 11. Aprobación y difusión de la carta de servi"
     ]
   ],
   "contrataran": [
@@ -588697,6 +589963,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-16",
       "Artículo 16. Informe de la Abogacía del Estado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "concernidas": [
@@ -592037,6 +593309,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-58",
       "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "condicionantes": [
@@ -592603,6 +593887,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "concursantes": [
@@ -593039,6 +594329,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-58",
       "Artículo 58. Prueba."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-30",
+      "Artículo 30. Resolución sobre admisión de pruebas."
     ]
   ],
   "contribuyendose": [
@@ -593937,6 +595233,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
     ]
   ],
   "concluirse": [
@@ -594781,6 +596089,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-55",
+      "Artículo 55. Trámites para completar el expediente."
     ]
   ],
   "configurarse": [
@@ -596509,6 +597823,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1435/200"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-85",
+      "Artículo 85. Suspensión y revocación de la habilitación"
     ]
   ],
   "completarse": [
@@ -596799,6 +598125,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Período computable."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title3",
+      "art-14",
+      "Artículo 14. Intercambio de datos con el administrador "
     ]
   ],
   "compense": [
@@ -597387,6 +598719,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "corregidas": [
@@ -597521,6 +598859,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-17",
       "Artículo 17. Comunicación de incidencias a la Dirección"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-13",
+      "Artículo 13. Faltas y sanciones."
     ]
   ],
   "consultor": [
@@ -598065,6 +599409,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
     ]
   ],
   "constatados": [
@@ -601447,6 +602797,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-39",
+      "Artículo 39. Supuestos de suspensión."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "consultaran": [
@@ -601533,6 +602895,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
       "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
     ]
   ],
   "contradictorias": [
@@ -602181,6 +603549,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
       "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "concluirlo": [
@@ -602903,6 +604277,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-34",
+      "Artículo 34. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-100",
+      "Artículo 100. Formalidades."
     ]
   ],
   "condonarlo": [
@@ -604235,6 +605621,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-22",
+      "Artículo 22. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-6",
+      "Artículo 6. Suspensión colegial por sanción."
     ]
   ],
   "comercialice": [
@@ -605841,6 +607245,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-53",
       "Artículo 53. Directrices para la recarga de acuíferos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-75",
+      "Artículo 75. Fase de instrucción del procedimiento de r"
     ]
   ],
   "consigna": [
@@ -606211,6 +607621,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-7",
       "Artículo 7. Ámbito de las quejas y sugerencias."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos."
     ]
   ],
   "considerarian": [
@@ -608311,6 +609727,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Abuso de posición dominante."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "cobre": [
@@ -610677,6 +612099,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
     ]
   ],
   "comedor": [
@@ -611373,6 +612801,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "conexas": [
@@ -612035,6 +613469,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-41",
+      "Artículo 41. Garantías de la suspensión."
     ]
   ],
   "consanguineos": [
@@ -616579,6 +618025,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Operación de auxilio."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-27",
+      "Artículo 27. Distancias."
     ]
   ],
   "competiciones": [
@@ -618195,6 +619647,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-2",
+      "Artículo 2. Retribuciones básicas."
     ]
   ],
   "congresos": [
@@ -618665,6 +620123,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-48",
       "Artículo 48. Méritos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-47",
+      "Artículo 47. Designación de Delegados."
     ]
   ],
   "consuman": [
@@ -619437,6 +620907,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-376",
       "Artículo 376. Nombramiento de liquidadores."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
     ]
   ],
   "corresponsales": [
@@ -620163,6 +621639,90 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-3",
+      "Artículo 3. Certificado de conformidad y placa de aprob"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-9",
+      "Artículo 9. Placa de aprobación (CSC) de contenedores."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-10",
+      "Artículo 10. Inspecciones periódicas de los contenedore"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-11",
+      "Artículo 11. Daños sufridos accidentalmente por los con"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios oficiales."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-15",
+      "Artículo 15. Defectos importantes en contenedores de cu"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
     ]
   ],
   "conductor": [
@@ -621879,6 +623439,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-22",
+      "Artículo 22. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-26",
+      "Artículo 26. Tesorero y Contador."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-32",
+      "Artículo 32. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-34",
+      "Artículo 34. Otros cargos de la Comisión Permanente."
     ]
   ],
   "consultores": [
@@ -624061,6 +625651,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "comidas": [
@@ -625069,6 +626665,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "correctores": [
@@ -626261,6 +627863,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-31",
       "Artículo 31. Autoridades y mandos con competencias disc"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
     ]
   ],
   "congelada": [
@@ -628197,6 +629805,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-17",
       "Artículo 17. Tramitación."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba del nombramiento de la administraci"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title4",
+      "art-20",
+      "Artículo 20. Acreditación del nombramiento de las perso"
     ]
   ],
   "confeccionar": [
@@ -628547,6 +630167,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Declaraciones y estadísticas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-45",
+      "Artículo 45. Régimen contable."
     ]
   ],
   "collages": [
@@ -629693,6 +631319,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos frescos y perecederos."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros productos de alimentación."
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "comerciante": [
@@ -629923,6 +631573,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2005-6795",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos de gran consumo no alimentarios."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-1",
+      "Artículo 1. Libertad de horarios."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-3",
+      "Artículo 3. Horario global."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "confeccion": [
@@ -631523,6 +633197,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-supresion-de-la-exigencia-de-presentacion-del",
       "Artículo único. Supresión de la exigencia de presentaci"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-8",
+      "Artículo 8. Categorías de Académicos."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-13",
+      "Artículo 13. Información a los acreedores de los Estado"
     ]
   ],
   "convertira": [
@@ -632387,6 +634073,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de cesión de datos."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-24",
+      "Artículo 24. Identificación de la donación autóloga."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
     ]
   ],
   "contiguos": [
@@ -632873,6 +634571,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-7",
+      "Artículo 7. Transferencia de fondos de los servicios de"
     ]
   ],
   "consejeria": [
@@ -633523,6 +635227,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. El Comité de Honor."
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-31",
+      "Artículo 31. Participación de las comunidades autónomas"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de unidades docentes."
     ]
   ],
   "compensa": [
@@ -634043,6 +635765,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuación específica del médico-forense."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-49",
+      "Artículo 49. Presentación, desglose y devolución de doc"
     ]
   ],
   "compradas": [
@@ -635825,6 +637553,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-70",
       "Artículo 70. Suministro de información por la Dirección"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
     ]
   ],
   "concederse": [
@@ -638943,6 +640677,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
     ]
   ],
   "contributiva": [
@@ -642025,6 +643771,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
     ]
   ],
   "constituyo": [
@@ -643967,6 +645719,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "costos": [
@@ -646773,6 +648531,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "consulados": [
@@ -647079,6 +648843,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Distintivo de adhesión al sistema arbitral."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de colegiado."
     ]
   ],
   "conocedora": [
@@ -650995,6 +652765,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-1",
       "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-14",
+      "Artículo 14. Legitimados para instar el procedimiento d"
     ]
   ],
   "confesion": [
@@ -651691,6 +653467,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-61",
       "Artículo 61. Tramitación de las actuaciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-83",
+      "Artículo 83. Solicitud de la habilitación."
     ]
   ],
   "convivir": [
@@ -652151,6 +653933,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "concatenacion": [
@@ -655043,6 +656831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-57",
+      "Artículo 57. Distinciones y premios."
     ]
   ],
   "conviviendo": [
@@ -656105,6 +657899,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
     ]
   ],
   "concordantemente": [
@@ -658107,6 +659907,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-38",
       "Artículo 38. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-4",
+      "Artículo 4. La Red Ferroviaria de Interés General."
     ]
   ],
   "compongan": [
@@ -660067,6 +661873,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-6",
+      "Artículo 6. Información a facilitar a los donantes."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title5",
+      "art-22",
+      "Artículo 22. Información."
     ]
   ],
   "cooperador": [
@@ -660749,6 +662567,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-83-ter",
       "Artículo 83 ter. Notificación de los planes hidrológico"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de otorgamiento de las autor"
     ]
   ],
   "computada": [
@@ -661485,6 +663309,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-232",
       "Artículo 232."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del proyecto básico."
     ]
   ],
   "condenatorias": [
@@ -662059,6 +663889,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-19",
       "Artículo 19. Inicio del arbitraje."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-18",
+      "Artículo 18. Prescripción de las faltas y cómputo de pl"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-55",
+      "Artículo 55. Prescripción de infracciones y sanciones."
     ]
   ],
   "configurada": [
@@ -662223,6 +664065,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-26",
       "Artículo 26. Efectos en el caso de constitución de la S"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-38",
+      "Artículo 38. Comisión Nacional de Hemoterapia."
     ]
   ],
   "concursar": [
@@ -662941,6 +664789,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-29",
       "Artículo 29. Compatibilidades."
+    ],
+    [
+      "BOE-A-2005-4618",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidades."
     ]
   ],
   "consciente": [
@@ -663309,6 +665163,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Usuarios de las técnicas."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios para la determinación de la grad"
     ]
   ],
   "compatibilizables": [
@@ -663435,6 +665295,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-50",
       "Artículo 50. Instrucción del expediente sancionador."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido del pliego de cargos y proposici"
     ]
   ],
   "cogobernanza": [
@@ -666027,6 +667893,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-29",
       "Artículo 29. Registro de sanciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-54",
+      "Artículo 54. Correspondencia entre infracciones y sanci"
     ]
   ],
   "contradecir": [
@@ -666889,6 +668761,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-31",
       "Artículo 31. Cultura de Defensa."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-42",
+      "Artículo 42. Financiación."
     ]
   ],
   "comprobando": [
@@ -667667,6 +669545,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-88",
       "Artículo 88. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "computos": [
@@ -669365,6 +671249,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-6",
+      "Artículo 6. Clausura de líneas o tramos de la infraestr"
     ]
   ],
   "contradiga": [
@@ -669943,6 +671833,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-87",
       "Artículo 87. Garantías de trazabilidad."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-17",
+      "Artículo 17. Asamblea General."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen Electoral de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-48",
+      "Artículo 48. Anotación en expediente personal."
     ]
   ],
   "colisionar": [
@@ -670955,6 +672863,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-46",
       "Artículo 46. Presentación de las solicitudes de exenció"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "correspodientes": [
@@ -677109,6 +679023,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-25",
+      "Artículo 25. Atribuciones y deberes."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "compensatorio": [
@@ -680423,6 +682349,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Solicitudes de información ambiental."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "contraccion": [
@@ -680691,6 +682629,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title2",
+      "art-10",
+      "Artículo 10. Personas responsables."
     ]
   ],
   "cotitulares": [
@@ -681777,6 +683721,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Control del estado de tramitación de los di"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
     ]
   ],
   "coacciones": [
@@ -683641,6 +685591,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "comparecido": [
@@ -684255,6 +686217,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-57",
       "Artículo 57. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-26",
+      "Artículo 26. Interesados en el procedimiento."
     ]
   ],
   "coexistir": [
@@ -685919,6 +687887,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-24",
       "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "cogeneracion": [
@@ -686761,6 +688735,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title3",
+      "articulo-trigesimo-tercero-modificacion-de-la-ley-1-2005-de-",
+      "Artículo trigésimo tercero. Modificación de la Ley 1/20"
     ]
   ],
   "cotidiana": [
@@ -687359,6 +689339,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-26",
       "Artículo 26. Tecnologías de la información y la comunic"
+    ],
+    [
+      "BOE-A-2005-13114",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico básico."
     ]
   ],
   "conectar": [
@@ -687691,6 +689677,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-49",
+      "Artículo 49. Convenios relativos a la conexión de las i"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización para conectar con la Red Ferr"
     ]
   ],
   "cohesionado": [
@@ -687973,6 +689971,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-71",
       "Artículo 71. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-41",
+      "Artículo 41. Denominación de las comisiones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-42",
+      "Artículo 42. Denominación de las secciones."
     ]
   ],
   "competicion": [
@@ -689069,6 +691079,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen general."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-79",
+      "Artículo 79. Clasificación y definición de otros candid"
     ]
   ],
   "configuren": [
@@ -694273,6 +696295,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del estudio informativo."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación y aprobación del estudio infor"
     ]
   ],
   "conducciones": [
@@ -694719,6 +696753,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "completan": [
@@ -695529,6 +697575,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-107",
       "Artículo 107. Recurso contencioso-administrativo."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-32",
+      "Artículo 32. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-33",
+      "Artículo 33. El Presidente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title4",
+      "art-57",
+      "Artículo 57. Nulidad de los actos."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen del personal."
     ]
   ],
   "cotizada": [
@@ -696161,6 +698243,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "cotizan": [
@@ -696653,6 +698741,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-73",
       "Artículo 73. Importe de la ayuda base por hectárea."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguimiento de los ingresos y fondos pendie"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-6",
+      "Artículo 6. Información a remitir a los servicios del e"
     ]
   ],
   "compensadores": [
@@ -697233,6 +699339,72 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-17",
       "Artículo 17. Actuaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-4",
+      "Artículo 4. Elementos de la supervisión adicional."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinador y entidad obligada."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de ejecución."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de terceros Estados."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "confiado": [
@@ -698487,6 +700659,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-47",
+      "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-79",
+      "Artículo 79. Clasificación y definición de otros candid"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-80",
+      "Artículo 80. Título habilitante necesario para solicita"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-81",
+      "Artículo 81. Clases de habilitación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-84",
+      "Artículo 84. La resolución de otorgamiento, modificació"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-85",
+      "Artículo 85. Suspensión y revocación de la habilitación"
     ]
   ],
   "colchon": [
@@ -699475,6 +701683,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-20",
+      "Artículo 20. Contenido del proyecto de delimitación y u"
     ]
   ],
   "confundir": [
@@ -699711,6 +701925,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-33",
       "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
     ]
   ],
   "consolidadas": [
@@ -700681,6 +702901,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "convergencia": [
@@ -701219,6 +703451,66 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Identificación del conglomerado financiero"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-4",
+      "Artículo 4. Elementos de la supervisión adicional."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinador y entidad obligada."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de ejecución."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "confluencia": [
@@ -702231,6 +704523,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-20",
+      "Artículo 20. Ejecución de la devolución."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-9",
+      "Artículo 9. Recuperación de la condición de colegiado."
     ]
   ],
   "cometerse": [
@@ -703721,6 +706025,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-10",
       "Artículo 10. Régimen de exclusividad."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "corretajes": [
@@ -708745,6 +711061,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-35",
       "Artículo 35. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-3",
+      "Artículo 3. Informes de situación."
     ]
   ],
   "continental": [
@@ -709265,6 +711593,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "contamina": [
@@ -710005,6 +712339,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-14",
       "Artículo 14. Exigencias básicas de protección frente al"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "compensatoria": [
@@ -712095,6 +714435,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-37",
+      "Artículo 37. Régimen general de funcionamiento de los ó"
     ]
   ],
   "corresponsable": [
@@ -712951,6 +715297,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "conociendola": [
@@ -714829,6 +717181,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Contratos con las empresas de red."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "compatibilice": [
@@ -717833,6 +720203,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Revisión de tarifas y precios regulados."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "columnas": [
@@ -718231,6 +720607,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-49",
       "Artículo 49. Procedimiento de aprobación del Presupuest"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
     ]
   ],
   "costearse": [
@@ -719543,6 +721925,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-39",
       "Artículo 39. Información sobre rectificaciones del suje"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "cobratorias": [
@@ -720619,6 +723007,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title3",
+      "articulo-trigesimo-tercero-modificacion-de-la-ley-1-2005-de-",
+      "Artículo trigésimo tercero. Modificación de la Ley 1/20"
     ]
   ],
   "comprometio": [
@@ -721261,6 +723655,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "concentrado": [
@@ -721377,6 +723777,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "conducidas": [
@@ -721701,6 +724107,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "condensados": [
@@ -722409,6 +724821,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Excepciones a la oferta pública de exclusi"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "contestaciones": [
@@ -722681,6 +725099,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-17",
+      "Artículo 17. Actuaciones de las unidades responsables."
     ]
   ],
   "consultante": [
@@ -722845,6 +725269,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-15",
       "Artículo 15. Planteamiento del conflicto derivado de la"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen aplicable a otros documentos."
     ]
   ],
   "contrastados": [
@@ -723077,6 +725507,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
     ]
   ],
   "compute": [
@@ -723741,6 +726177,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-63",
       "Artículo 63. Depositarios de las IIC principal y subord"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "concederseles": [
@@ -727299,6 +729747,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-63",
       "Artículo 63. Acceso a la información de expedientes en "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de elegibilidad."
     ]
   ],
   "consulte": [
@@ -727625,6 +730079,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-27",
       "Artículo 27. Consulta del fichero."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-34",
+      "Artículo 34. Remisión a la autoridad competente."
     ]
   ],
   "concurriere": [
@@ -728669,6 +731129,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-18",
       "Artículo 18. Notificación de la solicitud."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-12",
+      "Artículo 12. Toma de posesión."
     ]
   ],
   "confirmasen": [
@@ -729249,6 +731715,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-61",
       "Artículo 61. Conservación y destrucción de las muestras"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-100",
+      "Artículo 100. Formalidades."
     ]
   ],
   "confronten": [
@@ -729333,6 +731805,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
     ]
   ],
   "condenen": [
@@ -730237,6 +732721,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-21",
       "Artículo 21. Autorización y controles de centros de cer"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "costoso": [
@@ -730311,6 +732801,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-8",
       "Art. 8.º"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación del ejercicio profesional."
     ]
   ],
   "consulten": [
@@ -731623,6 +734119,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-5",
+      "Artículo 5. Servicio activo."
     ]
   ],
   "colaterales": [
@@ -732441,6 +734943,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title1",
+      "art-2",
+      "Artículo 2. Configuración del Renade."
     ]
   ],
   "configuraciones": [
@@ -733443,6 +735951,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "condensadores": [
@@ -734049,6 +736563,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ],
   "cortocircuito": [
@@ -734509,6 +737029,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "confrontar": [
@@ -734935,6 +737461,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimotercero-salvaguarda-de-los-intereses-de-las-p",
+      "Artículo decimotercero. Salvaguarda de los intereses de"
     ]
   ],
   "comparador": [
@@ -735369,6 +737901,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title8",
+      "art-42",
+      "Artículo 42. Trazabilidad."
     ]
   ],
   "contaminadoras": [
@@ -738157,6 +740695,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
     ]
   ],
   "conmutadores": [
@@ -738561,6 +741105,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-20",
       "Artículo 20. Emisión de ruido de embarcaciones de recre"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-13",
+      "Artículo 13. Aprobación de los proyectos. Expropiación."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-7",
+      "Artículo 7. Expropiaciones."
     ]
   ],
   "contorno": [
@@ -738951,6 +741507,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Documentos Reconocidos y Registro General d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización para conectar con la Red Ferr"
     ]
   ],
   "costeadas": [
@@ -739019,6 +741587,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-24",
       "Artículo 24. Pruebas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen de las autorizaciones."
     ]
   ],
   "controle": [
@@ -739267,6 +741841,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Campañas no previstas en el plan anual."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "concernir": [
@@ -739355,6 +741935,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-6",
       "Artículo 6. Organizaciones autorizadas."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-41",
+      "Artículo 41. Administración de las infraestructuras fer"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio de la entidad."
     ]
   ],
   "compartira": [
@@ -740663,6 +743255,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title32",
       "art-725",
       "Artículo 725."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencia e información a las autoridades"
     ]
   ],
   "cooperado": [
@@ -740919,6 +743517,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "cobrados": [
@@ -741153,6 +743757,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
       "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-48",
+      "Artículo 48. Reservas de capacidad."
     ]
   ],
   "comprimido": [
@@ -741671,6 +744281,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-97",
+      "Artículo 97. Obligaciones de los usuarios."
     ]
   ],
   "comprensor": [
@@ -741759,6 +744387,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
     ]
   ],
   "compost": [
@@ -742053,6 +744687,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-20",
       "Artículo 20. Finalidad de la reparación."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-4",
+      "Artículo 4. Suelos contaminados."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-7",
+      "Artículo 7. Descontaminación de suelos."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad registral."
     ]
   ],
   "compostaje": [
@@ -742503,6 +745161,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-3",
+      "Artículo 3. Horario global."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-4",
+      "Artículo 4. Domingos y festivos."
     ]
   ],
   "cocinados": [
@@ -742977,6 +745647,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "codificadas": [
@@ -744495,6 +747171,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-24",
       "Artículo 24. Mecanismos de retribución de la energía el"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "colmar": [
@@ -746929,6 +749611,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
       "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "coopere": [
@@ -747257,6 +749945,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección de las cogeneraciones."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-436-2004-de-12-",
+      "Artículo sexto. Modificación del Real Decreto 436/2004,"
     ]
   ],
   "confirmarlas": [
@@ -747271,6 +749965,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-34",
       "Artículo 34. Operador del sistema."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "congestiones": [
@@ -747531,6 +750237,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
+      "Artículo vigésimo primero. Racionalización de los coste"
     ]
   ],
   "consumidas": [
@@ -749361,6 +752073,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso a la formación en especialidades de "
     ]
   ],
   "correspondencias": [
@@ -750741,6 +753459,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de unidades docentes."
     ]
   ],
   "contemplacion": [
@@ -752825,6 +755549,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title15",
       "art-529-quater-2",
       "Artículo 529 quaterdecies. Comisión de auditoría."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de ejecución."
     ]
   ],
   "comunicativo": [
@@ -753547,6 +756283,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-19",
       "Artículo 19. Régimen de personal."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de la contratación en el "
     ]
   ],
   "compatibilizara": [
@@ -754069,6 +756811,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-76",
       "Artículo 76. Tasas administrativas del Ministerio de Ju"
+    ],
+    [
+      "BOE-A-2005-17421",
+      "title2",
+      "art-13",
+      "Artículo 13. Carácter de la inscripción."
     ]
   ],
   "correlativa": [
@@ -756375,6 +759123,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Espacios situados a nivel."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "considerable": [
@@ -756665,6 +759419,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-19",
       "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funcionamiento de la Asambl"
     ]
   ],
   "cons": [
@@ -762937,6 +765709,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-61",
       "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "cobrarse": [
@@ -764867,6 +767645,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-106",
       "Artículo 106. Adopción por el Juez Central de lo Penal "
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
+      "Artículo sexto. Modalidades de operaciones de garantía "
     ]
   ],
   "confirmandose": [
@@ -766553,6 +769343,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-44",
       "Artículo 44. Información, pruebas y comparecencias."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
     ]
   ],
   "contraera": [
@@ -766579,6 +769375,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-noveno-derechos-de-sustitucion-y-disposicion-del-ob",
+      "Artículo noveno. Derechos de sustitución y disposición "
     ]
   ],
   "comercializando": [
@@ -767413,6 +770215,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de conservación y transporte."
     ]
   ],
   "contrasena": [
@@ -767583,6 +770391,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13. Contraseña identificativa y registro de en"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-3",
+      "Artículo 3. Certificado de conformidad y placa de aprob"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "copiado": [
@@ -767655,6 +770481,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de terceros Estados."
     ]
   ],
   "consolida": [
@@ -768425,6 +771257,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Acreditación del seguro obligatorio."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-37",
+      "Artículo 37. Acumulación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-49",
+      "Artículo 49. Presentación, desglose y devolución de doc"
     ]
   ],
   "contiguas": [
@@ -769321,6 +772189,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-44",
       "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-42",
+      "Artículo 42. Encomienda de la administración de infraes"
     ]
   ],
   "constituyere": [
@@ -772315,6 +775189,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Difusión de canales de operadores independ"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-31-1987-de-18-de-dic",
+      "Artículo primero. Modificación de la Ley 31/1987, de 18"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "corregirse": [
@@ -775305,6 +778191,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "concretadas": [
@@ -775538,6 +778430,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
     ],
     [
       "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -777741,6 +780639,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
     ]
   ],
   "comisionadas": [
@@ -779941,6 +782845,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "conviniera": [
@@ -780653,6 +783563,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title15",
       "art-520-bis",
       "Artículo 520 bis. Transmisión de información de la soci"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-49",
+      "Artículo 49. Apertura de curso académico."
     ]
   ],
   "cometeran": [
@@ -783285,6 +786201,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "contagio": [
@@ -784047,6 +786969,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Adiciones esenciales y facultativas."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "companeras": [
@@ -786513,6 +789441,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que deben remitir los servicios"
     ]
   ],
   "compaginacion": [
@@ -787339,6 +790273,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-6",
+      "Artículo 6. Información a remitir a los servicios del e"
     ]
   ],
   "computer": [
@@ -789999,6 +792939,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "comburentes": [
@@ -791203,6 +794149,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "cornaco": [
@@ -791837,6 +794789,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-48",
       "Artículo 48. El Presidente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los colegiados."
     ]
   ],
   "contentarse": [
@@ -792367,6 +795325,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Prescripciones técnicas para las líneas elé"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-2",
+      "Artículo 2. Retribuciones básicas."
     ]
   ],
   "compostura": [
@@ -792499,6 +795463,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Actos de comparación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-35",
+      "Artículo 35. Cuantía de la reclamación."
     ]
   ],
   "compensaria": [
@@ -794681,6 +797651,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-5",
+      "Artículo 5. Mandato y cese."
     ]
   ],
   "consumen": [
@@ -796561,6 +799537,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-110",
       "Artículo 110. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
+      "Artículo quinto. Contenido de los acuerdos de compensac"
     ]
   ],
   "consignativo": [
@@ -799501,6 +802483,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-177",
       "Artículo 177. Regulación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "comercializaron": [
@@ -799731,6 +802719,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-54",
       "Artículo 54. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "confusos": [
@@ -801005,6 +803999,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-49",
+      "Artículo 49. Clases de faltas."
     ]
   ],
   "condenaran": [
@@ -803601,6 +806601,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-28",
       "Artículo 28. Designación de los Peritos."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "convenzan": [
@@ -804713,6 +807719,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de colegiación."
     ]
   ],
   "conceptuara": [
@@ -804929,6 +807941,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title3",
+      "art-54",
+      "Artículo 54. Servicios complementarios."
     ]
   ],
   "coleccionista": [
@@ -806121,6 +809139,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-48",
       "Artículo 48. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "consintiera": [
@@ -806343,6 +809367,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-29",
       "Artículo 29. Pagos por derechos de enganche, verificaci"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
     ]
   ],
   "contrapropuesta": [
@@ -807775,6 +810805,38 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "coincidiere": [
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-31",
+      "Artículo 31. La Junta de Gobierno."
+    ]
+  ],
+  "consi": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "contaminarlo": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-6",
+      "Artículo 6. Niveles genéricos de referencia."
+    ]
+  ],
+  "contracarriles": [
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-3",
+      "Artículo 3. Elementos que integran la infraestructura f"
     ]
   ]
 };

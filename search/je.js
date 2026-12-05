@@ -2345,6 +2345,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-34",
       "Artículo 34. La Guardia Urbana de Barcelona."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-53",
+      "Artículo 53. Incompetencia territorial y jerárquica."
     ]
   ],
   "jerarquicamente": [
@@ -3591,6 +3597,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-62",
       "Artículo 62. Resolución de las oposiciones."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-3",
+      "Artículo 3. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-4",
+      "Artículo 4. Iniciación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-10",
+      "Artículo 10. Iniciación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-12",
+      "Artículo 12. Resolución."
     ]
   ],
   "jefatura": [
@@ -5859,6 +5889,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y dependencia de la Policía Naci"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-3",
+      "Artículo 3. Retribuciones complementarias."
     ]
   ],
   "jeep": [
@@ -6525,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "jerarquizados": [

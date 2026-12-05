@@ -5357,6 +5357,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la protección frente a los riesgo"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
+      "Artículo vigésimo quinto. Fondo para la financiación de"
     ]
   ],
   "llevarse": [
@@ -8341,6 +8347,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-71",
       "Artículo 71. Vigilancia de las obligaciones, resolucion"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-26",
+      "Artículo 26. Tesorero y Contador."
     ]
   ],
   "llevan": [
@@ -9231,6 +9243,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-32",
       "Artículo 32. Sistema de selección."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación del discurso."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "llamamiento": [
@@ -9845,6 +9869,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-11",
       "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-13",
+      "Artículo 13. Información a los acreedores de los Estado"
     ]
   ],
   "llegue": [
@@ -12871,6 +12901,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Concesiones de dominio público radioeléctri"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "llegasen": [
@@ -15737,6 +15779,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Tomas de control indirectas o sobrevenidas."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title4",
+      "articulo-trigesimo-cuarto-modificacion-del-texto-refundido-d",
+      "Artículo trigésimo cuarto. Modificación del texto refun"
     ]
   ],
   "llengua": [
@@ -19001,6 +19049,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "llenado": [
@@ -19965,6 +20019,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
+      "Artículo tercero. Modificación del Real Decreto 1164/20"
     ]
   ],
   "llevaria": [
@@ -20739,6 +20799,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-9",
       "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "llegarse": [

@@ -16333,6 +16333,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-29",
       "Artículo 29. Compatibilidades."
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
+      "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
     ]
   ],
   "muerte": [
@@ -22193,6 +22205,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "multilaterales": [
@@ -27871,6 +27895,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "mutualidad": [
@@ -30809,6 +30839,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-6",
+      "Artículo 6. Servicios especiales."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-7",
+      "Artículo 7. Excedencia."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-8",
+      "Artículo 8. Situaciones de suspenso de empleo y de susp"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-9",
+      "Artículo 9. Reserva."
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title4",
+      "art-10",
+      "Artículo 10. Pérdida o renuncia de la condición militar"
+    ],
+    [
+      "BOE-A-2005-18265",
+      "title5",
+      "art-16",
+      "Artículo 16. Licencia por asuntos propios."
     ]
   ],
   "mutualismo": [
@@ -34089,6 +34161,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-8",
+      "Artículo 8. Ley aplicable. Reglas especiales."
     ]
   ],
   "mutualista": [
@@ -38197,6 +38275,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-20",
       "Artículo 20. Información oficial."
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de valoración."
     ]
   ],
   "multiplicados": [
@@ -42779,6 +42863,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Control de productos."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-14",
+      "Artículo 14. Control según el artículo VI del Convenio "
     ]
   ],
   "mudas": [
@@ -43205,6 +43295,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-77",
       "Artículo 77. Mutación demanial de bienes muebles."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de aprobación del proyecto d"
     ]
   ],
   "mutilado": [
@@ -44731,6 +44827,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones de material de multiplicación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
+      "Artículo séptimo. Modificación del Real Decreto 2392/20"
     ]
   ],
   "multinivel": [

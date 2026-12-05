@@ -5203,6 +5203,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title7",
+      "art-47",
+      "Artículo 47. Recursos económicos."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-43",
+      "Artículo 43. Otras fuentes de financiación."
     ]
   ],
   "helipuertos": [
@@ -10665,6 +10677,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "hectolitro": [
@@ -10787,6 +10805,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
+      "Artículo segundo. Modificación de los tipos impositivos"
     ]
   ],
   "heredero": [
@@ -13979,6 +14003,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-28",
+      "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-30",
+      "Artículo 30. Requisitos del personal sanitario."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-36",
+      "Artículo 36. Creación del Sistema nacional para la segu"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-37",
+      "Artículo 37. Comité Científico para la Seguridad Transf"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-38",
+      "Artículo 38. Comisión Nacional de Hemoterapia."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-39",
+      "Artículo 39. Comisiones autonómicas de hemoterapia."
     ]
   ],
   "heridas": [
@@ -15649,6 +15709,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones de los centros de transfusión."
     ]
   ],
   "helsinki": [
@@ -16821,6 +16887,50 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos para la inscripción en el Regist"
+    ]
+  ],
+  "hematies": [
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "hematologia": [
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-28",
+      "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-30",
+      "Artículo 30. Requisitos del personal sanitario."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title7",
+      "art-37",
+      "Artículo 37. Comité Científico para la Seguridad Transf"
+    ]
+  ],
+  "hemocomponentes": [
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones de los centros de transfusión."
+    ]
+  ],
+  "hemovigilancia": [
+    [
+      "BOE-A-2005-15514",
+      "title8",
+      "art-41",
+      "Artículo 41. Sistema de hemovigilancia."
     ]
   ]
 };

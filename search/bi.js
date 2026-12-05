@@ -8149,6 +8149,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Bonificaciones por la utilización de línea"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-87",
+      "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-90",
+      "Artículo 90. Exclusión de viajeros."
     ]
   ],
   "billetes": [
@@ -12215,6 +12227,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-54",
       "Artículo 54. El Bibliotecario."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-37",
+      "Artículo 37. Bibliotecario."
     ]
   ],
   "bibliografico": [
@@ -12451,6 +12475,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-55",
+      "Artículo 55. Relaciones con otras Academias."
     ]
   ],
   "bibliograficos": [
@@ -20529,6 +20559,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "bibliometricos": [

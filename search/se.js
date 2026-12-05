@@ -6579,6 +6579,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Personas voluntarias contra la violencia y"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title4",
+      "art-17",
+      "Artículo 17. Representación y defensa."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "sector": [
@@ -34069,6 +34081,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación entre autoridades competentes."
     ]
   ],
   "sexual": [
@@ -37465,6 +37483,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Otros requisitos que deben cumplir las ent"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de colegiado."
     ]
   ],
   "separar": [
@@ -51913,6 +51937,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-71",
       "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-9534",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "serie": [
@@ -56021,6 +56057,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-1",
+      "Artículo 1. Libertad de horarios."
     ]
   ],
   "semestral": [
@@ -62047,6 +62089,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de riesgos y control interno."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-11",
+      "Artículo 11. Daños sufridos accidentalmente por los con"
     ]
   ],
   "secreto": [
@@ -65803,6 +65851,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-99",
       "Artículo 99. Supuestos de cancelación."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-10",
+      "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-26",
+      "Artículo 26. Celebración de las sesiones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen Electoral de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title3",
+      "art-51",
+      "Artículo 51. Competencia disciplinaria."
     ]
   ],
   "senale": [
@@ -74115,6 +74187,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-75",
       "Artículo 75. Sustitución en las Oficinas de Justicia en"
+    ],
+    [
+      "BOE-A-2005-7071",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría de las Subcomisiones."
     ]
   ],
   "selectivas": [
@@ -78385,6 +78463,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligación de remisión de información."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-62",
+      "Artículo 62. Requisitos generales."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-82",
+      "Artículo 82. Requisitos para la obtención de la habilit"
     ]
   ],
   "seleccionan": [
@@ -79723,6 +79819,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-13",
       "Artículo 13. Separación de socios profesionales."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "separase": [
@@ -88471,6 +88573,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
     ]
   ],
   "secuelas": [
@@ -91159,6 +91267,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-86",
       "Artículo 86. Falta de presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias y funcionamiento de la Asambl"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Conservación de eficacia de la licencia de"
     ]
   ],
   "secundario": [
@@ -93093,6 +93213,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-13",
       "Artículo 13. Contraseña identificativa y registro de en"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
     ]
   ],
   "sensibles": [
@@ -95245,6 +95371,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-16",
       "Artículo 16. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-26",
+      "Artículo 26. Celebración de las sesiones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-37",
+      "Artículo 37. Régimen general de funcionamiento de los ó"
     ]
   ],
   "senalamiento": [
@@ -97501,6 +97639,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Adjudicación del contrato de apertura y ges"
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
     ]
   ],
   "seleccionara": [
@@ -98513,6 +98657,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title8",
+      "art-42",
+      "Artículo 42. Trazabilidad."
     ]
   ],
   "serviran": [
@@ -100357,6 +100507,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "secuestro": [
@@ -104221,6 +104377,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Utilización accesible."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "semovientes": [
@@ -105243,6 +105405,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura y contenido de las cartas de ser"
     ]
   ],
   "selladas": [
@@ -107995,6 +108163,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Relación con otras Comisiones Calificadoras"
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretariado Permanente."
     ]
   ],
   "senoria": [
@@ -108589,6 +108763,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-11",
+      "Artículo 11. Donación de componentes: aféresis."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso a la formación en especialidades de "
     ]
   ],
   "senalandose": [
@@ -108705,6 +108891,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-20",
       "Artículo 20. Listas de admitidos y excluidos."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-33",
+      "Artículo 33. Propuesta de resolución."
     ]
   ],
   "servidas": [
@@ -119323,6 +119515,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
     ]
   ],
   "seprona": [
@@ -121483,6 +121681,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "senas": [
@@ -122497,6 +122707,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title2",
+      "art-8",
+      "Artículo 8. Supervisión del cumplimiento de los códigos"
     ]
   ],
   "secuestros": [
@@ -122599,6 +122815,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-26",
+      "Artículo 26. El Secretario."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title7",
+      "art-37",
+      "Artículo 37. Contabilidad."
     ]
   ],
   "sebc": [
@@ -122893,6 +123121,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-30",
       "Artículo 30. Competencias del Ayuntamiento de Barcelona"
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno. Sesiones. Funciones."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente. Composición. Sesiones."
+    ],
+    [
+      "BOE-A-2005-654",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "senaletica": [
@@ -124655,6 +124901,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
     ]
   ],
   "semaforico": [
@@ -125359,6 +125611,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
     ]
   ],
   "sedimentacion": [
@@ -126565,6 +126823,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title15",
       "art-25-2",
       "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title4",
+      "art-15",
+      "Artículo 15. Presentación y tramitación de las quejas y"
     ]
   ],
   "secaderos": [
@@ -128755,6 +129019,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title17",
       "art-12-4",
       "Artículo 12. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title2",
+      "art-11",
+      "Artículo 11. Donación de componentes: aféresis."
     ]
   ],
   "semaforo": [
@@ -132537,6 +132807,22 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-72",
       "Artículo 72. Procedimiento de comprobación."
+    ]
+  ],
+  "sensibilizados": [
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones de los centros de transfusión."
+    ]
+  ],
+  "sente": [
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

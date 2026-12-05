@@ -22367,6 +22367,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
+      "Artículo vigésimo segundo. Creación del Mercado Ibérico"
     ]
   ],
   "citara": [
@@ -24591,6 +24603,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-7",
       "Artículo 7. La Secretaría de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Consumidores y U"
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-25",
+      "Artículo 25. El Secretario."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-26",
+      "Artículo 26. El Secretario."
     ]
   ],
   "ciencia": [
@@ -28107,6 +28137,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
+      "Artículo tercero. Modificación de los tipos impositivos"
     ]
   ],
   "cigarros": [
@@ -28355,6 +28391,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
+      "Artículo tercero. Modificación de los tipos impositivos"
     ]
   ],
   "circunscripciones": [
@@ -34669,6 +34711,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Formación del enfermero especialista."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
     ]
   ],
   "cinematograficas": [
@@ -36441,6 +36495,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2005-15422",
+      "title1",
+      "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
+      "Artículo tercero. Modificación de los tipos impositivos"
     ]
   ],
   "cientificos": [
@@ -38965,6 +39025,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
     ]
   ],
   "ciclomotores": [
@@ -40197,6 +40263,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-130",
+      "Artículo 130. La Sección de licencias de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-133",
+      "Artículo 133. La Sección personal ferroviario."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-135",
+      "Artículo 135. Sección de centros de formación del perso"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-136",
+      "Artículo 136. Sección de centros médicos."
     ]
   ],
   "cios": [
@@ -40971,6 +41061,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "circunstanciada": [
@@ -41685,6 +41781,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "cifrada": [
@@ -43025,6 +43127,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-137",
+      "Artículo 137. Sección de centros de mantenimiento de ma"
     ]
   ],
   "circunscribiran": [
@@ -43779,6 +43887,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-57",
+      "Artículo 57. Concepto, clases y régimen jurídico del tr"
     ]
   ],
   "circenses": [
@@ -44573,6 +44687,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-7",
+      "Artículo 7. Reparaciones o sustituciones de partes de c"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-13",
+      "Artículo 13. Organismos de control."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros aspectos técnicos."
     ]
   ],
   "cisterna": [
@@ -45013,6 +45151,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-70",
       "Artículo 70. Exenciones."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title4",
+      "art-16",
+      "Artículo 16. Defectos específicos importantes de los co"
     ]
   ],
   "circularan": [
@@ -46221,6 +46371,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title42",
       "art-29-4",
       "Artículo 29. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2004-21561",
+      "title1",
+      "articulo-cuarto-inicio-de-las-obras-preparatorias-de-acondic",
+      "Artículo cuarto. Inicio de las obras preparatorias de a"
     ]
   ],
   "cictiap": [
@@ -47119,6 +47275,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia."
     ]
   ],
   "circulados": [
@@ -48355,6 +48517,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title6",
+      "art-131",
+      "Artículo 131. La Sección de candidatos distintos de las"
     ]
   ],
   "circunscrito": [
@@ -48733,6 +48901,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-66",
       "Artículo 66. Suspensión de las cesiones de datos y rect"
+    ],
+    [
+      "BOE-A-2005-653",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "circunscritas": [
@@ -50117,6 +50291,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "citarle": [
@@ -50883,6 +51063,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-42",
       "Artículo 42. Sistema presupuestario."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title7",
+      "art-49",
+      "Artículo 49. Régimen presupuestario."
     ]
   ],
   "circuladas": [
@@ -52525,6 +52711,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
       "Artículo decimoséptimo. Beneficios fiscales aplicables "
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-22",
+      "Artículo 22. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "ciberdefensa": [
@@ -52779,6 +52977,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunscribirse": [

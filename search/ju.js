@@ -29041,6 +29041,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de adecuación de capital adicion"
+    ],
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciativas subvencionables."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-5",
+      "Artículo 5. Inclusión y exclusión de la Red Ferroviaria"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Conservación de eficacia de la licencia de"
     ]
   ],
   "justificado": [
@@ -30383,6 +30401,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento de concesión directa y razone"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de informe a las organizaciones s"
     ]
   ],
   "juntas": [
@@ -35903,6 +35927,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Sometimiento al sistema arbitral."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "jueces": [
@@ -38387,6 +38429,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-50",
+      "Artículo 50. Concursos y premios."
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-21",
+      "Artículo 21. Información previa."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-77",
+      "Artículo 77. Tramitación."
     ]
   ],
   "juvenil": [
@@ -41959,6 +42019,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-13",
+      "Artículo 13. Aprobación de los proyectos. Expropiación."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-7",
+      "Artículo 7. Expropiaciones."
     ]
   ],
   "judicialmente": [
@@ -46179,6 +46251,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-93",
       "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-6",
+      "Artículo 6. Niveles genéricos de referencia."
     ]
   ],
   "jurado": [
@@ -49209,6 +49287,114 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-6",
       "Artículo 6. Red integrada de comunicaciones electrónica"
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+      "Artículo único. Aprobación de los Estatutos de la Real "
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-4",
+      "Artículo 4. Defensa."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title2",
+      "art-7",
+      "Artículo 7. Sede."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-8",
+      "Artículo 8. Categorías de Académicos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-24",
+      "Artículo 24. Órganos."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-25",
+      "Artículo 25. Atribuciones y deberes."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-26",
+      "Artículo 26. Composición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title4",
+      "art-47",
+      "Artículo 47. Designación de Delegados."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-49",
+      "Artículo 49. Apertura de curso académico."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-51",
+      "Artículo 51. Publicaciones."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-54",
+      "Artículo 54. Medalla de Honor."
+    ],
+    [
+      "BOE-A-2005-15940",
+      "title5",
+      "art-55",
+      "Artículo 55. Relaciones con otras Academias."
     ]
   ],
   "juicios": [
@@ -51941,6 +52127,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "juan": [
@@ -52969,6 +53161,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2004-21421",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos con régimen especial de ho"
     ]
   ],
   "justos": [
@@ -55385,6 +55583,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-25",
       "Artículo 25. Lotes."
+    ]
+  ],
+  "jurisconsultos": [
+    [
+      "BOE-A-2005-15940",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
     ]
   ]
 };

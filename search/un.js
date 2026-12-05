@@ -14323,6 +14323,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "unilaterales": [
@@ -15629,6 +15635,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2005-9534",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "unanimemente": [
@@ -18773,6 +18785,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-50",
+      "Artículo 50. Notificaciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-63",
+      "Artículo 63. Legitimación para recurrir."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-64",
+      "Artículo 64. Presentación de la solicitud."
     ]
   ],
   "universalidad": [
@@ -19311,6 +19341,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentación de la subcontratación."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-33",
+      "Artículo 33. Sala Especial para la Unificación de Doctr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-50",
+      "Artículo 50. Notificaciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-61",
+      "Artículo 61. Recurso de alzada ordinario, recurso extra"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-63",
+      "Artículo 63. Legitimación para recurrir."
     ]
   ],
   "unitario": [
@@ -23695,6 +23749,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-55",
       "Artículo 55. Funciones de fe pública."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-29",
+      "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-32",
+      "Artículo 32. Órganos unipersonales."
     ]
   ],
   "unspsc": [
@@ -25421,6 +25499,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
+      "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-segundo-objeto",
+      "Artículo segundo. Objeto."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "unifamiliares": [
@@ -26489,6 +26585,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-20",
       "Artículo 20. Cesión de la energía eléctrica generada en"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 1435/200"
     ]
   ],
   "unit": [
@@ -29413,6 +29521,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-16",
       "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2005-6562",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencia e información a las autoridades"
     ]
   ],
   "unificar": [
@@ -30071,6 +30185,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-36",
       "Artículo 36. Adopción de acuerdos y aprobación de actas"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-23",
+      "Artículo 23. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-100",
+      "Artículo 100. Formalidades."
     ]
   ],
   "unidos": [
@@ -30921,6 +31047,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-24",
       "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-24",
+      "Artículo 24. El Presidente y el Vicepresidente."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-33",
+      "Artículo 33. El Presidente."
     ]
   ],
   "unipersonal": [
@@ -31385,6 +31523,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-28",
+      "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-29",
+      "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-30",
+      "Artículo 30. Los tribunales económico-administrativos r"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-69",
+      "Artículo 69. Extensión de las resoluciones económico-ad"
     ]
   ],
   "unifican": [
@@ -32021,6 +32183,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title3",
+      "art-12",
+      "Artículo 12. Componentes sanguíneos."
     ]
   ],
   "unifilar": [
@@ -32743,6 +32911,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-3",
+      "Artículo 3. Terceros países autorizados y condiciones z"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantías de los terceros países autorizado"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2005-15845",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras excepciones."
     ]
   ],
   "univoco": [

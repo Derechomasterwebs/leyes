@@ -6817,6 +6817,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de reparación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
     ]
   ],
   "dato": [
@@ -13999,6 +14005,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-duodecimo-procedimiento-de-ejecucion-de-las-garanti",
+      "Artículo duodécimo. Procedimiento de ejecución de las g"
     ]
   ],
   "darles": [
@@ -14525,6 +14537,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-63",
+      "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-89",
+      "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-94",
+      "Artículo 94. Límite de responsabilidad."
     ]
   ],
   "danar": [
@@ -15843,6 +15873,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8",
       "Artículo 8. Pagos de las ayudas a la reestructuración."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title4",
+      "art-10",
+      "Artículo 10. Órgano competente para la concesión y reti"
     ]
   ],
   "danen": [

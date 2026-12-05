@@ -2206,5 +2206,13 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "olavide": [
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ]
   ]
 };

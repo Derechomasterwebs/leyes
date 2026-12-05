@@ -6173,6 +6173,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-21",
       "Artículo 21. Identificación del material de multiplicac"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "bonificacion": [
@@ -9261,6 +9267,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-42",
+      "Artículo 42. Cancelación de la anotación de las sancion"
     ]
   ],
   "borrador": [
@@ -9707,6 +9719,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-12",
       "Artículo 12. Mapas estratégicos de ruido limítrofes."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-27",
+      "Artículo 27. Aprobación de las actas."
     ]
   ],
   "bonificara": [
@@ -10251,6 +10269,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-10",
       "Artículo 10. Instalaciones de máquinas."
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "bonald": [
@@ -10725,6 +10749,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-48",
       "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2018-1997-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2018/199"
     ]
   ],
   "bonificados": [
@@ -11547,6 +11577,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-24",
+      "Artículo 24. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-34",
+      "Artículo 34. La línea límite de edificación."
     ]
   ],
   "bombas": [

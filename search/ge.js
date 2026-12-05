@@ -9627,6 +9627,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-15",
       "Artículo 15. Régimen Patrimonial."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title3",
+      "art-12",
+      "Artículo 12. La gestión de un registro telemático por e"
     ]
   ],
   "genere": [
@@ -10705,6 +10711,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2005-9877",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-c",
+      "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen del personal."
     ]
   ],
   "geograficos": [
@@ -11439,6 +11457,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Asignación de la referencia catastral a bi"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del estudio informativo."
     ]
   ],
   "generar": [
@@ -16713,6 +16743,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-40",
+      "Artículo 40. Solicitud de suspensión."
     ]
   ],
   "geografico": [
@@ -18351,6 +18393,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Sistema de entrega de aceites usados."
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente. Composición. Sesiones."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-cuarto-sujetos",
+      "Artículo cuarto. Sujetos."
     ]
   ],
   "genitales": [
@@ -21189,6 +21249,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-9",
       "Artículo 9. Compensación por riesgo de tipo de interés."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title3",
+      "art-8",
+      "Artículo 8. Aprobación de contenedores existentes que n"
     ]
   ],
   "generador": [
@@ -21679,6 +21745,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2005-4514",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión Permanente."
     ]
   ],
   "genericas": [
@@ -25573,6 +25651,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Técnicas de reproducción humana asistida."
+    ],
+    [
+      "BOE-A-2005-14836",
+      "title3",
+      "art-10",
+      "Artículo 10. Elaboración y gestión de la carta de servi"
     ]
   ],
   "generalizado": [
@@ -32179,6 +32263,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "generica": [
@@ -32919,6 +33009,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Subdelegado de Defensa."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-48",
+      "Artículo 48. Obtención de copias certificadas."
     ]
   ],
   "generalmente": [
@@ -34627,6 +34723,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-90",
       "Artículo 90. Financiación."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "generico": [
@@ -35337,6 +35439,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-69",
       "Artículo 69. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geotecnico": [
@@ -36297,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2005-21100",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo primero. Modificación del Real Decreto 2019/19"
     ]
   ],
   "gerencia": [
@@ -38667,6 +38781,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-74",
       "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-895",
+      "title1",
+      "art-6",
+      "Artículo 6. Niveles genéricos de referencia."
     ]
   ],
   "gestacion": [
@@ -39403,6 +39529,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-10069",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
+      "Artículo tercero. Modificación de la Ley 41/1995, de 22"
     ]
   ],
   "geograficamente": [
@@ -42857,6 +42989,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-26",
+      "Artículo 26. Normas particulares de la zona de protecci"
     ]
   ],
   "geologico": [
@@ -45073,6 +45211,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-9-4",
       "Artículo 9. Obligaciones de las usuarios y usuarios."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución de establecimiento o modificació"
     ]
   ],
   "gestionarlos": [
@@ -45779,6 +45923,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-27",
       "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title9",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "generalizaran": [
@@ -45937,6 +46087,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ],
   "ged": [
@@ -46193,6 +46349,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Prevención de deficiencias y de intensific"
+    ],
+    [
+      "BOE-A-2005-7354",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades de Enfermería."
     ]
   ],
   "geometrico": [
@@ -47925,6 +48087,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-76",
       "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
     ]
   ],
   "generalidades": [
@@ -50725,6 +50893,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ]
+  ],
+  "geotecnia": [
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del proyecto de construcción."
     ]
   ]
 };

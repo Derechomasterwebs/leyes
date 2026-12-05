@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenedores fabricados en otros Estados mi"
     ]
   ],
   "eets": [

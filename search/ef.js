@@ -12243,6 +12243,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Fechas de aplicación."
+    ],
+    [
+      "BOE-A-2005-15514",
+      "title6",
+      "art-28",
+      "Artículo 28. Definiciones."
     ]
   ],
   "efectuara": [
@@ -23127,6 +23133,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-75",
       "Artículo 75. Convocatoria y organización."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-50",
+      "Artículo 50. Notificaciones."
     ]
   ],
   "eficazmente": [
@@ -25359,6 +25371,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2005-14861",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de compensación de los ingres"
     ]
   ],
   "efluente": [

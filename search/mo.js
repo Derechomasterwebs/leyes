@@ -5725,6 +5725,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title2",
+      "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
+      "Artículo vigésimo primero. Racionalización de los coste"
     ]
   ],
   "movimientos": [
@@ -11049,6 +11055,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-18",
       "Artículo 18. Procedimiento para el acceso individualiza"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58",
+      "Artículo 58. Plazo para plantear cuestiones incidentale"
     ]
   ],
   "motivo": [
@@ -33753,6 +33765,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-21",
       "Artículo 21. Tramitación de las licencias obligatorias "
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "moderar": [
@@ -34229,6 +34247,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias del Presidente de la Comisión "
+    ],
+    [
+      "BOE-A-2005-10825",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Presidente del Patronato."
     ]
   ],
   "motivar": [
@@ -34831,6 +34855,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-74",
+      "Artículo 74. Expediente de revocación de la licencia."
     ]
   ],
   "modifican": [
@@ -36119,6 +36149,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Colecciones y accesibilidad a las bibliotec"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-23",
+      "Artículo 23. Trámite de audiencia."
     ]
   ],
   "montante": [
@@ -38135,6 +38171,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-33",
       "Artículo 33. Renuncia y suspensión del procedimiento de"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido del acuerdo de incoación y su no"
     ]
   ],
   "motivarlo": [
@@ -39947,6 +39989,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-30",
+      "Artículo 30. Duración del mandato."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-34",
+      "Artículo 34. Moción de censura."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Cuestión prejudicial."
     ]
   ],
   "mociones": [
@@ -40441,6 +40501,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. De los Vocales."
+    ],
+    [
+      "BOE-A-2005-14550",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los vocales."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias."
     ]
   ],
   "monumental": [
@@ -46595,6 +46667,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-cuarto-sujetos",
+      "Artículo cuarto. Sujetos."
     ]
   ],
   "motivados": [
@@ -47083,6 +47161,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Resoluciones de los tribunales. Revisión e"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title8",
+      "art-56",
+      "Artículo 56. Competencia y procedimiento."
     ]
   ],
   "motivara": [
@@ -47529,6 +47613,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-67",
       "Artículo 67. Desistimiento y renuncia."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-53",
+      "Artículo 53. Incompetencia territorial y jerárquica."
     ]
   ],
   "movilizarlo": [
@@ -47619,6 +47709,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "modificado": [
@@ -49103,6 +49199,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modalidades de ayuda."
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas alternativas."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-cuarto-sujetos",
+      "Artículo cuarto. Sujetos."
     ]
   ],
   "mostrando": [
@@ -50003,6 +50111,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-81",
       "Artículo 81. Recursos económicos."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-7",
+      "Artículo 7. Baja colegial por morosidad."
     ]
   ],
   "motiven": [
@@ -50395,6 +50509,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2005-6308",
+      "title1",
+      "art-1",
+      "Artículo 1. Cumplimiento alternativo de la obligación d"
     ]
   ],
   "motivando": [
@@ -59327,6 +59447,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-73",
+      "Artículo 73. Garantías cuyo coste es objeto de reembols"
     ]
   ],
   "motu": [
@@ -61587,6 +61713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-11371",
+      "title1",
+      "art-11",
+      "Artículo 11. Situaciones posteriores a la extensión."
     ]
   ],
   "mostrasen": [
@@ -62493,6 +62625,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
     ]
   ],
   "mostrar": [
@@ -62993,6 +63131,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Memorias y cuentas anuales de los Fondos."
+    ],
+    [
+      "BOE-A-2005-16699",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "monodosis": [
@@ -63485,6 +63629,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-20",
       "Artículo 20. Actuaciones de la Agencia."
+    ],
+    [
+      "BOE-A-2005-653",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones de la autoridad competente."
     ]
   ],
   "modal": [
@@ -68049,6 +68199,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2005-724",
+      "title1",
+      "articulo-unico-aprobacion-del-protocolo",
+      "Artículo único. Aprobación del Protocolo."
     ]
   ],
   "monomarentales": [
@@ -71565,6 +71721,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. El Pleno."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-26",
+      "Artículo 26. Celebración de las sesiones."
     ]
   ],
   "moribundos": [
@@ -73743,6 +73905,32 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Intensidad de campo protegida."
+    ]
+  ],
+  "moscu": [
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
+    ],
+    [
+      "BOE-A-2005-12750",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones empresariales."
     ]
   ]
 };

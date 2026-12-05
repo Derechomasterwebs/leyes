@@ -9239,6 +9239,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
     ]
   ],
   "ejercitar": [
@@ -12791,6 +12797,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-100",
       "Artículo 100. Ejecutividad."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-77",
+      "Artículo 77. Ejecutividad de la resolución de suspensió"
     ]
   ],
   "ejes": [
@@ -13117,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-14",
       "Artículo 14. Información a la Comisión Europea."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la licencia de empresa ferrov"
     ]
   ],
   "eje": [
@@ -13563,6 +13581,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayuda a la diversificación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas particulares de la zona de dominio "
     ]
   ],
   "ejecutiva": [
@@ -23383,6 +23407,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Planes empresariales de prevención de los e"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimoquinto-efectos-sobre-las-garantias",
+      "Artículo decimoquinto. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento de la autori"
     ]
   ],
   "ejecutivos": [
@@ -25879,6 +25915,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-22",
       "Artículo 22. La extinción del contrato por voluntad del"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title4",
+      "art-23",
+      "Artículo 23. Iniciación."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title5",
+      "art-126",
+      "Artículo 126. Acreditación del personal de inspección."
+    ],
+    [
+      "BOE-A-2004-21913",
+      "title4",
+      "art-25",
+      "Artículo 25. El Vicepresidente."
     ]
   ],
   "ejemplo": [
@@ -29191,6 +29245,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-30",
       "Artículo 30. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2005-6561",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "ejecuten": [
@@ -32887,6 +32959,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-70",
+      "Artículo 70. Ejecución de resoluciones judiciales."
     ]
   ],
   "ejecutase": [
@@ -33551,6 +33629,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-8",
       "Artículo 8. Habilitación para operar en instalaciones y"
+    ],
+    [
+      "BOE-A-2005-12703",
+      "title3",
+      "art-40",
+      "Artículo 40. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-38",
+      "Artículo 38. Eficacia de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. Obras autorizadas."
     ]
   ],
   "ejecutarlas": [
@@ -35353,6 +35455,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-35",
       "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title6",
+      "art-66",
+      "Artículo 66. Ejecución de las resoluciones administrati"
     ]
   ],
   "ejercitadas": [
@@ -35673,6 +35781,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-80",
       "Artículo 80. Acciones de daños ejercitadas por demandan"
+    ],
+    [
+      "BOE-A-2005-8662",
+      "title5",
+      "art-57",
+      "Artículo 57. Pruebas e informes."
     ]
   ],
   "ejercio": [
@@ -36151,6 +36265,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-21",
       "Artículo 21. Reclamaciones y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-decimosexto-liquidacion-anticipada",
+      "Artículo decimosexto. Liquidación anticipada."
     ]
   ],
   "ejerciten": [
@@ -36883,6 +37003,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-489",
       "Artículo 489. Invocación en otros procedimientos."
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-undecimo-ejecucion-de-las-garantias",
+      "Artículo undécimo. Ejecución de las garantías."
     ]
   ],
   "ejecutoria": [
@@ -37927,6 +38053,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Formación universitaria."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-10",
+      "Artículo 10. Colegiados ejercientes, no ejercientes y h"
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title3",
+      "art-11",
+      "Artículo 11. Colegiados temporales."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title5",
+      "art-26",
+      "Artículo 26. Celebración de las sesiones."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-37",
+      "Artículo 37. Derecho de sufragio activo."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title6",
+      "art-43",
+      "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2005-12175",
+      "title7",
+      "art-48",
+      "Artículo 48. Cuotas colegiales."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-19",
+      "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen Electoral de la Junta de Gobierno."
     ]
   ],
   "ejerciente": [
@@ -38271,6 +38451,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2005-2529",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo."
     ]
   ],
   "ejercitando": [
@@ -38417,6 +38603,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2004-21908",
+      "title2",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "ejercitasen": [
@@ -40323,6 +40515,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-42",
       "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-17765",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Permanente. Composición. Sesiones."
     ]
   ],
   "ejecutorio": [
@@ -43143,6 +43341,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-56",
       "Artículo 56. Ejecución de documentos públicos extranjer"
+    ],
+    [
+      "BOE-A-2005-4172",
+      "title1",
+      "articulo-octavo-formalidades",
+      "Artículo octavo. Formalidades."
     ]
   ],
   "ejercitable": [
@@ -43379,6 +43583,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-47",
       "Artículo 47. Comportamiento en misiones de carácter mil"
+    ]
+  ],
+  "ejemplificacion": [
+    [
+      "BOE-A-2005-16999",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de valoración."
     ]
   ]
 };
