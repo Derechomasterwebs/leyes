@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title12",
+      "art-53",
+      "Artículo 53. Cálculo del indicador de uso individualiza"
     ]
   ],
   "hecha": [
@@ -4927,6 +4933,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-29",
       "Artículo 29. Ingresos de la Academia."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "helipuertos": [
@@ -12727,6 +12739,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-24",
       "Artículo 24. Comunicaciones de las comunidades autónoma"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "hermosura": [
@@ -12779,6 +12797,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-12",
       "Artículo 12. Zonas de aterrizaje y despegue."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "helipuerto": [
@@ -13379,6 +13403,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -15021,6 +15051,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-314",
       "Artículo 314."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-25",
+      "Artículo 25. Presidente/a."
     ]
   ],
   "hemeroteca": [

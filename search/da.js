@@ -4493,6 +4493,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-6",
       "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-14",
+      "Artículo 14. Presunciones."
     ]
   ],
   "datos": [
@@ -6577,6 +6589,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-207",
       "Artículo 207. Indemnización por daños y perjuicios al d"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-35",
+      "Artículo 35. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-4",
+      "Artículo 4. Transmisión de activos a una sociedad de ge"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación concreta de las categorías de"
     ]
   ],
   "dato": [
@@ -10685,6 +10721,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-19",
       "Artículo 19. Procedimiento de urgencia de la Unión Euro"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-67",
+      "Artículo 67. Trámites posteriores a la admisión."
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ],
   "dada": [
@@ -11853,6 +11901,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-44",
+      "Artículo 44. Bajas."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "danoso": [
@@ -13423,6 +13483,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-101",
       "Artículo 101. Modificación de los datos y baja en el si"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "darles": [
@@ -14071,6 +14143,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-38",
+      "Artículo 38. Transporte de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
     ]
   ],
   "danando": [
@@ -15197,6 +15281,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsabilidad civil."
     ]
   ],
   "danada": [
@@ -15799,6 +15889,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "daten": [

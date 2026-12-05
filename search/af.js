@@ -2393,6 +2393,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-18",
+      "Artículo 18. Cese de los miembros de la Junta Ejecutiva"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-47",
+      "Artículo 47. Duración del mandato y causas del cese."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-43",
+      "Artículo 43. Estructura y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
     ]
   ],
   "afectos": [
@@ -11973,6 +12003,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-43",
       "Artículo 43. Relaciones científicas, técnicas y cultura"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la regla especial de valora"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "afinidad": [
@@ -15017,6 +15071,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "afiliado": [
@@ -15883,6 +15943,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-198",
       "Artículo 198. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title10",
+      "art-124",
+      "Artículo 124. Libros de actas del Consejo General."
     ]
   ],
   "afectarse": [
@@ -17769,6 +17835,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "afectiva": [
@@ -18019,6 +18091,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "afianzados": [
@@ -18057,6 +18141,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Cobertura del riesgo de crédito."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "aficionado": [
@@ -19133,6 +19229,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-48",
+      "Artículo 48. Determinación inicial e incremento de las "
     ]
   ],
   "afluencia": [
@@ -19897,6 +19999,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-6",
       "Artículo 6. Requisitos para la incorporación a la Acade"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title7",
+      "art-48",
+      "Artículo 48. Modificación de una acción de gestión de i"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "afirmativos": [
@@ -20429,6 +20549,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-16",
       "Artículo 16. Otros sectores de actividad."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "aficiones": [
@@ -21665,6 +21791,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-19",
       "Artículo 19. Fianza."
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "afectaren": [
@@ -22415,6 +22547,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-44",
       "Artículo 44. Integridad y seguridad de las redes y de l"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "afianzar": [
@@ -23861,6 +23999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-138",
+      "Artículo 138. Contenido del acuerdo escrito del deposit"
     ]
   ],
   "afrontarlo": [

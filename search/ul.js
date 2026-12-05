@@ -3701,6 +3701,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-212",
       "Artículo 212."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ultimas": [
@@ -5387,6 +5393,36 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-110",
+      "Artículo 110. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitación de la exención en los contratos"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title1",
+      "art-3",
+      "Artículo 3. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ultimaran": [
@@ -5619,6 +5655,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title8",
       "art-396",
       "Artículo 396. Reclamaciones sujetas a limitación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-43",
+      "Artículo 43. Normas específicas relativas al contenido "
     ]
   ],
   "ultimacion": [
@@ -5765,6 +5807,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ultimen": [
@@ -5843,6 +5891,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "ultraperifericas": [
@@ -6235,6 +6289,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-75",
       "Artículo 75. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-55",
+      "Artículo 55. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ultraperiferica": [
@@ -6525,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-102",
       "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [
@@ -6773,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-52",
       "Artículo 52. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ultimamente": [
@@ -7081,6 +7159,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "ultimandose": [
@@ -7089,6 +7173,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-1",
       "Artículo 1. Conceptos y definiciones"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ultraforming": [

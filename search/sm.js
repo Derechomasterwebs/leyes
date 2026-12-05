@@ -677,6 +677,18 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title7",
       "art-93",
       "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "smc": [

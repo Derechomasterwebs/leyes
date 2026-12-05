@@ -763,6 +763,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-39",
       "Artículo 39. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "turismo": [
@@ -3007,6 +3013,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de fomento y protección en el ámbit"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-20",
+      "Artículo 20. Tutorías vinculadas al contrato."
     ]
   ],
   "tuviere": [
@@ -4745,6 +4757,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de las condecoraciones."
     ]
   ],
   "tuvieran": [
@@ -6295,6 +6319,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-14",
       "Artículo 14. Tutoría."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-20",
+      "Artículo 20. Tutorías vinculadas al contrato."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-21",
+      "Artículo 21. Acuerdo para la actividad formativa en el "
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-4",
+      "Artículo 4. Ratios."
     ]
   ],
   "tutora": [
@@ -6639,6 +6681,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-14",
       "Artículo 14. Tutoría."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-20",
+      "Artículo 20. Tutorías vinculadas al contrato."
     ]
   ],
   "tutor": [
@@ -9899,6 +9947,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-8",
+      "Artículo 8. Jornada."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones de la Junta de Gobierno territor"
     ]
   ],
   "tuviese": [
@@ -12533,6 +12605,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Retribuciones durante la realización del cu"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-13420",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "tuvo": [
@@ -13171,6 +13261,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la deducción por inversión "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-44",
+      "Artículo 44. Inscripción en el Registro."
     ]
   ],
   "tuviesen": [
@@ -13911,6 +14019,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "tutelado": [
@@ -14909,6 +15029,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-90",
+      "Artículo 90. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Medalla y la Placa al Mérito"
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de las condecoraciones."
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de la Medalla y de la Placa al "
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tumultuosos": [
@@ -15527,6 +15677,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tumbas": [
@@ -16221,6 +16389,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-12",
       "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "tutelando": [
@@ -16777,6 +16951,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "tuberia": [
@@ -17375,6 +17555,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-10",
       "Artículo 10. Tutorías y requisitos para ejercerlas."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-20",
+      "Artículo 20. Tutorías vinculadas al contrato."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-30",
+      "Artículo 30. Programa de formación."
     ]
   ],
   "turbinado": [
@@ -17879,6 +18071,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
     ]
   ],
   "tutelante": [
@@ -19613,6 +19811,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title22",
       "art-24-5",
       "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación a las tierras, sin procesamient"
     ]
   ],
   "tupidos": [
@@ -19729,6 +19945,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-30",
       "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "turbar": [
@@ -20005,6 +20227,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title17",
       "art-10-4",
       "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "tutelas": [
@@ -20501,6 +20729,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
     ]
   ],
   "tumbarse": [
@@ -20615,6 +20849,20 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ]
+  ],
+  "tuneladoras": [
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

@@ -8329,6 +8329,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-6",
+      "Artículo 6. Eliminación de ciertos materiales en verted"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-14",
+      "Artículo 14. Eliminación excepcional de ciertos subprod"
     ]
   ],
   "citados": [
@@ -23525,6 +23549,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-27",
+      "Artículo 27. Comisión negociadora de los procedimientos"
     ]
   ],
   "ciclica": [
@@ -24255,6 +24285,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-27",
+      "Artículo 27. Secretario General."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-7",
+      "Artículo 7. Secretario de la Comisión."
     ]
   ],
   "ciencia": [
@@ -27367,6 +27409,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "cigarritos": [
@@ -28165,6 +28243,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-16",
       "Artículo 16. Régimen aplicable, y órganos competentes."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-40",
+      "Artículo 40. Juntas de Gobierno."
     ]
   ],
   "circunscripcion": [
@@ -29209,6 +29293,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Competencias y contenidos de carácter tran"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-68",
+      "Artículo 68. Exención de los servicios prestados por la"
     ]
   ],
   "cinegeticos": [
@@ -29319,6 +29409,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cinematografica": [
@@ -33529,6 +33631,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-152",
       "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-107",
+      "Artículo 107. Información a suministrar por las Corpora"
     ]
   ],
   "cinematograficas": [
@@ -34259,6 +34367,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección General de Políticas de Apoyo "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del régimen fiscal aplicable a"
     ]
   ],
   "circuitos": [
@@ -34567,6 +34681,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "cigarrillos": [
@@ -35001,6 +35121,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "cientificos": [
@@ -37397,6 +37523,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Notas de condena relativas a españoles deri"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-82",
+      "Artículo 82. Admisión a negociación en bolsa."
     ]
   ],
   "circos": [
@@ -37435,6 +37579,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-15",
+      "Artículo 15. Usos especiales en alimentación animal."
     ]
   ],
   "ciclomotores": [
@@ -38177,6 +38327,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "cines": [
@@ -39365,6 +39533,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-507",
       "Artículo 507. Solicitud y emplazamiento a los interesad"
+    ],
+    [
+      "BOE-A-2012-13420",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de la resolución."
     ]
   ],
   "cincos": [
@@ -40021,6 +40195,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "cinematografia": [
@@ -40913,6 +41093,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
       "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "circunscribiran": [
@@ -41011,6 +41203,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligaciones de los colegiados."
     ]
   ],
   "circulen": [
@@ -41607,6 +41805,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "circenses": [
@@ -43293,6 +43497,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "cite": [
@@ -45105,6 +45315,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-8",
       "Artículo 8. Sistema de farmacovigilancia del titular de"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
     ]
   ],
   "cin": [
@@ -45155,6 +45371,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Alcance."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-2",
+      "Artículo 2. Miembros."
     ]
   ],
   "circunscribira": [
@@ -45813,6 +46035,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-418",
       "Artículo 418. Exclusión de algunos riesgos."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ciemat": [
@@ -45909,6 +46137,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-67",
       "Artículo 67. Obligaciones de información y colaboración"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del contrato constitutivo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-11",
+      "Artículo 11. Contenido de los estatutos sociales de las"
     ]
   ],
   "cil": [
@@ -46179,6 +46419,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title9",
+      "art-72",
+      "Artículo 72. Especialidades del recurso contra las deci"
     ]
   ],
   "ciomc": [
@@ -46769,6 +47015,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "citandoles": [
@@ -47393,6 +47663,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title14",
       "art-21-2",
       "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "citarle": [
@@ -47775,6 +48051,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-11",
       "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "circulado": [
@@ -47855,6 +48137,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-71",
       "Artículo 71. Canon por utilización de las líneas ferrov"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "citandose": [
@@ -48007,6 +48295,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-69",
       "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "ciclico": [
@@ -48253,6 +48547,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ciclismo": [
@@ -49003,6 +49309,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-37",
       "Artículo 37. Cancelación, devolución y ejecución de gar"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cijara": [
@@ -51027,6 +51339,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "circulatorios": [
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ]
+  ],
+  "circulatoria": [
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ]
+  ],
+  "civea": [
+    [
+      "BOE-A-2012-13419",
+      "title4",
+      "art-46",
+      "Artículo 46. Interlocución durante el periodo de consul"
     ]
   ]
 };

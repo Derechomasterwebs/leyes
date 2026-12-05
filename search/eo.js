@@ -103,6 +103,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "eolicidad": [
@@ -169,6 +181,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "eolicas": [
@@ -219,6 +237,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
     ]
   ],
   "eod": [

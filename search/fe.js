@@ -4081,6 +4081,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "febrero": [
@@ -6247,6 +6259,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "fenomenos": [
@@ -11821,6 +11839,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-35",
+      "Artículo 35. Efectos contables de la extinción de la en"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Supresión de la entidad pública empresarial"
     ]
   ],
   "fedatarios": [
@@ -12039,6 +12087,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-34",
       "Artículo 34. Transmisión a la entidad pública empresari"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión a la entidad pública empresari"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Reestructuración de la entidad pública empr"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Supresión de la entidad pública empresarial"
     ]
   ],
   "ferial": [
@@ -15139,6 +15205,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-12",
+      "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-22",
+      "Artículo 22. Abonos y enmiendas del suelo de origen org"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "fermentada": [
@@ -15873,6 +15963,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-83",
       "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "feto": [
@@ -16177,6 +16285,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterio y directrices sobre la orientació"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-128",
+      "Artículo 128. Menciones honoríficas y títulos."
     ]
   ],
   "federativas": [
@@ -17927,6 +18047,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-12",
+      "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
     ]
   ],
   "fechado": [
@@ -18287,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "feminista": [
@@ -20779,6 +20911,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-82",
       "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos y formato de la receta oficial d"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones de prescripción."
     ]
   ],
   "femp": [
@@ -21089,6 +21233,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "fecharla": [
@@ -22049,6 +22199,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fenotipicas": [
@@ -22119,6 +22275,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-35",
       "Artículo 35. Efectos contables de la extinción de la en"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-35",
+      "Artículo 35. Efectos contables de la extinción de la en"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Supresión de la entidad pública empresarial"
     ]
   ],
   "ferratas": [
@@ -22691,6 +22859,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Incentivo a la inversión."
+    ]
+  ],
+  "federales": [
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
     ]
   ]
 };

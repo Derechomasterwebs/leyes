@@ -5165,6 +5165,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-41",
       "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificación de los estatutos sociales."
     ]
   ],
   "necesario": [
@@ -10819,6 +10825,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-77",
       "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "negarse": [
@@ -12363,6 +12375,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal laboral del sector público estata"
     ]
   ],
   "necrofaga": [
@@ -13727,6 +13745,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Reglamento de ordenación "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-50",
+      "Artículo 50. Diversificación del riesgo."
     ]
   ],
   "negociadora": [
@@ -14107,6 +14149,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-3",
+      "Artículo 3. Documentación común a todos los procedimien"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-27",
+      "Artículo 27. Comisión negociadora de los procedimientos"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen de adopción de acuerdos en el peri"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title4",
+      "art-42",
+      "Artículo 42. Comunicación del inicio del procedimiento "
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title4",
+      "art-46",
+      "Artículo 46. Interlocución durante el periodo de consul"
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación."
     ]
   ],
   "negociadoras": [
@@ -14307,6 +14391,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-15",
       "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "negociacion": [
@@ -16647,6 +16737,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-44",
       "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-49",
+      "Artículo 49. Presidente."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title5",
+      "art-33",
+      "Artículo 33. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title5",
+      "art-23",
+      "Artículo 23. Designación de árbitros."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-134",
+      "Artículo 134. Función de vigilancia y supervisión."
     ]
   ],
   "negociar": [
@@ -17471,6 +17585,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-7",
+      "Artículo 7. Periodo de consultas."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-20",
+      "Artículo 20. Periodo de consultas."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title4",
+      "art-44",
+      "Artículo 44. Desarrollo del periodo de consultas."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "neonato": [
@@ -19193,6 +19331,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-118",
+      "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-137",
+      "Artículo 137. Cese del depositario y publicidad de la s"
     ]
   ],
   "negociarse": [
@@ -20873,6 +21023,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterios de valoración de activos que coti"
     ]
   ],
   "negociaran": [
@@ -21317,6 +21485,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-20",
+      "Artículo 20. Registro y autorización."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-121",
+      "Artículo 121. Actuación de las SGIIC autorizadas en Esp"
     ]
   ],
   "negociadores": [
@@ -22137,6 +22317,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Supuestos de no aplicación de los requisito"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones a la capacidad de inversión."
     ]
   ],
   "negocien": [
@@ -22529,6 +22721,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-12",
       "Artículo 12. Principios generales aplicables al acceso "
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title2",
+      "art-8",
+      "Artículo 8. Suma asegurada."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Obligaciones de información periódica "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-90",
+      "Artículo 90. Inversión en inmuebles y liquidez."
     ]
   ],
   "neta": [
@@ -23395,6 +23623,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-11",
       "Artículo 11. Límites máximos a las tasas de intercambio"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-107",
+      "Artículo 107. Sanciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-26",
+      "Artículo 26. Informe anual."
     ]
   ],
   "necesiten": [
@@ -24057,6 +24303,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-21",
+      "Artículo 21. Caracterización de los donantes y los órga"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-29",
+      "Artículo 29. Instrumentos de recapitalización."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-7",
+      "Artículo 7. Informes anuales."
     ]
   ],
   "netos": [
@@ -27203,6 +27473,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
     ]
   ],
   "negare": [
@@ -27719,6 +27995,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del Plan General de Residuos Radi"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-6",
+      "Artículo 6. Educación, promoción y publicidad."
     ]
   ],
   "negar": [
@@ -27969,6 +28251,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-269",
       "Artículo 269. Menciones de la carta de porte marítimo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
     ]
   ],
   "negociadas": [
@@ -28603,6 +28891,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Obligaciones de información periódica "
     ]
   ],
   "negacion": [
@@ -29849,6 +30143,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
     ]
   ],
   "necesitase": [
@@ -29997,6 +30297,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title20",
       "art-19-3",
       "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-36",
+      "Artículo 36. Escritura de constitución."
     ]
   ],
   "negandoles": [
@@ -30609,6 +30915,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "network": [
@@ -31035,6 +31353,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-6",
       "Artículo 6. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nematodos": [
@@ -31165,6 +31489,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title27",
       "art-12-5",
       "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-47",
+      "Artículo 47. Restricciones generales en ámbitos no agra"
     ]
   ],
   "neumaticas": [
@@ -32315,6 +32645,38 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-57",
       "Artículo 57. Prohibición de la eliminación de residuos."
+    ]
+  ],
+  "newsletters": [
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-43",
+      "Artículo 43. Convocatoria."
+    ]
+  ],
+  "negociandose": [
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-91",
+      "Artículo 91. Gastos."
+    ]
+  ],
+  "neurologo": [
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ]
+  ],
+  "neurocirujano": [
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
     ]
   ]
 };

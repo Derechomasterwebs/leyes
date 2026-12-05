@@ -3355,6 +3355,36 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-93",
       "Artículo 93. Funciones del fichero."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-21",
+      "Artículo 21. Posesión y duración de los cargos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-10",
+      "Artículo 10. Contratación indefinida de un joven por mi"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-11",
+      "Artículo 11. Incentivos a la contratación en nuevos pro"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-12",
+      "Artículo 12. Primer empleo joven."
     ]
   ],
   "joyas": [

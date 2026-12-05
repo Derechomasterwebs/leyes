@@ -9039,6 +9039,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Gratuidad y carácter no lucrativo."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios fundamentales que rigen la obten"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-7",
+      "Artículo 7. Gratuidad de las donaciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-10",
+      "Artículo 10. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-18",
+      "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "gratuita": [
@@ -10731,6 +10767,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la jubilación parcial."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "grafica": [
@@ -11573,6 +11627,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones particulares de los ámbitos y "
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-7",
+      "Artículo 7. Convalidaciones y exenciones."
     ]
   ],
   "grosor": [
@@ -12599,6 +12665,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title10",
+      "art-124",
+      "Artículo 124. Libros de actas del Consejo General."
     ]
   ],
   "graduado": [
@@ -13695,6 +13767,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "grados": [
@@ -14731,6 +14809,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-7",
+      "Artículo 7. Gratuidad de las donaciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "gratificaciones": [
@@ -15453,6 +15549,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-30",
       "Artículo 30. Gastos de la Academia."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "gran": [
@@ -16675,6 +16795,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "grabarse": [
@@ -16707,6 +16833,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-27",
       "Artículo 27. Acta de la sesión."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title10",
+      "art-124",
+      "Artículo 124. Libros de actas del Consejo General."
     ]
   ],
   "graduaciones": [
@@ -17987,6 +18119,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "grandes": [
@@ -20055,6 +20193,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "granel": [
@@ -21225,6 +21369,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. Canon de superficie."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title11",
+      "art-19",
+      "Artículo 19. Impuesto sobre los Depósitos en las Entida"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "gratuitas": [
@@ -22293,6 +22449,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-24",
+      "Artículo 24. Remuneración de los cargos."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-68",
+      "Artículo 68. Exención de los servicios prestados por la"
     ]
   ],
   "gramos": [
@@ -24203,6 +24371,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title5",
+      "art-11",
+      "Artículo 11. Gravamen especial sobre los premios de det"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title11",
+      "art-19",
+      "Artículo 19. Impuesto sobre los Depósitos en las Entida"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "grasas": [
@@ -24667,6 +24859,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "grano": [
@@ -25277,6 +25475,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "gravado": [
@@ -25953,6 +26163,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la regla especial de valora"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del valor liquidativo."
     ]
   ],
   "granalla": [
@@ -26377,6 +26599,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "grandeza": [
@@ -26505,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-63",
       "Artículo 63. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-70",
+      "Artículo 70. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravoso": [
@@ -27545,6 +27785,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "gravimetrica": [
@@ -27779,6 +28031,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-63",
       "Artículo 63. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-70",
+      "Artículo 70. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravaran": [
@@ -28399,6 +28657,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-48",
       "Artículo 48. Las sanciones y su clasificación."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-7",
+      "Artículo 7. Gratuidad de las donaciones."
     ]
   ],
   "gravosas": [
@@ -29013,6 +29277,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-28",
       "Artículo 28. Importación de productos cosméticos."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "grafico": [
@@ -29225,6 +29495,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas mínimas y establecimiento del cu"
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia docente."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-4",
+      "Artículo 4. Ratios."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalaciones."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-7",
+      "Artículo 7. Convalidaciones y exenciones."
     ]
   ],
   "granada": [
@@ -30095,6 +30407,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-18",
+      "Artículo 18. Documento comercial y certificado sanitari"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-21",
+      "Artículo 21. Requisitos específicos para el uso de dete"
     ]
   ],
   "graciosa": [
@@ -30809,6 +31151,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "gradualidad": [
@@ -31434,6 +31782,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2017-2309",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -32475,6 +32835,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "granulometrica": [
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
     ]
   ]
 };

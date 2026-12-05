@@ -12237,6 +12237,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-27",
       "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "tiempos": [
@@ -14253,6 +14259,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-2",
+      "Artículo 2. Miembros."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-65",
+      "Artículo 65. Solicitudes de colegiación."
     ]
   ],
   "tituladas": [
@@ -15537,6 +15555,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "tiendas": [
@@ -17427,6 +17457,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-31",
+      "Artículo 31. Pasivo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
     ]
   ],
   "titulizaciones": [
@@ -17489,6 +17531,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Colchón de liquidez del conjunto de cobert"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
     ]
   ],
   "tipicas": [
@@ -17629,6 +17683,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-19",
+      "Artículo 19. Accionistas."
     ]
   ],
   "tipicos": [
@@ -18029,6 +18089,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-17",
       "Artículo 17. Colegiación, ingresos y traslados."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tipifique": [
@@ -18707,6 +18773,60 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 17/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-19",
+      "Artículo 19. Accionistas."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen jurídico general."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen jurídico de las sociedades gestora"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-50",
+      "Artículo 50. Diversificación del riesgo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
     ]
   ],
   "timbrados": [
@@ -19021,6 +19141,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "tierras": [
@@ -19629,6 +19761,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12. Proyecto de las instalaciones."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación a las tierras, sin procesamient"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-13",
+      "Artículo 13. Preparados biodinámicos."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
     ]
   ],
   "tirada": [
@@ -20667,6 +20817,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de control y régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones a los pagos en efectivo."
     ]
   ],
   "tie": [
@@ -21943,6 +22105,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-23",
       "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tipologicas": [
@@ -22537,6 +22705,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
     ]
   ],
   "tireostatico": [
@@ -23161,6 +23335,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-15",
       "Artículo 15. Peculiaridades en la conducción de vehícul"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "tirajana": [
@@ -23249,6 +23429,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-53",
       "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
     ]
   ],
   "tintes": [

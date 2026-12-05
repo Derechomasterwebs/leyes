@@ -306,5 +306,13 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "art-28",
       "Artículo 28. Infracciones leves."
     ]
+  ],
+  "uic": [
+    [
+      "BOE-A-2012-9772",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 39/2003, de 17 de no"
+    ]
   ]
 };

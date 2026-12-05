@@ -6025,6 +6025,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen jurídico de la suspensión del cont"
     ]
   ],
   "gestores": [
@@ -9477,6 +9483,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. La gestión de un registro telemático por A"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
     ]
   ],
   "genere": [
@@ -11049,6 +11061,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-15",
       "Artículo 15. Coordinación en la extensión de normas ent"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "generar": [
@@ -16203,6 +16239,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de aportaciones económicas por des"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del régimen fiscal aplicable a"
+    ],
+    [
+      "BOE-A-2012-13420",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos para la determinación del importe"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
     ]
   ],
   "geografico": [
@@ -17763,6 +17823,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Información adicional a incluir en el "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Obligaciones de información periódica "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-108",
+      "Artículo 108. Requisitos de la solicitud."
     ]
   ],
   "genitales": [
@@ -20985,6 +21063,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-13",
       "Artículo 13. Informe de seguimiento intermedio e inform"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title5",
+      "art-58",
+      "Artículo 58. Competencias genéricas del Consejo General"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencias genéricas de los Consejos de "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title5",
+      "art-60",
+      "Artículo 60. Competencias genéricas de los Colegios Ofi"
     ]
   ],
   "gestionado": [
@@ -22249,6 +22345,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho generador."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-20",
+      "Artículo 20. Registro y autorización."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "geolocalizacion": [
@@ -24699,6 +24807,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ],
   "generada": [
@@ -26095,6 +26215,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "geotermicos": [
@@ -27471,6 +27597,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
     ]
   ],
   "generaus": [
@@ -27763,6 +27901,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-5",
+      "Artículo 5. Confidencialidad y protección de datos pers"
     ]
   ],
   "gestoras": [
@@ -30667,6 +30811,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-34",
+      "Artículo 34. Gerente."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-12",
+      "Artículo 12. Patronato del Parque Nacional."
     ]
   ],
   "generica": [
@@ -32123,6 +32285,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-366",
       "Artículo 366. Buques y cargamentos extranjeros con inmu"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de valoración de activos que no c"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-49",
+      "Artículo 49. Inversión en valores no cotizados."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
     ]
   ],
   "gestione": [
@@ -32845,6 +33043,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-102",
+      "Artículo 102. Obligaciones de inversión de los recursos"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-ter",
+      "Artículo 106 ter. Gestión de la liquidez."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-138",
+      "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-139",
+      "Artículo 139. Contrato marco entre depositario y SGIIC "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-144",
+      "Artículo 144. Conflictos de interés."
     ]
   ],
   "generico": [
@@ -34137,6 +34383,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Comisión de seguimiento de instrumentos híb"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title3",
+      "art-8",
+      "Artículo 8. Inaplicación del régimen económico primado "
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title2",
+      "art-8",
+      "Artículo 8. Suma asegurada."
     ]
   ],
   "gerencia": [
@@ -35851,6 +36109,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-27",
       "Artículo 27. Gerente."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-34",
+      "Artículo 34. Gerente."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "genericos": [
@@ -36889,6 +37159,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-46",
       "Artículo 46. Información a las autoridades administrati"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-41",
+      "Artículo 41. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98",
+      "Artículo 98. Requisitos para la delegación de funciones"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98-bis",
+      "Artículo 98 bis. Subdelegación de funciones."
     ]
   ],
   "geograficamente": [
@@ -38147,6 +38435,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-29",
       "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
     ]
   ],
   "generaria": [
@@ -38185,6 +38479,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-51",
       "Artículo 51. Procedimientos relativos al mal funcionami"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del plan de reestructuración."
     ]
   ],
   "gestionando": [
@@ -38337,6 +38637,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
     ]
   ],
   "genericamente": [
@@ -38453,6 +38771,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "articulo-decimo-modificacion-de-las-disposicion-adicional-se",
+      "Artículo décimo. Modificación de las disposición adicio"
     ]
   ],
   "geoportal": [
@@ -39623,6 +39947,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Asignación de la administración de las inst"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "geologico": [
@@ -39961,6 +40291,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "generaran": [
@@ -40227,6 +40563,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-34",
       "Artículo 34. Documentación y expediente."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
     ]
   ],
   "generarse": [
@@ -40403,6 +40745,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "generaron": [
@@ -41151,6 +41499,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Obligaciones de información periódica "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-115",
+      "Artículo 115. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-118",
+      "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-144",
+      "Artículo 144. Conflictos de interés."
     ]
   ],
   "germenes": [
@@ -41589,6 +41985,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación, concepto, forma y cla"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-2",
+      "Artículo 2. Fondos de inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y número mínimo de accionistas."
     ]
   ],
   "generalist": [
@@ -41967,6 +42381,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Servicio público de radio y televisión del "
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "generalizacion": [
@@ -42101,6 +42521,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-33",
       "Artículo 33. Objeto del programa."
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "generalizaran": [
@@ -42531,6 +42957,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
     ]
   ],
   "geoquimicos": [
@@ -44431,6 +44863,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la Junta Ejecutiva Permanente"
     ]
   ],
   "gelida": [
@@ -45665,6 +46103,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Adiciones esenciales y facultativas."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "genotipicas": [

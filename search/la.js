@@ -5829,6 +5829,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "laboratorios": [
@@ -7225,6 +7231,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Comisión de seguimiento de instrumentos híb"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title5",
+      "art-23",
+      "Artículo 23. Designación de árbitros."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title5",
+      "art-24",
+      "Artículo 24. Procedimientos para la solución de discrep"
     ]
   ],
   "laudos": [
@@ -7551,6 +7581,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de concesión y justificación "
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones de la Junta de Gobierno territor"
     ]
   ],
   "lactancia": [
@@ -8847,6 +8889,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
       "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "laborable": [
@@ -10679,6 +10733,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración y efectos."
     ]
   ],
   "laboratorio": [
@@ -11885,6 +11945,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-21",
+      "Artículo 21. Requisitos específicos para el uso de dete"
     ]
   ],
   "laser": [
@@ -11967,6 +12039,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-20",
+      "Artículo 20. Registro y autorización."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "laminas": [
@@ -13173,6 +13257,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-43",
       "Artículo 43. Ejercicio de la jurisdicción civil."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "laminados": [
@@ -14253,6 +14343,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
     ]
   ],
   "latitud": [
@@ -14821,6 +14917,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
     ]
   ],
   "largos": [
@@ -14939,6 +15047,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
     ]
   ],
   "latina": [
@@ -15487,6 +15601,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-440",
       "Artículo 440. Comienzo y fin de la cobertura en el segu"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "largar": [
@@ -16427,6 +16547,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -17513,6 +17639,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-39",
+      "Artículo 39. Limpieza de los equipos de tratamiento."
     ]
   ],
   "lasesa": [
@@ -18367,6 +18499,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-12",
       "Artículo 12. Determinación del término de otros costes "
+    ]
+  ],
+  "larvae": [
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ]
 };

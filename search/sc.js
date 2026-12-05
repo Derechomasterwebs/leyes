@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-42",
       "Artículo 42. Solicitud de entrega de objetos."
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-4",
+      "Artículo 4. Transmisión electrónica de datos."
     ]
   ],
   "scheme": [

@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
     ]
   ]
 };

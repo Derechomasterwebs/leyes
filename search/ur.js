@@ -9695,6 +9695,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "urbanisticos": [
@@ -11249,6 +11255,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-26",
       "Artículo 26. Reserva de uso de locales."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitación de la exención en los contratos"
     ]
   ],
   "url": [
@@ -12619,6 +12631,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-21",
       "Artículo 21. Elección de la Presidencia: votación, escr"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
     ]
   ],
   "urgencias": [
@@ -12777,6 +12795,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para el trasplante de órganos h"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-21",
+      "Artículo 21. Caracterización de los donantes y los órga"
     ]
   ],
   "urbanizado": [
@@ -13025,6 +13055,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
     ]
   ],
   "urbanizables": [
@@ -13081,6 +13117,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-53",
       "Artículo 53. Extensión de la servidumbre de acceso al m"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
     ]
   ],
   "urbanisticamente": [
@@ -13591,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "urgell": [

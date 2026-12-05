@@ -3493,6 +3493,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento para la concesión, renovació"
     ]
   ],
   "oicvm": [
@@ -3537,6 +3555,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-53",
       "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-20",
+      "Artículo 20. Comercialización en España de las acciones"
     ]
   ],
   "oirescon": [

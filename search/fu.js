@@ -2567,6 +2567,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
     ]
   ],
   "fuera": [
@@ -7699,6 +7705,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "funcionarios": [
@@ -22619,6 +22637,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-19",
       "Artículo 19. Convocatoria y quórum del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-38",
+      "Artículo 38. Fusión y escisión."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-42",
+      "Artículo 42. Deberes de información de las IIC."
     ]
   ],
   "fundamentada": [
@@ -22807,6 +22855,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fundamento": [
@@ -28951,6 +29011,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-17",
       "Artículo 17. Autorización de operaciones de modificació"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-38",
+      "Artículo 38. Fusión y escisión."
     ]
   ],
   "fusionarse": [
@@ -31765,6 +31831,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-47",
       "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-36",
+      "Artículo 36. Segregación."
     ]
   ],
   "fumando": [
@@ -32911,6 +32983,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de dirección y respuesta de un plan"
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-8",
+      "Artículo 8. Funcionamiento."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión Permanente."
     ]
   ],
   "fuesen": [
@@ -33995,6 +34085,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-68",
+      "Artículo 68. Exención de los servicios prestados por la"
     ]
   ],
   "funciona": [
@@ -34111,6 +34207,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas comunes de procedimiento de la Comis"
     ]
   ],
   "fundacional": [
@@ -34647,6 +34749,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento de transformación de las caj"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-36",
+      "Artículo 36. Escritura de constitución."
     ]
   ],
   "fundar": [
@@ -36167,6 +36275,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-518",
       "Artículo 518. Contenido del requerimiento."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "funde": [
@@ -36769,6 +36901,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-12",
+      "Artículo 12. De la moción de censura."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-55",
+      "Artículo 55. Moción de censura."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "fundadamente": [
@@ -37689,6 +37845,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-72",
       "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-36",
+      "Artículo 36. Fusiones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de fusiones cuando al menos u"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-38",
+      "Artículo 38. Autorización de fusiones transfronterizas "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-41",
+      "Artículo 41. Validación por un depositario o un auditor"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-42",
+      "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-43",
+      "Artículo 43. Normas específicas relativas al contenido "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-46",
+      "Artículo 46. Consecuencias de la fusión."
     ]
   ],
   "fundados": [
@@ -38513,6 +38711,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de la gestión."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas preliminares."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-37",
+      "Artículo 37. Régimen sancionador de la sociedad de gest"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-49",
+      "Artículo 49. Condicionamientos generales para los usos "
     ]
   ],
   "funcionalidad": [
@@ -39175,6 +39403,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fundamentara": [
@@ -39607,6 +39853,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-11",
+      "Artículo 11. Contenido de los estatutos sociales de las"
     ]
   ],
   "fundicion": [
@@ -40879,6 +41131,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Alcance de la exigencia y criterios mínimos"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificación de los estatutos sociales."
     ]
   ],
   "fundamenten": [
@@ -41231,6 +41489,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos y deberes de los miembros de la A"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
     ]
   ],
   "fundamentarlo": [
@@ -42115,6 +42379,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines de la Organización Colegial Veterinar"
     ]
   ],
   "fundarse": [
@@ -42489,6 +42765,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-14",
+      "Artículo 14. Metodología de valoración."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-122",
+      "Artículo 122. Actuación de las SGIIC autorizadas en Esp"
     ]
   ],
   "funcionado": [
@@ -42737,6 +43031,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Fusión e integración de organizaciones sind"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de fusiones cuando al menos u"
     ]
   ],
   "funcionen": [
@@ -42997,6 +43297,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "funerarias": [
@@ -43969,6 +44281,72 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Retribución de la actividad distribución y "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-36",
+      "Artículo 36. Fusiones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de fusiones cuando al menos u"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-38",
+      "Artículo 38. Autorización de fusiones transfronterizas "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-40",
+      "Artículo 40. Comprobación por los depositarios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-41",
+      "Artículo 41. Validación por un depositario o un auditor"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-42",
+      "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-44",
+      "Artículo 44. Derecho de separación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-45",
+      "Artículo 45. Fecha de efectividad de la fusión y fecha "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-94",
+      "Artículo 94. Actividades relacionadas con la gestión de"
     ]
   ],
   "funcionariado": [
@@ -44429,6 +44807,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "fueloleo": [
@@ -46407,6 +46797,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-21",
       "Artículo 21. Periodo de vigencia de las incompatibilida"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-61",
+      "Artículo 61. Fusión y escisión."
     ]
   ],
   "fuga": [
@@ -48603,6 +48999,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-130",
       "Artículo 130."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-36",
+      "Artículo 36. Fusiones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de fusiones cuando al menos u"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-40",
+      "Artículo 40. Comprobación por los depositarios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-41",
+      "Artículo 41. Validación por un depositario o un auditor"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-42",
+      "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-46",
+      "Artículo 46. Consecuencias de la fusión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-61",
+      "Artículo 61. Fusión y escisión."
     ]
   ],
   "fundos": [
@@ -49081,6 +49519,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "fumigador": [
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-18",
+      "Artículo 18. Niveles de capacitación."
     ]
   ]
 };

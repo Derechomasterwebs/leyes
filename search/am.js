@@ -7521,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-17",
       "Artículo 17. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ampliara": [
@@ -8081,6 +8087,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-122",
       "Artículo 122. Procedimiento para la toma de decisión so"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ambientales": [
@@ -10643,6 +10655,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title9",
+      "art-74",
+      "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ampliar": [
@@ -11847,6 +11877,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ampliando": [
@@ -12091,6 +12127,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-5",
+      "Artículo 5. Confidencialidad y protección de datos pers"
     ]
   ],
   "ampliables": [
@@ -12543,6 +12585,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-13",
+      "Artículo 13. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-24",
+      "Artículo 24. Financiación y gestión."
     ]
   ],
   "ampare": [
@@ -12773,6 +12827,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ampliaciones": [
@@ -14545,6 +14605,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones de prescripción."
     ]
   ],
   "ampliarse": [
@@ -15231,6 +15297,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-30",
+      "Artículo 30. Programa de formación."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
     ]
   ],
   "amortizacion": [
@@ -16785,6 +16881,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas de apoyo en el ámbito de la partic"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-9",
+      "Artículo 9. Plan de recolocación externa."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-50",
+      "Artículo 50. Diversificación del riesgo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones a la capacidad de inversión."
     ]
   ],
   "amortizar": [
@@ -17015,6 +17135,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-18",
       "Artículo 18. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de actuación temprana."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-32",
+      "Artículo 32. Instrumentos convertibles en acciones ordi"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-49",
+      "Artículo 49. Inversión en valores no cotizados."
     ]
   ],
   "ambulancia": [
@@ -17214,6 +17352,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-2030",
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
@@ -17735,6 +17879,54 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-52",
+      "Artículo 52. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-63",
+      "Artículo 63. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-64",
+      "Artículo 64. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitación a las amortizaciones fiscalmente"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del valor liquidativo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
     ]
   ],
   "ampliada": [
@@ -19023,6 +19215,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-15",
       "Artículo 15. Nombramiento y cese del Director de Coordi"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "amparandose": [
@@ -19091,6 +19295,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amplia": [
@@ -19783,6 +19993,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-128",
+      "Artículo 128. Menciones honoríficas y títulos."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title8",
+      "art-14",
+      "Artículo 14. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Supresión de la entidad pública empresarial"
     ]
   ],
   "amplie": [
@@ -20203,6 +20443,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Restablecimiento de la proporción."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-34",
+      "Artículo 34. Conversión y desinversión de los instrumen"
     ]
   ],
   "amueblados": [
@@ -20869,6 +21121,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-prorroga-de-las-concesiones-otorgadas-al-am",
       "Artículo segundo. Prórroga de las concesiones otorgadas"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-38",
+      "Artículo 38. Régimen de supervisión de las sociedades d"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amparara": [
@@ -20997,6 +21267,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amortizado": [
@@ -21173,6 +21449,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación del Reglamento de Ordenación y S"
     ]
   ],
   "ampliatorio": [
@@ -22493,6 +22775,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "amenazada": [
@@ -22579,6 +22867,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-7",
+      "Artículo 7. Fases y situaciones de emergencia."
     ]
   ],
   "amplian": [
@@ -23367,6 +23661,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-48",
       "Artículo 48. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-107",
+      "Artículo 107. Sanciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-114",
+      "Artículo 114. Sanciones."
     ]
   ],
   "amparada": [
@@ -23819,6 +24125,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amortizadas": [
@@ -23953,6 +24265,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-190",
       "Artículo 190. Valoración de los rescates de las concesi"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "amparadas": [
@@ -24447,6 +24765,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Reglamento General sobre c"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amplios": [
@@ -25203,6 +25539,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de prescripción."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones de prescripción."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amenace": [
@@ -26415,6 +26781,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen especial de ayudas a las personas a"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title8",
+      "art-34",
+      "Artículo 34. Medidas de reducción de riesgo en zonas es"
     ]
   ],
   "america": [
@@ -28025,6 +28397,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amigable": [
@@ -28465,6 +28843,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios específicos."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
     ]
   ],
   "amortizando": [
@@ -28525,6 +28915,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "ambientalmente": [
@@ -29079,6 +29475,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ambientacion": [
@@ -29743,6 +30151,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-26",
       "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "amilaceas": [
@@ -30025,6 +30439,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-202",
       "Artículo 202. Circunstancias de la inscripción de la re"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitación a las amortizaciones fiscalmente"
     ]
   ],
   "aminoracion": [

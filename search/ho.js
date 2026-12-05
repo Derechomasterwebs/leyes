@@ -819,6 +819,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Distribuidores y Gestores de las redes de d"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inversión en instrument"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
     ]
   ],
   "homologaciones": [
@@ -2739,6 +2751,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación de los planes de c"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "hospital": [
@@ -3047,6 +3071,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title8",
+      "art-31",
+      "Artículo 31. Sistemas de información."
     ]
   ],
   "hora": [
@@ -6037,6 +6079,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "homogeneidad": [
@@ -6879,6 +6927,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal laboral del sector público estata"
     ]
   ],
   "hombre": [
@@ -8047,6 +8107,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-2",
+      "Artículo 2. Miembros."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-62",
+      "Artículo 62. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-64",
+      "Artículo 64. Incorporación colegial."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito. Domicilio."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title5",
+      "art-30",
+      "Artículo 30. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "homologara": [
@@ -14719,6 +14827,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "hospitalizados": [
@@ -15515,6 +15635,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistema de información."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-18",
+      "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title7",
+      "art-28",
+      "Artículo 28. Unidades autonómicas, sectoriales y hospit"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title8",
+      "art-31",
+      "Artículo 31. Sistemas de información."
     ]
   ],
   "hospitalizado": [
@@ -15927,6 +16101,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-15",
       "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "homogenea": [
@@ -16553,6 +16739,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "homogeneizar": [
@@ -18613,6 +18805,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-38",
+      "Artículo 38. Régimen de supervisión de las sociedades d"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-21",
+      "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos de acceso y ejercicio de la act"
     ]
   ],
   "hospitalario": [
@@ -18981,6 +19191,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para el trasplante de órganos h"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title8",
+      "art-31",
+      "Artículo 31. Sistemas de información."
     ]
   ],
   "honorables": [
@@ -20631,6 +20865,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones de dispensación."
     ]
   ],
   "horizontal": [
@@ -22593,6 +22839,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "homologada": [
@@ -23783,6 +24035,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Representatividad de una organización de p"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "hospedaje": [
@@ -23935,6 +24193,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones de registro documental."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la regla especial de valora"
     ]
   ],
   "homologables": [
@@ -24461,6 +24725,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-126",
+      "Artículo 126. Distinciones y honores."
     ]
   ],
   "horarias": [
@@ -24901,6 +25171,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-22",
       "Artículo 22. Subcomités de Seguimiento del uso de franj"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "honorifica": [
@@ -24999,6 +25281,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-59",
       "Artículo 59. Condecoraciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-58",
+      "Artículo 58. Distinciones y recompensas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-70",
+      "Artículo 70. Clases de colegiados."
     ]
   ],
   "honradez": [
@@ -25611,6 +25905,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
     ]
   ],
   "homologas": [
@@ -25891,6 +26191,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-46",
       "Artículo 46. Modalidades de la garantía financiera."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-42",
+      "Artículo 42. La Comisión de Asuntos Deontológicos y Dis"
     ]
   ],
   "homologuen": [
@@ -26435,6 +26741,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-88",
       "Artículo 88. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-98",
+      "Artículo 98. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hospederia": [
@@ -26827,6 +27157,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Miembros honoríficos."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-31",
+      "Artículo 31. Naturaleza y órganos directivos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-70",
+      "Artículo 70. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-128",
+      "Artículo 128. Menciones honoríficas y títulos."
     ]
   ],
   "homologo": [
@@ -27641,6 +27995,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-70",
+      "Artículo 70. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-128",
+      "Artículo 128. Menciones honoríficas y títulos."
     ]
   ],
   "honorifico": [
@@ -27757,6 +28129,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-128",
+      "Artículo 128. Menciones honoríficas y títulos."
     ]
   ],
   "horquillas": [
@@ -28171,6 +28555,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-144",
+      "Artículo 144. Conflictos de interés."
     ]
   ],
   "homoge": [
@@ -28311,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
     ]
   ],
   "honestidad": [
@@ -28693,6 +29089,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title7",
+      "art-28",
+      "Artículo 28. Unidades autonómicas, sectoriales y hospit"
     ]
   ],
   "homonimas": [
@@ -29037,6 +29439,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-32",
       "Artículo 32. Disposición de remanentes de fondos transf"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "homenajes": [
@@ -29495,6 +29903,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "homogeneizarlos": [
@@ -29685,6 +30099,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "holding": [

@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title8",
       "art-221",
       "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "drogas": [
@@ -903,6 +909,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title9",
       "art-172",
       "Artículo 172. Disposición de los bienes decomisados."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "dramaticos": [

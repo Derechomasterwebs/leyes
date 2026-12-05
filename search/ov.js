@@ -1097,6 +1097,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
     ]
   ],
   "ovis": [

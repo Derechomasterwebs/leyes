@@ -4975,6 +4975,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title12",
+      "art-53",
+      "Artículo 53. Cálculo del indicador de uso individualiza"
     ]
   ],
   "usados": [
@@ -7039,6 +7051,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-19",
       "Artículo 19. Normativa general en materia de protección"
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usando": [
@@ -7943,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
     ]
   ],
   "usualmente": [
@@ -8005,6 +8029,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-231",
       "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "usarlos": [
@@ -8899,6 +8929,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Contratos de trabajo en prácticas por las e"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-20",
+      "Artículo 20. Tutorías vinculadas al contrato."
     ]
   ],
   "usen": [
@@ -9673,6 +9709,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title6",
+      "art-50",
+      "Artículo 50. Recursos económicos ordinarios y extraordi"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title6",
+      "art-38",
+      "Artículo 38. Recursos extraordinarios."
     ]
   ],
   "usan": [
@@ -10405,6 +10459,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usa": [

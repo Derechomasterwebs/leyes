@@ -2855,6 +2855,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title1",
+      "art-4",
+      "Artículo 4. Aportación de documentación a los efectos p"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "omitida": [
@@ -3047,6 +3065,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-41",
+      "Artículo 41. Sanciones."
     ]
   ],
   "omita": [
@@ -3603,6 +3627,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-161",
       "Artículo 161. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "omg": [

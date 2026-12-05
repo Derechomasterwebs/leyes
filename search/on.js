@@ -2113,6 +2113,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-17",
       "Artículo 17. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "onzas": [
@@ -2591,6 +2603,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "onr": [

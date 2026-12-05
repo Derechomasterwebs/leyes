@@ -1985,6 +1985,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-15",
+      "Artículo 15. Usos especiales en alimentación animal."
     ]
   ],
   "zoologia": [
@@ -2267,6 +2291,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-11",
+      "Artículo 11. Instrumentos de planificación."
     ]
   ],
   "zonificaran": [
@@ -2507,6 +2537,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones aplicables a los residuos de d"
     ]
   ],
   "zootecnica": [
@@ -3609,6 +3645,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-7",
       "Artículo 7. Justificación de las operaciones de limpiez"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-15",
+      "Artículo 15. Usos especiales en alimentación animal."
     ]
   ],
   "zoo": [
@@ -3999,6 +4041,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-19",
       "Artículo 19. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones aplicables a los residuos de d"
     ]
   ],
   "zoonotico": [

@@ -163,6 +163,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-12",
       "Artículo 12. Coproducciones financieras."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title8",
+      "art-14",
+      "Artículo 14. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "globales": [
@@ -2463,6 +2475,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-58",
       "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de los niveles de imposición "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "globos": [
@@ -2957,6 +2987,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Estadísticas Económica"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "glonass": [
@@ -2981,6 +3017,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "glaciar": [
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

@@ -8673,6 +8673,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-26",
       "Artículo 26. Funciones de la comisión de control."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones de la Junta de Gobierno territor"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-134",
+      "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
     ]
   ],
   "vicepresidente": [
@@ -20873,6 +20915,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-50",
+      "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-5",
+      "Artículo 5. Confidencialidad y protección de datos pers"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-7",
+      "Artículo 7. Gratuidad de las donaciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-10",
+      "Artículo 10. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-13487",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas para el saneamiento de los balances"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-89",
+      "Artículo 89. Especialidades en materia de obligaciones "
     ]
   ],
   "vii": [
@@ -21909,6 +22011,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-84",
       "Artículo 84. Cuaderno de Máquinas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-51",
+      "Artículo 51. Secretario."
     ]
   ],
   "vinculada": [
@@ -23957,6 +24065,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-146",
+      "Artículo 146. Separación del depositario."
     ]
   ],
   "virtuales": [
@@ -26769,6 +26883,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-5",
+      "Artículo 5. Confidencialidad y protección de datos pers"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title8",
+      "art-31",
+      "Artículo 31. Sistemas de información."
     ]
   ],
   "vinculos": [
@@ -32105,6 +32231,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la regla especial de valora"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas preliminares."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-64",
+      "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2012-13487",
+      "title2",
+      "art-4",
+      "Artículo 4. Aportación de los activos."
     ]
   ],
   "vigesimoquinta": [
@@ -32871,6 +33021,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-21",
       "Artículo 21. Condiciones particulares de las actuacione"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento del plan de actuación e inform"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones para la resolución."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen jurídico de la suspensión del cont"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones para las aplicaciones aéreas d"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "violacion": [
@@ -35063,6 +35243,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. Uso de las nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-11",
+      "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-15",
+      "Artículo 15. Reuniones de la Junta Interterritorial del"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-48",
+      "Artículo 48. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución, funcionamiento y funciones."
     ]
   ],
   "visto": [
@@ -36561,6 +36771,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Presidente."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones del Decano Territorial."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-49",
+      "Artículo 49. Presidente."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title5",
+      "art-61",
+      "Artículo 61. Competencias específicas de los Colegios O"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-75",
+      "Artículo 75. Características del visado."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-40",
+      "Artículo 40. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia de la Comisión."
     ]
   ],
   "vinculo": [
@@ -39257,6 +39515,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-14",
       "Artículo 14. Seguimiento."
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "art-17",
+      "Artículo séptimo. Modificación del artículo 17 de la Le"
     ]
   ],
   "vinieran": [
@@ -39769,6 +40033,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-26",
       "Artículo 26. Condiciones aplicables con carácter genera"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "videoconferencia": [
@@ -41777,6 +42053,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "vial": [
@@ -43559,6 +43841,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
     ]
   ],
   "vinculan": [
@@ -43765,6 +44053,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Destinatarios de las prácticas y requisitos"
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-7",
+      "Artículo 7. Normas de aplicación del sistema de puntos "
     ]
   ],
   "viviendas": [
@@ -44879,6 +45173,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Régimen del personal."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-96",
+      "Artículo 96. Requisitos de los agentes y apoderados."
     ]
   ],
   "vicepresidencia": [
@@ -47251,6 +47551,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-24",
       "Artículo 24. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-67",
+      "Artículo 67. Trámites posteriores a la admisión."
     ]
   ],
   "vitalicias": [
@@ -47391,6 +47697,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-57",
       "Artículo 57. Transformación de las pensiones temporales"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "vitalicia": [
@@ -50359,6 +50671,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Otras medidas para la asistencia de las víc"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones del Secretario General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-75",
+      "Artículo 75. Características del visado."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title11",
+      "art-52",
+      "Artículo 52. Visado colegial"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "viniese": [
@@ -50559,6 +50913,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-5",
+      "Artículo 5. Reducción del rendimiento neto de actividad"
     ]
   ],
   "viables": [
@@ -51163,6 +51523,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
     ]
   ],
   "violentamente": [
@@ -51409,6 +51775,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-37",
       "Artículo 37. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "visitas": [
@@ -52559,6 +52931,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-27",
+      "Artículo 27. Secretario General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-40",
+      "Artículo 40. Juntas de Gobierno."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-42",
+      "Artículo 42. Forma de elección."
     ]
   ],
   "visado": [
@@ -55453,6 +55843,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "vinos": [
@@ -56729,6 +57125,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos de análisis."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "visitantes": [
@@ -57013,6 +57427,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones del Secretario General."
     ]
   ],
   "visuales": [
@@ -59583,6 +60003,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-88",
+      "Artículo 88. Cuotas ordinarias."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
     ]
   ],
   "viajen": [
@@ -61333,6 +61765,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vinieren": [
@@ -61757,6 +62195,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-reduccion-de-las-cotizaciones-empresariales-p",
       "Artículo único. Reducción de las cotizaciones empresari"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
     ]
   ],
   "vinculaciones": [
@@ -62207,6 +62657,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-85",
       "Artículo 85. Naturaleza de las sanciones y responsabili"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "viese": [
@@ -63111,6 +63579,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
     ]
   ],
   "visibilidad": [
@@ -64171,6 +64645,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "vialidad": [
@@ -65133,6 +65613,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para el trasplante de órganos h"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-21",
+      "Artículo 21. Caracterización de los donantes y los órga"
     ]
   ],
   "videos": [
@@ -67165,6 +67657,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Ingredientes."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "visada": [
@@ -67281,6 +67779,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-165",
       "Artículo 165. Otras transferencias."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "viernes": [
@@ -67379,6 +67883,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "viere": [
@@ -67805,6 +68315,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-35",
       "Artículo 35. Titulares."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para mí"
     ]
   ],
   "viuda": [
@@ -68481,6 +68997,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "vispera": [
@@ -68781,6 +69303,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas para evitar la contaminación difus"
     ]
   ],
   "vigesimoprimera": [
@@ -68895,6 +69423,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
     ]
   ],
   "vitaminas": [
@@ -69611,6 +70145,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "vid": [
@@ -70033,6 +70585,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-49",
+      "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "visitan": [
@@ -70425,6 +70995,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "vigesimocuarta": [
@@ -71415,6 +71991,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones obligatorias en el INFOVI."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "vinedos": [
@@ -71779,6 +72361,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "viticolas": [
@@ -72713,6 +73301,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-69",
       "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "visitante": [
@@ -73927,6 +74521,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "articulo-cuarenta-y-dos",
       "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
     ]
   ],
   "videollamadas": [
@@ -73961,6 +74561,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "vise": [
@@ -74467,6 +75073,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "viejo": [
@@ -74493,6 +75105,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-95",
+      "Artículo 95. Compraventa de bienes inmuebles."
     ]
   ],
   "vigilada": [
@@ -74865,6 +75483,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-25",
+      "Artículo 25. Presidente/a."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title11",
+      "art-52",
+      "Artículo 52. Visado colegial"
     ]
   ],
   "viso": [
@@ -74993,6 +75629,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-164",
       "Artículo 164. Contratación de dotaciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-75",
+      "Artículo 75. Características del visado."
     ]
   ],
   "visitado": [
@@ -75237,6 +75879,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "vilagarcia": [
@@ -78319,6 +78967,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. La visita médica."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "vicerrector": [
@@ -78523,6 +79177,90 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-15",
+      "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-19",
+      "Artículo 19. Acuerdos."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-23",
+      "Artículo 23. Periodicidad y acuerdos."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Vicedecano."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Tesorero."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-47",
+      "Artículo 47. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-16",
+      "Artículo 16. Celebración de reuniones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-19",
+      "Artículo 19. El Vicedecano."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-26",
+      "Artículo 26. La Junta de Gobierno territorial."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-42",
+      "Artículo 42. La Comisión de Asuntos Deontológicos y Dis"
     ]
   ],
   "vigesimosexta": [
@@ -78979,6 +79717,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "vidaoaladeseguros": [

@@ -420,5 +420,13 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "art-3-5",
       "Artículo 3. Clasificación de los depósitos criogénicos."
     ]
+  ],
+  "xenotrasplante": [
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
   ]
 };

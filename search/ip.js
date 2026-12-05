@@ -229,6 +229,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-17",
       "Artículo 17. Ayudas y procedimiento de concesión de la "
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualizaciones de retribuciones de activid"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-81",
+      "Artículo 81. Actualización de las prestaciones patrimon"
     ]
   ],
   "iprem": [
@@ -805,6 +817,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-76",
       "Artículo 76. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -873,6 +891,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [

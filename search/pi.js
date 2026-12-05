@@ -2575,6 +2575,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Exportación."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-21",
+      "Artículo 21. Requisitos específicos para el uso de dete"
     ]
   ],
   "pierda": [
@@ -2949,6 +2955,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-118",
+      "Artículo 118. Sustitución."
     ]
   ],
   "pierdan": [
@@ -3267,6 +3279,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "pisos": [
@@ -3537,6 +3573,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-116",
+      "Artículo 116. Financiación ajena de las SGIIC."
     ]
   ],
   "pidiese": [
@@ -3929,6 +3977,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-44",
+      "Artículo 44. Bajas."
     ]
   ],
   "pignoracion": [
@@ -4039,6 +4093,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-130",
+      "Artículo 130. Reutilización de activos custodiados."
     ]
   ],
   "pignorase": [
@@ -5483,6 +5555,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-67",
+      "Artículo 67. Condiciones aplicables a las operaciones f"
     ]
   ],
   "piensa": [
@@ -5695,6 +5773,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "piedra": [
@@ -7273,6 +7387,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Proveedores de productos y servicios aeroná"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-18",
+      "Artículo 18. Niveles de capacitación."
     ]
   ],
   "pie": [
@@ -10039,6 +10159,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "pintado": [
@@ -12709,6 +12835,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title18",
       "art-39-9",
       "Artículo 39. Condiciones generales de los vertidos."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-21",
+      "Artículo 21. Requisitos específicos para el uso de dete"
     ]
   ],
   "pictografico": [
@@ -14727,6 +14859,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pinsapares": [
@@ -14993,6 +15131,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona periférica de protección."
     ]
   ],
   "piperita": [
@@ -15025,6 +15169,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios generales de retribución de la ac"
+    ]
+  ],
+  "piensan": [
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de fusiones cuando al menos u"
     ]
   ]
 };

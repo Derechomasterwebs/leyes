@@ -1787,6 +1787,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ruct": [
@@ -2181,6 +2187,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-4",
       "Artículo 4. Vocales."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-11",
+      "Artículo 11. Orden del día."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-6",
+      "Artículo 6. Vocales de cada grupo de representación de "
     ]
   ],
   "rubrica": [
@@ -2642,6 +2660,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-2030",
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
@@ -3645,6 +3669,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "ruina": [
@@ -4337,6 +4373,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "rusticos": [
@@ -4753,6 +4795,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-79",
       "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "ruedas": [
@@ -6075,6 +6129,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
     ]
   ],
   "ruinas": [
@@ -6339,6 +6405,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-30",
       "Artículo 30. Entrega y recepción de los residuos."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "rumania": [
@@ -6861,6 +6933,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-27",
       "Artículo 27. Reglas de rumbo y gobierno y navegación en"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "rumana": [
@@ -7618,6 +7696,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
   "rutinas": [
     [
       "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."

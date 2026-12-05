@@ -4693,6 +4693,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
     ]
   ],
   "bolsa": [
@@ -5133,6 +5139,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-7",
       "Artículo 7. Financiación de las actividades del Plan Ge"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-41",
+      "Artículo 41. Residuos y envases de productos fitosanita"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y número mínimo de accionistas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-79",
+      "Artículo 79. Fondos de inversión cotizados y SICAV índi"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-82",
+      "Artículo 82. Admisión a negociación en bolsa."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-83",
+      "Artículo 83. Adquisición y venta de acciones fuera de l"
     ]
   ],
   "bolsas": [
@@ -5843,6 +5885,60 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-7",
       "Artículo 7. Financiación de las actividades del Plan Ge"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-128",
+      "Artículo 128. Menciones honoríficas y títulos."
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-75",
+      "Artículo 75. Fondos y compartimentos de propósito espec"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-82",
+      "Artículo 82. Admisión a negociación en bolsa."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-90",
+      "Artículo 90. Inversión en inmuebles y liquidez."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-91",
+      "Artículo 91. Diversificación del riesgo."
     ]
   ],
   "bonificacion": [
@@ -8061,6 +8157,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "botanica": [
@@ -8659,6 +8761,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-22",
       "Artículo 22. Elaboración y emisión de opiniones por la "
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "borrara": [
@@ -9059,6 +9167,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-67",
       "Artículo 67. Carta Europea de Derechos de las Víctimas "
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-66",
+      "Artículo 66. Transformación de IIC existentes en IIC su"
     ]
   ],
   "bonificara": [
@@ -9807,6 +9933,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "bonificada": [
@@ -10327,6 +10459,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "borde": [
@@ -11387,6 +11537,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-32",
+      "Artículo 32. Medidas para evitar la contaminación puntu"
     ]
   ],
   "bombeos": [
@@ -12819,6 +12975,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "bolonia": [
@@ -13667,6 +13829,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "bordillo": [
@@ -14651,6 +14819,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "bocetos": [
@@ -15453,6 +15627,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ]
+  ],
+  "bordee": [
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -589,6 +589,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-4",
       "Artículo 4. Concreción del requisito de procedencia de "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cnig": [
@@ -1821,6 +1827,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "cni": [

@@ -16193,6 +16193,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-41",
+      "Artículo 41. Solicitud de ingreso."
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-13",
+      "Artículo 13. Titulación habilitante."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de los tratamientos fitosanitario"
     ]
   ],
   "jurisdiccional": [
@@ -24511,6 +24535,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-17",
+      "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "justifican": [
@@ -26617,6 +26653,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la jubilación parcial."
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title3",
+      "art-9",
+      "Artículo 9. Contrato a tiempo parcial y contrato de rel"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "justifique": [
@@ -28379,6 +28433,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-49",
       "Artículo 49. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "justificaron": [
@@ -34159,6 +34231,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-13-bis",
       "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "justificados": [
@@ -37751,6 +37835,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Determinación de la capacidad aeroportuaria"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones."
     ]
   ],
   "juvenil": [
@@ -42659,6 +42749,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-10",
       "Artículo 10. Pago de la ayuda y régimen de justificació"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-106",
+      "Artículo 106. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "justificandose": [
@@ -44903,6 +45005,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-40",
       "Artículo 40. Verificación del valor de eficiencia energ"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-75",
+      "Artículo 75. Fondos y compartimentos de propósito espec"
     ]
   ],
   "justificables": [
@@ -45231,6 +45351,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
     ]
   ],
   "jurado": [
@@ -46141,6 +46273,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "justificaciones": [
@@ -47193,6 +47331,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "juveniles": [
@@ -48917,6 +49067,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "jubilados": [
@@ -49213,6 +49369,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-28",
       "Artículo 28. Secciones Colegiales."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-70",
+      "Artículo 70. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "jurista": [
@@ -49407,6 +49575,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "jubilarse": [
@@ -50591,6 +50765,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "juan": [
@@ -50775,6 +50955,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía de la pensión de jubilación en los "
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "juzgada": [
@@ -53359,6 +53557,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-131",
       "Artículo 131. Asistencia al pensionista."
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title3",
+      "art-9",
+      "Artículo 9. Contrato a tiempo parcial y contrato de rel"
     ]
   ],
   "jure": [
@@ -53383,6 +53587,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-regimen-aplicable-a-los-contratos-de-relevo-e",
       "Artículo único. Régimen aplicable a los contratos de re"
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title3",
+      "art-9",
+      "Artículo 9. Contrato a tiempo parcial y contrato de rel"
     ]
   ],
   "juzgarse": [
@@ -53635,6 +53845,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-100",
+      "Artículo 100. Honorarios Profesionales y servicio de co"
     ]
   ],
   "juantegui": [

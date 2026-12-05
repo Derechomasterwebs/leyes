@@ -8967,6 +8967,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Articulo 4. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-15",
+      "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
     ]
   ],
   "muladares": [
@@ -9145,6 +9157,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-15",
+      "Artículo 15. Usos especiales en alimentación animal."
     ]
   ],
   "muestreo": [
@@ -10837,6 +10855,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de miembros."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión nacional de subproductos de origen"
     ]
   ],
   "multilingues": [
@@ -11093,6 +11129,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-38",
       "Artículo 38. Periodicidad de las mediciones de las emis"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones aplicables a los residuos de d"
     ]
   ],
   "multidisciplinares": [
@@ -15919,6 +15961,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Proveedores de productos y servicios aeroná"
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-49",
+      "Artículo 49. Condicionamientos generales para los usos "
     ]
   ],
   "muerte": [
@@ -26915,6 +26969,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -28549,6 +28609,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "multiplo": [
@@ -28659,6 +28737,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas."
     ]
   ],
   "multimedia": [
@@ -29403,6 +29487,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-29",
       "Artículo 29. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title12",
+      "art-53",
+      "Artículo 53. Cálculo del indicador de uso individualiza"
     ]
   ],
   "mutilacion": [
@@ -29813,6 +29915,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
     ]
   ],
   "mutualismo": [
@@ -30382,6 +30496,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-15648",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
@@ -31193,6 +31313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ],
   "musical": [
@@ -33667,6 +33793,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-104",
       "Artículo 104. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-114",
+      "Artículo 114. Cotización a las Mutualidades Generales d"
     ]
   ],
   "mutilaciones": [
@@ -34211,6 +34343,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-104",
       "Artículo 104. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-114",
+      "Artículo 114. Cotización a las Mutualidades Generales d"
     ]
   ],
   "multiplicara": [
@@ -34561,6 +34699,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
     ]
   ],
   "mueran": [
@@ -35047,6 +35191,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "multigrupo": [
@@ -35115,6 +35265,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1491/201"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
     ]
   ],
   "multado": [
@@ -36253,6 +36409,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-54",
       "Artículo 54. Instalaciones de combustión con caldera mi"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "multiplicados": [
@@ -38159,6 +38327,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-47",
       "Artículo 47. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "mutatis": [
@@ -38593,6 +38779,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-21",
       "Artículo 21. Deber de información."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
     ]
   ],
   "mutandis": [
@@ -39003,6 +39195,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-21",
       "Artículo 21. Deber de información."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
     ]
   ],
   "muestrear": [
@@ -39267,6 +39465,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-18",
       "Artículo 18. Colaboración e intercambio de información "
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "muflon": [
@@ -40075,6 +40279,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-110",
       "Artículo 110. Advertencias acústicas."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "muevan": [
@@ -40909,6 +41119,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
     ]
   ],
   "municion": [
@@ -41057,6 +41273,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "multiprovincial": [
@@ -41125,6 +41347,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "multiprofesionales": [
@@ -42873,6 +43101,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Reestructuración de la entidad pública empr"
     ]
   ],
   "multidireccional": [
@@ -43401,6 +43635,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ]
+  ],
+  "murcielago": [
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
     ]
   ]
 };

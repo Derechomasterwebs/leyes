@@ -2139,6 +2139,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-41",
       "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones."
     ]
   ],
   "ilicito": [
@@ -2837,6 +2843,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-110",
+      "Artículo 110. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-43",
+      "Artículo 43. Tramitación de expedientes."
     ]
   ],
   "ilegalidad": [
@@ -3313,6 +3331,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-18",
       "Artículo 18. Comprobaciones y registros en lugares públ"
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "art-17",
+      "Artículo séptimo. Modificación del artículo 17 de la Le"
     ]
   ],
   "ilicitos": [
@@ -3681,6 +3705,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-41",
       "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-110",
+      "Artículo 110. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-43",
+      "Artículo 43. Tramitación de expedientes."
     ]
   ],
   "ilustrisima": [
@@ -5115,6 +5151,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-211",
       "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-7",
+      "Artículo 7. Normas de aplicación del sistema de puntos "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de Acción Nacional."
     ]
   ],
   "ilegitimamente": [
@@ -5607,6 +5661,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-3",
       "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "ilustrativa": [
@@ -5681,6 +5747,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-70",
       "Artículo 70. Obligaciones de información periódica a la"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Obligaciones de información periódica "
     ]
   ],
   "ilegitimo": [
@@ -5719,6 +5791,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones."
     ]
   ],
   "ilimitado": [
@@ -5805,6 +5883,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-10",
+      "Artículo 10. Contenido del reglamento de gestión."
     ]
   ],
   "iluminadores": [
@@ -6113,6 +6197,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-38",
       "Artículo 38. Biblioteca."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-5",
+      "Artículo 5. Naturaleza."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "ilesas": [
@@ -6533,6 +6629,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-51",
       "Artículo 51. Instrucción del procedimiento."
+    ]
+  ],
+  "ilustrisimos": [
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ]
 };

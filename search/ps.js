@@ -2083,6 +2083,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. Asistencia psicológica y financiera."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
     ]
   ],
   "psiquico": [
@@ -2277,6 +2283,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title11",
       "art-215",
       "Artículo 215. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "psiquicamente": [
@@ -2691,6 +2703,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
     ]
   ],
   "psiquicos": [
@@ -4331,6 +4355,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-87",
       "Artículo 87. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [

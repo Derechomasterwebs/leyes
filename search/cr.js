@@ -7997,6 +7997,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Ejes de la asignación tributaria del Impues"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del régimen fiscal aplicable a"
     ]
   ],
   "crean": [
@@ -8713,6 +8737,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Medalla y la Placa al Mérito"
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de la Medalla y de la Placa al "
     ]
   ],
   "crudo": [
@@ -9583,6 +9619,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Comprobación de los datos."
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-4",
+      "Artículo 4. Transmisión electrónica de datos."
     ]
   ],
   "cruces": [
@@ -9963,6 +10005,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "cria": [
@@ -11299,6 +11347,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la autorización específica"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas preliminares."
     ]
   ],
   "criticos": [
@@ -11775,6 +11829,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Gestión de calidad."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas preliminares."
     ]
   ],
   "creadas": [
@@ -13393,6 +13453,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-44",
       "Artículo 44. Plan financiero."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
     ]
   ],
   "criterio": [
@@ -14687,6 +14765,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-35",
+      "Artículo 35. Constitución de los FAB."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-22",
+      "Artículo 22. Creación. Adscripción de colegiados."
     ]
   ],
   "crearse": [
@@ -15355,6 +15451,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-2",
+      "Artículo 2. Fondos de inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y número mínimo de accionistas."
     ]
   ],
   "creen": [
@@ -16005,6 +16113,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title2",
+      "art-19",
+      "Articulo 19. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-5",
+      "Artículo 5. Reducción del rendimiento neto de actividad"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-35",
+      "Artículo 35. Sociedad de gestión de activos."
     ]
   ],
   "cree": [
@@ -16439,6 +16565,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-110",
+      "Artículo 110. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
     ]
   ],
   "creados": [
@@ -18477,6 +18615,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de fomento y protección en el ámbit"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crueldad": [
@@ -19293,6 +19455,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-13",
       "Artículo 13. Informe de seguimiento intermedio e inform"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crimen": [
@@ -20493,6 +20679,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-31",
       "Artículo 31. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-42",
+      "Artículo 42. Informe anual."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
     ]
   ],
   "criticas": [
@@ -21179,6 +21377,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-44",
       "Artículo 44. Integridad y seguridad de las redes y de l"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
     ]
   ],
   "criados": [
@@ -23477,6 +23681,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "credenciales": [
@@ -24147,6 +24357,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
     ]
   ],
   "creciente": [
@@ -24263,6 +24479,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-39",
       "Artículo 39. Composición del patronato."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cruzadas": [
@@ -25283,6 +25523,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentos financieros derivados vinculad"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "criptografica": [
@@ -25553,6 +25799,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-11",
       "Artículo 11. Registro de actividad."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones del Secretario General."
     ]
   ],
   "cruzado": [
@@ -26285,6 +26537,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-21",
       "Artículo 21. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -27267,6 +27531,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
     ]
   ],
   "cronologica": [
@@ -27641,6 +27911,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Plan de control."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación a las tierras, sin procesamient"
     ]
   ],
   "criadores": [
@@ -28721,6 +28997,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación y suspensión de los certificados"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
     ]
   ],
   "cruceros": [
@@ -29239,6 +29521,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "criadora": [
@@ -30455,6 +30743,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-26",
+      "Artículo 26. Información y sensibilización al público."
     ]
   ],
   "cristianas": [
@@ -31103,6 +31403,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-55",
       "Artículo 55. Notificación de ficheros."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-36",
+      "Artículo 36. Escritura de constitución."
     ]
   ],
   "criminalistica": [
@@ -31145,6 +31451,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones."
     ]
   ],
   "cremallera": [

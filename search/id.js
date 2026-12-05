@@ -2597,6 +2597,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del régimen fiscal aplicable a"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-65",
+      "Artículo 65. Información obligatoria y comunicaciones p"
     ]
   ],
   "identicas": [
@@ -3319,6 +3331,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-135",
+      "Artículo 135. Delegación de la función de depósito."
     ]
   ],
   "identificara": [
@@ -10319,6 +10343,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen económico y de colaboración."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-6",
+      "Artículo 6. Especificaciones de la receta oficial de es"
     ]
   ],
   "idioma": [
@@ -13513,6 +13549,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-12",
       "Artículo 12. Registro de entidades de intermediación de"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "ideas": [
@@ -14507,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "idoneos": [
@@ -15067,6 +15115,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-30",
       "Artículo 30. Inspecciones del exterior de la obra viva."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-29",
+      "Artículo 29. Centros participantes."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas comunes de procedimiento de la Comis"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-148",
+      "Artículo 148. Requisito de diligencia en la comprobació"
     ]
   ],
   "identica": [
@@ -17421,6 +17487,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ideologicas": [
@@ -18121,6 +18193,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-octavo-concesion-de-un-credito-extraordinario-en-el",
       "Artículo octavo. Concesión de un crédito extraordinario"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "idoneas": [
@@ -18513,6 +18591,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuación de los poderes públicos en materi"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-98",
+      "Artículo 98. Recetas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-115",
+      "Artículo 115. Obligaciones."
     ]
   ],
   "identifique": [
@@ -19747,6 +19837,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
     ]
   ],
   "idiomas": [
@@ -20541,6 +20643,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Asignación de asignaturas en las enseñanzas"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-9",
+      "Artículo 9. Incentivos a la contratación a tiempo parci"
     ]
   ],
   "idea": [
@@ -20997,6 +21105,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-53",
       "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-11",
+      "Artículo 11. Contenido de los estatutos sociales de las"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
     ]
   ],
   "identificador": [
@@ -22047,6 +22167,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "idoneamente": [
@@ -23727,6 +23859,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-11",
+      "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-15",
+      "Artículo 15. Reuniones de la Junta Interterritorial del"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-48",
+      "Artículo 48. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
     ]
   ],
   "ideales": [

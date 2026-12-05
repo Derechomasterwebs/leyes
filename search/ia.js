@@ -312,5 +312,19 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
     ]
+  ],
+  "ia2013": [
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de rendimientos recaudatorios del I"
+    ]
   ]
 };

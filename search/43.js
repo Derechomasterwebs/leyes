@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["43"] = {
       "title5",
       "art-59",
       "Artículo 59. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-61",
+      "Artículo 61. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "432a": [

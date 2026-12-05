@@ -6405,6 +6405,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "elaborando": [
@@ -6629,6 +6641,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "elaboracion": [
@@ -19345,6 +19381,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "elaborada": [
@@ -26581,6 +26629,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-135",
+      "Artículo 135. Delegación de la función de depósito."
     ]
   ],
   "elegiran": [
@@ -26979,6 +27045,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-17",
+      "Artículo 17. Elección de los Consejeros de la Junta Eje"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-42",
+      "Artículo 42. Forma de elección."
     ]
   ],
   "electorales": [
@@ -32219,6 +32297,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Elección de cargos para los Órganos genera"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-47",
+      "Artículo 47. Derechos de los colegiados."
     ]
   ],
   "elige": [
@@ -32913,6 +32997,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-21",
+      "Artículo 21. Posesión y duración de los cargos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-45",
+      "Artículo 45. Aprobación de las candidaturas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
     ]
   ],
   "electronicamente": [
@@ -36007,6 +36121,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-22",
+      "Artículo 22. Comité de Auditoría y Comité de Retribucio"
     ]
   ],
   "els": [
@@ -37745,6 +37865,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-14695",
+      "title1",
+      "articulo-primero-regimen-excepcional-de-disposicion-de-los-a",
+      "Artículo primero. Régimen excepcional de disposición de"
     ]
   ],
   "eleven": [
@@ -38403,6 +38535,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13-bis",
       "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para ser elegible."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-16",
+      "Artículo 16. Elección del Presidente, Vicepresidente y "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones para ser elegible."
     ]
   ],
   "elevaran": [
@@ -38951,6 +39101,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-82",
       "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "elevado": [
@@ -43109,6 +43265,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-54",
+      "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-7",
+      "Artículo 7. La administración de la sociedad."
     ]
   ],
   "elegidas": [
@@ -43977,6 +44145,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "elevando": [
@@ -44201,6 +44381,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Estructura y organización."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "electas": [
@@ -44499,6 +44685,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-18",
+      "Artículo 18. Cese de los miembros de la Junta Ejecutiva"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-21",
+      "Artículo 21. Posesión y duración de los cargos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-28",
+      "Artículo 28. Consejeros miembros de la Junta Ejecutiva "
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-21",
+      "Artículo 21. Consejo de Administración."
     ]
   ],
   "eliminatorias": [
@@ -44701,6 +44911,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "electrico": [
@@ -47547,6 +47763,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para ser elegible."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-18",
+      "Artículo 18. Cese de los miembros de la Junta Ejecutiva"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-45",
+      "Artículo 45. Aprobación de las candidaturas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-47",
+      "Artículo 47. Duración del mandato y causas del cese."
     ]
   ],
   "elusion": [
@@ -47669,6 +47909,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sociales de acompañamiento."
     ]
   ],
   "elevadas": [
@@ -48123,6 +48369,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-65",
       "Artículo 65. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98",
+      "Artículo 98. Requisitos para la delegación de funciones"
     ]
   ],
   "elevandose": [
@@ -48227,6 +48479,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-42",
       "Artículo 42. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ],
   "elcano": [
@@ -48357,6 +48615,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "electroliticos": [
@@ -48823,6 +49093,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-25",
       "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title10",
+      "art-122",
+      "Artículo 122. Régimen de recursos en relación con actos"
     ]
   ],
   "elevarla": [
@@ -49187,6 +49463,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones de uso de los datos solicitado"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
     ]
   ],
   "eliminado": [
@@ -49881,6 +50163,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorización y registro de operadores produ"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
     ]
   ],
   "electrodomesticos": [
@@ -50161,6 +50455,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas."
     ]
   ],
   "electromagneticas": [
@@ -50381,6 +50681,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "elprimer": [
@@ -50513,6 +50819,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-85",
+      "Artículo 85. Recursos económicos ordinarios de los Cole"
     ]
   ],
   "eligiendo": [
@@ -50631,6 +50943,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Elaboración de estadísticas."
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "elite": [
@@ -51707,6 +52025,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20",
       "Artículo 20. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
     ]
   ],
   "elisa": [
@@ -51913,6 +52237,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-44",
+      "Artículo 44. Bajas."
     ]
   ],
   "eligio": [
@@ -53123,6 +53453,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "eludidas": [
@@ -53187,6 +53529,38 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "elegirlos": [
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-19",
+      "Artículo 19. Convocatoria de elecciones a los cargos de"
+    ]
+  ],
+  "elparrafo": [
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de la gestión."
+    ]
+  ],
+  "electricista": [
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "electromecanicas": [
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ]
 };

@@ -19429,6 +19429,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-46",
       "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "autonomo": [
@@ -21394,6 +21412,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2013-8187",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-2030",
       "title3",
       "art-25",
       "Artículo 25. Especialidades del Plan de ajuste."
@@ -31825,6 +31849,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "audiovisual": [
@@ -35927,6 +35987,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ausentarse": [
@@ -36169,6 +36235,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Constitución y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "automatizados": [
@@ -36627,6 +36699,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Confidencialidad."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen jurídico de la suspensión del cont"
     ]
   ],
   "automaticamente": [
@@ -37773,6 +37851,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-25",
       "Artículo 25. Sesiones a distancia."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-11",
+      "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-15",
+      "Artículo 15. Reuniones de la Junta Interterritorial del"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-48",
+      "Artículo 48. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución, funcionamiento y funciones."
     ]
   ],
   "autenticidad": [
@@ -39891,6 +39999,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-32",
       "Artículo 32. Auditoría de inversiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-42",
+      "Artículo 42. Informe anual."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentación en los despidos colectivos po"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-29",
+      "Artículo 29. Publicación de informes periódicos."
     ]
   ],
   "autoricen": [
@@ -42107,6 +42239,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "autentico": [
@@ -42259,6 +42397,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "art-4",
+      "Artículo primero. Modificación de las letras b) y c), a"
     ]
   ],
   "autentican": [
@@ -44343,6 +44487,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-22",
       "Artículo 22. Notificación del reconocimiento y la ejecu"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-110",
+      "Artículo 110. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-43",
+      "Artículo 43. Tramitación de expedientes."
     ]
   ],
   "autorizante": [
@@ -45097,6 +45259,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Tasa de retribución financiera del activo "
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-40",
+      "Artículo 40. Extinción y disolución."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-119",
+      "Artículo 119. Operaciones societarias de las SGIIC."
     ]
   ],
   "aumentar": [
@@ -47149,6 +47329,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Auditoría de los planes de asistencia a la"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-46",
+      "Artículo 46. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-34",
+      "Artículo 34. Auditoría de cuentas de las IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-49",
+      "Artículo 49. Inversión en valores no cotizados."
     ]
   ],
   "automoviles": [
@@ -47913,6 +48111,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Peculiaridades en la conducción de vehícul"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-72",
+      "Artículo 72. Exención para vehículos matriculados en ot"
     ]
   ],
   "aumentos": [
@@ -48269,6 +48473,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-29",
       "Artículo 29. Pagos por derechos de enganche, verificaci"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-64",
+      "Artículo 64. Facultades administrativas generales."
     ]
   ],
   "auditores": [
@@ -50759,6 +50969,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
       "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autoconsumo": [
@@ -52893,6 +53115,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "autoturismos": [
@@ -53239,6 +53473,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
     ]
   ],
   "autorizarla": [
@@ -53467,6 +53707,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-181",
       "Artículo 181. Entrega de bienes y de documentación."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas comunes de procedimiento de la Comis"
     ]
   ],
   "autorizase": [
@@ -54179,6 +54425,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "autorizo": [
@@ -54469,6 +54721,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-17",
       "Artículo 17. Inclusión de un tercero en la autorización"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-66",
+      "Artículo 66. Transformación de IIC existentes en IIC su"
     ]
   ],
   "ausentado": [
@@ -54817,6 +55081,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "autotutela": [
@@ -55179,6 +55449,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Secretario general."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-21",
+      "Artículo 21. Posesión y duración de los cargos."
     ]
   ],
   "auditiva": [
@@ -56177,6 +56459,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "autorizare": [
@@ -57127,6 +57415,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para el trasplante de órganos h"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-12",
+      "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-24",
+      "Artículo 24. Suministro de productos fitosanitarios que"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
     ]
   ],
   "auditada": [
@@ -57851,6 +58169,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
     ]
   ],
   "autoliquidaran": [
@@ -58353,6 +58677,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Tripulaciones mínimas."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autofinanciacion": [
@@ -59153,6 +59495,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-105",
+      "Artículo 105. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "autocartera": [
@@ -59191,6 +59539,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Autocartera en las empresas emergentes que"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title7",
+      "art-44",
+      "Artículo 44. Contenido de las acciones de gestión de in"
     ]
   ],
   "aumente": [
@@ -59553,6 +59907,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-44",
       "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "auna": [
@@ -60271,6 +60637,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-62",
       "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "autorizarlas": [
@@ -60689,6 +61061,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligación de transformación de las cajas "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "autoconsumidos": [
@@ -60805,6 +61183,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-190",
       "Artículo 190. Extinción de las sanciones tributarias."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "autoria": [
@@ -61455,6 +61839,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-12",
+      "Artículo 12. Acuerdos."
     ]
   ],
   "autoproductores": [
@@ -61969,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Convergencia."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
     ]
   ],
   "autenticos": [
@@ -63269,6 +63665,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-36",
       "Artículo 36. Mediciones."
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ],
   "autocontratacion": [
@@ -64467,6 +64869,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-35",
       "Artículo 35. Obligación de reembolso."
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "autoliquidando": [
@@ -64577,6 +64985,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-56",
       "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-134",
+      "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-148",
+      "Artículo 148. Requisito de diligencia en la comprobació"
     ]
   ],
   "autogestionada": [
@@ -64615,6 +65047,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-80",
       "Artículo 80. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inversión en instrument"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-53",
+      "Artículo 53. Liquidez."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-79",
+      "Artículo 79. Fondos de inversión cotizados y SICAV índi"
     ]
   ],
   "australia": [
@@ -65811,6 +66261,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-124",
       "Artículo 124. Protección de los menores frente a las co"
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "autopromociones": [
@@ -66075,6 +66531,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-21",
       "Artículo 21. Reglas especiales para actividades pesquer"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "autopromocionada": [
@@ -66897,6 +67371,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección de pruebas y acceso a las misma"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "autolectura": [
@@ -68331,6 +68811,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-62",
       "Artículo 62. Letrado de Secretaría."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-20",
+      "Artículo 20. El Director de Gestión."
     ]
   ],
   "autorizandolas": [
@@ -69237,6 +69723,34 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "autoliquidara": [
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
+    ]
+  ],
+  "auge": [
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

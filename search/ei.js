@@ -471,6 +471,24 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title2",
       "art-56",
       "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Información a remitir por las IIC extr"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-102",
+      "Artículo 102. Obligaciones de inversión de los recursos"
     ]
   ],
   "eiccp": [

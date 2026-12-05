@@ -1567,6 +1567,54 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-7",
+      "Artículo 7. Plantas de transformación."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones aplicables a los residuos de d"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "epigrafe": [
@@ -2585,6 +2633,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "epidemiologicas": [
@@ -3233,6 +3287,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-186",
       "Artículo 186. Obligación de comunicar accidentes."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-7",
+      "Artículo 7. Fases y situaciones de emergencia."
     ]
   ],
   "epidemiologia": [
@@ -3509,6 +3575,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-256",
       "Artículo 256."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
     ]
   ],
   "epizootia": [

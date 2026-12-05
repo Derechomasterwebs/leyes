@@ -12117,6 +12117,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-70",
+      "Artículo 70. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-40",
+      "Artículo 40. Régimen disciplinario."
     ]
   ],
   "clases": [
@@ -14759,6 +14783,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Cobertura de la responsabilidad civil media"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "clara": [
@@ -17553,6 +17583,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-29",
       "Artículo 29. Comisión de retribuciones y nombramientos."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-10",
+      "Artículo 10. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para el trasplante de órganos h"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-18",
+      "Artículo 18. Centros de trasplante de órganos humanos: "
     ]
   ],
   "clave": [
@@ -19253,6 +19307,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "clemencia": [
@@ -20019,6 +20079,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-40",
       "Artículo 40. Verificación del valor de eficiencia energ"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2012-12192",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2012-de-27-",
+      "Artículo único. Modificación de la Ley Orgánica 2/2012,"
     ]
   ],
   "clasificado": [
@@ -22231,6 +22309,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
     ]
   ],
   "clinicos": [
@@ -23369,6 +23453,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-26",
       "Artículo 26. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "clinicas": [
@@ -24007,6 +24145,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cliches": [
@@ -26933,6 +27083,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-13-bis",
       "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "climaticamente": [
@@ -28171,6 +28327,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
     ]
   ],
   "cloro": [
@@ -29279,6 +29441,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "cl2020m": [
@@ -29821,6 +29989,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title44",
       "art-25-7",
       "Artículo 25. Productos tóxicos."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title13",
+      "art-56",
+      "Artículo 56. Infracciones y sanciones."
     ]
   ],
   "clinicamente": [
@@ -30601,6 +30775,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "cl2010m": [
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2010p": [
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de rendimientos recaudatorios del I"
     ]
   ]
 };

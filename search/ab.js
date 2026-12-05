@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abanderamiento": [
@@ -6345,6 +6351,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-14",
       "Artículo 14. Buques que transporten sustancias radioact"
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-3",
+      "Artículo 3. Notificación previa a la llegada a puerto d"
     ]
   ],
   "abandonado": [
@@ -6761,6 +6773,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "abandono": [
@@ -8165,6 +8183,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
     ]
   ],
   "abono": [
@@ -10975,6 +11005,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-31",
       "Artículo 31. Procesos de liquidación de los resultados "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-88",
+      "Artículo 88. Cuotas ordinarias."
     ]
   ],
   "abandonarla": [
@@ -14727,6 +14763,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-114",
+      "Artículo 114. Cotización a las Mutualidades Generales d"
     ]
   ],
   "abonara": [
@@ -17843,6 +17891,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-442",
       "Artículo 442. Prórroga de la cobertura en el seguro por"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-44",
+      "Artículo 44. Pensiones que no se incrementan."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "abandonar": [
@@ -19819,6 +19885,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "abstenerse": [
@@ -20691,6 +20763,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-43",
+      "Artículo 43. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-145",
+      "Artículo 145. Régimen específico de los conflictos de i"
     ]
   ],
   "abstencion": [
@@ -21685,6 +21769,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-11",
+      "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-15",
+      "Artículo 15. Reuniones de la Junta Interterritorial del"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-48",
+      "Artículo 48. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-145",
+      "Artículo 145. Régimen específico de los conflictos de i"
     ]
   ],
   "abstendran": [
@@ -22595,6 +22709,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-24",
       "Artículo 24. Retribución por acometidas."
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de aportaciones económicas por des"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-13420",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos para la determinación del importe"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-74",
+      "Artículo 74. Disposiciones especiales de las IIC de IIC"
     ]
   ],
   "abogacia": [
@@ -23793,6 +23943,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-4",
       "Artículo 4. Autorización de inicio de actividades."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-18",
+      "Artículo 18. Reserva de denominación."
     ]
   ],
   "absorbido": [
@@ -25277,6 +25433,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-30",
       "Artículo 30. Tramitación abreviada."
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de aportaciones económicas por des"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentación en los despidos colectivos po"
+    ],
+    [
+      "BOE-A-2012-13420",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "abiotica": [
@@ -25587,6 +25761,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
     ]
   ],
   "absolutos": [
@@ -25775,6 +25955,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-7",
       "Artículo 7. Principios para el establecimiento de fórmu"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inversión en instrument"
     ]
   ],
   "abarcar": [
@@ -27683,6 +27875,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-23",
       "Artículo 23. Elaboración de estudios por la Autoridad I"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-26",
+      "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "art-4",
+      "Artículo primero. Modificación de las letras b) y c), a"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
     ]
   ],
   "absoluto": [
@@ -29955,6 +30165,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-3",
+      "Artículo 3. Sede y ámbito territorial."
     ]
   ],
   "abran": [
@@ -30023,6 +30239,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-132",
+      "Artículo 132. Función de control de efectivo."
     ]
   ],
   "abone": [
@@ -30463,6 +30685,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-92",
+      "Artículo 92. Impago de cuotas."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del régimen fiscal aplicable a"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-88",
+      "Artículo 88. Prevención de conflictos de interés."
     ]
   ],
   "abstractas": [
@@ -31257,6 +31503,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-32",
       "Artículo 32. Cancelación de obligaciones pendientes de "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-27",
+      "Artículo 27. Cancelación de obligaciones pendientes de "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-32",
+      "Artículo 32. Cancelación de obligaciones pendientes de "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
     ]
   ],
   "abonables": [
@@ -32515,6 +32779,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-54",
       "Artículo 54. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones generales de transparencia y "
     ]
   ],
   "abusivo": [
@@ -32757,6 +33027,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-75",
+      "Artículo 75. Características del visado."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
     ]
   ],
   "absolucion": [
@@ -33815,6 +34103,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-45",
       "Artículo 45. Carácter subsidiario del procedimiento adm"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-34",
+      "Artículo 34. Sanciones."
     ]
   ],
   "absolutoria": [
@@ -35327,6 +35621,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-133",
+      "Artículo 133. Liquidación de la suscripción y reembolso"
     ]
   ],
   "abonandose": [
@@ -35593,6 +35893,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-20",
       "Artículo 20. Justificación y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-24",
+      "Artículo 24. Financiación y gestión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-133",
+      "Artículo 133. Liquidación de la suscripción y reembolso"
     ]
   ],
   "abarque": [
@@ -35949,6 +36261,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de las Delegaciones territoriale"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title5",
+      "art-30",
+      "Artículo 30. Adquisición de la condición de colegiado."
     ]
   ],
   "abreviados": [
@@ -36029,6 +36353,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentación en los despidos colectivos po"
     ]
   ],
   "absorbida": [
@@ -36675,6 +37005,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Pensiones de retiro por inutilidad."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title9",
+      "art-61",
+      "Artículo 61. Nulidad de acuerdos colegiales."
     ]
   ],
   "abastezca": [
@@ -37123,6 +37459,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-13",
       "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
     ]
   ],
   "abonasen": [
@@ -37777,6 +38119,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-22",
       "Artículo 22. Procedimientos de operación de las redes d"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "abogadas": [
@@ -38649,6 +38997,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-28",
       "Artículo 28. Disolución de asociaciones."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "abastecerse": [
@@ -39351,6 +39705,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-7",
       "Artículo 7. Visado de los trabajos."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
     ]
   ],
   "abanico": [
@@ -39439,6 +39799,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-456",
       "Artículo 456. Cláusula de almacén a almacén."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-34",
+      "Artículo 34. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "abr": [
@@ -40137,6 +40509,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe del incremento de l"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
     ]
   ],
   "abandonaron": [
@@ -40485,6 +40875,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-12",
       "Artículo 12. Los Consejeros de Empleo y Seguridad Socia"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-58",
+      "Artículo 58. Contenido de las normas internas de ejerci"
     ]
   ],
   "abastecer": [
@@ -41843,6 +42239,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona periférica de protección."
     ]
   ],
   "abastezcan": [
@@ -42171,6 +42573,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-6",
+      "Artículo 6. Complementos por mínimos en las pensiones d"
     ]
   ],
   "absorbible": [
@@ -42335,6 +42743,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-47",
       "Artículo 47. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-49",
+      "Artículo 49. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "abocadas": [
@@ -42607,6 +43027,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
     ]
   ],
   "abordado": [
@@ -42835,6 +43261,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-443",
       "Artículo 443. Responsabilidad por abordajes."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "abordada": [
@@ -43335,6 +43767,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "abarloamientos": [

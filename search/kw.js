@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title10",
       "art-39",
       "Artículo 39. Cálculo del valor del incentivo a la mejor"
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
     ]
   ]
 };

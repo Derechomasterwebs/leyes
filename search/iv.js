@@ -799,6 +799,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-10",
       "Artículo 10. Convenios marco de colaboración."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ive": [

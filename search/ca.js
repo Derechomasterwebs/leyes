@@ -775,6 +775,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "carga": [
@@ -9491,6 +9515,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
     ]
   ],
   "casos": [
@@ -18455,6 +18485,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y aprobación de los planes de c"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-9",
+      "Artículo 9. Protocolo de comunicación de activación de "
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-10",
+      "Artículo 10. Protocolo de comunicación de activación de"
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-3",
+      "Artículo 3. Notificación previa a la llegada a puerto d"
     ]
   ],
   "cargadores": [
@@ -23155,6 +23209,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "canales": [
@@ -25549,6 +25621,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-4",
+      "Artículo 4. Inscripción en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de asignación de puntos a capitanes"
     ]
   ],
   "cautelar": [
@@ -33621,6 +33705,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-7",
       "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title7",
+      "art-45",
+      "Artículo 45. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-53",
+      "Artículo 53. Financiación."
     ]
   ],
   "caducados": [
@@ -35235,6 +35331,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "caracteristico": [
@@ -39995,6 +40097,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cartera": [
@@ -45823,6 +45937,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-22",
+      "Artículo 22. Abonos y enmiendas del suelo de origen org"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-17",
+      "Artículo 17. Requisitos de formación de usuarios profes"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-18",
+      "Artículo 18. Niveles de capacitación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-20",
+      "Artículo 20. Expedición, renovación y retirada de carné"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-21",
+      "Artículo 21. Suministro de productos fitosanitarios par"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos de formación en la distribución"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-23",
+      "Artículo 23. Información en el momento de la venta."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-24",
+      "Artículo 24. Suministro de productos fitosanitarios que"
     ]
   ],
   "carnicos": [
@@ -46687,6 +46849,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Peculiaridades en la conducción de vehícul"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "canas": [
@@ -49549,6 +49717,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-57",
+      "Artículo 57. Prescripción."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-111",
+      "Artículo 111. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-5",
+      "Artículo 5. Cancelación en el Registro Nacional de Infr"
     ]
   ],
   "categoria": [
@@ -51385,6 +51571,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-104",
+      "Artículo 104. Potestad sancionadora."
     ]
   ],
   "cargan": [
@@ -53831,6 +54023,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Respuesta a consultas formuladas por la au"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-57",
+      "Artículo 57. Prescripción."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-111",
+      "Artículo 111. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-5",
+      "Artículo 5. Cancelación en el Registro Nacional de Infr"
     ]
   ],
   "campos": [
@@ -55359,6 +55569,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones que deben cumplir las instalac"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-16",
+      "Artículo 16. Revocación de la autorización."
     ]
   ],
   "cariz": [
@@ -57561,6 +57783,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "calendario": [
@@ -59997,6 +60231,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "capaciten": [
@@ -61167,6 +61407,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-quater",
+      "Artículo 106 quater. Valoración."
     ]
   ],
   "cabran": [
@@ -65535,6 +65793,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-33",
+      "Artículo 33. Medidas específicas para evitar la contami"
     ]
   ],
   "cancer": [
@@ -71525,6 +71789,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen de la transmisión de activos."
     ]
   ],
   "caducara": [
@@ -72067,6 +72337,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-405",
       "Artículo 405. Procedimiento y caducidad del derecho a l"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title9",
+      "art-71",
+      "Artículo 71. Recurso contra las decisiones y acuerdos d"
     ]
   ],
   "catastrofes": [
@@ -72585,6 +72861,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98",
+      "Artículo 98. Requisitos para la delegación de funciones"
     ]
   ],
   "candidatura": [
@@ -73463,6 +73751,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-20",
       "Artículo 20. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-16",
+      "Artículo 16. Elección de cargos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-16",
+      "Artículo 16. Elección del Presidente, Vicepresidente y "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-44",
+      "Artículo 44. Candidatos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-45",
+      "Artículo 45. Aprobación de las candidaturas."
     ]
   ],
   "candidatos": [
@@ -77181,6 +77493,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-7",
+      "Artículo 7. Fases y situaciones de emergencia."
     ]
   ],
   "causalidad": [
@@ -78833,6 +79151,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-20",
       "Artículo 20. Sobre la expedición, renovación y revalida"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen jurídico general."
     ]
   ],
   "causara": [
@@ -83591,6 +83927,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title8",
+      "art-35",
+      "Artículo 35. Medidas específicas para zonas tratadas re"
     ]
   ],
   "cajeros": [
@@ -84237,6 +84579,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-122",
       "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title7",
+      "art-40",
+      "Artículo 40. Tipos de acciones de gestión de instrument"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-41",
+      "Artículo 41. Validación por un depositario o un auditor"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-44",
+      "Artículo 44. Derecho de separación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-45",
+      "Artículo 45. Fecha de efectividad de la fusión y fecha "
     ]
   ],
   "carta": [
@@ -89775,6 +90153,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title8",
+      "art-14",
+      "Artículo 14. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "caza": [
@@ -90443,6 +90845,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-20",
+      "Artículo 20. Registro y autorización."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cajas": [
@@ -94717,6 +95149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "catastral": [
@@ -97701,6 +98139,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-71",
       "Artículo 71. Cumplimiento de las obligaciones y Certifi"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "calcular": [
@@ -99705,6 +100149,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Ampliación de las posibilidades de aplicaci"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-4",
+      "Artículo 4. Ampliación de las posibilidades de aplicaci"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-53",
+      "Artículo 53. Financiación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-63",
+      "Artículo 63. Depositarios de las IIC principal y subord"
     ]
   ],
   "careceran": [
@@ -99929,6 +100397,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-57",
+      "Artículo 57. Prescripción."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-111",
+      "Artículo 111. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-5",
+      "Artículo 5. Cancelación en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-54",
+      "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
     ]
   ],
   "cancelado": [
@@ -100195,6 +100687,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas de apoyo en el ámbito de la partic"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "calculen": [
@@ -100707,6 +101205,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Atribución de funciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "calculos": [
@@ -101519,6 +102023,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-34",
       "Artículo 34. Valores límite de emisión a las aguas."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title12",
+      "art-53",
+      "Artículo 53. Cálculo del indicador de uso individualiza"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-quater",
+      "Artículo 106 quater. Valoración."
     ]
   ],
   "carteras": [
@@ -102259,6 +102799,90 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-41",
       "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-74",
+      "Artículo 74. Disposiciones especiales de las IIC de IIC"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-94",
+      "Artículo 94. Actividades relacionadas con la gestión de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98",
+      "Artículo 98. Requisitos para la delegación de funciones"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98-bis",
+      "Artículo 98 bis. Subdelegación de funciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-105",
+      "Artículo 105. Utilización de instrumentos financieros d"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-115",
+      "Artículo 115. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-124",
+      "Artículo 124. Comunicación de la apertura de sucursales"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-147",
+      "Artículo 147. Deber de actuación en interés de las IIC "
     ]
   ],
   "causaran": [
@@ -102645,6 +103269,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-101",
       "Artículo 101. Modificación de los datos y baja en el si"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-44",
+      "Artículo 44. Bajas."
     ]
   ],
   "campana": [
@@ -106307,6 +106937,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "calificaran": [
@@ -106663,6 +107299,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title11",
+      "art-19",
+      "Artículo 19. Impuesto sobre los Depósitos en las Entida"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "cautelares": [
@@ -109177,6 +109825,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Mecanismos de repercusión de las responsab"
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la jubilación parcial."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
     ]
   ],
   "capitalizar": [
@@ -109643,6 +110309,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-19",
       "Artículo 19. Objeto del programa."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones."
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-5",
+      "Artículo 5. Cancelación en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "catastroficos": [
@@ -111347,6 +112037,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-22",
       "Artículo 22. Procedimientos de operación de las redes d"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title4",
+      "art-15",
+      "Artículo 15. Intercambio de órganos humanos con otros p"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para el trasplante de órganos h"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-21",
+      "Artículo 21. Caracterización de los donantes y los órga"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-22",
+      "Artículo 22. Trazabilidad de los órganos humanos."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-25",
+      "Artículo 25. Programa marco de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title8",
+      "art-31",
+      "Artículo 31. Sistemas de información."
     ]
   ],
   "capacitados": [
@@ -112261,6 +113005,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-5",
+      "Artículo 5. Cancelación en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-105",
+      "Artículo 105. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-110",
+      "Artículo 110. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2012-13420",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-45",
+      "Artículo 45. Revisión de inscripciones en el Registro."
     ]
   ],
   "canalizaciones": [
@@ -113769,6 +114549,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-24",
+      "Artículo 24. Remuneración de los cargos."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-21",
+      "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "cancelen": [
@@ -113951,6 +114749,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas de apoyo en el ámbito de la partic"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "campione": [
@@ -116095,6 +116899,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-23",
       "Artículo 23. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "cambie": [
@@ -117925,6 +118735,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "carburante": [
@@ -118419,6 +119235,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title3",
+      "art-9",
+      "Artículo 9. Precios máximos de venta, antes de impuesto"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de los niveles de imposición "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "campamentos": [
@@ -118955,6 +119795,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "caravanas": [
@@ -119097,6 +119943,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-46",
       "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "casa": [
@@ -120169,6 +121021,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2012-15656",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "caballos": [
@@ -120339,6 +121197,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "cama": [
@@ -121249,6 +122137,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-40",
       "Artículo 40. Modificación del Real Decreto-ley 6/2000, "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-40",
+      "Artículo 40. Modificación del Real Decreto-ley 6/2000, "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "catalogos": [
@@ -121881,6 +122787,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "calendarios": [
@@ -122273,6 +123185,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de Acción Nacional."
     ]
   ],
   "carton": [
@@ -122883,6 +123819,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, peso y talla de las capturas."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "capturaron": [
@@ -123377,6 +124331,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-38",
+      "Artículo 38. Transporte de productos fitosanitarios."
     ]
   ],
   "caduca": [
@@ -123687,6 +124653,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Cuentas de situación de fondos destinadas a"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
     ]
   ],
   "cartones": [
@@ -124081,6 +125059,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-74",
+      "Artículo 74. Disposiciones especiales de las IIC de IIC"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
     ]
   ],
   "cargada": [
@@ -125451,6 +126459,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "cartulinas": [
@@ -126289,6 +127303,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "canario": [
@@ -126849,6 +127869,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "castellana": [
@@ -128493,6 +129525,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "caben": [
@@ -131749,6 +132787,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-109",
+      "Artículo 109. Competencia y recursos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title10",
+      "art-122",
+      "Artículo 122. Régimen de recursos en relación con actos"
     ]
   ],
   "cardinal": [
@@ -133355,6 +134405,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Estructura y organización."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-114",
+      "Artículo 114. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "catedratico": [
@@ -133773,6 +134841,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-43",
       "Artículo 43. Pasivos susceptibles de exclusión de la re"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "calificarian": [
@@ -134303,6 +135377,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-62",
       "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-88",
+      "Artículo 88. Prevención de conflictos de interés."
     ]
   ],
   "carecera": [
@@ -134911,6 +135991,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-131",
       "Artículo 131. Hipoteca sobre buque en construcción."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cartografico": [
@@ -135701,6 +136787,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la regla especial de valora"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "carpeta": [
@@ -136697,6 +137795,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ],
   "caudal": [
@@ -137739,6 +138849,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal estatutario y d"
     ]
   ],
   "careciera": [
@@ -137915,6 +139031,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
       "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación del inicio del procedimiento a"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación del inicio del procedimiento "
     ]
   ],
   "causahabientes": [
@@ -140517,6 +141645,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "canones": [
@@ -142839,6 +143973,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-42",
+      "Artículo 42. Denegación solicitud de colegiación."
     ]
   ],
   "capitalizandolas": [
@@ -143827,6 +144967,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Desembalses de referencia."
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "capten": [
@@ -143859,6 +145005,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación, concepto, forma y cla"
     ]
   ],
   "captadas": [
@@ -144287,6 +145439,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-31",
       "Artículo 31. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
     ]
   ],
   "causantes": [
@@ -145009,6 +146167,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "calculando": [
@@ -145473,6 +146649,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "causan": [
@@ -146407,6 +147589,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Método de retribución de la actividad de tr"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-88",
+      "Artículo 88. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-96",
+      "Artículo 96. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
     ]
   ],
   "caracteres": [
@@ -148463,6 +149681,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la autorización específica"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-18",
+      "Artículo 18. Niveles de capacitación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-20",
+      "Artículo 20. Expedición, renovación y retirada de carné"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-24",
+      "Artículo 24. Suministro de productos fitosanitarios que"
     ]
   ],
   "callejeras": [
@@ -150149,6 +151385,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-10",
       "Artículo 10. Obligaciones en relación a los informes pe"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
     ]
   ],
   "calentamiento": [
@@ -150373,6 +151615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-42",
       "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
     ]
   ],
   "calculan": [
@@ -150441,6 +151689,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Predicción de aportaciones mensuales."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-26",
+      "Artículo 26. Informe anual."
     ]
   ],
   "carecia": [
@@ -150779,6 +152039,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "calcularla": [
@@ -151985,6 +153251,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-386",
       "Artículo 386. Fundamento de la responsabilidad."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "calentadas": [
@@ -152375,6 +153647,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-58",
       "Artículo 58. Control de las emisiones al agua."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cajetilla": [
@@ -153313,6 +154591,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "catenaria": [
@@ -154979,6 +156263,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-41",
       "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "categorizadas": [
@@ -156133,6 +157423,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Precios de la energía eléctrica, de los gas"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-21",
+      "Artículo 21. Comercialización de las acciones y partici"
     ]
   ],
   "canalizada": [
@@ -156179,6 +157475,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-115",
+      "Artículo 115. Obligaciones."
     ]
   ],
   "calibrar": [
@@ -156309,6 +157611,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title4",
+      "art-46",
+      "Artículo 46. Interlocución durante el periodo de consul"
     ]
   ],
   "cafeteria": [
@@ -157219,6 +158527,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
     ]
   ],
   "calorificos": [
@@ -157457,6 +158771,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-114",
+      "Artículo 114. Información que debe suministrar el adqui"
     ]
   ],
   "cartucheria": [
@@ -158447,6 +159767,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-42",
       "Artículo 42. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-44",
+      "Artículo 44. Pensiones que no se incrementan."
     ]
   ],
   "camineros": [
@@ -158611,6 +159943,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-42",
       "Artículo 42. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-44",
+      "Artículo 44. Pensiones que no se incrementan."
     ]
   ],
   "cajero": [
@@ -158967,6 +160311,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-204",
       "Artículo 204. Fletamento por tiempo y por viaje."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "castigo": [
@@ -159767,6 +161117,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-2-4",
       "Artículo 2. Verificación después de reparación o modifi"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "canalizarlos": [
@@ -160201,6 +161557,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-59",
       "Artículo 59. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-61",
+      "Artículo 61. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "caribe": [
@@ -160663,6 +162025,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "canada": [
@@ -160825,6 +162193,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-19",
       "Artículo 19. Plazo de interposición: Casos específicos."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la regla especial de valora"
     ]
   ],
   "calificables": [
@@ -161047,6 +162421,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-quater",
+      "Artículo 106 quater. Valoración."
     ]
   ],
   "canjearse": [
@@ -161659,6 +163039,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "caneros": [
@@ -162091,6 +163477,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "canalizarse": [
@@ -162859,6 +164251,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title8",
+      "art-35",
+      "Artículo 35. Medidas específicas para zonas tratadas re"
     ]
   ],
   "carcel": [
@@ -163187,6 +164585,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-230",
       "Artículo 230. Flete sobre vacío."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
     ]
   ],
   "caleta": [
@@ -163439,6 +164843,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "canjeados": [
@@ -164243,6 +165659,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-102",
       "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-82",
+      "Artículo 82. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-96",
+      "Artículo 96. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ],
   "cantabros": [
@@ -166117,6 +167551,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
     ]
   ],
   "caballeros": [
@@ -166275,6 +167721,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
     ]
   ],
   "capitalizaciones": [
@@ -166583,6 +168035,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Concesión, instrucción y pago."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "cacion": [
@@ -166815,6 +168273,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "caudillo": [
@@ -167423,6 +168887,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "carbones": [
@@ -169235,6 +170705,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "calamina": [
@@ -169527,6 +171003,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "calmar": [
@@ -170067,6 +171549,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Cuantías."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-18",
+      "Artículo 18. Cese de los miembros de la Junta Ejecutiva"
     ]
   ],
   "captada": [
@@ -170907,6 +172395,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Ampliación de las posibilidades de aplicaci"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-4",
+      "Artículo 4. Ampliación de las posibilidades de aplicaci"
     ]
   ],
   "calumnia": [
@@ -171331,6 +172825,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-12",
+      "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
     ]
   ],
   "capturarlos": [
@@ -171593,6 +173093,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-21",
+      "Artículo 21. Caracterización de los donantes y los órga"
     ]
   ],
   "caliza": [
@@ -174181,6 +175687,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-28",
       "Artículo 28. Criterios relativos al calostro."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación a las tierras, sin procesamient"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-21",
+      "Artículo 21. Requisitos específicos para el uso de dete"
     ]
   ],
   "cacillos": [
@@ -177091,6 +178621,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "caninos": [
@@ -178571,6 +180107,62 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ]
+  ],
+  "campea": [
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ]
+  ],
+  "caracterizaran": [
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ]
+  ],
+  "calostros": [
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ]
+  ],
+  "categorizara": [
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
+    ]
+  ],
+  "capacitando": [
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-18",
+      "Artículo 18. Niveles de capacitación."
+    ]
+  ],
+  "cabuyeria": [
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "cargandose": [
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-133",
+      "Artículo 133. Liquidación de la suscripción y reembolso"
     ]
   ]
 };

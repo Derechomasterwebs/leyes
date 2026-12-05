@@ -2291,6 +2291,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-6",
       "Artículo 6. Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
     ]
   ],
   "jerarquicamente": [
@@ -2683,6 +2695,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98",
+      "Artículo 98. Requisitos para la delegación de funciones"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98-bis",
+      "Artículo 98 bis. Subdelegación de funciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-quater",
+      "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-144",
+      "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-149",
+      "Artículo 149. Requisitos para que una sociedad gestora "
     ]
   ],
   "jerarquico": [
@@ -3387,6 +3435,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-11",
       "Artículo 11. Presentación, tramitación y resolución ini"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrucción y resolución."
     ]
   ],
   "jefatura": [

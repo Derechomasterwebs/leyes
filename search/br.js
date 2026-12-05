@@ -1053,6 +1053,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
     ]
   ],
   "brazos": [
@@ -4379,6 +4385,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-13420",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de la resolución."
     ]
   ],
   "bruta": [
@@ -4945,6 +4963,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-21",
+      "Artículo 21. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal laboral del sector público estata"
     ]
   ],
   "brinda": [
@@ -6487,6 +6517,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title17",
       "art-10-4",
       "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "bravas": [

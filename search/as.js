@@ -6307,6 +6307,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-11",
+      "Artículo 11. Coordinación de emergencias por autoridade"
     ]
   ],
   "asignarse": [
@@ -6729,6 +6735,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-31",
       "Artículo 31. Fondos económicos."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asistencia": [
@@ -9243,6 +9255,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Organismos competentes."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
     ]
   ],
   "asignados": [
@@ -13495,6 +13525,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Extinción del convenio especial de prestaci"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación de la cobertura."
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title2",
+      "art-8",
+      "Artículo 8. Suma asegurada."
     ]
   ],
   "aseguradas": [
@@ -13779,6 +13839,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la suscripción y el manteni"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento General sobre i"
     ]
   ],
   "asimilables": [
@@ -14153,6 +14219,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas para evitar la contaminación difus"
     ]
   ],
   "asegurar": [
@@ -23137,6 +23209,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad concurrente."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-17",
+      "Artículo 17. Elección de los Consejeros de la Junta Eje"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-57",
+      "Artículo 57. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Supresión de la entidad pública empresarial"
     ]
   ],
   "asumidos": [
@@ -27705,6 +27795,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-34-ter",
       "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-5",
+      "Artículo 5. Situación protegida."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-24",
+      "Artículo 24. Registro general de establecimientos, plan"
     ]
   ],
   "aspecto": [
@@ -38923,6 +39025,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-11",
+      "Artículo 11. Incentivos a la contratación en nuevos pro"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-103",
+      "Artículo 103. Límite de endeudamiento y prohibición de "
     ]
   ],
   "asumiendo": [
@@ -39675,6 +39789,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-35",
       "Artículo 35. Compromiso de acceso."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-26",
+      "Artículo 26. Vicepresidente."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-50",
+      "Artículo 50. Vicepresidente."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-20",
+      "Artículo 20. Tutorías vinculadas al contrato."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Supresión de la entidad pública empresarial"
     ]
   ],
   "ascendientes": [
@@ -46569,6 +46731,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-11",
+      "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta Ejecutiva Permanente"
     ]
   ],
   "asamblea": [
@@ -48001,6 +48181,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Formación del personal, actualización del "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-7",
+      "Artículo 7. Asistencia y delegación de voto."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Decano-Presidente."
     ]
   ],
   "asunto": [
@@ -52103,6 +52295,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-25",
       "Artículo 25. Cargos directivos de la Academia."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-51",
+      "Artículo 51. Secretario."
     ]
   ],
   "asistentes": [
@@ -58203,6 +58401,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Comisión de seguimiento de instrumentos híb"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de plagas."
     ]
   ],
   "asimila": [
@@ -58277,6 +58481,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "asimilacion": [
@@ -58639,6 +58849,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-39",
       "Artículo 39. Tipo y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-35",
+      "Artículo 35. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a la formación."
     ]
   ],
   "ascensores": [
@@ -59279,6 +59507,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-26",
       "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-29",
+      "Artículo 29. Comisiones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-57",
+      "Artículo 57. Comisiones asesoras."
     ]
   ],
   "asesoria": [
@@ -59959,6 +60199,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-27",
+      "Artículo 27. Secretario General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-36",
+      "Artículo 36. Asesoría Jurídica del Consejo General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-37",
+      "Artículo 37. Asesoría Fiscal del Consejo General."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de fusiones cuando al menos u"
     ]
   ],
   "aspira": [
@@ -60141,6 +60411,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asignen": [
@@ -62463,6 +62739,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Comité Directivo."
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-6",
+      "Artículo 6. Complementos por mínimos en las pensiones d"
     ]
   ],
   "asociativas": [
@@ -63086,6 +63368,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2013-8187",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-2030",
       "title3",
       "art-28",
       "Artículo 28. Ámbito subjetivo de aplicación."
@@ -63981,6 +64269,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrucción de los expedientes de inscripc"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-29",
+      "Artículo 29. Comisiones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-57",
+      "Artículo 57. Comisiones asesoras."
     ]
   ],
   "asociarse": [
@@ -64157,6 +64457,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Colaboración Público-Privada."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asume": [
@@ -66199,6 +66505,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-85",
       "Artículo 85. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-95",
+      "Artículo 95. Determinación de las entregas a cuenta."
     ]
   ],
   "asignan": [
@@ -66519,6 +66855,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-54",
       "Artículo 54. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-42",
+      "Artículo 42. Forma de elección."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "asamblearios": [
@@ -68235,6 +68583,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-28",
       "Artículo 28. Beneficiarios."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-79",
+      "Artículo 79. Fondos de inversión cotizados y SICAV índi"
     ]
   ],
   "asegurado": [
@@ -73571,6 +73931,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title5",
+      "art-33",
+      "Artículo 33. Derechos de los colegiados."
     ]
   ],
   "asegurables": [
@@ -73657,6 +74023,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-52",
       "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
     ]
   ],
   "asimilaran": [
@@ -74501,6 +74873,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-96",
+      "Artículo 96. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-101",
+      "Artículo 101. Participación de las Ciudades de Ceuta y "
     ]
   ],
   "asilados": [
@@ -74655,6 +75039,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitación de la exención en los contratos"
     ]
   ],
   "ascendera": [
@@ -75119,6 +75509,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-47",
       "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-59",
+      "Artículo 59. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo para la Internacionalización de la E"
     ]
   ],
   "astillado": [
@@ -78193,6 +78601,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-21",
       "Artículo 21. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-7",
+      "Artículo 7. Asistencia y delegación de voto."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-54",
+      "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
     ]
   ],
   "asistieren": [
@@ -78267,6 +78687,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ascendido": [
@@ -78619,6 +79045,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-57",
       "Artículo 57. Otros recursos."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title6",
+      "art-37",
+      "Artículo 37. Recursos ordinarios."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-10",
+      "Artículo 10. Pleno de la Comisión."
     ]
   ],
   "ascienda": [
@@ -79037,6 +79475,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-32",
       "Artículo 32. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-130",
+      "Artículo 130. Reutilización de activos custodiados."
     ]
   ],
   "asciendan": [
@@ -80249,6 +80693,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "asumiendolas": [
@@ -81551,6 +82001,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la autorización específica"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
     ]
   ],
   "asemejaran": [
@@ -81801,6 +82257,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-368",
       "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones de los Vocales."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
     ]
   ],
   "asegurandose": [
@@ -82225,6 +82693,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Situación de ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-72",
+      "Artículo 72. Exención para vehículos matriculados en ot"
     ]
   ],
   "aseguraba": [
@@ -82993,6 +83467,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Consejo Asesor de TURESPAÑA."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-57",
+      "Artículo 57. Comisiones asesoras."
     ]
   ],
   "asumirse": [
@@ -83019,6 +83499,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-37",
+      "Artículo 37. Compartimentos."
     ]
   ],
   "asumieran": [
@@ -83179,6 +83665,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "asistent": [
@@ -83481,6 +83973,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-19",
       "Artículo 19. Contenido mínimo de los contratos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asesoro": [
@@ -83669,6 +84173,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "ascendente": [
@@ -83857,6 +84367,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "asemejarse": [
@@ -83953,6 +84469,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-28",
       "Artículo 28. Presidencia de las juntas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-25",
+      "Artículo 25. Presidente/a."
     ]
   ],
   "asequibles": [
@@ -84281,6 +84803,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-49",
       "Artículo 49. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "asignandole": [
@@ -85193,6 +85721,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
     ]
   ],
   "asunciones": [
@@ -85239,6 +85773,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
     ]
   ],
   "ascenderan": [
@@ -85447,6 +85987,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "asimetricas": [
@@ -86001,6 +86547,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asnal": [
@@ -86211,6 +86763,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-59",
       "Artículo 59. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-61",
+      "Artículo 61. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "asimilar": [
@@ -86303,6 +86861,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "ascendiendo": [
@@ -86431,6 +87001,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-102",
       "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ],
   "asociativos": [
@@ -86651,6 +87227,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-54",
       "Artículo 54. Comisión Rectora."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-54",
+      "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
     ]
   ],
   "asesorarle": [
@@ -89261,6 +89843,46 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ]
+  ],
+  "asesorarles": [
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-17",
+      "Artículo 17. Atribuciones."
+    ]
+  ],
+  "asis": [
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ]
+  ],
+  "astillas": [
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-38",
+      "Artículo 38. Transporte de productos fitosanitarios."
+    ]
+  ],
+  "asfaltado": [
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
+    ]
+  ],
+  "astacicolas": [
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-2",
       "Artículo 2. Ejes de la asignación tributaria del Impues"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del régimen fiscal aplicable a"
     ]
   ],
   "rol": [
@@ -1511,6 +1517,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
     ]
   ],
   "rojas": [
@@ -2581,6 +2593,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "rotatorio": [
@@ -4025,6 +4043,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestación de los servicios de transporte "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestación de los servicios de transporte "
     ]
   ],
   "rodado": [
@@ -4795,6 +4819,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
     ]
   ],
   "roj": [
@@ -5943,6 +5973,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "romfea": [
@@ -6511,6 +6547,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "rompiese": [
@@ -7489,6 +7531,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "romperlas": [
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ]
+  ],
+  "roboticas": [
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

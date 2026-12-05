@@ -11871,6 +11871,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-11",
+      "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-15",
+      "Artículo 15. Reuniones de la Junta Interterritorial del"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-48",
+      "Artículo 48. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-43",
+      "Artículo 43. Normas específicas relativas al contenido "
     ]
   ],
   "volviendo": [
@@ -12655,6 +12685,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-79",
       "Artículo 79. Sanciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title9",
+      "art-48",
+      "Artículo 48. Modificación de Estatutos."
     ]
   ],
   "vote": [
@@ -12771,6 +12807,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-13",
+      "Artículo 13. De la cuestión de confianza."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-56",
+      "Artículo 56. Cuestión de confianza."
     ]
   ],
   "votada": [
@@ -14839,6 +14887,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas y criterios de distri"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-75",
+      "Artículo 75. Fondos y compartimentos de propósito espec"
     ]
   ],
   "volcanicas": [
@@ -15257,6 +15329,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-11",
       "Artículo 11. Voluntariedad de la inscripción."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen económico y de colaboración."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios fundamentales que rigen la obten"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "volado": [
@@ -15483,6 +15573,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "volvera": [
@@ -15731,6 +15827,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "voluntarios": [
@@ -17039,6 +17147,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Reuniones por medios electrónicos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la Asamblea General de Presid"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución, funcionamiento y funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title9",
+      "art-48",
+      "Artículo 48. Modificación de Estatutos."
     ]
   ],
   "votarse": [
@@ -17089,6 +17221,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-126-bis",
       "Artículo 126 bis."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-11",
+      "Artículo 11. Desarrollo de las sesiones."
     ]
   ],
   "votaran": [
@@ -17573,6 +17711,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-17",
       "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-10",
+      "Artículo 10. Constitución. Asistencia. Quórum."
     ]
   ],
   "volantes": [
@@ -18873,6 +19017,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Facultad de prohibir determinadas dist"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inversión en instrument"
     ]
   ],
   "vocaciones": [
@@ -20195,6 +20357,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title3",
+      "art-10",
+      "Artículo 10. Residencia en territorio español."
     ]
   ],
   "volanta": [
@@ -20331,6 +20499,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-13",
       "Artículo 13. Publicidad."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de los tratamientos fitosanitario"
     ]
   ],
   "volantillas": [
@@ -20739,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-14",
       "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "volviere": [
@@ -21047,6 +21227,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-124",
       "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "vos": [
@@ -21119,6 +21317,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-36",
+      "Artículo 36. Segregación."
     ]
   ],
   "volando": [

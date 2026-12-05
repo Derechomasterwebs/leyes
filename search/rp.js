@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-82",
       "Artículo 82. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "rpiiee": [
@@ -405,6 +417,30 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "rpm": [
@@ -503,6 +539,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-79",
       "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
     ]
   ],
   "rpcpge": [

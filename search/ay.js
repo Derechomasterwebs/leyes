@@ -2833,6 +2833,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-9",
       "Artículo 9. Requisitos que deben reunir las enfermeras "
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "ayudar": [
@@ -4447,6 +4453,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "ayudarse": [
@@ -4467,6 +4479,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-20",
+      "Artículo 20. El Director de Gestión."
     ]
   ],
   "ayi": [
@@ -4733,6 +4751,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-22",
+      "Artículo 22. Información y orientación."
     ]
   ],
   "ayudara": [

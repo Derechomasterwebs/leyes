@@ -3845,6 +3845,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-30",
       "Artículo 30. Colectivos prioritarios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-10",
+      "Artículo 10. Contenido del reglamento de gestión."
     ]
   ],
   "ajena": [
@@ -5577,6 +5583,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ajustan": [
@@ -6365,6 +6377,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-11",
       "Artículo 11. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "ajusta": [
@@ -7123,6 +7141,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-11",
+      "Artículo 11. El informe de la Inspección de Trabajo y S"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
     ]
   ],
   "ajustes": [
@@ -10389,6 +10419,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-36",
+      "Artículo 36. Preparación de la mezcla y carga del depós"
     ]
   ],
   "ajustandose": [
@@ -10991,6 +11039,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-9",
       "Artículo 9. Instalación y explotación de redes públicas"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-52",
+      "Artículo 52. Fondo de Reestructuración Ordenada Bancari"
     ]
   ],
   "ajusten": [
@@ -13439,6 +13499,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios de valoración de activos que no c"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-97",
+      "Artículo 97. Régimen de la representación."
     ]
   ],
   "ajeno": [
@@ -14613,6 +14685,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "ajos": [

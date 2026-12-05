@@ -1855,6 +1855,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title4",
       "art-21",
       "Artículo 21. La Unidad Militar de Emergencias."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "umbria": [

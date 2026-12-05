@@ -6767,6 +6767,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-67",
       "Artículo 67. Transmisión parcial de activos y pasivos."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-67",
+      "Artículo 67. Condiciones aplicables a las operaciones f"
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad."
     ]
   ],
   "garantizara": [
@@ -17213,6 +17237,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento y criterios objetivos de conc"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines de la Organización Colegial Veterinar"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "garantiza": [
@@ -24601,6 +24649,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
     ]
   ],
   "garante": [
@@ -25173,6 +25233,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Comunicación de las variaciones del seguro "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
     ]
   ],
   "garantes": [
@@ -25741,6 +25807,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "gasoleos": [
@@ -26091,6 +26175,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "garajes": [
@@ -28057,6 +28153,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ],
   "gallego": [
@@ -28769,6 +28871,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-305",
       "Artículo 305. Remolque de fortuna."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-63",
+      "Artículo 63. Coeficientes de actualización del valor de"
     ]
   ],
   "gama": [
@@ -29017,6 +29125,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
     ]
   ],
   "gananciales": [
@@ -30053,6 +30167,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-41",
       "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "gasoleo": [
@@ -30643,6 +30769,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "gaseoso": [
@@ -31837,6 +31969,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "galvanica": [
@@ -32437,6 +32575,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "garantizandoles": [
@@ -33393,6 +33537,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos con perros o gatos propio"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-15",
+      "Artículo 15. Usos especiales en alimentación animal."
     ]
   ],
   "gala": [
@@ -33999,6 +34149,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "galgas": [
@@ -34909,6 +35065,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-511",
       "Artículo 511. Ejecución."
+    ]
+  ],
+  "ganando": [
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

@@ -315,6 +315,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-17-2006-de-5-de-junio-",
       "Artículo único. Modificación de la Ley 17/2006, de 5 de"
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "rtc": [

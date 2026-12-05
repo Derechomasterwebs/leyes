@@ -3885,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-64",
       "Artículo 64. Usos e instalaciones de embarque."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ubicaciones": [
@@ -4951,6 +4957,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
     ]
   ],
   "ubica": [
@@ -6173,6 +6185,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-44",
+      "Artículo 44. Inscripción en el Registro."
     ]
   ],
   "ubicarla": [
@@ -7067,6 +7091,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-44",
+      "Artículo 44. Inscripción en el Registro."
     ]
   ],
   "ubicaran": [

@@ -16999,6 +16999,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "obstaculizacion": [
@@ -17181,6 +17187,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-50",
       "Artículo 50. Calidad de servicio."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title7",
+      "art-51",
+      "Artículo 51. Régimen sancionador."
     ]
   ],
   "obstaculizar": [
@@ -27215,6 +27227,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-55",
       "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
     ]
   ],
   "obran": [
@@ -29943,6 +29979,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "observados": [
@@ -30299,6 +30341,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-152",
       "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "obrantes": [
@@ -33535,6 +33589,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "obedezca": [
@@ -33783,6 +33849,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-37",
       "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "objetividad": [
@@ -39575,6 +39647,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-2",
       "Artículo 2. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-21",
+      "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "obsta": [
@@ -41815,6 +41905,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-12",
+      "Artículo 12. Acuerdos."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "observado": [
@@ -42195,6 +42303,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-186",
       "Artículo 186. Obligación de comunicar accidentes."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-14",
+      "Artículo 14. Presunciones."
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "art-16",
+      "Artículo sexto. Modificación del apartado tres del artí"
     ]
   ],
   "obren": [
@@ -43489,6 +43609,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-17",
       "Artículo 17. Modificaciones urgentes por razones de seg"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
     ]
   ],
   "obligarse": [
@@ -44363,6 +44489,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Validez y renovación de la autorización."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "observaciones": [
@@ -45815,6 +45947,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "obtuviese": [
@@ -45931,6 +46069,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-51",
       "Artículo 51. Comisiones de servicios."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "obtiene": [
@@ -47417,6 +47567,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-30",
       "Artículo 30. Entrega y recepción de los residuos."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "observan": [
@@ -47963,6 +48119,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-26",
       "Artículo 26. Obligación de aseguramiento de la responsa"
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title1",
+      "art-1",
+      "Artículo 1. Deber de aseguramiento de la responsabilida"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
     ]
   ],
   "observen": [
@@ -48873,6 +49041,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-68",
+      "Artículo 68. Información a las autoridades competentes."
     ]
   ],
   "obstara": [
@@ -50551,6 +50725,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-25",
       "Artículo 25. Navegación de buques de investigación."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-63",
+      "Artículo 63. Facultades mercantiles."
     ]
   ],
   "obrase": [
@@ -51107,6 +51293,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-15",
       "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
     ]
   ],
   "obliguen": [
@@ -51523,6 +51715,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-40",
       "Artículo 40. Vivienda pública."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title3",
+      "art-10",
+      "Artículo 10. Residencia en territorio español."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
     ]
   ],
   "observaren": [
@@ -51779,6 +51989,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "obsolescencia": [
@@ -52309,6 +52531,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-353",
       "Artículo 353. Liquidación privada."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-35",
+      "Artículo 35. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-64",
+      "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-4",
+      "Artículo 4. Transmisión de activos a una sociedad de ge"
     ]
   ],
   "obstaculicen": [
@@ -52969,6 +53209,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Cursos de especialización."
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "obedecieren": [
@@ -53293,6 +53545,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-14",
       "Artículo 14. Votaciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "obtuvieren": [
@@ -53527,6 +53785,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "obstaculizarles": [
@@ -53671,6 +53935,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title42",
       "art-29-4",
       "Artículo 29. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación del inicio del procedimiento a"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación del inicio del procedimiento "
     ]
   ],
   "obstaculizado": [
@@ -54265,6 +54541,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title9",
+      "art-71",
+      "Artículo 71. Recurso contra las decisiones y acuerdos d"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title9",
+      "art-74",
+      "Artículo 74. Imposibilidad de ejecución de sentencia di"
     ]
   ],
   "obraran": [
@@ -54535,6 +54823,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-33",
       "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-10",
+      "Artículo 10. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
     ]
   ],
   "obligaran": [
@@ -55067,6 +55367,66 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Información adicional a incluir en el "
     ]
   ],
   "obrante": [
@@ -55339,6 +55699,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-tercero-registro-de-sentencias-firmes-de-impagos-de",
       "Artículo tercero. Registro de sentencias firmes de impa"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de los tratamientos fitosanitario"
     ]
   ],
   "objetivadas": [
@@ -55463,6 +55829,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-54",
+      "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
     ]
   ],
   "obste": [
@@ -56093,6 +56465,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-79",
       "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obedeciere": [
@@ -57691,6 +58075,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Constancia del domicilio y de la identidad"
+    ],
+    [
+      "BOE-A-2012-13487",
+      "title2",
+      "art-4",
+      "Artículo 4. Aportación de los activos."
     ]
   ],
   "obligacionista": [
@@ -57997,6 +58387,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-20",
       "Artículo 20. Medidas a adoptar en caso de irregularidad"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-90",
+      "Artículo 90. Recaudación de cuotas."
     ]
   ],
   "obscenos": [
@@ -59187,6 +59583,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de valoración específicos para l"
     ]
   ],
   "obstaculizadas": [
@@ -59639,6 +60053,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-quater",
+      "Artículo 106 quater. Valoración."
     ]
   ],
   "obvia": [
@@ -59655,6 +60075,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Artículo 21. Modalidades y documentación de la actuació"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ]
 };

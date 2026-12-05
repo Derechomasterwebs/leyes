@@ -11479,6 +11479,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "ejecutar": [
@@ -16607,6 +16619,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "ejercido": [
@@ -20859,6 +20883,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-235",
       "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-104",
+      "Artículo 104. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo del seguro de responsabilid"
     ]
   ],
   "ejercitarse": [
@@ -21951,6 +21993,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-28-bis",
       "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
     ]
   ],
   "ejercerla": [
@@ -22777,6 +22825,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-40",
       "Artículo 40. Gestión de las subvenciones."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title9",
+      "art-74",
+      "Artículo 74. Imposibilidad de ejecución de sentencia di"
     ]
   ],
   "ejecutivos": [
@@ -25207,6 +25261,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-129",
+      "Artículo 129. Función de custodia de activos financiero"
     ]
   ],
   "ejemplo": [
@@ -27641,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejercerse": [
@@ -28387,6 +28453,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-115",
+      "Artículo 115. Obligaciones."
     ]
   ],
   "ejecuten": [
@@ -31701,6 +31785,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-17",
       "Artículo 17. Especialidades del Procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-21",
+      "Artículo 21. Naturaleza."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-26",
+      "Artículo 26. Aplicación de la disposición adicional cua"
     ]
   ],
   "ejecutarla": [
@@ -32567,6 +32663,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Naturaleza y ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-45",
+      "Artículo 45. Fecha de efectividad de la fusión y fecha "
     ]
   ],
   "ejecutarlas": [
@@ -33465,6 +33567,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-8",
       "Artículo 8. Sistema de farmacovigilancia del titular de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-82",
+      "Artículo 82. Admisión a negociación en bolsa."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-130",
+      "Artículo 130. Reutilización de activos custodiados."
     ]
   ],
   "ejerciendolos": [
@@ -34183,6 +34297,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title3",
+      "art-8",
+      "Artículo 8. Inaplicación del régimen económico primado "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratación de personal laboral con cargo"
     ]
   ],
   "ejercitadas": [
@@ -34443,6 +34569,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "ejercio": [
@@ -34457,6 +34595,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-34",
       "Artículo 34. Indemnización al arrendatario."
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "ejercitada": [
@@ -35337,6 +35487,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la deducción por inversión "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones a la capacidad de inversión."
     ]
   ],
   "ejercerlo": [
@@ -36325,6 +36493,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-24",
       "Artículo 24. Cuotas."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-55",
+      "Artículo 55. Moción de censura."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-70",
+      "Artículo 70. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-88",
+      "Artículo 88. Cuotas ordinarias."
     ]
   ],
   "ejerciente": [
@@ -36713,6 +36905,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "ejercitasen": [
@@ -38107,6 +38311,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-118",
+      "Artículo 118. Sustitución."
     ]
   ],
   "ejercitados": [
@@ -39829,6 +40039,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "ejercieren": [

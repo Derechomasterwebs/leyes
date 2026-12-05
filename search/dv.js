@@ -88,5 +88,13 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
+  ],
+  "dvce": [
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-18",
+      "Artículo 18. Documento comercial y certificado sanitari"
+    ]
   ]
 };

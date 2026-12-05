@@ -313,6 +313,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-53",
+      "Artículo 53. Liquidez."
     ]
   ],
   "razon": [
@@ -3549,6 +3555,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radioelectronico": [
@@ -3741,6 +3753,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "rango": [
@@ -10379,6 +10403,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Libro de registro del coral rojo."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-49",
+      "Artículo 49. Inversión en valores no cotizados."
     ]
   ],
   "razonable": [
@@ -12625,6 +12661,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
       "Artículo undécimo. Modificación de la ley 22/2013, de 2"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del plan de actuación."
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "razonada": [
@@ -14003,6 +14051,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
     ]
   ],
   "ratificados": [
@@ -16343,6 +16403,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-175",
       "Artículo 175. Ausencia de autoridades competentes en el"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-8",
+      "Artículo 8. Reuniones y competencias."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones del Secretario General."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-31",
+      "Artículo 31. Naturaleza y órganos directivos."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-18",
+      "Artículo 18. Cese de los miembros de la Junta Ejecutiva"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-13",
+      "Artículo 13. Titulación habilitante."
     ]
   ],
   "ratificado": [
@@ -16615,6 +16717,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27. Gerente."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones del Secretario General."
     ]
   ],
   "ratificar": [
@@ -16941,6 +17049,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-39",
       "Artículo 39. Cese en el ejercicio de la profesión de lo"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la Asamblea General de Presid"
     ]
   ],
   "rastrojeras": [
@@ -17827,6 +17947,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-70",
       "Artículo 70. La Comisión Nacional de los Mercados y la "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radio": [
@@ -19223,6 +19349,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-80",
       "Artículo 80. Registro de usos del dominio público marít"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-50",
+      "Artículo 50. Diversificación del riesgo."
     ]
   ],
   "racismo": [
@@ -20657,6 +20795,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
     ]
   ],
   "ratifican": [
@@ -21513,6 +21657,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title4",
+      "art-20",
+      "Artículo 20. Libro de contabilidad de estupefacientes."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-25",
+      "Artículo 25. Programa marco de calidad y seguridad."
     ]
   ],
   "ratificadas": [
@@ -21689,6 +21851,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Elección de los miembros del Comité Científ"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-88",
+      "Artículo 88. Cuotas ordinarias."
     ]
   ],
   "ratificase": [
@@ -21891,6 +22059,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-61",
       "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radiofonica": [
@@ -22369,6 +22543,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-119",
+      "Artículo 119. Operaciones societarias de las SGIIC."
     ]
   ],
   "razonadamente": [
@@ -22677,6 +22863,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
     ]
   ],
   "ratio": [
@@ -23231,6 +23423,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Publicidad del periodo medio de pago a prov"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
     ]
   ],
   "ratios": [
@@ -23371,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-4",
+      "Artículo 4. Ratios."
     ]
   ],
   "rangos": [
@@ -24041,6 +24251,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-16",
+      "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-61",
+      "Artículo 61. Fusión y escisión."
     ]
   ],
   "racionalizar": [
@@ -25487,6 +25709,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligaciones en relación con los sistemas "
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación del ámbito territorial."
     ]
   ],
   "radiactivas": [
@@ -27089,6 +27317,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-31",
       "Artículo 31. Normativa aplicable a la ocupación del dom"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-26",
+      "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
     ]
   ],
   "racionales": [
@@ -27955,6 +28195,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "radica": [
@@ -28149,6 +28395,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial y sede."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-22",
+      "Artículo 22. Creación. Adscripción de colegiados."
     ]
   ],
   "radiotelevision": [
@@ -28791,6 +29043,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-68",
       "Artículo 68. Competencia."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title2",
+      "art-3",
+      "Artículo 3. Sede y ámbito territorial."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia territorial."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito. Domicilio."
     ]
   ],
   "radioelectrico": [
@@ -31303,6 +31573,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-9",
       "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones del Decano Territorial."
     ]
   ],
   "radicada": [
@@ -34579,6 +34855,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "rastreo": [
@@ -35011,6 +35293,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "rampa": [
@@ -36045,6 +36333,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de las Cámaras."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-25",
+      "Artículo 25. Autoridad laboral competente."
     ]
   ],
   "radioavisos": [
@@ -36751,6 +37045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-82",
       "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "rasantes": [
@@ -37593,6 +37893,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radiocomunicaciones": [
@@ -38009,6 +38315,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "ralentizaran": [
@@ -38315,6 +38627,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radiolocalizacion": [
@@ -38395,6 +38713,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radioenlace": [
@@ -38469,6 +38793,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radioelectricamente": [
@@ -38537,6 +38867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radionavegacion": [
@@ -38647,6 +38983,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Empleo de medios radioelectrónicos a bordo"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radioenlaces": [
@@ -38721,6 +39063,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "radiobusqueda": [
@@ -38807,6 +39155,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "ram": [
@@ -39845,6 +40199,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "radiofonicas": [
@@ -42721,6 +43093,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
     ]
   ],
   "radioactivo": [

@@ -385,6 +385,48 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-88",
       "Artículo 88. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-88",
+      "Artículo 88. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-95",
+      "Artículo 95. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-96",
+      "Artículo 96. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-98",
+      "Artículo 98. Liquidación definitiva."
     ]
   ],
   "942n": [
@@ -555,6 +597,24 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-94",
       "Artículo 94. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-103",
+      "Artículo 103. Compensación a los Ayuntamientos de los b"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-104",
+      "Artículo 104. Otras compensaciones y subvenciones a las"
     ]
   ],
   "941m": [
@@ -737,6 +797,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-100",
       "Artículo 100. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-109",
+      "Artículo 109. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-110",
+      "Artículo 110. Liquidación definitiva de los recursos de"
     ]
   ],
   "941o": [
@@ -833,6 +905,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-102",
       "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ]
 };

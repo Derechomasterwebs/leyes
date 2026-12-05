@@ -635,6 +635,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-4",
       "Artículo 4. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-61",
+      "Artículo 61. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "icom": [
@@ -1171,6 +1189,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-83",
       "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [

@@ -6221,6 +6221,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-12",
+      "Artículo 12. Prórroga de los contratos que hubiesen ago"
     ]
   ],
   "tareas": [
@@ -8365,6 +8371,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-70",
+      "Artículo 70. Facultades de suspensión de contratos y ga"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a la formación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
     ]
   ],
   "tacita": [
@@ -8793,6 +8817,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-114",
+      "Artículo 114. Información que debe suministrar el adqui"
     ]
   ],
   "tablon": [
@@ -9527,6 +9557,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-107",
+      "Artículo 107. Sanciones."
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ],
   "tablones": [
@@ -9691,6 +9733,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Publicidad de la autorización ambienta"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ],
   "tasacion": [
@@ -12325,6 +12373,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-12",
       "Artículo 12. Destrucción del tabaco crudo aprehendido."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "tarifaria": [
@@ -14185,6 +14239,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento y control de la prestación econ"
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2013-155",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "taxonomia": [
@@ -14535,6 +14637,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-52",
       "Artículo 52. Suspensión del procedimiento."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-90",
+      "Artículo 90. Recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-15",
+      "Artículo 15. Costes devengados y gastos incurridos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-87",
+      "Artículo 87. Tasación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-93",
+      "Artículo 93. Régimen de los fondos de inversión inmobil"
     ]
   ],
   "tarifa": [
@@ -15771,6 +15897,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "talonarios": [
@@ -15953,6 +16085,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Emisión de cédulas de internacionalización."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos y formato de la receta oficial d"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-7",
+      "Artículo 7. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos y formato de la receta oficial "
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-12",
+      "Artículo 12. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title4",
+      "art-18",
+      "Artículo 18. Coordinación de las Administraciones."
     ]
   ],
   "tanques": [
@@ -16441,6 +16603,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-39",
+      "Artículo 39. Limpieza de los equipos de tratamiento."
     ]
   ],
   "tarjetas": [
@@ -17187,6 +17361,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "talones": [
@@ -17267,6 +17447,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-24",
       "Artículo 24. De la Tesorería."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-25",
+      "Artículo 25. Presidente/a."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-49",
+      "Artículo 49. Presidente."
     ]
   ],
   "tafia": [
@@ -18301,6 +18493,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona periférica de protección."
     ]
   ],
   "tampones": [
@@ -18833,6 +19037,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de fomento y protección en el ámbit"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-107",
+      "Artículo 107. Sanciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tarjeta": [
@@ -20435,6 +20651,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia docente."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "tableros": [
@@ -20607,6 +20841,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title34",
       "art-1718",
       "Artículo 1718."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-134",
+      "Artículo 134. Función de vigilancia y supervisión."
     ]
   ],
   "tabla": [
@@ -22231,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-155",
       "Artículo 155. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
     ]
   ],
   "tangible": [
@@ -22481,6 +22727,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "tarragona": [
@@ -22675,6 +22927,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-69",
       "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "taximetro": [
@@ -23405,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-40",
       "Artículo 40. Vivienda pública."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-93",
+      "Artículo 93. Régimen de los fondos de inversión inmobil"
     ]
   ],
   "tasan": [
@@ -23493,6 +23757,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-93",
+      "Artículo 93. Régimen de los fondos de inversión inmobil"
     ]
   ],
   "tarificacion": [
@@ -25285,6 +25555,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-10",
+      "Artículo 10. Validez de la receta oficial de estupefaci"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-16",
+      "Artículo 16. Validez de la receta."
     ]
   ],
   "talon": [
@@ -25491,6 +25773,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-295",
       "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "tarifacion": [
@@ -25585,6 +25873,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Capital social y denominación de la socieda"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-92",
+      "Artículo 92. Especialidades de las sociedades de invers"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-93",
+      "Artículo 93. Régimen de los fondos de inversión inmobil"
     ]
   ],
   "tabulaciones": [
@@ -26507,6 +26807,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos y formato de la receta oficial d"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-5",
+      "Artículo 5. Especificaciones de la receta oficial de es"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-7",
+      "Artículo 7. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos y formato de la receta oficial "
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-12",
+      "Artículo 12. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-14",
+      "Artículo 14. Datos a consignar."
     ]
   ],
   "tanque": [
@@ -26969,6 +27305,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -27043,6 +27385,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "tabulados": [
@@ -27123,6 +27471,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "tabulacion": [
@@ -27197,6 +27551,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "talavera": [
@@ -29591,6 +29951,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "talador": [
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

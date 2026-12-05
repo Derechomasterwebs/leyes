@@ -2249,6 +2249,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ],
   "edicto": [
@@ -2559,6 +2565,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title9",
+      "art-119",
+      "Artículo 119. Publicaciones del Consejo General de Cole"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
     ]
   ],
   "educacion": [
@@ -8377,6 +8401,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la obtención de los permis"
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la jubilación parcial."
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title3",
+      "art-9",
+      "Artículo 9. Contrato a tiempo parcial y contrato de rel"
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "edificio": [
@@ -9649,6 +9691,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-58",
       "Artículo 58. Relaciones civiles."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-86",
+      "Artículo 86. Delimitación del objeto."
     ]
   ],
   "edificaciones": [
@@ -12195,6 +12243,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-30",
       "Artículo 30. Gastos de la Academia."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-97",
+      "Artículo 97. Organización, edición y distribución."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-6",
+      "Artículo 6. Especificaciones de la receta oficial de es"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-7",
+      "Artículo 7. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title3",
+      "art-12",
+      "Artículo 12. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title4",
+      "art-18",
+      "Artículo 18. Coordinación de las Administraciones."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title4",
+      "art-20",
+      "Artículo 20. Libro de contabilidad de estupefacientes."
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "ediciones": [
@@ -12957,6 +13047,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-98",
+      "Artículo 98. Recetas."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title1",
+      "art-3",
+      "Artículo 3. Consideraciones generales."
     ]
   ],
   "editaran": [
@@ -13359,6 +13461,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos de las solicitudes en supuestos"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
     ]
   ],
   "edafologicas": [
@@ -13429,6 +13537,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Publicaciones en línea objeto de depósito l"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
     ]
   ],
   "educador": [
@@ -13859,6 +13973,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-97",
+      "Artículo 97. Organización, edición y distribución."
     ]
   ],
   "editarse": [
@@ -14679,6 +14799,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-7",
+      "Artículo 7. Confección, edición y distribución."
     ]
   ],
   "edifact": [
@@ -15101,6 +15233,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-12",
       "Artículo 12. Determinación del término de otros costes "
+    ]
+  ],
+  "edictales": [
+    [
+      "BOE-A-2012-15596",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+      "Artículo tercero. Modificación de la Ley 42/1997, de 14"
     ]
   ]
 };

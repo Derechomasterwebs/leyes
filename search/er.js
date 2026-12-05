@@ -2959,6 +2959,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "erradicar": [
@@ -4891,6 +4897,48 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-21",
       "Artículo 21. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalaciones."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "erratica": [
@@ -4989,6 +5037,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "eresma": [
@@ -5399,6 +5453,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ]
+  ],
+  "eriales": [
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

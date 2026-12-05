@@ -6911,6 +6911,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-30",
       "Artículo 30. Admisión de estudiantes con estudios unive"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
     ]
   ],
   "ecologia": [
@@ -9279,6 +9291,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eclesiasticas": [
@@ -10167,6 +10185,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Participación en el Comité de Etiquetado Ec"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "economizando": [
@@ -11037,6 +11061,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-41",
+      "Artículo 41. Validación por un depositario o un auditor"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-44",
+      "Artículo 44. Derecho de separación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-45",
+      "Artículo 45. Fecha de efectividad de la fusión y fecha "
     ]
   ],
   "ecofin": [
@@ -11913,6 +11961,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-56",
       "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Información a remitir por las IIC extr"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-102",
+      "Artículo 102. Obligaciones de inversión de los recursos"
     ]
   ],
   "ecp": [
@@ -12215,6 +12281,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-73",
       "Artículo 73. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -12283,6 +12355,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-74",
       "Artículo 74. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "eciiee": [
@@ -12555,6 +12633,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -12623,6 +12725,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-81",
       "Artículo 81. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -12691,6 +12799,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-82",
       "Artículo 82. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ecd": [
@@ -13179,6 +13293,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "echarle": [
@@ -13309,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-14",
       "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "ecus": [

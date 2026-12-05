@@ -3183,6 +3183,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-68",
+      "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gobiernos": [
@@ -4243,6 +4261,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitación de la exención en los contratos"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "gozara": [
@@ -4911,6 +4947,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-342",
       "Artículo 342. Supuestos de solidaridad."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "gozan": [
@@ -7701,6 +7743,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-55",
+      "Artículo 55. Director General del Fondo de Reestructura"
     ]
   ],
   "goma": [
@@ -9367,6 +9415,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title13",
       "art-125",
       "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "gonadal": [

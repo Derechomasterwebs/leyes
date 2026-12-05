@@ -571,6 +571,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan de actuación."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-11",
+      "Artículo 11. El informe de la Inspección de Trabajo y S"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe de la Inspección de Trabajo y Segu"
     ]
   ],
   "evaluacion": [
@@ -7421,6 +7445,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title2",
+      "art-5",
+      "Artículo 5. Confidencialidad y protección de datos pers"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-32",
+      "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-38",
+      "Artículo 38. Transporte de productos fitosanitarios."
     ]
   ],
   "evaluara": [
@@ -10183,6 +10231,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidades de los operadores de máq"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "evento": [
@@ -10719,6 +10773,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-35",
       "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-12",
+      "Artículo 12. Coordinación entre planes del subsistema m"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title6",
+      "art-23",
+      "Artículo 23. Sistema de notificación y gestión de reacc"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-131",
+      "Artículo 131. Función de registro de otros activos no c"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
     ]
   ],
   "evaluado": [
@@ -13749,6 +13833,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-105",
       "Artículo 105. Requisitos y proceso de atención."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-144",
+      "Artículo 144. Conflictos de interés."
     ]
   ],
   "evaluaciones": [
@@ -15235,6 +15325,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-32",
+      "Artículo 32. Medidas para evitar la contaminación puntu"
     ]
   ],
   "evaluada": [
@@ -15691,6 +15793,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios específicos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
     ]
   ],
   "evaluen": [
@@ -16079,6 +16187,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-42",
       "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-53",
+      "Artículo 53. Liquidez."
     ]
   ],
   "evacuar": [
@@ -16447,6 +16561,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "evaluadas": [
@@ -17337,6 +17457,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "evidente": [
@@ -19325,6 +19451,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de protección."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-17",
+      "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-quater",
+      "Artículo 106 quater. Valoración."
     ]
   ],
   "evitarse": [
@@ -21209,6 +21353,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-66",
       "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los distintos planes de contin"
     ]
   ],
   "evacuen": [
@@ -22273,6 +22429,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Metas de rendimiento en materia de segurid"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "evacue": [
@@ -22329,6 +22491,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-47",
       "Artículo 47. Recursos del Consejo General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-85",
+      "Artículo 85. Recursos económicos ordinarios de los Cole"
     ]
   ],
   "evitados": [
@@ -22403,6 +22571,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
     ]
   ],
   "evalue": [
@@ -23139,6 +23313,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-147",
+      "Artículo 147. Deber de actuación en interés de las IIC "
     ]
   ],
   "eventualidad": [
@@ -23625,6 +23817,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-149",
       "Artículo 149. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
     ]
   ],
   "evitada": [
@@ -24459,6 +24657,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "evitandose": [
@@ -25027,6 +25231,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-73",
+      "Artículo 73. Prohibiciones."
     ]
   ],
   "evaluandose": [

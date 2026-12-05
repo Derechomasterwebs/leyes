@@ -3851,6 +3851,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "operen": [
@@ -13019,6 +13031,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-11",
       "Artículo 11. Tarjeta del centro técnico."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "opciones": [
@@ -17221,6 +17239,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-24",
       "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title8",
+      "art-35",
+      "Artículo 35. Medidas específicas para zonas tratadas re"
     ]
   ],
   "optara": [
@@ -20543,6 +20567,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-29",
       "Artículo 29. Directores de División."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "opte": [
@@ -25579,6 +25615,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Operaciones que afecten a dos o más comunid"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación, concepto, forma y cla"
     ]
   ],
   "opere": [
@@ -26361,6 +26403,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
     ]
   ],
   "operar": [
@@ -29105,6 +29153,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-73",
       "Artículo 73. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de las sociedades de gestión de a"
     ]
   ],
   "optarse": [
@@ -29191,6 +29245,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Remisión de la escritura de constitución al"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización de balances."
     ]
   ],
   "opera": [
@@ -29553,6 +29613,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-11",
       "Artículo 11. Establecimiento de circunscripciones econó"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
     ]
   ],
   "operarse": [
@@ -29755,6 +29821,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-16",
+      "Artículo 16. Revocación de la autorización."
     ]
   ],
   "opcionalmente": [
@@ -29883,6 +29955,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-40",
       "Artículo 40. Composición."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-11",
+      "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitación a las amortizaciones fiscalmente"
     ]
   ],
   "oponer": [
@@ -30715,6 +30805,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-293",
       "Artículo 293. Derechos y obligaciones del pasajero."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-43",
+      "Artículo 43. Convocatoria."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-68",
+      "Artículo 68. Información a las autoridades competentes."
     ]
   ],
   "optase": [
@@ -31247,6 +31349,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-12",
       "Artículo 12. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-66",
+      "Artículo 66. Denegación de colegiación."
     ]
   ],
   "opongan": [
@@ -31801,6 +31909,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-75",
       "Artículo 75. Denegación de las solicitudes de utilizaci"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones del Decano Territorial."
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "oponga": [
@@ -32391,6 +32511,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-22",
       "Artículo 22. Labor de inspección ambiental."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title4",
+      "art-34",
+      "Artículo 34. Normativa aplicable a los procedimientos d"
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración del contrato."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-32",
+      "Artículo 32. Distribución de resultados."
     ]
   ],
   "oponen": [
@@ -32762,6 +32906,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2017-2309",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-10863",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -33533,6 +33713,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-61",
+      "Artículo 61. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title4",
+      "art-13",
+      "Artículo 13. Asignación de los órganos humanos."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-42",
+      "Artículo 42. Registro Oficial de Productores y Operador"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "operatividad": [
@@ -33931,6 +34141,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Mantenimiento de la infraestructura ferrov"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "optimicen": [
@@ -34381,6 +34615,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-37",
       "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestación de los servicios de transporte "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Reestructuración de la entidad pública empr"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "optima": [
@@ -35505,6 +35769,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-343",
       "Artículo 343. Excepciones oponibles en caso de solidari"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen de la transmisión de activos."
     ]
   ],
   "opusiera": [
@@ -36143,6 +36413,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-75",
       "Artículo 75. Denegación de las solicitudes de utilizaci"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-122",
+      "Artículo 122. Actuación de las SGIIC autorizadas en Esp"
     ]
   ],
   "optare": [
@@ -36694,6 +36970,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2017-2309",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2012-10863",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -37609,6 +37921,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "opinar": [
@@ -37693,6 +38017,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-28",
       "Artículo 28. Adjudicación y pago."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-75",
+      "Artículo 75. Fondos y compartimentos de propósito espec"
     ]
   ],
   "opusiesen": [
@@ -38737,6 +39067,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-33",
       "Artículo 33. Liquidación."
+    ]
+  ],
+  "oprc": [
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Sistema Nacional de Respuesta an"
+    ]
+  ],
+  "optimizandolos": [
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ]
+  ],
+  "optimizan": [
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ]
 };

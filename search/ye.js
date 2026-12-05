@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title6",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

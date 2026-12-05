@@ -109,6 +109,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-10",
       "Artículo 10. Comunicación de efectos graves no deseados"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-7",
+      "Artículo 7. Confección, edición y distribución."
     ]
   ],
   "odio": [
@@ -455,6 +467,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-5",
+      "Artículo 5. Especificaciones de la receta oficial de es"
+    ],
+    [
+      "BOE-A-2012-15711",
+      "title2",
+      "art-7",
+      "Artículo 7. Confección, edición y distribución."
     ]
   ],
   "odontologia": [

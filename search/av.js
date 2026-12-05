@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-27",
       "Artículo 27. Ventas en ruta."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "avituallamiento": [
@@ -231,6 +237,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-15",
       "Artículo 15. Procesos relativos a la explotación o carg"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "avales": [
@@ -4093,6 +4105,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-16",
       "Artículo 16. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-25",
+      "Artículo 25. Autoridad laboral competente."
     ]
   ],
   "avalada": [
@@ -4311,6 +4329,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-11",
       "Artículo 11. Académicos y Académicas correspondientes."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-16",
+      "Artículo 16. Elección de cargos."
     ]
   ],
   "avalados": [
@@ -4499,6 +4523,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Reglamento de ordenación "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-49",
+      "Artículo 49. Inversión en valores no cotizados."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-50",
+      "Artículo 50. Diversificación del riesgo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones a la capacidad de inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-104",
+      "Artículo 104. Diversificación de riesgos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-145",
+      "Artículo 145. Régimen específico de los conflictos de i"
     ]
   ],
   "avanza": [
@@ -4791,6 +4857,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-26",
       "Artículo 26. Condiciones aplicables con carácter genera"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-31",
+      "Artículo 31. Naturaleza y órganos directivos."
     ]
   ],
   "avalar": [
@@ -4913,6 +4985,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Reconocimiento de las entidades asociativas"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
     ]
   ],
   "avanzadas": [
@@ -5185,6 +5263,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "avalista": [
@@ -6197,6 +6281,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-4",
+      "Artículo 4. Transmisión electrónica de datos."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "averias": [
@@ -6811,6 +6925,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-461",
       "Artículo 461. Casos de abandono."
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "aviones": [
@@ -7181,6 +7325,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-5",
       "Artículo 5. Concesión de suplementos de créditos en el "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aviacion": [
@@ -8717,6 +8873,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de Acción Nacional."
     ]
   ],
   "averiguacion": [
@@ -9259,6 +9421,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "avenidas": [
@@ -10253,6 +10421,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-93",
+      "Artículo 93. Régimen de los fondos de inversión inmobil"
     ]
   ],
   "avanzados": [
@@ -10765,6 +10939,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-231",
       "Artículo 231."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "averroes": [
@@ -12019,6 +12199,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-29",
       "Artículo 29. Avisos de los capitanes."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
     ]
   ],
   "avisado": [
@@ -13713,6 +13899,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-15",
+      "Artículo 15. Usos especiales en alimentación animal."
     ]
   ],
   "avocarlas": [
@@ -13949,6 +14147,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos y Académicas de número."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
     ]
   ],
   "avise": [
@@ -14837,6 +15041,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-69",
       "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-77",
+      "Artículo 77. Coeficientes correctores de aplicación a l"
     ]
   ],
   "avod": [
@@ -15795,6 +16005,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-39",
       "Artículo 39. Prohibiciones."
+    ]
+  ],
+  "avala": [
+    [
+      "BOE-A-2012-15711",
+      "title1",
+      "art-3",
+      "Artículo 3. Consideraciones generales."
     ]
   ]
 };

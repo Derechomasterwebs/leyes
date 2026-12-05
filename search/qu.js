@@ -8669,6 +8669,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title5",
+      "art-18",
+      "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "quinientos": [
@@ -8905,6 +8923,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-25",
+      "Artículo 25. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title2",
+      "art-8",
+      "Artículo 8. Suma asegurada."
     ]
   ],
   "quorum": [
@@ -9531,6 +9561,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-19",
       "Artículo 19. Convocatoria y quórum del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-33",
+      "Artículo 33. Régimen especial de la suscripción o adqui"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-10",
+      "Artículo 10. Constitución. Asistencia. Quórum."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title9",
+      "art-48",
+      "Artículo 48. Modificación de Estatutos."
     ]
   ],
   "quejas": [
@@ -13097,6 +13145,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title5",
+      "art-26",
+      "Artículo 26. Información y sensibilización al público."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title13",
+      "art-56",
+      "Artículo 56. Infracciones y sanciones."
     ]
   ],
   "quioscos": [
@@ -14207,6 +14267,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-12",
       "Artículo 12. Presentación, tramitación y acuerdo de que"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-17",
+      "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title5",
+      "art-47",
+      "Artículo 47. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title12",
+      "art-129",
+      "Artículo 129. Memoria Anual."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title13",
+      "art-130",
+      "Artículo 130. Servicio de atención a los colegiados y a"
     ]
   ],
   "quinto": [
@@ -16149,6 +16233,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-18",
       "Artículo 18. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-19",
+      "Artículo 19. Convocatoria de elecciones a los cargos de"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-11",
+      "Artículo 11. Contenido de los estatutos sociales de las"
     ]
   ],
   "quebrantos": [
@@ -16279,6 +16381,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-21",
+      "Artículo 21. Consejo de Administración."
     ]
   ],
   "quedase": [
@@ -16491,6 +16599,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-122",
       "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title3",
+      "art-8",
+      "Artículo 8. Inaplicación del régimen económico primado "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del régimen fiscal aplicable a"
     ]
   ],
   "quedado": [
@@ -17635,6 +17755,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de cotización por contingencias pro"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de cotización por contingencias pro"
     ]
   ],
   "quedo": [
@@ -17741,6 +17867,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-15",
       "Artículo 15. Contenido de la historia clínica de cada p"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "quimicamente": [
@@ -18871,6 +19003,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "quinientas": [
@@ -19637,6 +19775,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-104",
+      "Artículo 104. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-108",
+      "Artículo 108. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen jurídico de la suspensión del cont"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-136",
+      "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-147",
+      "Artículo 147. Deber de actuación en interés de las IIC "
     ]
   ],
   "quaterdecies": [
@@ -20325,6 +20493,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-11",
       "Artículo 11. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-135",
+      "Artículo 135. Delegación de la función de depósito."
     ]
   ],
   "quisiera": [
@@ -20917,6 +21091,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-13416",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
     ]
   ],
   "quebrantamiento": [
@@ -22433,6 +22619,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quimico": [
@@ -23119,6 +23317,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de dirección y respuesta de un plan"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-10653",
+      "title1",
+      "articulo-unico-aprobacion-del-plan-estatal-de-proteccion-civ",
+      "Artículo único. Aprobación del Plan Estatal de Protecci"
     ]
   ],
   "quiebra": [
@@ -23721,6 +23943,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-79",
       "Artículo 79. Sanciones."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -23861,6 +24089,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12",
       "Artículo 12. Transmisión de la información."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-16",
+      "Artículo 16. Elección de cargos."
     ]
   ],
   "quirurgicos": [
@@ -24111,6 +24345,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-32",
       "Artículo 32. Tratamientos médicos y asistencia sanitari"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-14",
+      "Artículo 14. Eliminación excepcional de ciertos subprod"
+    ],
+    [
+      "BOE-A-2012-10385",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+      "Artículo único. Modificación de la Ley 7/2010, de 31 de"
     ]
   ],
   "queriendo": [
@@ -24307,6 +24553,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "querosenos": [
@@ -24345,6 +24597,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-103",
       "Artículo 103. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "quad": [
@@ -25047,6 +25305,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación."
     ]
   ],
   "quemador": [
@@ -26267,6 +26531,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-21",
       "Artículo 21. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
     ]
   ],
   "qua": [

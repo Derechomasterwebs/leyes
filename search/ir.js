@@ -175,6 +175,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de la gestión."
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "iran": [
@@ -3285,6 +3297,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-27",
       "Artículo 27. Información y secreto profesional."
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "art-16",
+      "Artículo sexto. Modificación del apartado tres del artí"
     ]
   ],
   "irregularidades": [
@@ -4799,6 +4817,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-19",
       "Artículo 19. Deberes de información del Coordinador."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-63",
+      "Artículo 63. Depositarios de las IIC principal y subord"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-64",
+      "Artículo 64. Auditores de las IIC principal y subordina"
     ]
   ],
   "irrevocable": [
@@ -5107,6 +5143,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos de los patronos."
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "art-4",
+      "Artículo primero. Modificación de las letras b) y c), a"
     ]
   ],
   "irse": [
@@ -5811,6 +5853,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title11",
       "art-211",
       "Artículo 211. Traslado de las pruebas obtenidas."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "irrogarian": [
@@ -7391,6 +7451,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-112",
       "Artículo 112. Obligación de entrega y recepción."
+    ]
+  ],
+  "irion": [
+    [
+      "BOE-A-2012-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Reestructuración de la entidad pública empr"
     ]
   ]
 };

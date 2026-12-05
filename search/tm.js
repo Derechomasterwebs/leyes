@@ -162,5 +162,29 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
     ]
+  ],
+  "tmv554": [
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "tmv555": [
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "tmv605": [
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
   ]
 };

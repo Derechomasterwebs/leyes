@@ -883,6 +883,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-12",
       "Artículo 12. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "vulnera": [
@@ -1847,6 +1853,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-63",
+      "Artículo 63. Depositarios de las IIC principal y subord"
     ]
   ],
   "vulneraciones": [
@@ -4847,6 +4859,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-102",
+      "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title10",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "vulnerabilidad": [
@@ -5841,6 +5865,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "vulnerada": [
@@ -6199,6 +6229,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del director técnico farmacéutico"
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas transitorias en materia de pensión d"
     ]
   ],
   "vuelen": [
@@ -6767,6 +6803,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-16",
       "Artículo 16. Precio de la tarifa de último recurso para"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-7",
+      "Artículo 7. Fases y situaciones de emergencia."
     ]
   ],
   "vui": [

@@ -4051,6 +4051,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-19",
       "Artículo 19. Enrole en categoría superior."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "nacionales": [
@@ -5645,6 +5651,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-148",
       "Artículo 148. Presunción de armador."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "naviera": [
@@ -6267,6 +6285,78 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico y relaciones c"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito. Domicilio."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones de la Junta de Gobierno territor"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title5",
+      "art-30",
+      "Artículo 30. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title10",
+      "art-50",
+      "Artículo 50. Del ejercicio profesional bajo forma socie"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "naturaleza": [
@@ -8943,6 +9033,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-428",
       "Artículo 428. Transmisión del interés asegurado."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "naval": [
@@ -9725,6 +9821,84 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Supresión de la Gerencia del Sector de la C"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-114",
+      "Artículo 114. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones de la Junta de Gobierno territor"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title5",
+      "art-30",
+      "Artículo 30. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "navieros": [
@@ -10755,6 +10929,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-490",
       "Artículo 490. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "nacimiento": [
@@ -13023,6 +13203,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-88",
       "Artículo 88. Documentos a aportar con el proyecto básic"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
+      "Artículo segundo. Modificación de la Ley 42/2007, de 13"
     ]
   ],
   "nacera": [
@@ -13373,6 +13559,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Suspensión y reanudación del cobro de la pr"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-5",
+      "Artículo 5. Suspensión y reanudación del cobro de la pr"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-31",
+      "Artículo 31. Participaciones significativas."
     ]
   ],
   "navidad": [
@@ -14077,6 +14275,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-398",
       "Artículo 398. Límites generales."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "nacion": [
@@ -18849,6 +19059,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-98",
       "Artículo 98. Retenciones a practicar a las Entidades Lo"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-108",
+      "Artículo 108. Retenciones a practicar a las Entidades l"
     ]
   ],
   "nave": [
@@ -19477,6 +19693,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración y efectos."
     ]
   ],
   "nacionalizado": [
@@ -19687,6 +19909,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-178",
       "Artículo 178. Actas de registro civil."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-14",
+      "Artículo 14. Eliminación excepcional de ciertos subprod"
     ]
   ],
   "naturalmente": [
@@ -22829,6 +23057,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ]
+  ],
+  "naciente": [
+    [
+      "BOE-A-2013-2607",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Organización Cole"
     ]
   ]
 };

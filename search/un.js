@@ -2545,6 +2545,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-97",
+      "Artículo 97. Organización, edición y distribución."
     ]
   ],
   "unicamente": [
@@ -13607,6 +13619,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-34-bis",
       "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-45",
+      "Artículo 45. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-33",
+      "Artículo 33. Cuentas anuales."
     ]
   ],
   "unilateral": [
@@ -14101,6 +14125,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-32",
+      "Artículo 32. Instrumentos convertibles en acciones ordi"
     ]
   ],
   "unilaterales": [
@@ -14347,6 +14383,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-15",
       "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title11",
+      "art-127",
+      "Artículo 127. Recompensas."
     ]
   ],
   "uniendose": [
@@ -14427,6 +14469,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas comunes de procedimiento de la Comis"
     ]
   ],
   "uniones": [
@@ -15233,6 +15281,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-68",
+      "Artículo 68. Exención de los servicios prestados por la"
     ]
   ],
   "unanimemente": [
@@ -15975,6 +16029,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-95",
       "Artículo 95. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-82",
+      "Artículo 82. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-96",
+      "Artículo 96. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-98",
+      "Artículo 98. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-105",
+      "Artículo 105. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "universalmente": [
@@ -17933,6 +18017,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-1",
+      "Artículo 1. Cotización a la Seguridad Social aplicable "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "universalidad": [
@@ -21037,6 +21133,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
       "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación del inicio del procedimiento a"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación del inicio del procedimiento "
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title3",
+      "art-14",
+      "Artículo 14. Legitimación."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación."
     ]
   ],
   "unida": [
@@ -21911,6 +22031,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para mí"
     ]
   ],
   "unipersonales": [
@@ -22477,6 +22603,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-24",
+      "Artículo 24. Remuneración de los cargos."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "unspsc": [
@@ -23755,6 +23893,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Especificaciones particulares de las insta"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title10",
+      "art-122",
+      "Artículo 122. Régimen de recursos en relación con actos"
     ]
   ],
   "univoca": [
@@ -24053,6 +24197,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
       "Artículo undécimo. Modificación de la ley 22/2013, de 2"
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-disposicion-adicional-n",
+      "Artículo undécimo. Modificación de la disposición adici"
     ]
   ],
   "unifamiliares": [
@@ -24325,6 +24475,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-5",
       "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitación de la exención en los contratos"
     ]
   ],
   "unir": [
@@ -25007,6 +25163,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-21",
+      "Artículo 21. Consejo de Administración."
     ]
   ],
   "unit": [
@@ -25839,6 +26001,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-16",
       "Artículo 16. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -27721,6 +27889,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "unificar": [
@@ -28783,6 +28957,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-104",
+      "Artículo 104. Otras compensaciones y subvenciones a las"
     ]
   ],
   "unificadas": [
@@ -28949,6 +29129,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-16",
       "Artículo 16. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-25",
+      "Artículo 25. Autoridad laboral competente."
     ]
   ],
   "unicameral": [
@@ -29055,6 +29241,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-184",
       "Artículo 184. Criterios para la fijación del canon."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones del Decano-Presidente."
     ]
   ],
   "unipersonal": [
@@ -29417,6 +29609,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title2",
+      "art-7",
+      "Artículo 7. Complementos por mínimos en las pensiones d"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para mí"
     ]
   ],
   "unifican": [
@@ -29605,6 +29815,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
+      "Artículo segundo. Modificación de la Ley 42/2007, de 13"
     ]
   ],
   "unificados": [
@@ -30155,6 +30371,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Presupuesto de los Consorcios de la Disposi"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-8",
+      "Artículo 8. Presupuesto de los Consorcios de la disposi"
     ]
   ],
   "unicliente": [
@@ -30385,6 +30607,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "unaime": [
@@ -30631,6 +30859,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Categorización de espacios."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "univoco": [

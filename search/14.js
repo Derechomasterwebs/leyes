@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Cooperación para la Promoción del"
     ]
   ],
   "142a": [

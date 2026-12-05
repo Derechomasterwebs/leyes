@@ -473,6 +473,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-4",
       "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2012-9772",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios de cercanías y regionales traspas"
     ]
   ],
   "ibericas": [
@@ -1471,6 +1483,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-23",
       "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
     ]
   ],
   "ibaizabal": [

@@ -361,6 +361,414 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title2",
       "art-60",
       "Artículo 60. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-2",
+      "Artículo 2. Fondos de inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-7",
+      "Artículo 7. La administración de la sociedad."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-10",
+      "Artículo 10. Contenido del reglamento de gestión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos de acceso y ejercicio de la act"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-13",
+      "Artículo 13. Registros de la CNMV en materia de IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-21",
+      "Artículo 21. Comercialización de las acciones y partici"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-22",
+      "Artículo 22. Obligaciones de información de las IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Información adicional a incluir en el "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Obligaciones de información periódica "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-30",
+      "Artículo 30. Hechos relevantes."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-31",
+      "Artículo 31. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-32",
+      "Artículo 32. Distribución de resultados."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-33",
+      "Artículo 33. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-34",
+      "Artículo 34. Auditoría de cuentas de las IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-35",
+      "Artículo 35. Disolución y liquidación de los fondos de "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-49",
+      "Artículo 49. Inversión en valores no cotizados."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inversión en instrument"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-77",
+      "Artículo 77. Inversión del patrimonio."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-78",
+      "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-79",
+      "Artículo 79. Fondos de inversión cotizados y SICAV índi"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del valor liquidativo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-93",
+      "Artículo 93. Régimen de los fondos de inversión inmobil"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-94",
+      "Artículo 94. Actividades relacionadas con la gestión de"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-95",
+      "Artículo 95. Comercialización por las SGIIC de acciones"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-96",
+      "Artículo 96. Requisitos de los agentes y apoderados."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-97",
+      "Artículo 97. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98",
+      "Artículo 98. Requisitos para la delegación de funciones"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-98-bis",
+      "Artículo 98 bis. Subdelegación de funciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-99",
+      "Artículo 99. Reserva de denominación y de actividad."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-100",
+      "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-102",
+      "Artículo 102. Obligaciones de inversión de los recursos"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-103",
+      "Artículo 103. Límite de endeudamiento y prohibición de "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-104",
+      "Artículo 104. Diversificación de riesgos."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-105",
+      "Artículo 105. Utilización de instrumentos financieros d"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106",
+      "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-ter",
+      "Artículo 106 ter. Gestión de la liquidez."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-quater",
+      "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-107",
+      "Artículo 107. Fondo general de garantía de inversores."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-108",
+      "Artículo 108. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-110",
+      "Artículo 110. Autorización de SGIIC sujetas al control "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-112",
+      "Artículo 112. Modificación del programa de actividades."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-115",
+      "Artículo 115. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-116",
+      "Artículo 116. Financiación ajena de las SGIIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-117",
+      "Artículo 117. Causas de la revocación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-118",
+      "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-119",
+      "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-119-bis",
+      "Artículo 119 bis. Información sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-120",
+      "Artículo 120. Sucursales de SGIIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-121",
+      "Artículo 121. Actuación de las SGIIC autorizadas en Esp"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-122",
+      "Artículo 122. Actuación de las SGIIC autorizadas en Esp"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-123",
+      "Artículo 123. Creación y adquisición de participaciones"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-124",
+      "Artículo 124. Comunicación de la apertura de sucursales"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-125",
+      "Artículo 125. Apertura de sucursales y prestación de se"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-134",
+      "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-138",
+      "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-139",
+      "Artículo 139. Contrato marco entre depositario y SGIIC "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-140",
+      "Artículo 140. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-142",
+      "Artículo 142. Reglamento interno de conducta."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-144",
+      "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-145",
+      "Artículo 145. Régimen específico de los conflictos de i"
     ]
   ],
   "sgeic": [

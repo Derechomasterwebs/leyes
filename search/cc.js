@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title7",
       "art-100",
       "Artículo 100. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-110",
+      "Artículo 110. Liquidación definitiva de los recursos de"
     ]
   ],
   "cceguci": [

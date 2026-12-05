@@ -3343,6 +3343,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-104",
       "Artículo 104. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-114",
+      "Artículo 114. Cotización a las Mutualidades Generales d"
     ]
   ],
   "isciii": [
@@ -3641,6 +3647,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-5",
       "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "isletas": [

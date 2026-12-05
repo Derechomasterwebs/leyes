@@ -21289,6 +21289,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "publicitarias": [
@@ -21627,6 +21633,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-65",
+      "Artículo 65. Información obligatoria y comunicaciones p"
     ]
   ],
   "publicara": [
@@ -23573,6 +23585,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-42",
       "Artículo 42. Colecciones, publicaciones periódicas y ot"
+    ],
+    [
+      "BOE-A-2012-15764",
+      "title3",
+      "art-9",
+      "Artículo 9. Precios máximos de venta, antes de impuesto"
     ]
   ],
   "publicacion": [
@@ -24975,6 +24993,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "publicado": [
@@ -27519,6 +27543,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8",
       "Artículo 8. Académicos y Académicas supernumerarios."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-41",
+      "Artículo 41. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-22",
+      "Artículo 22. Obligaciones de información de las IIC."
     ]
   ],
   "publicitaria": [
@@ -27887,6 +27923,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-20",
       "Artículo 20. Información a los clientes."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "pura": [
@@ -28207,6 +28249,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-72",
+      "Artículo 72. Deberes de los colegiados."
     ]
   ],
   "puntual": [
@@ -28791,6 +28845,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-14",
       "Artículo 14. Director de Coordinación."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de la gestión."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-11",
+      "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-32",
+      "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title9",
+      "art-36",
+      "Artículo 36. Preparación de la mezcla y carga del depós"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-134",
+      "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title9",
+      "art-138",
+      "Artículo 138. Contenido del acuerdo escrito del deposit"
     ]
   ],
   "puestas": [
@@ -29809,6 +29905,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-16",
+      "Artículo 16. Actividad formativa del contrato para la f"
     ]
   ],
   "publicandose": [
@@ -31063,6 +31165,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-23",
       "Artículo 23. Reuniones y manifestaciones."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "publicarlos": [
@@ -32851,6 +32959,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-15",
       "Artículo 15. Reconocimiento de la responsabilidad."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-88",
+      "Artículo 88. Prevención de conflictos de interés."
     ]
   ],
   "punibles": [
@@ -34825,6 +34939,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-22",
       "Artículo 22. Pagos a los propietarios de los terrenos s"
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-146",
+      "Artículo 146. Separación del depositario."
     ]
   ],
   "publicarlas": [
@@ -34869,6 +35007,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title8",
+      "art-14",
+      "Artículo 14. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "pusiera": [
@@ -36509,6 +36653,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-438",
       "Artículo 438. Prescripción."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones esp"
     ]
   ],
   "publicandolos": [
@@ -36735,6 +36885,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-70",
+      "Artículo 70. Clases de colegiados."
     ]
   ],
   "puentes": [
@@ -38807,6 +38963,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "punible": [
@@ -39543,6 +39705,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Carácter singular de las ayudas."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title5",
+      "art-33",
+      "Artículo 33. Derechos de los colegiados."
     ]
   ],
   "pudiere": [
@@ -40205,6 +40379,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-26",
+      "Artículo 26. Régimen sancionador."
     ]
   ],
   "publiquen": [
@@ -42655,6 +42841,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-20",
       "Artículo 20. Concepto de entidad inviable."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-94",
+      "Artículo 94. Responsabilidades."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-20",
+      "Artículo 20 Concepto de entidad inviable."
     ]
   ],
   "puntuaciones": [
@@ -43515,6 +43713,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-16",
       "Artículo 16. Simultáneo de funciones."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-25",
+      "Artículo 25. Instrumentos de resolución."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-26",
+      "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-27",
+      "Artículo 27. Banco puente."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-28",
+      "Artículo 28. Instrumentos de apoyo financiero."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-67",
+      "Artículo 67. Condiciones aplicables a las operaciones f"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "pusieren": [
@@ -44385,6 +44619,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones para las aplicaciones aéreas d"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-32",
+      "Artículo 32. Medidas para evitar la contaminación puntu"
     ]
   ],
   "pulgas": [
@@ -45747,6 +45993,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "punitivas": [
@@ -45825,6 +46077,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Artículo 6. Normas y estándares internacionales."
+    ]
+  ],
+  "pulmones": [
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

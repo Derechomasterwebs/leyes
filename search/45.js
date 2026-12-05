@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title3",
       "art-5",
       "Artículo 5. Concesión de suplementos de créditos en el "
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
     ]
   ],
   "453c": [

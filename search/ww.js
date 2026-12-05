@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-755",
+      "title1",
+      "art-4",
+      "Artículo 4. Ampliación del plazo que permite efectuar c"
     ]
   ],
   "wwwx": [

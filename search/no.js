@@ -13021,6 +13021,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-48",
+      "Artículo 48. Categoría de activos a transferir a la SAR"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones a la capacidad de inversión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
     ]
   ],
   "notorio": [
@@ -13649,6 +13667,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-48",
+      "Artículo 48. Activos aptos para la inversión."
     ]
   ],
   "notificado": [
@@ -24151,6 +24175,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-459",
       "Artículo 459. Deber de aviso en la póliza flotante."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-72",
+      "Artículo 72. Deberes de los colegiados."
     ]
   ],
   "notaria": [
@@ -26313,6 +26343,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-8",
+      "Artículo 8. Jornada."
     ]
   ],
   "noventa": [
@@ -27433,6 +27469,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones de uso y operación."
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-3",
+      "Artículo 3. Tiempo de trabajo."
     ]
   ],
   "noche": [
@@ -28565,6 +28613,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-39",
       "Artículo 39. Condiciones anormales de funcionamiento."
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-11",
+      "Artículo 11. Coordinación de emergencias por autoridade"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "notificadas": [
@@ -30093,6 +30153,78 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-26",
       "Artículo 26. Reserva de uso de locales."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-67",
+      "Artículo 67. Trámites posteriores a la admisión."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-10864",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "notifique": [
@@ -34323,6 +34455,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibición de ingresos atípicos."
     ]
   ],
   "nombraran": [
@@ -35143,6 +35281,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title7",
+      "art-104",
+      "Artículo 104. Otras compensaciones y subvenciones a las"
     ]
   ],
   "nomenclatura": [
@@ -37419,6 +37569,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "nombrarle": [
@@ -37713,6 +37869,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Personal en las situaciones de servicio act"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-29",
+      "Artículo 29. Comisiones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-57",
+      "Artículo 57. Comisiones asesoras."
     ]
   ],
   "nota": [
@@ -40643,6 +40811,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-15",
       "Artículo 15. Modos de transmisión."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title3",
+      "art-4",
+      "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-97",
+      "Artículo 97. Régimen de la representación."
     ]
   ],
   "notablemente": [
@@ -41187,6 +41367,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-231",
       "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title9",
+      "art-32",
+      "Artículo 32. Inspección, supervisión de actividades y m"
     ]
   ],
   "normalizados": [
@@ -42029,6 +42215,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-33",
       "Artículo 33. Formularios."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-2012-11895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-20",
+      "Artículo 20. Comercialización en España de las acciones"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-27",
+      "Artículo 27. Informe semestral y trimestral."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-55",
+      "Artículo 55. Autorización de la IIC subordinada."
     ]
   ],
   "normalizadas": [
@@ -42295,6 +42511,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Punto general de entrada de facturas electr"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "nominados": [
@@ -42591,6 +42813,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-50",
       "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-16",
+      "Artículo 16. Elección de cargos."
     ]
   ],
   "notoriamente": [
@@ -44475,6 +44703,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-221",
       "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title9",
+      "art-16",
+      "Artículo 16. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "norte": [
@@ -45941,6 +46175,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-514",
       "Artículo 514. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title8",
+      "art-133",
+      "Artículo 133. Liquidación de la suscripción y reembolso"
     ]
   ],
   "noniesdecies": [
@@ -46569,6 +46809,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo noveno. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "articulo-noveno-modificacion-de-la-disposicion-adicional-sex",
+      "Artículo noveno. Modificación de la disposición adicion"
     ]
   ],
   "nonies": [
@@ -46945,6 +47191,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-129",
       "Artículo 129. Modo de constitución."
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title1",
+      "art-4",
+      "Artículo 4. Aportación de documentación a los efectos p"
     ]
   ],
   "notoria": [
@@ -47525,6 +47777,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-30",
+      "Artículo 30. Delegados y Delegaciones."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-34",
+      "Artículo 34. Gerente."
     ]
   ],
   "nombradas": [
@@ -49453,6 +49717,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Estructura y organización."
+    ],
+    [
+      "BOE-A-2012-12482",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo a la obligación de asegura"
     ]
   ],
   "nombrarlos": [
@@ -49541,6 +49811,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "notorios": [
@@ -49965,6 +50241,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
     ]
   ],
   "notificandolo": [
@@ -51253,6 +51535,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-54",
       "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-4",
+      "Artículo 4. Administraciones competentes y órgano coleg"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "notifica": [
@@ -51821,6 +52133,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
     ]
   ],
   "noalcanzara": [
@@ -52191,6 +52509,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title8",
+      "art-67",
+      "Artículo 67. Condiciones aplicables a las operaciones f"
     ]
   ],
   "notoriedad": [
@@ -52459,6 +52783,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-63",
       "Artículo 63. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-70",
+      "Artículo 70. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "novaciones": [
@@ -52847,6 +53177,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15",
       "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "notifico": [
@@ -53901,6 +54237,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-391",
       "Artículo 391. Aplicación preferente de los convenios in"
+    ],
+    [
+      "BOE-A-2013-408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Sistema Nacional de Respuesta an"
     ]
   ],
   "novedad": [
@@ -55133,6 +55475,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "noia": [
@@ -55185,6 +55533,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-50",
       "Artículo 50. Inventario de pasos a nivel y otras inters"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title5",
+      "art-61",
+      "Artículo 61. Competencias específicas de los Colegios O"
     ]
   ],
   "notificadora": [
@@ -56875,6 +57229,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
+    ]
+  ],
+  "normobaricos": [
+    [
+      "BOE-A-2012-10865",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

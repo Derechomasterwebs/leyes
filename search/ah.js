@@ -1575,6 +1575,30 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de reestructuración."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-23",
+      "Artículo 23. Plan de resolución."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-28",
+      "Artículo 28. Instrumentos de apoyo financiero."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title5",
+      "art-30",
+      "Artículo 30. Valor económico de la entidad y pago de lo"
     ]
   ],
   "ahorradores": [

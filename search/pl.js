@@ -9855,6 +9855,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "planeamiento": [
@@ -14685,6 +14703,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-17",
       "Artículo 17. Especialidades del Procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-94",
+      "Artículo 94. Responsabilidades."
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-23",
+      "Artículo 23. Especialidades del procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "plenamente": [
@@ -16635,6 +16677,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-38",
       "Artículo 38. Requisitos de divulgación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases del Plan de Acción Nacional."
     ]
   ],
   "planteadas": [
@@ -17393,6 +17447,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title8",
+      "art-110",
+      "Artículo 110. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title7",
+      "art-43",
+      "Artículo 43. Tramitación de expedientes."
     ]
   ],
   "plurianuales": [
@@ -19641,6 +19707,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title4",
+      "art-26",
+      "Artículo 26. Informe de Actividad e Informe independien"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones de la autoridad laboral."
     ]
   ],
   "plantearse": [
@@ -20027,6 +20111,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de reconocimiento."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
     ]
   ],
   "planteamiento": [
@@ -20539,6 +20629,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Constitución de sindicatos y asociaciones e"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title2",
+      "art-10",
+      "Artículo 10. Pleno de la Comisión."
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title3",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "planteada": [
@@ -20973,6 +21087,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Función consultiva."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la Asamblea General de Presid"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-54",
+      "Artículo 54. Constitución, funcionamiento y funciones."
+    ],
+    [
+      "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title5",
+      "art-23",
+      "Artículo 23. Designación de árbitros."
     ]
   ],
   "pluralidad": [
@@ -22723,6 +22861,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-11",
+      "Artículo 11. Orden del día."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-13",
+      "Artículo 13. De la cuestión de confianza."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-56",
+      "Artículo 56. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-106-bis",
+      "Artículo 106 bis. Gestión del riesgo."
     ]
   ],
   "pluriprovinciales": [
@@ -22788,6 +22950,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-15648",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
@@ -23275,6 +23443,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title3",
+      "art-27",
+      "Artículo 27. Secretario General."
     ]
   ],
   "plenaria": [
@@ -24095,6 +24269,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-382",
       "Artículo 382. Buques y embarcaciones de Estado naufraga"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-12136",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "pluralismo": [
@@ -28639,6 +28825,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-58",
+      "Artículo 58. Distinciones y recompensas."
     ]
   ],
   "platino": [
@@ -30423,6 +30615,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de información en materia de b"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
     ]
   ],
   "plaguicidas": [
@@ -30689,6 +30887,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de los tratamientos fitosanitario"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-42",
+      "Artículo 42. Registro Oficial de Productores y Operador"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-51",
+      "Artículo 51. Gestión de los envases vacíos y restos de "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-52",
+      "Artículo 52. Controles oficiales en ámbitos no agrarios"
     ]
   ],
   "plantacion": [
@@ -31243,6 +31477,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "plantaciones": [
@@ -32061,6 +32301,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-46",
+      "Artículo 46. Ámbitos distintos de la producción primari"
     ]
   ],
   "plantas": [
@@ -33229,6 +33475,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación del Reglamento de Ordenación y S"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-26",
+      "Artículo 26. Informe anual."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-101",
+      "Artículo 101. Contabilidad de los recursos propios."
     ]
   ],
   "planchas": [
@@ -33863,6 +34133,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas mínimas y establecimiento del cu"
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia docente."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-4",
+      "Artículo 4. Ratios."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalaciones."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2012-13643",
+      "title1",
+      "art-7",
+      "Artículo 7. Convalidaciones y exenciones."
     ]
   ],
   "platicas": [
@@ -34077,6 +34389,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "pluripatologias": [
@@ -34959,6 +35283,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-58",
+      "Artículo 58. Distinciones y recompensas."
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Medalla y la Placa al Mérito"
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de las condecoraciones."
+    ],
+    [
+      "BOE-A-2012-11249",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de la Medalla y de la Placa al "
     ]
   ],
   "pleito": [
@@ -37629,6 +37977,90 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de plagas."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-11",
+      "Artículo 11. Asesoramiento en gestión integrada de plag"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-12",
+      "Artículo 12. Acreditación de la condición de asesor."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-15",
+      "Artículo 15. Guías de gestión integrada de plagas."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones para las aplicaciones aéreas d"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-43",
+      "Artículo 43. Estructura y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-49",
+      "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title12",
+      "art-55",
+      "Artículo 55. Controles y actuaciones."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "plasmara": [
@@ -38267,6 +38699,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-19",
       "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "planificador": [
@@ -38499,6 +38937,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title8",
+      "art-113",
+      "Artículo 113. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "platano": [
@@ -39361,6 +39805,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "plasmar": [
@@ -40229,6 +40679,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-114",
       "Artículo 114. Procedimiento en el caso de explosivos qu"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-8",
+      "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones aplicables a la producción de c"
     ]
   ],
   "planificados": [
@@ -40955,6 +41417,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de plagas."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones para las aplicaciones aéreas d"
     ]
   ],
   "plasmen": [
@@ -41311,6 +41785,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "planear": [
@@ -41551,6 +42031,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "plasencia": [
@@ -42763,6 +43249,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2012-14165",
+      "title1",
+      "art-23",
+      "Artículo 23. Alimentos para animales de compañía y otro"
     ]
   ],
   "plegable": [

@@ -4113,6 +4113,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-9",
       "Artículo 9. Académicos y Académicas correspondientes na"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title4",
+      "art-40",
+      "Artículo 40. Juntas de Gobierno."
     ]
   ],
   "ostentada": [
@@ -5787,6 +5793,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1. Comisión de seguimiento de instrumentos híb"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "ostentando": [
@@ -6155,6 +6167,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-36",
+      "Artículo 36. Segregación."
     ]
   ],
   "ostentaria": [
@@ -6209,6 +6227,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-2",
       "Artículo 2. Extinción de la concesión «Castor»."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title4",
+      "art-27",
+      "Artículo 27. Banco puente."
     ]
   ],
   "ostentadas": [
@@ -6423,6 +6447,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-12",
       "Artículo 12. Irrevocabilidad del nombramiento de los co"
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la obtención de órganos de "
     ]
   ],
   "oscilara": [

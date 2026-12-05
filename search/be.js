@@ -5573,6 +5573,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Cotización a la Seguridad Social aplicable "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title1",
+      "art-1",
+      "Artículo 1. Cotización a la Seguridad Social aplicable "
     ]
   ],
   "beneficioso": [
@@ -6239,6 +6245,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-96",
+      "Artículo 96. Destino de los bienes en caso de disolució"
     ]
   ],
   "benefico": [
@@ -6403,6 +6415,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-255",
       "Artículo 255. Beneficios."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title7",
+      "art-86",
+      "Artículo 86. Recursos económicos extraordinarios de los"
     ]
   ],
   "becas": [
@@ -7853,6 +7871,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-13419",
+      "title5",
+      "art-50",
+      "Artículo 50. Acciones formativas vinculadas a los benef"
     ]
   ],
   "bebidas": [
@@ -10261,6 +10285,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-38",
       "Artículo 38. Beneficiarios."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "beneficencia": [
@@ -10625,6 +10655,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-15337",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
     ]
   ],
   "belico": [
@@ -11029,6 +11065,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-6900",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
     ]
   ],
   "benefician": [
@@ -11181,6 +11229,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-110",
+      "Artículo 110. Autorización de SGIIC sujetas al control "
     ]
   ],
   "beneficiara": [
@@ -12863,6 +12923,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
     ]
   ],
   "belleza": [
@@ -13405,6 +13471,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "beneficiase": [
@@ -14193,6 +14271,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-33",
+      "Artículo 33. Becas."
     ]
   ],
   "benic": [

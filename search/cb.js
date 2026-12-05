@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title5",
       "art-41",
       "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2013-2030",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
     ]
   ],
   "cbrl": [
@@ -62,6 +68,12 @@ window.BOE_SEARCH_SHARDS["cb"] = {
   "cbg": [
     [
       "BOE-A-2013-8187",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2013-2030",
       "title5",
       "art-41",
       "Artículo 41. Objetivos obligatorios mínimos de venta o "

@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T15:38:08.707932+00:00",
-  "totalNormas": 2030,
+  "actualizado": "2026-12-05T15:51:17.707168+00:00",
+  "totalNormas": 2080,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -262965,6 +262965,5743 @@ window.BOE_CATALOGO = {
       "relevancia": 1,
       "alias": [
         "255/2013"
+      ]
+    },
+    "BOE-A-2013-2874": {
+      "idBoe": "BOE-A-2013-2874",
+      "titulo": "Real Decreto-ley 5/2013, de 15 de marzo, de medidas para favorecer la continuidad de la vida laboral de los trabajadores de mayor edad y promover el envejecimiento activo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130315",
+      "fechaPublicacion": "20130316",
+      "fechaActualizacionBoe": "20251219T174401Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/03/15/5",
+      "indiceScript": "leyes/BOE-A-2013-2874/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, realizada por la disposición derogatoria única.26 del Real Decreto Legislativo 8/2015, de 30 de octubre. Ref. BOE-A-2015-11724#ddunica., entra en vigor el 2 de enero de 2016, según establece la disposición final única de la indicada norma.",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, realizada por la disposición derogatoria única.26 del Real Decreto Legislativo 8/2015, de 30 de octubre. Ref. BOE-A-2015-11724#ddunica., entra en vigor el 2 de enero de 2016, según establece la disposición final única de la indicada norma.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantía de la pensión.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, realizada por la disposición derogatoria única.26 del Real Decreto Legislativo 8/2015, de 30 de octubre. Ref. BOE-A-2015-11724#ddunica., entra en vigor el 2 de enero de 2016, según establece la disposición final única de la indicada norma.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cotización.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, realizada por la disposición derogatoria única.26 del Real Decreto Legislativo 8/2015, de 30 de octubre. Ref. BOE-A-2015-11724#ddunica., entra en vigor el 2 de enero de 2016, según establece la disposición final única de la indicada norma.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuantía de la pensión de jubilación en los supuestos de anticipación en el acceso a la misma.",
+          "nota": "Ref. BOE-A-2013-2874 (vigencia 2013-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la jubilación anticipada.",
+          "nota": "Ref. BOE-A-2013-2874 (vigencia 2013-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la jubilación parcial.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores y erratas publicada en BOE núm. 81, de 4 de abril de 2013. Ref. BOE-A-2013-3609.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Normas transitorias en materia de pensión de jubilación.",
+          "nota": "Ref. BOE-A-2013-2874 (vigencia 2013-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contrato a tiempo parcial y contrato de relevo.",
+          "nota": "Ref. BOE-A-2013-2874 (vigencia 2013-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de aportaciones económicas por despidos.",
+          "nota": "Redactado el apartado 1.b) de acuerdo con la corrección de errores y erratas publicada en BOE núum. 81, de 4 de abril de 2013. Ref. BOE-A-2013-3609.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2013"
+      ]
+    },
+    "BOE-A-2013-2608": {
+      "idBoe": "BOE-A-2013-2608",
+      "titulo": "Real Decreto 127/2013, de 22 de febrero, por el que se aprueban los Estatutos Generales del Colegio Oficial de Ingenieros Técnicos Forestales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130222",
+      "fechaPublicacion": "20130309",
+      "fechaActualizacionBoe": "20251219T174359Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130310",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/02/22/127",
+      "indiceScript": "leyes/BOE-A-2013-2608/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 63,
+      "totalBloques": 10,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 63,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-generales-del-col",
+          "titulo": "Artículo único. Aprobación de los Estatutos Generales del Colegio Oficial de Ingenieros Técnicos Forestales.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Miembros.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sede y ámbito territorial.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines y funciones.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos directivos.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Naturaleza.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Asistencia y delegación de voto.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reuniones y competencias.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Asamblea General extraordinaria.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Convocatoria.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Orden del día.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acuerdos.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actas.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Naturaleza.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Composición.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Elección de cargos.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Atribuciones.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Convocatorias.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Acuerdos.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Periodicidad.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Naturaleza.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones.",
+          "nota": "Redactado el apartado 15 conforme a la corrección de errores publicada en BOE núm. 116 de 15 de mayo de 2013. Ref. BOE-A-2013-5075.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Periodicidad y acuerdos.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Funciones del Decano-Presidente.",
+          "nota": "Ref. BOE-A-2013-2608 (vigencia 2013-03-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "127/2013"
+      ]
+    },
+    "BOE-A-2013-2607": {
+      "idBoe": "BOE-A-2013-2607",
+      "titulo": "Real Decreto 126/2013, de 22 de febrero, por el que se aprueban los Estatutos Generales de la Organización Colegial Veterinaria Española.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130222",
+      "fechaPublicacion": "20130309",
+      "fechaActualizacionBoe": "20251219T174358Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130310",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/02/22/126",
+      "indiceScript": "leyes/BOE-A-2013-2607/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 131,
+      "totalBloques": 13,
+      "articulosConHistorial": 55,
+      "modificadosUltimaPasada": 131,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-generales-de-la-o",
+          "titulo": "Artículo único. Aprobación de los Estatutos Generales de la Organización Colegial Veterinaria Española.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica de la Organización Colegial Veterinaria.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relaciones con la Administración General del Estado.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines de la Organización Colegial Veterinaria.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia territorial.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Naturaleza.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones.",
+          "nota": "Se modifican las letras d) y ñ) por el art. único.5 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Constitución.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones para ser elegible.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Asamblea General de Presidentes.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de la Asamblea General de Presidentes de Colegios Oficiales.",
+          "nota": "Se modifican las letras d) y f) por el art. único.6 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reuniones de la Asamblea General.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la moción de censura.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De la cuestión de confianza.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Junta Interterritorial del Consejo General.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reuniones de la Junta Interterritorial del Consejo General.",
+          "nota": "Se modifica por el art. único.8 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Elección del Presidente, Vicepresidente y Secretario General.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Elección de los Consejeros de la Junta Ejecutiva Permanente.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cese de los miembros de la Junta Ejecutiva Permanente.",
+          "nota": "Ref. BOE-A-2013-2607 (vigencia 2013-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Convocatoria de elecciones a los cargos de la Junta Ejecutiva Permanente del Consejo General.",
+          "nota": "Se modifica el primer párrafo por el art. único.9 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento electoral.",
+          "nota": "Se modifica por el art. único.10 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Posesión y duración de los cargos.",
+          "nota": "Se modifica por el art. único.11 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reuniones de la Junta Ejecutiva Permanente del Consejo General.",
+          "nota": "Se modifica por el art. único.12 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones de la Junta Ejecutiva Permanente del Consejo General.",
+          "nota": "Se modifican las letras j) y k) y se añade la l) por el art. único.13 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Remuneración de los cargos.",
+          "nota": "Se modifica por el art. único.14 del Real Decreto 50/2024, de 16 de enero. Ref. BOE-A-2024-2044",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "126/2013"
+      ]
+    },
+    "BOE-A-2013-2209": {
+      "idBoe": "BOE-A-2013-2209",
+      "titulo": "Real Decreto 114/2013, de 15 de febrero, por el que se crea y regula el registro nacional de infracciones graves a la política pesquera común, se establecen las normas de aplicación del sistema de puntos y se actualizan los importes de las sanciones previstas en la Ley 3/2001, de 26 de marzo, de Pesca Marítima del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130215",
+      "fechaPublicacion": "20130228",
+      "fechaActualizacionBoe": "20251219T174355Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130301",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/02/15/114",
+      "indiceScript": "leyes/BOE-A-2013-2209/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-2209 (vigencia 2013-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Registro Nacional de Infracciones Graves a la Política Pesquera Común. Naturaleza jurídica, ámbito de aplicación y contenido.",
+          "nota": "Ref. BOE-A-2013-2209 (vigencia 2013-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridades competentes.",
+          "nota": "Ref. BOE-A-2013-2209 (vigencia 2013-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Inscripción en el Registro Nacional de Infracciones Graves a la Política Pesquera Común.",
+          "nota": "Ref. BOE-A-2013-2209 (vigencia 2013-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cancelación en el Registro Nacional de Infracciones Graves a la Política Pesquera Común.",
+          "nota": "Ref. BOE-A-2013-2209 (vigencia 2013-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones graves que llevan aparejada asignación de puntos e inscripción en el Registro Nacional de Infracciones Graves a la Política Pesquera Común.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.1 del Real Decreto 418/2015, de 29 de mayo. Ref. BOE-A-2015-6939#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normas de aplicación del sistema de puntos por infracciones de pesca graves a la Política Pesquera Común.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.2 del Real Decreto 418/2015, de 29 de mayo. Ref. BOE-A-2015-6939#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sistema de asignación de puntos a capitanes o patrones de buques pesqueros.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.3 del Real Decreto 418/2015, de 29 de mayo. Ref. BOE-A-2015-6939#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Transmisión de datos entre Estados miembros. Solicitudes de asistencia.",
+          "nota": "Ref. BOE-A-2013-2209 (vigencia 2013-03-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "114/2013",
+        "3/2001"
+      ]
+    },
+    "BOE-A-2013-2030": {
+      "idBoe": "BOE-A-2013-2030",
+      "titulo": "Real Decreto-ley 4/2013, de 22 de febrero, de medidas de apoyo al emprendedor y de estímulo del crecimiento y de la creación de empleo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130222",
+      "fechaPublicacion": "20130223",
+      "fechaActualizacionBoe": "20251219T174354Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/02/22/4",
+      "indiceScript": "leyes/BOE-A-2013-2030/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Cotización a la Seguridad Social aplicable a los jóvenes trabajadores por cuenta propia.",
+          "nota": "Redactado conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Posibilidad de compatibilizar la percepción de la prestación por desempleo con el trabajo por cuenta propia cuando lo establezcan los programas de fomento al empleo.",
+          "nota": "Redactada la rúbrica conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Compatibilización por los menores de 30 años de la percepción de la prestación por desempleo con el inicio de una actividad por cuenta propia.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ampliación de las posibilidades de aplicación de la capitalización de la prestación por desempleo.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Suspensión y reanudación del cobro de la prestación por desempleo tras realizar una actividad por cuenta propia.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de cotización por contingencias profesionales y cese de actividad.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incentivos para entidades de nueva creación.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incentivos en el ámbito del Impuesto sobre la Renta de las Personas Físicas.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Incentivos a la contratación a tiempo parcial con vinculación formativa.",
+          "nota": "Redactados los apartados 7 y 8 conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contratación indefinida de un joven por microempresas y empresarios autónomos.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incentivos a la contratación en nuevos proyectos de emprendimiento joven.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Primer empleo joven.",
+          "nota": "Redactado el apartado 6 conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incentivos a los contratos en prácticas para el primer empleo.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Incentivos a la incorporación de jóvenes a entidades de la economía social.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formalización conjunta de acuerdos marco para la contratación de servicios que faciliten la intermediación laboral.",
+          "nota": "Redactado conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Base de datos común de ofertas, demandas de empleo y oportunidades de formación.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del Reglamento de ordenación y supervisión de los seguros privados, aprobado por Real Decreto 2486/1998, de 20 de noviembre.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del Reglamento de planes y fondos de pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Articulo 19. Modificación de la Ley 24/1988, de 28 de julio, del Mercado de Valores.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Objeto.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Especialidades del procedimiento aplicable para el suministro de información por parte de las entidades locales y el pago de facturas.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento disciplinario.",
+          "nota": "Ref. BOE-A-2013-2030 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Especialidades del Plan de ajuste.",
+          "nota": "Redactados los apartados 1 y 3 conforme a la corrección de errores y erratas publicada en BOE núm. 51, de 28 de febrero de 2013. Ref. BOE-A-2013-2206.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2013"
+      ]
+    },
+    "BOE-A-2013-2034": {
+      "idBoe": "BOE-A-2013-2034",
+      "titulo": "Real Decreto 128/2013, de 22 de febrero, sobre ordenación del tiempo de trabajo para los trabajadores autónomos que realizan actividades móviles de transporte por carretera.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130222",
+      "fechaPublicacion": "20130223",
+      "fechaActualizacionBoe": "20251219T174354Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/02/22/128",
+      "indiceScript": "leyes/BOE-A-2013-2034/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-2034 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2013-2034 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tiempo de trabajo.",
+          "nota": "Ref. BOE-A-2013-2034 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tiempos de descanso.",
+          "nota": "Ref. BOE-A-2013-2034 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Pausas.",
+          "nota": "Ref. BOE-A-2013-2034 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de registrar el tiempo de trabajo.",
+          "nota": "Ref. BOE-A-2013-2034 (vigencia 2013-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Control.",
+          "nota": "Ref. BOE-A-2013-2034 (vigencia 2013-02-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "128/2013"
+      ]
+    },
+    "BOE-A-2013-1117": {
+      "idBoe": "BOE-A-2013-1117",
+      "titulo": "Real Decreto-ley 2/2013, de 1 de febrero, de medidas urgentes en el sistema eléctrico y en el sector financiero.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130201",
+      "fechaPublicacion": "20130202",
+      "fechaActualizacionBoe": "20251219T174345Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/02/01/2",
+      "indiceScript": "leyes/BOE-A-2013-1117/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 2,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Actualizaciones de retribuciones de actividades del sistema eléctrico vinculadas al Índice de Precios de Consumo (IPC).",
+          "nota": "Ref. BOE-A-2013-1117 (vigencia 2013-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del Real Decreto 661/2007, de 25 de mayo, por el que se regula la actividad de producción de energía eléctrica en régimen especial.",
+          "nota": "Ref. BOE-A-2013-1117 (vigencia 2013-02-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Elección de opción de venta de energía a mercado.",
+          "nota": "Se deroga por la disposición derogatoria única.1.e) de la Ley 24/2013, de 26 de diciembre. Ref. BOE-A-2013-13645#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Instalaciones adjudicatarias del concurso de instalaciones de tecnología solar termoeléctrica de carácter innovador.",
+          "nota": "Se deroga por la disposición derogatoria única.1.e) de la Ley 24/2013, de 26 de diciembre. Ref. BOE-A-2013-13645#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Aplicación del Reglamento de Ordenación y Supervisión de los Seguros Privados, aprobado por el Real Decreto 2486/1998, de 20 de noviembre, en relación al régimen de cobertura de provisiones técnicas y margen de solvencia de las acciones ordinarias y deuda subordinada emitida por la Sociedad de Gestión de Activos Procedentes de la Reestructuración Bancaria (SAREB).",
+          "nota": "Ref. BOE-A-2013-1117 (vigencia 2013-02-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2013"
+      ]
+    },
+    "BOE-A-2013-755": {
+      "idBoe": "BOE-A-2013-755",
+      "titulo": "Real Decreto-ley 1/2013, de 25 de enero, por el que se prorroga el programa de recualificación profesional de las personas que agoten su protección por desempleo y se adoptan otras medidas urgentes para el empleo y la protección social de las personas desempleadas.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130125",
+      "fechaPublicacion": "20130126",
+      "fechaActualizacionBoe": "20251219T174337Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130127",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/01/25/1",
+      "indiceScript": "leyes/BOE-A-2013-755/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Prórroga del programa de recualificación profesional de las personas que agoten su protección por desempleo.",
+          "nota": "Téngase en cuenta que este artículo se declara inconstitucional y nulo, en los términos señalados en el fundamento jurídico 9, por Sentencia del TC 100/2017, de 20 de julio. Ref. BOE-A-2017-9659",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reducción del número mínimo de jornadas reales cotizadas necesarias para acceder al subsidio por desempleo o a la renta agraria en favor de los trabajadores eventuales agrarios de las Comunidades Autónomas de Andalucía y Extremadura, afectados por el descenso de producción del olivar como consecuencia de la sequía.",
+          "nota": "Ref. BOE-A-2013-755 (vigencia 2013-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ampliación del plazo para la reposición del derecho a la prestación por desempleo.",
+          "nota": "Ref. BOE-A-2013-755 (vigencia 2013-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ampliación del plazo que permite efectuar contratos para la formación y el aprendizaje no vinculados a certificados de profesionalidad o títulos de formación.",
+          "nota": "Ref. BOE-A-2013-755 (vigencia 2013-01-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2013"
+      ]
+    },
+    "BOE-A-2013-408": {
+      "idBoe": "BOE-A-2013-408",
+      "titulo": "Real Decreto 1695/2012, de 21 de diciembre, por el que se aprueba el Sistema Nacional de Respuesta ante la contaminación marina.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121221",
+      "fechaPublicacion": "20130115",
+      "fechaActualizacionBoe": "20251219T174334Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/12/21/1695",
+      "indiceScript": "leyes/BOE-A-2013-408/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-objeto-y-ambito-de-aplicacion",
+          "titulo": "Artículo único. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del Sistema Nacional de Respuesta ante un suceso de contaminación marina.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Subsistemas de respuesta.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Elaboración y aprobación de los planes de contingencias integrados en el Sistema Nacional de Respuesta.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido de los distintos planes de contingencias.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos de dirección y respuesta de un plan de contingencias.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Fases y situaciones de emergencia.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Activación y relación entre los distintos planes.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protocolo de comunicación de activación de planes del subsistema marítimo.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Protocolo de comunicación de activación de planes del subsistema costero.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Coordinación de emergencias por autoridades designadas por las comunidades autónomas o por las ciudades de Ceuta y Melilla.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Coordinación entre planes del subsistema marítimo y del subsistema costero, cuando está activado el Plan Marítimo Nacional.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración y coordinación general de una emergencia en situación 3.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición de los órganos de coordinación de emergencias en situación 3.",
+          "nota": "Ref. BOE-A-2013-408 (vigencia 2013-01-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1695/2012"
+      ]
+    },
+    "BOE-A-2013-155": {
+      "idBoe": "BOE-A-2013-155",
+      "titulo": "Real Decreto 1585/2012, de 23 de noviembre, por el que se establece el título de Técnico Superior en Ganadería y Asistencia en Sanidad Animal y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121123",
+      "fechaPublicacion": "20130105",
+      "fechaActualizacionBoe": "20251219T174331Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/11/23/1585",
+      "indiceScript": "leyes/BOE-A-2013-155/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade el párrafo final por el art. 2 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5.1 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Preferencias para el acceso a este ciclo formativo en relación con las modalidades y materias de bachillerato cursadas.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso y vinculación a otros estudios.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Convalidaciones y exenciones.",
+          "nota": "Se modifica por el art. 6.1 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Ref. BOE-A-2013-155 (vigencia 2013-01-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1585/2012"
+      ]
+    },
+    "BOE-A-2013-6900": {
+      "idBoe": "BOE-A-2013-6900",
+      "titulo": "Ley 7/2013, de 25 de junio, de declaración del Parque Nacional de la Sierra de Guadarrama.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130625",
+      "fechaPublicacion": "20130626",
+      "fechaActualizacionBoe": "20251219T174331Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130627",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/06/25/7",
+      "indiceScript": "leyes/BOE-A-2013-6900/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico de protección.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Zona periférica de protección.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Área de influencia socioeconómica.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Utilidad pública e interés social.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tanteo y retracto.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización de la gestión.",
+          "nota": "Se añade un párrafo final al apartado 3 por la disposición final 1.1 de la Ley 30/2014, de 3 de diciembre. Ref. BOE-A-2014-12588.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Coordinación.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen económico y de colaboración.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Instrumentos de planificación.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Patronato del Parque Nacional.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Participación en la conservación del Parque Nacional.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acción pública.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2013-6900 (vigencia 2013-06-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2013"
+      ]
+    },
+    "BOE-A-2012-15764": {
+      "idBoe": "BOE-A-2012-15764",
+      "titulo": "Real Decreto-ley 29/2012, de 28 de diciembre, de mejora de gestión y protección social en el Sistema Especial para Empleados de Hogar y otras medidas de carácter económico y social.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121228",
+      "fechaPublicacion": "20121231",
+      "fechaActualizacionBoe": "20251219T133053Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2012/12/28/29",
+      "indiceScript": "leyes/BOE-A-2012-15764/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 27/2011, de 1 de agosto, sobre actualización, adecuación y modernización del sistema de Seguridad Social.",
+          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del Reglamento General sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social, aprobado por el Real Decreto 84/1996, de 26 de enero.",
+          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Reglamento General sobre cotización y liquidación de otros derechos de la Seguridad Social, aprobado por el Real Decreto 2064/1995, de 22 de diciembre.",
+          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Reglamento General de Recaudación de la Seguridad Social, aprobado por el Real Decreto 1415/2004, de 11 de junio.",
+          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Determinación e incremento de las pensiones y otras prestaciones públicas.",
+          "nota": "Redactados los apartados 1 y 4 conforme a la corrección de errores publicada en BOE núm. 25, de 29 de enero de 2013. Ref. BOE-A-2013-832.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Complementos por mínimos en las pensiones de la Seguridad Social. Límite de ingresos y otros requisitos.",
+          "nota": "Se declara inconstitucional y nulo el apartado 2, en la redacción dada por el Real Decreto-ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874#dfsegunda, con los efectos indicados en el fundamento jurídico 11, por Sentencia del TC 61/2018, de 7 de junio. Ref. BOE-A-2018-9537",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Complementos por mínimos en las pensiones de la Seguridad Social en función de las diferentes modalidades de convivencia y dependencia económica.",
+          "nota": "Se declara inconstitucional y nulo el apartado 1.a), en la redacción dada por el Real Decreto-ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874#dfsegunda, con los efectos indicados en el fundamento jurídico 11, por Sentencia del TC 61/2018, de 7 de junio. Ref. BOE-A-2018-9537",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inaplicación del régimen económico primado para las instalaciones de generación de régimen especial no finalizadas con anterioridad al plazo límite o con equipos no previstos en el proyecto de ejecución.",
+          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Precios máximos de venta, antes de impuestos, de los gases licuados del petróleo envasados, en envases de capacidad igual o superior a 8 kg, e inferior a 20 kg, excluidos los envases de mezcla para usos de los gases licuados del petróleo como carburante.",
+          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "29/2012"
+      ]
+    },
+    "BOE-A-2012-15765": {
+      "idBoe": "BOE-A-2012-15765",
+      "titulo": "Real Decreto 1716/2012, de 28 de diciembre, de desarrollo de las disposiciones establecidas, en materia de prestaciones, por la Ley 27/2011, de 1 de agosto, sobre actualización, adecuación y modernización del sistema de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121228",
+      "fechaPublicacion": "20121231",
+      "fechaActualizacionBoe": "20251219T133053Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/12/28/1716",
+      "indiceScript": "leyes/BOE-A-2012-15765/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Edad de jubilación.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Base reguladora de la pensión de jubilación en supuestos de reducción de bases de cotización.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantía de la pensión.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aportación de documentación a los efectos previstos en la disposición final duodécima de la Ley 27/2011, de 1 de agosto.",
+          "nota": "Se modifican los apartados 1 y 3 por la disposición final 5 del Real Decreto-ley 5/2013, de 15 de marzo.Ref. BOE-A-2013-2874.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Situación protegida.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Duración y efectos.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Beneficiarios.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Compatibilidad.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Beneficio por cuidado de hijos o menores acogidos y base de cotización a considerar en la base reguladora de otras prestaciones.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Residencia en territorio español.",
+          "nota": "Ref. BOE-A-2012-15765 (vigencia 2013-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1716/2012",
+        "27/2011"
+      ]
+    },
+    "BOE-A-2012-15651": {
+      "idBoe": "BOE-A-2012-15651",
+      "titulo": "Ley 17/2012, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2013.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121227",
+      "fechaPublicacion": "20121228",
+      "fechaActualizacionBoe": "20251219T133052Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/12/27/17",
+      "indiceScript": "leyes/BOE-A-2012-15651/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 114,
+      "totalBloques": 8,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 114,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de los Presupuestos Generales del Estado.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De la aprobación de los estados de gastos e ingresos de los Entes referidos en las letras a) a d) del artículo 1 de la presente Ley.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De los beneficios fiscales.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la financiación de los créditos aprobados en el artículo 2 de la presente Ley.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De la cuenta de operaciones comerciales.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De los presupuestos de los Entes referidos en las letras f), g), h), i) y j) del artículo 1 de esta Ley.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presupuesto del Banco de España.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Presupuesto de los Consorcios de la disposición adicional novena de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Principios generales.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Créditos vinculantes.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias específicas en materia de modificaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De las limitaciones presupuestarias.",
+          "nota": "Redactado el apartado 4 conforme a la corrección de errores publicada en BOE núm. 37, de 12 de febrero de 2013. Ref. BOE-A-2013-1461.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De las ampliaciones e incorporaciones de crédito.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Imputaciones de crédito.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De la Seguridad Social.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Información a las Cortes Generales en materia de inversión y gasto público.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Módulo económico de distribución de fondos públicos para sostenimiento de centros concertados.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Autorización de los costes de personal de la Universidad Nacional de Educación a Distancia (UNED).",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias específicas en materia de modificaciones presupuestarias del Instituto Nacional de Gestión Sanitaria y del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aplicación de remanentes de tesorería en el Presupuesto del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Agencia Estatal de Administración Tributaria.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Bases y coordinación de la planificación general de la actividad económica en materia de gastos de personal al servicio del sector público.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Oferta de empleo público u otro instrumento similar de gestión de la provisión de necesidades de personal.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Retribuciones de los Altos Cargos del Gobierno de la Nación, de sus Órganos consultivos, de la Administración General del Estado y otro personal directivo.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Retribuciones de los miembros del Consejo General del Poder Judicial, del Tribunal Constitucional y del Tribunal de Cuentas.",
+          "nota": "Ref. BOE-A-2012-15651 (vigencia 2013-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/2012"
+      ]
+    },
+    "BOE-A-2012-15656": {
+      "idBoe": "BOE-A-2012-15656",
+      "titulo": "Real Decreto 1676/2012, de 14 de diciembre, por el que se aprueba la norma de calidad para el café.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121214",
+      "fechaPublicacion": "20121228",
+      "fechaActualizacionBoe": "20251219T133052Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/12/14/1676",
+      "indiceScript": "leyes/BOE-A-2012-15656/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-15656 (vigencia 2012-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derogación parcial del Decreto 2484/1967, de 21 de septiembre, por el que se aprueba el texto del Código Alimentario Español.",
+          "nota": "Ref. BOE-A-2012-15656 (vigencia 2012-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1676/2012"
+      ]
+    },
+    "BOE-A-2012-15711": {
+      "idBoe": "BOE-A-2012-15711",
+      "titulo": "Real Decreto 1675/2012, de 14 de diciembre, por el que se regulan las recetas oficiales y los requisitos especiales de prescripción y dispensación de estupefacientes para uso humano y veterinario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121214",
+      "fechaPublicacion": "20121229",
+      "fechaActualizacionBoe": "20251219T133052Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/12/14/1675",
+      "indiceScript": "leyes/BOE-A-2012-15711/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Consideraciones generales.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos y formato de la receta oficial de estupefacientes de uso humano.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Especificaciones de la receta oficial de estupefacientes en la asistencia sanitaria privada.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Especificaciones de la receta oficial de estupefacientes en el Sistema Nacional de Salud.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Confección, edición y distribución.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones de prescripción.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones de dispensación.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Validez de la receta oficial de estupefacientes en soporte papel.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos y formato de la receta oficial de estupefacientes para uso veterinario.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Confección, edición y distribución.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones de prescripción.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Datos a consignar.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Condiciones de dispensación.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Validez de la receta.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sistema de información.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Coordinación de las Administraciones.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Protección de datos.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Libro de contabilidad de estupefacientes.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Documentos en formato electrónico.",
+          "nota": "Ref. BOE-A-2012-15711 (vigencia 2012-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1675/2012"
+      ]
+    },
+    "BOE-A-2012-15715": {
+      "idBoe": "BOE-A-2012-15715",
+      "titulo": "Real Decreto 1723/2012, de 28 de diciembre, por el que se regulan las actividades de obtención, utilización clínica y coordinación territorial de los órganos humanos destinados al trasplante y se establecen requisitos de calidad y seguridad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121228",
+      "fechaPublicacion": "20121229",
+      "fechaActualizacionBoe": "20251219T133052Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/12/28/1723",
+      "indiceScript": "leyes/BOE-A-2012-15715/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios fundamentales que rigen la obtención y la utilización clínica de los órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Confidencialidad y protección de datos personales.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Educación, promoción y publicidad.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Gratuidad de las donaciones.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos para la obtención de órganos de donante vivo.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos para la obtención de órganos de donante fallecido.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Centros de obtención de órganos de donante vivo: requisitos generales y procedimientos para su autorización sanitaria.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Centros de obtención de órganos de donante fallecido: requisitos y procedimiento para su autorización sanitaria.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Preparación de los órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Asignación de los órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Transporte de los órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Intercambio de órganos humanos con otros países.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias de autorización y supervisión del intercambio internacional de órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos para el trasplante de órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Centros de trasplante de órganos humanos: requisitos generales para su autorización sanitaria.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Centros de trasplante de órganos humanos: requisitos específicos para su autorización sanitaria.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento para la concesión, renovación y extinción de la autorización sanitaria a los centros de trasplante de órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Caracterización de los donantes y los órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Trazabilidad de los órganos humanos.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Sistema de notificación y gestión de reacciones y eventos adversos graves.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Formación del personal sanitario.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Programa marco de calidad y seguridad.",
+          "nota": "Ref. BOE-A-2012-15715 (vigencia 2013-01-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1723/2012"
+      ]
+    },
+    "BOE-A-2012-15647": {
+      "idBoe": "BOE-A-2012-15647",
+      "titulo": "Ley Orgánica 7/2012, de 27 de diciembre, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal en materia de transparencia y lucha contra el fraude fiscal y en la Seguridad Social.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121227",
+      "fechaPublicacion": "20121228",
+      "fechaActualizacionBoe": "20251219T133051Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130117",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2012/12/27/7",
+      "indiceScript": "leyes/BOE-A-2012-15647/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.",
+          "nota": "Ref. BOE-A-2012-15647 (vigencia 2013-01-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "7/2012",
+        "10/1995"
+      ]
+    },
+    "BOE-A-2012-15648": {
+      "idBoe": "BOE-A-2012-15648",
+      "titulo": "Ley Orgánica 8/2012, de 27 de diciembre, de medidas de eficiencia presupuestaria en la Administración de Justicia, por la que se modifica la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121227",
+      "fechaPublicacion": "20121228",
+      "fechaActualizacionBoe": "20251219T133051Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2012/12/27/8",
+      "indiceScript": "leyes/BOE-A-2012-15648/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+          "nota": "Ref. BOE-A-2012-15648 (vigencia 2012-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/2012",
+        "6/1985"
+      ]
+    },
+    "BOE-A-2012-15650": {
+      "idBoe": "BOE-A-2012-15650",
+      "titulo": "Ley 16/2012, de 27 de diciembre, por la que se adoptan diversas medidas tributarias dirigidas a la consolidación de las finanzas públicas y al impulso de la actividad económica.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121227",
+      "fechaPublicacion": "20121228",
+      "fechaActualizacionBoe": "20251219T133051Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/12/27/16",
+      "indiceScript": "leyes/BOE-A-2012-15650/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 11,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la deducción por inversión en vivienda habitual.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del régimen fiscal aplicable a las ganancias en el juego.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del régimen fiscal aplicable a las ganancias y pérdidas patrimoniales derivadas de la transmisión de elementos patrimoniales que hubieran permanecido menos de un año en el patrimonio del contribuyente.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la regla especial de valoración de la retribución en especie derivada de la utilización de vivienda.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reducción del rendimiento neto de actividades económicas por creación o mantenimiento de empleo.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Gastos e inversiones para habituar a los empleados en la utilización de las nuevas tecnologías de la comunicación y de la información.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Limitación a las amortizaciones fiscalmente deducibles en el Impuesto sobre Sociedades.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipo de gravamen reducido en el Impuesto sobre Sociedades por mantenimiento o creación de empleo.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actualización de balances.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Impuesto sobre el Patrimonio durante 2013.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gravamen especial sobre los premios de determinadas loterías y apuestas.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación del Texto Refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por el Real Decreto Legislativo 1/1993, de 24 de septiembre.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación del Texto Refundido de la Ley Reguladora de las Haciendas Locales, aprobado por el Real Decreto Legislativo 2/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del Real Decreto Legislativo 1175/1990, de 28 de septiembre, por el que se aprueban las Tarifas y la Instrucción del Impuesto sobre Actividades Económicas.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del Texto Refundido de la Ley del Catastro Inmobiliario, aprobado por el Real Decreto Legislativo 1/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación de la Ley 20/1991, de 7 de junio, de modificación del Régimen Económico Fiscal de Canarias.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación de la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico Fiscal de Canarias.",
+          "nota": "Ref. BOE-A-2012-15650 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Impuesto sobre los Depósitos en las Entidades de Crédito.",
+          "nota": "Se modifican los apartados 5, 7 a 10, 13, se renumera el apartado 14 como 15 y se añade un 14, con efectos desde el 1 de enero de 2014, por el art. 124.1 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2012"
+      ]
+    },
+    "BOE-A-2012-15337": {
+      "idBoe": "BOE-A-2012-15337",
+      "titulo": "Ley 11/2012, de 19 de diciembre, de medidas urgentes en materia de medio ambiente.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121219",
+      "fechaPublicacion": "20121220",
+      "fechaActualizacionBoe": "20251219T133050Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/12/19/11",
+      "indiceScript": "leyes/BOE-A-2012-15337/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo primero. Modificación del texto refundido de la Ley de Aguas aprobado por Real Decreto Legislativo 1/2001, de 20 de julio.",
+          "nota": "Ref. BOE-A-2012-15337 (vigencia 2012-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
+          "titulo": "Artículo segundo. Modificación de la Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad.",
+          "nota": "Ref. BOE-A-2012-15337 (vigencia 2012-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+          "titulo": "Artículo tercero. Modificación de la Ley 22/2011, de 28 de julio, de residuos y suelos contaminados.",
+          "nota": "Ref. BOE-A-2012-15337 (vigencia 2012-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
+          "titulo": "Artículo cuarto. Modificación de la Ley 24/1988, de 28 de julio, del Mercado de Valores.",
+          "nota": "Ref. BOE-A-2012-15337 (vigencia 2012-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-de-la-ley-1-2005-de-9-de-marzo-",
+          "titulo": "Artículo quinto. Modificación de la Ley 1/2005, de 9 de marzo, por la que se regula el régimen de comercio de derechos de emisión de gases de efecto invernadero.",
+          "nota": "Ref. BOE-A-2012-15337 (vigencia 2012-12-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2012"
+      ]
+    },
+    "BOE-A-2012-15596": {
+      "idBoe": "BOE-A-2012-15596",
+      "titulo": "Ley 13/2012, de 26 de diciembre, de lucha contra el empleo irregular y el fraude a la Seguridad Social.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121226",
+      "fechaPublicacion": "20121227",
+      "fechaActualizacionBoe": "20251219T133050Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/12/26/13",
+      "indiceScript": "leyes/BOE-A-2012-15596/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo primero. Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 1/1995, de 24 de marzo.",
+          "nota": "Ref. BOE-A-2012-15596 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo segundo. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994 de 20 de junio.",
+          "nota": "Ref. BOE-A-2012-15596 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
+          "titulo": "Artículo tercero. Modificación de la Ley 42/1997, de 14 de noviembre, Ordenadora de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2012-15596 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+          "titulo": "Artículo cuarto. Modificación del texto refundido de la Ley de Infracciones y Sanciones en el Orden Social, aprobado por el Real Decreto Legislativo 5/2000, de 4 de agosto.",
+          "nota": "Ref. BOE-A-2012-15596 (vigencia 2012-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-del-real-decreto-ley-5-2011-de-",
+          "titulo": "Artículo quinto. Modificación del Real Decreto-Ley 5/2011, de 29 de abril, de medidas para la regularización y control del empleo sumergido y fomento de la rehabilitación de viviendas.",
+          "nota": "Ref. BOE-A-2012-15596 (vigencia 2012-12-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "13/2012"
+      ]
+    },
+    "BOE-A-2012-14695": {
+      "idBoe": "BOE-A-2012-14695",
+      "titulo": "Real Decreto-ley 28/2012, de 30 de noviembre, de medidas de consolidación y garantía del sistema de la Seguridad Social.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121130",
+      "fechaPublicacion": "20121201",
+      "fechaActualizacionBoe": "20251219T133048Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2012/11/30/28",
+      "indiceScript": "leyes/BOE-A-2012-14695/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-regimen-excepcional-de-disposicion-de-los-a",
+          "titulo": "Artículo primero. Régimen excepcional de disposición de los activos del Fondo de Reserva de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2012-14695 (vigencia 2012-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-actualizacion-y-revalorizacion-de-pensiones",
+          "titulo": "Artículo segundo. Actualización y revalorización de pensiones.",
+          "nota": "Ref. BOE-A-2012-14695 (vigencia 2012-12-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "28/2012"
+      ]
+    },
+    "BOE-A-2012-14165": {
+      "idBoe": "BOE-A-2012-14165",
+      "titulo": "Real Decreto 1528/2012, de 8 de noviembre, por el que se establecen las normas aplicables a los subproductos animales y los productos derivados no destinados al consumo humano.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121108",
+      "fechaPublicacion": "20121117",
+      "fechaActualizacionBoe": "20251219T133045Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/11/08/1528",
+      "indiceScript": "leyes/BOE-A-2012-14165/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comisión nacional de subproductos de origen animal no destinados a consumo humano.",
+          "nota": "Se modifica el apartado 4 por el art. 3.1 del Real Decreto 198/2017, de 3 de marzo. Ref. BOE-A-2017-2780.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deber de información.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Eliminación de ciertos materiales en vertedero.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plantas de transformación.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plantas de biogás.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones aplicables a la producción de compost.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Condiciones aplicables a los residuos de digestión obtenidos en la producción de biogás y al compost.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aplicación a las tierras, sin procesamiento previo, de determinados materiales de categorías 2 y 3.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Uso de conchas de moluscos y cáscaras de huevos de categoría 3.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Preparados biodinámicos.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Eliminación excepcional de ciertos subproductos animales en la propia explotación ganadera.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Usos especiales en alimentación animal.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Normas especiales de recogida y eliminación.",
+          "nota": "Se añade el apartado 3 por el art. 3.2 del Real Decreto 198/2017, de 3 de marzo. Ref. BOE-A-2017-2780.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Recogida, transporte e identificación.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Documento comercial y certificado sanitario.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Marcado de ciertos productos derivados.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Registro y autorización.",
+          "nota": "Se modifica el último párrafo del apartado 1 por el art. 1.1 del Real Decreto 70/2025, de 4 de febrero. Ref. BOE-A-2025-3185",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos específicos para el uso de determinados SANDACH en la alimentación de animales de granja.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Abonos y enmiendas del suelo de origen orgánico.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Alimentos para animales de compañía y otros productos derivados.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Registro general de establecimientos, plantas y explotadores.",
+          "nota": "Se modifican los apartado 2, 3 y segundo párrafo del 4 por el art. 1.2 del Real Decreto 70/2025, de 4 de febrero. Ref. BOE-A-2025-3185",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Controles comunitarios.",
+          "nota": "Ref. BOE-A-2012-14165 (vigencia 2012-11-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1528/2012"
+      ]
+    },
+    "BOE-A-2012-14062": {
+      "idBoe": "BOE-A-2012-14062",
+      "titulo": "Ley 9/2012, de 14 de noviembre, de reestructuración y resolución de entidades de crédito.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121114",
+      "fechaPublicacion": "20121115",
+      "fechaActualizacionBoe": "20251219T133043Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/11/14/9",
+      "indiceScript": "leyes/BOE-A-2012-14062/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 74,
+      "totalBloques": 9,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 74,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos de la reestructuración y resolución.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de la reestructuración y resolución.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Valoración.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones para la actuación temprana.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plan de actuación.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contenido del plan de actuación.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de actuación temprana.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sustitución provisional del órgano de administración como medida de actuación temprana.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Seguimiento del plan de actuación e información al Fondo de Reestructuración Ordenada Bancaria.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Finalización de la situación de actuación temprana.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones para la reestructuración.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Plan de reestructuración.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Instrumentos de reestructuración.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contenido del plan de reestructuración.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Seguimiento del plan de reestructuración e información al Fondo de Reestructuración Ordenada Bancaria.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Finalización del proceso de reestructuración.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Condiciones para la resolución.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20 Concepto de entidad inviable.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Apertura del proceso de resolución.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sustitución del órgano de administración como medida de resolución.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Plan de resolución.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Medidas preliminares.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Instrumentos de resolución.",
+          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2012"
+      ]
+    },
+    "BOE-A-2012-14118": {
+      "idBoe": "BOE-A-2012-14118",
+      "titulo": "Real Decreto 1559/2012, de 15 de noviembre, por el que se establece el régimen jurídico de las sociedades de gestión de activos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121115",
+      "fechaPublicacion": "20121116",
+      "fechaActualizacionBoe": "20251219T133043Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121117",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/11/15/1559",
+      "indiceScript": "leyes/BOE-A-2012-14118/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 49,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 49,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos de las sociedades de gestión de activos.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Transmisión de activos a una sociedad de gestión de activos.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios para la definición de las categorías de activos.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Determinación concreta de las categorías de los activos que se han de transmitir.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ajustes de valoración.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterios de valoración de activos que coticen en un mercado activo.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Criterios de valoración de activos que no coticen en un mercado activo.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios de valoración específicos para los bienes inmuebles.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración específicos para los derechos de crédito.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Criterios de valoración específicos para los instrumentos representativos del capital social.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Determinación del valor de transmisión.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Metodología de valoración.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Costes devengados y gastos incurridos.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Constitución.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Objeto social.",
+          "nota": "Se modifica el apartado 2 por el art. 3.1 del Real Decreto-ley 1/2022, de 18 de enero de 2022. Ref. BOE-A-2022-800#at",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Capital social.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Accionistas.",
+          "nota": "Se deroga el apartado 3 por la disposición derogatoria única del Real Decreto-ley 1/2022, de 18 de enero de 2022. Ref. BOE-A-2022-800#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Consejo de Administración.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comité de Auditoría y Comité de Retribuciones y Nombramientos.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Comités de apoyo al Consejo de Administración.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Obligaciones generales de transparencia y de formulación de cuentas anuales.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Publicidad de la información legalmente requerida.",
+          "nota": "Ref. BOE-A-2012-14118 (vigencia 2012-11-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1559/2012"
+      ]
+    },
+    "BOE-A-2012-13846": {
+      "idBoe": "BOE-A-2012-13846",
+      "titulo": "Real Decreto 1529/2012, de 8 de noviembre, por el que se desarrolla el contrato para la formación y el aprendizaje y se establecen las bases de la formación profesional dual.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121108",
+      "fechaPublicacion": "20121109",
+      "fechaActualizacionBoe": "20251219T133042Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/11/08/1529",
+      "indiceScript": "leyes/BOE-A-2012-13846/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de formación profesional dual.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modalidades de desarrollo de la formación profesional dual.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Centros participantes.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración de la actividad formativa.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos subjetivos.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-2",
+          "titulo": "Artículo 6.bis. Contratos para la formación y el aprendizaje celebrados por empresas de trabajo temporal.",
+          "nota": "Se añade por la disposición final 5.1 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Formalización de los contratos.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Jornada.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Salario.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Período de prueba.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Duración y prórroga de los contratos.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prórroga de los contratos que hubiesen agotado su duración máxima.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Extinción del contrato.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Presunciones.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Contratos para la formación y el aprendizaje previos.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actividad formativa del contrato para la formación y el aprendizaje.",
+          "nota": "Se declara inconstitucional y nulo el apartado 8 por Sentencia TC 27/2014, de 13 de febrero. Ref. BOE-A-2014-2651.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modalidades de impartición.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Red de centros de formación profesional.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Duración de la actividad formativa.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tutorías vinculadas al contrato.",
+          "nota": "Se modifica el apartado por la disposición final 5.1 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Acuerdo para la actividad formativa en el contrato para la formación y el aprendizaje.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Información y orientación.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acreditación de la cualificación.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Financiación y gestión.",
+          "nota": "Ref. BOE-A-2012-13846 (vigencia 2012-11-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1529/2012"
+      ]
+    },
+    "BOE-A-2012-13732": {
+      "idBoe": "BOE-A-2012-13732",
+      "titulo": "Real Decreto 1460/2012, de 19 de octubre, por el que se aprueban los Estatutos del Colegio Oficial de Ingenieros Navales y Oceánicos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121019",
+      "fechaPublicacion": "20121106",
+      "fechaActualizacionBoe": "20251219T133041Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121107",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/10/19/1460",
+      "indiceScript": "leyes/BOE-A-2012-13732/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 12,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, régimen jurídico y relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito. Domicilio.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligatoriedad de colegiación.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos rectores.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Junta General del COIN. Clases.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Convocatoria.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objeto de la Junta General.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Constitución. Asistencia. Quórum.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Desarrollo de las sesiones.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acta de las reuniones.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La Junta de Gobierno del COIN.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Celebración de reuniones.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La Comisión Permanente.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Decano Presidente.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. El Vicedecano.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El Director de Gestión.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Los vocales de libre elección.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Creación. Adscripción de colegiados.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones de las Delegaciones territoriales.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La Junta General territorial.",
+          "nota": "Ref. BOE-A-2012-13732 (vigencia 2012-11-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1460/2012"
+      ]
+    },
+    "BOE-A-2012-13643": {
+      "idBoe": "BOE-A-2012-13643",
+      "titulo": "Real Decreto 1436/2012, de 11 de octubre, por el que se establece el título de Técnico de Artes Plásticas y Diseño en Asistencia al Producto Gráfico Impreso perteneciente a la familia profesional artística de Comunicación Gráfica y Audiovisual y se aprueban las correspondientes enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121011",
+      "fechaPublicacion": "20121103",
+      "fechaActualizacionBoe": "20251219T133039Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121104",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/10/11/1436",
+      "indiceScript": "leyes/BOE-A-2012-13643/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-13643 (vigencia 2012-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Enseñanzas mínimas y establecimiento del currículo del ciclo formativo.",
+          "nota": "Ref. BOE-A-2012-13643 (vigencia 2012-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia docente.",
+          "nota": "Ref. BOE-A-2012-13643 (vigencia 2012-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ratios.",
+          "nota": "Ref. BOE-A-2012-13643 (vigencia 2012-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Instalaciones.",
+          "nota": "Ref. BOE-A-2012-13643 (vigencia 2012-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2012-13643 (vigencia 2012-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2012-13643 (vigencia 2012-11-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1436/2012"
+      ]
+    },
+    "BOE-A-2012-13416": {
+      "idBoe": "BOE-A-2012-13416",
+      "titulo": "Ley 7/2012, de 29 de octubre, de modificación de la normativa tributaria y presupuestaria y de adecuación de la normativa financiera para la intensificación de las actuaciones en la prevención y lucha contra el fraude.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121029",
+      "fechaPublicacion": "20121030",
+      "fechaActualizacionBoe": "20251219T133038Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/10/29/7",
+      "indiceScript": "leyes/BOE-A-2012-13416/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 58/2003, de 17 de diciembre, General Tributaria.",
+          "nota": "Ref. BOE-A-2012-13416 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.",
+          "nota": "Ref. BOE-A-2012-13416 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 31, de 5 de febrero de 2013. Ref. BOE-A-2013-1182.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del texto refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2012-13416 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 31, de 5 de febrero de 2013. Ref. BOE-A-2013-1182.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 20/1991, de 7 de junio, de modificación de los aspectos fiscales del Régimen Económico Fiscal de Canarias.",
+          "nota": "Ref. BOE-A-2012-13416 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Limitaciones a los pagos en efectivo.",
+          "nota": "Se modifican los apartados Uno.1, Dos.4 y 5, Tres.1 y se añade el Tres.5 por el art. 18 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-8",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "7/2012"
+      ]
+    },
+    "BOE-A-2012-13419": {
+      "idBoe": "BOE-A-2012-13419",
+      "titulo": "Real Decreto 1483/2012, de 29 de octubre, por el que se aprueba el Reglamento de los procedimientos de despido colectivo y de suspensión de contratos y reducción de jornada.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121029",
+      "fechaPublicacion": "20121030",
+      "fechaActualizacionBoe": "20251219T133038Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/10/29/1483",
+      "indiceScript": "leyes/BOE-A-2012-13419/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 5,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del procedimiento.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Comunicación empresarial.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Documentación común a todos los procedimientos de despido colectivo.",
+          "nota": "Se modifica el apartado 1 por la disposición final 4.1 de la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Documentación en los despidos colectivos por causas económicas.",
+          "nota": "Se modifica el apartado 5 por la disposición final 4.2 de la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Documentación en los despidos colectivos por causas técnicas, organizativas o de producción.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comunicación del inicio del procedimiento a la autoridad laboral.",
+          "nota": "Se modifican los apartados 1 y 2 por la disposición final 4.3 de la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Periodo de consultas.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas sociales de acompañamiento.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan de recolocación externa.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuaciones de la autoridad laboral.",
+          "nota": "Se añade el apartado 4 por la disposición final 3.1 del Real Decreto 608/2023, de 11 de julio. Ref. BOE-A-2023-16158#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El informe de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comunicación de la decisión empresarial de despido colectivo.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Prioridad de permanencia en la empresa.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Notificación de los despidos.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acciones ante la jurisdicción social.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen jurídico de la suspensión del contrato de trabajo y de la reducción de jornada por causas económicas, técnicas, organizativas o de producción.",
+          "nota": "Se modifica por la disposición final 3.2 del Real Decreto 608/2023, de 11 de julio. Ref. BOE-A-2023-16158#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Iniciación del procedimiento.",
+          "nota": "Se modifica el apartado 2 por la disposición final 4.4 de la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Documentación.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comunicación del inicio del procedimiento a la autoridad laboral.",
+          "nota": "Se modifican los apartados 1 y 2 por la disposición final 4.5 de la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Periodo de consultas.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Actuaciones de la autoridad laboral.",
+          "nota": "Se añade el apartado 3 por la disposición final 3.3 del Real Decreto 608/2023, de 11 de julio. Ref. BOE-A-2023-16158#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Informe de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Notificación de las medidas de suspensión o reducción de jornada a los trabajadores afectados.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Acciones ante la jurisdicción social.",
+          "nota": "Ref. BOE-A-2012-13419 (vigencia 2012-10-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1483/2012"
+      ]
+    },
+    "BOE-A-2012-13420": {
+      "idBoe": "BOE-A-2012-13420",
+      "titulo": "Real Decreto 1484/2012, de 29 de octubre, sobre las aportaciones económicas a realizar por las empresas con beneficios que realicen despidos colectivos que afecten a trabajadores de cincuenta o más años.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121029",
+      "fechaPublicacion": "20121030",
+      "fechaActualizacionBoe": "20251219T133038Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/10/29/1484",
+      "indiceScript": "leyes/BOE-A-2012-13420/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 3,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-13420 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por la disposición final 7.1 del Real Decreto-Ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Conceptos para la determinación del importe de la aportación.",
+          "nota": "Se modifica el apartado 1 y la letra c) del apartado 2 por la disposición final 7.2 y 3 del Real Decreto-Ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Establecimiento del tipo para la determinación del importe de las aportaciones.",
+          "nota": "Se modifica por la disposición final 7.4 del Real Decreto-Ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Información previa.",
+          "nota": "Se modifica por la disposición final 7.5 del Real Decreto-Ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de liquidación.",
+          "nota": "Se añade el apartado 4 bis por la disposición final 9 del Real Decreto-ley 1/2023, de 10 de enero. Ref. BOE-A-2023-625#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido de la resolución.",
+          "nota": "Se modifica por la disposición final 7.7 del Real Decreto-Ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2012-13420 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sucesión de empresas.",
+          "nota": "Ref. BOE-A-2012-13420 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ingreso de las aportaciones y gestión recaudatoria.",
+          "nota": "Se modifica el apartado 1 por la disposición final 7.8 del Real Decreto-Ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Revisión de la cuantía de la aportación.",
+          "nota": "Ref. BOE-A-2012-13420 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Devolución de aportaciones indebidas.",
+          "nota": "Ref. BOE-A-2012-13420 (vigencia 2012-10-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1484/2012"
+      ]
+    },
+    "BOE-A-2012-13487": {
+      "idBoe": "BOE-A-2012-13487",
+      "titulo": "Ley 8/2012, de 30 de octubre, sobre saneamiento y venta de los activos inmobiliarios del sector financiero.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121030",
+      "fechaPublicacion": "20121031",
+      "fechaActualizacionBoe": "20251219T133038Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/10/30/8",
+      "indiceScript": "leyes/BOE-A-2012-13487/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Medidas para el saneamiento de los balances de las entidades de crédito.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Plan de cumplimiento.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Constitución y régimen jurídico.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aportación de los activos.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Enajenación de activos.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Bases de datos.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen fiscal.",
+          "nota": "Ref. BOE-A-2012-13487 (vigencia 2012-10-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2012"
+      ]
+    },
+    "BOE-A-2012-13123": {
+      "idBoe": "BOE-A-2012-13123",
+      "titulo": "Ley Orgánica 5/2012, de 22 de octubre, de reforma de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121022",
+      "fechaPublicacion": "20121023",
+      "fechaActualizacionBoe": "20251219T133035Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121023",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2012/10/22/5",
+      "indiceScript": "leyes/BOE-A-2012-13123/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-4",
+          "titulo": "Artículo primero. Modificación de las letras b) y c), adición de una nueva letra d), pasando las letras d), e) y f) a ser e), f) y g), en el apartado Dos del artículo 4 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-2",
+          "titulo": "Artículo segundo. Se adiciona un apartado cuatro al artículo 4 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo tercero. Modificación del artículo 5 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo cuarto. Adición de un apartado ocho al artículo 14 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo quinto. Modificación del artículo 15 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo sexto. Modificación del apartado tres del artículo 16 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo séptimo. Modificación del artículo 17 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo octavo. Modificación del párrafo inicial, supresión de la letra d) del apartado dos y modificación del apartado ocho del artículo 18 de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-noveno-modificacion-de-la-disposicion-adicional-sex",
+          "titulo": "Artículo noveno. Modificación de la disposición adicional sexta de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimo-modificacion-de-las-disposicion-adicional-se",
+          "titulo": "Artículo décimo. Modificación de las disposición adicional séptima de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-undecimo-modificacion-de-la-disposicion-adicional-n",
+          "titulo": "Artículo undécimo. Modificación de la disposición adicional novena de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-duodecimo-introduccion-de-una-nueva-disposicion-adi",
+          "titulo": "Artículo duodécimo. Introducción de una nueva disposición adicional duodécima en la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimotercero-supresion-de-la-disposicion-transitor",
+          "titulo": "Artículo decimotercero. Supresión de la disposición transitoria segunda de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimocuarto-modificacion-de-la-disposicion-transit",
+          "titulo": "Artículo decimocuarto. Modificación de la disposición transitoria tercera de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoquinto-cambio-de-numeracion-de-la-disposicion",
+          "titulo": "Artículo decimoquinto. Cambio de numeración de la disposición final de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos que pasa a ser disposición final primera.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimosexto-introduccion-de-una-disposicion-final-s",
+          "titulo": "Artículo decimosexto. Introducción de una disposición final segunda nueva de la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoseptimo-introduccion-de-una-disposicion-final",
+          "titulo": "Artículo decimoséptimo. Introducción de una disposición final tercera en la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.",
+          "nota": "Ref. BOE-A-2012-13123 (vigencia 2012-10-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2012",
+        "8/2007"
+      ]
+    },
+    "BOE-A-2012-12482": {
+      "idBoe": "BOE-A-2012-12482",
+      "titulo": "Real Decreto 1333/2012, de 21 de septiembre, por el que se regula el seguro de responsabilidad civil y la garantía equivalente de los administradores concursales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120921",
+      "fechaPublicacion": "20121006",
+      "fechaActualizacionBoe": "20251219T133032Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20121007",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/09/21/1333",
+      "indiceScript": "leyes/BOE-A-2012-12482/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Deber de aseguramiento de la responsabilidad civil del administrador concursal.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo a la obligación de aseguramiento.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo del seguro de responsabilidad civil y de la garantía equivalente.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comunicación al asegurador.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración del contrato.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acreditación de la cobertura.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deber de comunicación del asegurador.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Suma asegurada.",
+          "nota": "Redactado el último párrafo conforme a la corrección de errores publicada en BOE núm 277, de 17 de noviembre de 2012. Ref. BOE-A-2012-14162.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Delimitación temporal.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Coberturas adicionales.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acción directa.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Garantía equivalente al seguro de responsabilidad civil.",
+          "nota": "Ref. BOE-A-2012-12482 (vigencia 2012-10-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1333/2012"
+      ]
+    },
+    "BOE-A-2012-12192": {
+      "idBoe": "BOE-A-2012-12192",
+      "titulo": "Ley Orgánica 4/2012, de 28 de septiembre, por la que se modifica la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120928",
+      "fechaPublicacion": "20120929",
+      "fechaActualizacionBoe": "20251219T133031Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120930",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2012/09/28/4",
+      "indiceScript": "leyes/BOE-A-2012-12192/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-2-2012-de-27-",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.",
+          "nota": "Ref. BOE-A-2012-12192 (vigencia 2012-09-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "4/2012",
+        "2/2012"
+      ]
+    },
+    "BOE-A-2012-11895": {
+      "idBoe": "BOE-A-2012-11895",
+      "titulo": "Real Decreto 1334/2012, de 21 de septiembre, sobre las formalidades informativas exigibles a los buques mercantes que lleguen a los puertos españoles o que salgan de éstos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120921",
+      "fechaPublicacion": "20120922",
+      "fechaActualizacionBoe": "20251219T133030Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120923",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/09/21/1334",
+      "indiceScript": "leyes/BOE-A-2012-11895/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-11895 (vigencia 2012-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2012-11895 (vigencia 2012-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Notificación previa a la llegada a puerto de interés general.",
+          "nota": "Ref. BOE-A-2012-11895 (vigencia 2012-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Transmisión electrónica de datos.",
+          "nota": "Ref. BOE-A-2012-11895 (vigencia 2012-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Intercambio de datos.",
+          "nota": "Ref. BOE-A-2012-11895 (vigencia 2012-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Confidencialidad.",
+          "nota": "Ref. BOE-A-2012-11895 (vigencia 2012-09-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exenciones a la obligación de transmitir las formalidades informativas.",
+          "nota": "Ref. BOE-A-2012-11895 (vigencia 2012-09-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1334/2012"
+      ]
+    },
+    "BOE-A-2012-12136": {
+      "idBoe": "BOE-A-2012-12136",
+      "titulo": "Real Decreto 1362/2012, de 27 de septiembre, por el que se regula la Comisión Consultiva Nacional de Convenios Colectivos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120927",
+      "fechaPublicacion": "20120928",
+      "fechaActualizacionBoe": "20251219T133023Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120929",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/09/27/1362",
+      "indiceScript": "leyes/BOE-A-2012-12136/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Presidencia de la Comisión.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Vocales de cada grupo de representación de la Comisión.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secretario de la Comisión.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funcionamiento.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normas comunes de procedimiento de la Comisión.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pleno de la Comisión.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisión Permanente.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Objeto.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Legitimación.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Observatorio de la negociación colectiva.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Objeto.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Legitimación.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Inicio del procedimiento.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Documentación.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento mediante decisión en el seno de la Comisión.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Decisión de la Comisión.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Designación de árbitros.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimientos para la solución de discrepancias, mediante la designación de un árbitro.",
+          "nota": "Ref. BOE-A-2012-12136 (vigencia 2012-09-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1362/2012"
+      ]
+    },
+    "BOE-A-2012-15700": {
+      "idBoe": "BOE-A-2012-15700",
+      "titulo": "Real Decreto 1715/2012, de 28 de diciembre, por el que se modifica el Reglamento de los Impuestos Especiales, aprobado por Real Decreto 1165/1995, de 7 de julio, y se introducen otras disposiciones relacionadas con el ámbito tributario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20121228",
+      "fechaPublicacion": "20121229",
+      "fechaActualizacionBoe": "20251219T133023Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/12/28/1715",
+      "indiceScript": "leyes/BOE-A-2012-15700/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+          "titulo": "Artículo único. Modificación del Reglamento de los Impuestos Especiales, aprobado por el Real Decreto 1165/1995, de 7 de julio.",
+          "nota": "Ref. BOE-A-2012-15700 (vigencia 2013-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1715/2012",
+        "1165/1995"
+      ]
+    },
+    "BOE-A-2012-11605": {
+      "idBoe": "BOE-A-2012-11605",
+      "titulo": "Real Decreto 1311/2012, de 14 de septiembre, por el que se establece el marco de actuación para conseguir un uso sostenible de los productos fitosanitarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120914",
+      "fechaPublicacion": "20120915",
+      "fechaActualizacionBoe": "20251219T133022Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120916",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/09/14/1311",
+      "indiceScript": "leyes/BOE-A-2012-11605/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 13,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Administraciones competentes y órgano colegiado.",
+          "nota": "Se modifica el apartado 1 por el art. único.1.1 del Real Decreto 555/2019, de 27 de septiembre. Ref. BOE-A-2019-13790",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bases del Plan de Acción Nacional.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido del Plan de Acción Nacional.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Informes anuales.",
+          "nota": "Se modifica el apartado 3.a) y deja sin contenido la letra b) por el art. único.1.2 del Real Decreto 555/2019, de 27 de septiembre. Ref. BOE-A-2019-13790",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Revisiones del Plan de Acción Nacional.",
+          "nota": "Se añade una frase al final por el art. 1.1 del Real Decreto 34/2025, de 21 de enero. Ref. BOE-A-2025-998",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información sobre el Plan de Acción Nacional.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Gestión de plagas.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Asesoramiento en gestión integrada de plagas.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acreditación de la condición de asesor.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Titulación habilitante.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Seguimiento del asesoramiento.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Guías de gestión integrada de plagas.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro de los tratamientos fitosanitarios.",
+          "nota": "Se modifica el último párrafo del apartado 1 por la disposición final primera del Real Decreto 1039/2025, de 19 de noviembre. Ref. BOE-A-2025-23421",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos de formación de usuarios profesionales y vendedores.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Niveles de capacitación.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Acceso a la formación.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Expedición, renovación y retirada de carnés.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Suministro de productos fitosanitarios para uso profesional.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos de formación en la distribución.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Información en el momento de la venta.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Suministro de productos fitosanitarios que sean o generen gases tóxicos, muy tóxicos o mortales.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Registros de transacciones con productos fitosanitarios.",
+          "nota": "Ref. BOE-A-2012-11605 (vigencia 2012-09-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1311/2012"
+      ]
+    },
+    "BOE-A-2012-11209": {
+      "idBoe": "BOE-A-2012-11209",
+      "titulo": "Real Decreto 1144/2012, de 27 de julio, por el que se establece el título de Técnico en Navegación y Pesca de Litoral y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120727",
+      "fechaPublicacion": "20120830",
+      "fechaActualizacionBoe": "20251219T133019Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120831",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/07/27/1144",
+      "indiceScript": "leyes/BOE-A-2012-11209/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.3 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2012-11209 (vigencia 2012-08-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1144/2012"
+      ]
+    },
+    "BOE-A-2012-11249": {
+      "idBoe": "BOE-A-2012-11249",
+      "titulo": "Real Decreto 1269/2012, de 31 de agosto, por el que se crean la Medalla y la Placa al Mérito Turístico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120831",
+      "fechaPublicacion": "20120901",
+      "fechaActualizacionBoe": "20251219T133019Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120902",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/08/31/1269",
+      "indiceScript": "leyes/BOE-A-2012-11249/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de la Medalla y la Placa al Mérito Turístico.",
+          "nota": "Ref. BOE-A-2012-11249 (vigencia 2012-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto de las condecoraciones.",
+          "nota": "Ref. BOE-A-2012-11249 (vigencia 2012-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modalidades de la Medalla y de la Placa al Mérito Turístico.",
+          "nota": "Ref. BOE-A-2012-11249 (vigencia 2012-09-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acto de imposición.",
+          "nota": "Ref. BOE-A-2012-11249 (vigencia 2012-09-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1269/2012"
+      ]
+    },
+    "BOE-A-2012-10864": {
+      "idBoe": "BOE-A-2012-10864",
+      "titulo": "Real Decreto 1072/2012, de 13 de julio, por el que se establece el título de Técnico en Mantenimiento y Control de la Maquinaria de Buques y Embarcaciones y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120713",
+      "fechaPublicacion": "20120815",
+      "fechaActualizacionBoe": "20251219T133018Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120816",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/07/13/1072",
+      "indiceScript": "leyes/BOE-A-2012-10864/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Se modifica por el art. 3.23 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.3 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2012-10864 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1072/2012"
+      ]
+    },
+    "BOE-A-2012-10865": {
+      "idBoe": "BOE-A-2012-10865",
+      "titulo": "Real Decreto 1073/2012, de 13 de julio, por el que se establece el título de Técnico en Operaciones Subacuáticas e Hiperbáricas y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120713",
+      "fechaPublicacion": "20120815",
+      "fechaActualizacionBoe": "20251219T133018Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120816",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/07/13/1073",
+      "indiceScript": "leyes/BOE-A-2012-10865/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.1 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2012-10865 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1073/2012"
+      ]
+    },
+    "BOE-A-2012-10867": {
+      "idBoe": "BOE-A-2012-10867",
+      "titulo": "Real Decreto 1075/2012, de 13 de julio, por el que se establece el título de Técnico Superior en Organización del Mantenimiento de Maquinaria de Buques y Embarcaciones y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120713",
+      "fechaPublicacion": "20120815",
+      "fechaActualizacionBoe": "20251219T133018Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120816",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/07/13/1075",
+      "indiceScript": "leyes/BOE-A-2012-10867/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 4,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade el párrafo final por el art. 2 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Se modifica por el art. 3.21 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.2 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5.1 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Preferencias para el acceso a este ciclo formativo en relación con las modalidades y materias de bachillerato cursadas.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso y vinculación a otros estudios.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Convalidaciones y exenciones.",
+          "nota": "Se modifica por el art. 6.1 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Ref. BOE-A-2012-10867 (vigencia 2012-08-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1075/2012"
+      ]
+    },
+    "BOE-A-2012-10863": {
+      "idBoe": "BOE-A-2012-10863",
+      "titulo": "Real Decreto 1071/2012, de 13 de julio, por el que se establece el título de Técnico en Aprovechamiento y Conservación del Medio Natural y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120713",
+      "fechaPublicacion": "20120815",
+      "fechaActualizacionBoe": "20251219T133017Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120816",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/07/13/1071",
+      "indiceScript": "leyes/BOE-A-2012-10863/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.1 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso a otros estudios.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2012-10863 (vigencia 2012-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1071/2012"
+      ]
+    },
+    "BOE-A-2012-10653": {
+      "idBoe": "BOE-A-2012-10653",
+      "titulo": "Real Decreto 1070/2012, de 13 de julio, por el que se aprueba el Plan estatal de protección civil ante el riesgo químico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120713",
+      "fechaPublicacion": "20120809",
+      "fechaActualizacionBoe": "20251219T133016Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120810",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/07/13/1070",
+      "indiceScript": "leyes/BOE-A-2012-10653/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-plan-estatal-de-proteccion-civ",
+          "titulo": "Artículo único. Aprobación del Plan Estatal de Protección Civil ante el Riesgo Químico.",
+          "nota": "Ref. BOE-A-2012-10653 (vigencia 2012-08-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1070/2012"
+      ]
+    },
+    "BOE-A-2012-10385": {
+      "idBoe": "BOE-A-2012-10385",
+      "titulo": "Ley 6/2012, de 1 de agosto, de modificación de la Ley 7/2010, de 31 de marzo, General de la Comunicación Audiovisual, para flexibilizar los modos de gestión de los servicios públicos de comunicación audiovisual autonómicos.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120801",
+      "fechaPublicacion": "20120802",
+      "fechaActualizacionBoe": "20251219T133013Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120803",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2012/08/01/6",
+      "indiceScript": "leyes/BOE-A-2012-10385/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
+          "titulo": "Artículo único. Modificación de la Ley 7/2010, de 31 de marzo, General de la Comunicación Audiovisual.",
+          "nota": "Ref. BOE-A-2012-10385 (vigencia 2012-08-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "6/2012",
+        "7/2010"
+      ]
+    },
+    "BOE-A-2012-9772": {
+      "idBoe": "BOE-A-2012-9772",
+      "titulo": "Real Decreto-ley 22/2012, de 20 de julio, por el que se adoptan medidas en materia de infraestructuras y servicios ferroviarios.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120720",
+      "fechaPublicacion": "20120721",
+      "fechaActualizacionBoe": "20251219T133008Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2012/07/20/22",
+      "indiceScript": "leyes/BOE-A-2012-9772/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reestructuración de la entidad pública empresarial RENFE-Operadora.",
+          "nota": "Ref. BOE-A-2012-9772 (vigencia 2012-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Supresión de la entidad pública empresarial Ferrocarriles Españoles de Vía Estrecha (FEVE).",
+          "nota": "Ref. BOE-A-2012-9772 (vigencia 2012-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 39/2003, de 17 de noviembre, del Sector Ferroviario.",
+          "nota": "Ref. BOE-A-2012-9772 (vigencia 2012-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Servicios de cercanías y regionales traspasados a las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2012-9772 (vigencia 2012-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2012"
+      ]
+    },
+    "BOE-A-2012-9716": {
+      "idBoe": "BOE-A-2012-9716",
+      "titulo": "Real Decreto 1082/2012, de 13 de julio, por el que se aprueba el Reglamento de desarrollo de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20120713",
+      "fechaPublicacion": "20120720",
+      "fechaActualizacionBoe": "20251219T133007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20120721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2012/07/13/1082",
+      "indiceScript": "leyes/BOE-A-2012-9716/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 159,
+      "totalBloques": 10,
+      "articulosConHistorial": 74,
+      "modificadosUltimaPasada": 159,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación, concepto, forma y clases.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fondos de inversión.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Número mínimo de partícipes.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Participación.",
+          "nota": "Se modifica el apartado 3 por el art. único.1 del Real Decreto 816/2023, de 8 de noviembre. Ref. BOE-A-2023-22766",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comisiones y gastos.",
+          "nota": "Se modifican los apartados 3, 10, 13 y 14 por el art. 2.1 del Real Decreto 1180/2023, de 27 de diciembre. Ref. BOE-A-2023-26463",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto y número mínimo de accionistas.",
+          "nota": "Se modifica el apartado 7 por el art. 2.2 del Real Decreto 1180/2023, de 27 de diciembre. Ref. BOE-A-2023-26463",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La administración de la sociedad.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 83/2015, de 13 de febrero. Ref. BOE-A-2015-1454.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autorización y registro.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido del contrato constitutivo.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido del reglamento de gestión.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contenido de los estatutos sociales de las sociedades de inversión.",
+          "nota": "Se modifica el apartado 1.e) por el art. único.5 del Real Decreto 83/2015, de 13 de febrero. Ref. BOE-A-2015-1454.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos de acceso y ejercicio de la actividad y de inscripción en el registro de la CNMV de las sociedades de inversión.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registros de la CNMV en materia de IIC.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 816/2023, de 8 de noviembre. Ref. BOE-A-2023-22766",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de proyectos de constitución, estatutos, reglamentos y folletos.",
+          "nota": "Se modifica el apartado 1 y 2 y se añade el 4 por el art. único.4 del Real Decreto 816/2023, de 8 de noviembre. Ref. BOE-A-2023-22766",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Creación y modificación de compartimentos.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Revocación de la autorización.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Suspensión de la autorización de las sociedades de inversión.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reserva de denominación.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Obligación de carácter informativo de la CNMV.",
+          "nota": "Ref. BOE-A-2012-9716 (vigencia 2012-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19-bis",
+          "titulo": "Artículo 19 bis. Información a remitir por las IIC extranjeras.",
+          "nota": "Se añade por el art. único.8 del Real Decreto 83/2015, de 13 de febrero. Ref. BOE-A-2015-1454.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Comercialización en España de las acciones y participaciones de IIC autorizadas en otro Estado miembro de la Unión Europea reguladas por la Directiva 2009/65/CE, de 13 de julio de 2009.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 816/2023, de 8 de noviembre. Ref. BOE-A-2023-22766",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comercialización de las acciones y participaciones de IIC españolas reguladas por la Directiva 2009/65/CE del Parlamento Europeo y del Consejo, de 13 de julio de 2009, en el exterior.",
+          "nota": "Se añade el apartado 4 por el art. único.6 del Real Decreto 816/2023, de 8 de noviembre. Ref. BOE-A-2023-22766",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Obligaciones de información de las IIC.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 816/2023, de 8 de noviembre. Ref. BOE-A-2023-22766",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Folleto.",
+          "nota": "Se modifica el apartado 1 por el art. 2.3 del Real Decreto 1180/2023, de 27 de diciembre. Ref. BOE-A-2023-26463",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1082/2012",
+        "35/2003"
       ]
     }
   }

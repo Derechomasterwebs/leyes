@@ -429,6 +429,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-12",
+      "Artículo 12. Preparación de los órganos humanos."
     ]
   ],
   "izado": [

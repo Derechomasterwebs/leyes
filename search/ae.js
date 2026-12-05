@@ -5967,6 +5967,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "aespj": [
@@ -9151,6 +9157,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-17",
       "Artículo 17. Otras medidas de asistencia a las víctimas"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title4",
+      "art-18",
+      "Artículo 18. Niveles de capacitación."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title6",
+      "art-28",
+      "Artículo 28. Solicitud de autorizaciones especiales de "
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title10",
+      "art-42",
+      "Artículo 42. Registro Oficial de Productores y Operador"
     ]
   ],
   "aeronautica": [
@@ -10235,6 +10259,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-81",
+      "Artículo 81. Actualización de las prestaciones patrimon"
     ]
   ],
   "aerodromos": [
@@ -11669,6 +11699,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-48",
+      "Artículo 48. Condicionamientos para los usos no profesi"
     ]
   ],
   "aeepp": [
@@ -11697,6 +11733,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-48",
+      "Artículo 48. Condicionamientos para los usos no profesi"
     ]
   ],
   "aesf": [
@@ -12061,6 +12103,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-49",
       "Artículo 49. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title5",
+      "art-51",
+      "Artículo 51. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "aerotermica": [
@@ -13171,6 +13219,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-81",
+      "Artículo 81. Actualización de las prestaciones patrimon"
     ]
   ],
   "aede": [
@@ -14591,6 +14645,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-17",
       "Artículo 17. Elaboración, tramitación y aprobación."
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas en materia de telecomunicaciones."
     ]
   ],
   "aeronavegabilidad": [
@@ -17217,6 +17277,26 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-46",
       "Artículo 46. Cuotas."
+    ]
+  ],
+  "aetr": [
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-3",
+      "Artículo 3. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2013-2034",
+      "title1",
+      "art-4",
+      "Artículo 4. Tiempos de descanso."
     ]
   ]
 };

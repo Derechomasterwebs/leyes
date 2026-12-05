@@ -407,6 +407,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title4",
       "art-111",
       "Artículo 111. Sistema de comunicación con los beneficia"
+    ],
+    [
+      "BOE-A-2012-15656",
+      "title1",
+      "art-2",
+      "Artículo 2. Derogación parcial del Decreto 2484/1967, d"
     ]
   ],
   "xxvii": [
@@ -473,6 +479,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de la Presidencia del Go"
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro Nacional de Infracciones Graves a "
+    ],
+    [
+      "BOE-A-2013-2209",
+      "title1",
+      "art-6",
+      "Artículo 6. Infracciones graves que llevan aparejada as"
     ]
   ]
 };

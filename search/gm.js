@@ -21,6 +21,18 @@ window.BOE_SEARCH_SHARDS["gm"] = {
       "title1",
       "articulo-cuarto-tasa-por-los-servicios-de-expedicion-de-cert",
       "Artículo cuarto. Tasa por los servicios de expedición d"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-11209",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "gmds": [

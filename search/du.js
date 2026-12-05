@@ -1439,6 +1439,60 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración de los ciclos formativos de la For"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de formación profesional dual."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de desarrollo de la formación p"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title1",
+      "art-4",
+      "Artículo 4. Centros participantes."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración de la actividad formativa."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-29",
+      "Artículo 29. Centros participantes."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-31",
+      "Artículo 31. Convenios con las empresas."
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title3",
+      "art-34",
+      "Artículo 34. Seguimiento y evaluación."
     ]
   ],
   "duelo": [
@@ -2797,6 +2851,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-27",
       "Artículo 27. Suministros eventuales y de temporada."
+    ],
+    [
+      "BOE-A-2012-15648",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "duplicidades": [
@@ -5201,6 +5261,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-23",
+      "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-42",
+      "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-65",
+      "Artículo 65. Información obligatoria y comunicaciones p"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-66",
+      "Artículo 66. Transformación de IIC existentes en IIC su"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title10",
+      "art-150",
+      "Artículo 150. Obligaciones de información sobre la ejec"
     ]
   ],
   "duplicados": [
@@ -5491,6 +5581,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-14",
       "Artículo 14. Persona de contacto de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2012-15700",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
+      "Artículo único. Modificación del Reglamento de los Impu"
     ]
   ],
   "duda": [
@@ -6057,6 +6153,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de control y régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación concreta de las categorías de"
     ]
   ],
   "duren": [
@@ -6179,6 +6281,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-29",
       "Artículo 29. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2013-2608",
+      "title4",
+      "art-32",
+      "Artículo 32. Delegación de funciones y sustitución."
     ]
   ],
   "dueno": [
@@ -8167,6 +8275,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
       "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "articulo-duodecimo-introduccion-de-una-nueva-disposicion-adi",
+      "Artículo duodécimo. Introducción de una nueva disposici"
     ]
   ],
   "duraran": [
@@ -8717,6 +8831,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-2874",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas transitorias en materia de pensión d"
+    ],
+    [
+      "BOE-A-2012-15765",
+      "title1",
+      "art-4",
+      "Artículo 4. Aportación de documentación a los efectos p"
+    ],
+    [
+      "BOE-A-2012-15650",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipo de gravamen reducido en el Impuesto so"
+    ],
+    [
+      "BOE-A-2012-13123",
+      "title1",
+      "articulo-duodecimo-introduccion-de-una-nueva-disposicion-adi",
+      "Artículo duodécimo. Introducción de una nueva disposici"
     ]
   ],
   "duplicadas": [
@@ -9191,6 +9329,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-44",
       "Artículo 44. Plan financiero."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title6",
+      "art-113",
+      "Artículo 113. Participaciones significativas."
     ]
   ],
   "dudar": [
@@ -9289,6 +9433,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-23",
       "Artículo 23. Apertura de sucursales y prestación de ser"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-67",
+      "Artículo 67. Obligaciones de la IIC subordinada."
     ]
   ],
   "dulce": [
@@ -9997,6 +10147,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title4",
+      "art-35",
+      "Artículo 35. Disolución y liquidación de los fondos de "
     ]
   ],
   "duplicaran": [
@@ -10283,6 +10439,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-9",
       "Artículo 9. Cobertura del riesgo de crédito."
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2012-14118",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-73",
+      "Artículo 73. Disposiciones especiales de las IIC de inv"
     ]
   ],
   "dudosa": [
@@ -11477,6 +11651,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2012-13846",
+      "title2",
+      "art-11",
+      "Artículo 11. Duración y prórroga de los contratos."
     ]
   ],
   "duplicar": [
@@ -11837,6 +12017,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title11",
+      "art-50",
+      "Artículo 50. Condicionamientos específicos para los ámb"
     ]
   ],
   "dudara": [
@@ -11851,6 +12037,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-80",
       "Artículo 80. Resolución."
+    ],
+    [
+      "BOE-A-2012-15715",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención de órganos de "
     ]
   ],
   "duplica": [

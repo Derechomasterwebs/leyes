@@ -845,6 +845,12 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "title3",
       "art-52",
       "Artículo 52. Crédito extraordinario para la financiació"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
     ]
   ],
   "rde": [

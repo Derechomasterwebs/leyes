@@ -12689,6 +12689,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-15651",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -13063,6 +13069,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-491",
       "Artículo 491. Admisión y subsanación."
+    ],
+    [
+      "BOE-A-2013-2607",
+      "title6",
+      "art-71",
+      "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2013-1117",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 661/2007, de "
     ]
   ],
   "otorgaren": [
@@ -13623,6 +13641,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2012-11605",
+      "title3",
+      "art-12",
+      "Artículo 12. Acreditación de la condición de asesor."
     ]
   ],
   "otorgandoles": [

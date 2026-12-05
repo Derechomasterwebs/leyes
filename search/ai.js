@@ -2537,6 +2537,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-47",
       "Artículo 47. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-14062",
+      "title6",
+      "art-37",
+      "Artículo 37. Régimen sancionador de la sociedad de gest"
     ]
   ],
   "aisladamente": [
@@ -2851,6 +2857,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-10",
       "Artículo 10. Acumulación de las ayudas."
+    ],
+    [
+      "BOE-A-2012-9716",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inversión en instrument"
     ]
   ],
   "aislada": [
@@ -5727,6 +5739,20 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-122",
       "Artículo 122. Comercialización de artículos pirotécnico"
+    ]
+  ],
+  "aine": [
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2012-13732",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ]
 };
