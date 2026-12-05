@@ -7065,6 +7065,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-36",
       "Artículo 36. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-8",
+      "Artículo 8. Potestad disciplinaria."
     ]
   ],
   "atribuciones": [
@@ -10417,6 +10423,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-71",
+      "Artículo 71. Cese."
     ]
   ],
   "atienden": [
@@ -10617,6 +10629,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-10",
+      "Artículo 10. Currículo."
     ]
   ],
   "atiendan": [
@@ -10925,6 +10949,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-71",
       "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-10",
+      "Artículo 10. Valoración de las necesidades de las perso"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-21",
+      "Artículo 21. Autonomía de los centros."
     ]
   ],
   "atribucion": [
@@ -12423,6 +12465,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-42",
+      "Artículo 42. Cálculo de la retribución."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-10",
+      "Artículo 10. Informe de situación."
     ]
   ],
   "atenuar": [
@@ -13129,6 +13183,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-11",
       "Artículo 11. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-22",
+      "Artículo 22. Tratamiento de datos."
     ]
   ],
   "atribuyendose": [
@@ -13173,6 +13233,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencia en materia de jurisdicción volu"
+    ],
+    [
+      "BOE-A-2022-2977",
+      "title2",
+      "art-2",
+      "Artículo 2. Concesión de una ampliación de crédito dest"
     ]
   ],
   "atribuiran": [
@@ -14963,6 +15029,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-26",
       "Artículo 26. Información sobre el cálculo del tipo impo"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-41",
+      "Artículo 41. Autoridad y acción de mando."
     ]
   ],
   "atendera": [
@@ -18403,6 +18475,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ],
   "atestigua": [
@@ -19833,6 +19911,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen económico."
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión de evaluación."
     ]
   ],
   "atengan": [
@@ -20065,6 +20155,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-53",
       "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Educación Infantil en el marco "
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-6",
+      "Artículo 6. Límite de ingresos y otros requisitos."
     ]
   ],
   "atribuibles": [
@@ -20307,6 +20409,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atenuantes": [
@@ -21871,6 +21979,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de actuación."
     ]
   ],
   "athos": [
@@ -22241,6 +22355,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento para la solicitud de las medi"
     ]
   ],
   "ateniendo": [
@@ -23189,6 +23309,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-22",
       "Artículo 22. Comisión de coordinación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-28",
+      "Artículo 28. Derecho del alumnado a una evaluación obje"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-23",
+      "Artículo 23. Derecho del alumnado a una evaluación obje"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "atribuyendoles": [
@@ -26543,6 +26699,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "atendiendose": [
@@ -27153,6 +27315,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-18",
       "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
     ]
   ],
   "ataques": [
@@ -27797,6 +27965,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-13",
+      "Artículo 13. Pruebas de innovación de espacio aéreo."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias y obligaciones en materia de "
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
     ]
   ],
   "atfm": [
@@ -27873,6 +28071,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Adaptación de la clasificación anatómica de"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
     ]
   ],
   "aterrizajes": [
@@ -28915,6 +29119,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-153",
+      "Artículo 153. Proporcionalidad de las sanciones."
     ]
   ],
   "ate": [
@@ -29831,6 +30041,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones atmosféricas y estado del mar."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de actuación."
     ]
   ],
   "atomos": [
@@ -30379,6 +30595,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
     ]
   ],
   "atfmx": [
@@ -30565,6 +30793,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title23",
       "art-559",
       "Artículo 559."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-33",
+      "Artículo 33. Relaciones con la ciudadanía."
     ]
   ],
   "aturdimiento": [

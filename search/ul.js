@@ -4623,6 +4623,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-421",
       "Artículo 421 (1)."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-46",
+      "Artículo 46. Tramitación anticipada de los expedientes "
     ]
   ],
   "ulteriores": [

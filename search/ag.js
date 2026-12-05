@@ -9683,6 +9683,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen sancionador."
     ]
   ],
   "agropecuaria": [
@@ -10529,6 +10535,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "agrario": [
@@ -12887,6 +12899,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Comité Nac"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-22",
+      "Artículo 22. Ampliación de la línea de financiación est"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
     ]
   ],
   "agricola": [
@@ -14617,6 +14647,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-44",
       "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas directas al transporte de viajeros."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "agoten": [
@@ -14781,6 +14829,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-16",
       "Artículo 16. Recursos contra actos de la persona titula"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-1",
+      "Artículo 1. Exención de la obligación de cotizar a favo"
     ]
   ],
   "agrupaciones": [
@@ -15859,6 +15913,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-19",
       "Artículo 19. Normas específicas para la determinación d"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
     ]
   ],
   "agrupacion": [
@@ -17225,6 +17285,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-13",
+      "Artículo 13. Resultados e informe de evaluación."
     ]
   ],
   "agota": [
@@ -18731,6 +18809,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales del servicio de recarg"
     ]
   ],
   "agrupando": [
@@ -19735,6 +19819,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de las organizaciones de pro"
     ]
   ],
   "agiles": [
@@ -21754,6 +21856,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-2852",
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
@@ -24337,6 +24445,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-177",
+      "Artículo 177. Resolución del expediente."
     ]
   ],
   "agresion": [
@@ -24537,6 +24651,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-59",
       "Artículo 59. Línea de ayudas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "agrupado": [
@@ -24927,6 +25047,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28-bis",
       "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación en el mercado de las instalac"
     ]
   ],
   "agravar": [
@@ -25511,6 +25637,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros órganos ejecutivos."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales de actuación."
     ]
   ],
   "agotamiento": [
@@ -27119,6 +27251,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-50",
       "Artículo 50. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-131",
+      "Artículo 131. Tramitación y efectos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-155",
+      "Artículo 155. Recursos."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones portuari"
     ]
   ],
   "agruparan": [
@@ -27653,6 +27803,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
     ]
   ],
   "agricultora": [
@@ -29425,6 +29587,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
     ]
   ],
   "agilice": [
@@ -29445,6 +29619,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "agregadurias": [
@@ -29887,6 +30067,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Condiciones particulares de aplicación en "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
     ]
   ],
   "agoto": [
@@ -30003,6 +30189,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Trabajo."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
     ]
   ],
   "agrupara": [
@@ -30097,6 +30289,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
     ]
   ],
   "agresoras": [
@@ -30361,6 +30565,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
     ]
   ],
   "agotando": [
@@ -30655,6 +30871,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones en relación con el coste del a"
     ]
   ],
   "agujas": [
@@ -31033,6 +31255,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-153",
+      "Artículo 153. Proporcionalidad de las sanciones."
     ]
   ],
   "agresivos": [
@@ -32241,6 +32469,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-17",
       "Artículo 17. Divulgación de resultados."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
   ],
   "agravase": [
@@ -32489,6 +32723,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ]
+  ],
+  "agricultural": [
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
   ]
 };

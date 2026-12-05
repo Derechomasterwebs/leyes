@@ -9735,6 +9735,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-22",
       "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title2",
+      "art-5",
+      "Artículo 5. Gestión del sistema de acogida de protecció"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de control presupuestario."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Española de Medica"
     ]
   ],
   "planeamiento": [
@@ -14211,6 +14235,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-5",
       "Artículo 5. Servicios de representación."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "plenamente": [
@@ -16793,6 +16829,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones del Consejo de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento ante la Comisión de Conviven"
     ]
   ],
   "plurianuales": [
@@ -17575,6 +17623,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-8",
       "Artículo 8. El Consejo Rector. Composición y funciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones de la autoridad sanitaria."
     ]
   ],
   "plantillas": [
@@ -18129,6 +18183,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de las Gerencias de Atención San"
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-7",
+      "Artículo 7. Docencia en el Bachillerato."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
     ]
   ],
   "plantee": [
@@ -19567,6 +19633,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Presentación de propuestas y sugerencias."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
     ]
   ],
   "planteada": [
@@ -20765,6 +20837,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-65",
       "Artículo 65. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-17",
+      "Artículo 17. Respeto y consideración a la pluralidad cu"
     ]
   ],
   "plantear": [
@@ -21457,6 +21535,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de control presupuestario."
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "pluriprovinciales": [
@@ -21551,6 +21641,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-20",
       "Artículo 20. Detección de tecnologías emergentes."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ],
   "plenipotenciario": [
@@ -21671,6 +21767,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Celebración de la comparecencia."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-172",
+      "Artículo 172. Abstención y recusación."
     ]
   ],
   "plenitud": [
@@ -21931,6 +22033,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-112",
+      "Artículo 112. Efectos económicos y profesionales de los"
     ]
   ],
   "plenaria": [
@@ -22855,6 +22963,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "plen": [
@@ -25367,6 +25481,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis. Servicios especiales."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-6",
+      "Artículo 6. Características de las cualificaciones de n"
     ]
   ],
   "plurales": [
@@ -26743,6 +26863,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos competentes para la concesión."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "platino": [
@@ -28239,6 +28365,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Empleo de recipientes reutilizables aptos "
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "plaguicidas": [
@@ -28445,6 +28577,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-16",
+      "Artículo 16. Uso de biocidas (desinfectantes)."
     ]
   ],
   "plantacion": [
@@ -31409,6 +31547,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del Marco Español de Cualificaci"
     ]
   ],
   "platicas": [
@@ -32097,6 +32241,90 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Identificación de los productos elaborados"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-la-medalla-y-la-",
+      "Artículo único. Aprobación del Reglamento de la Medalla"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de Medalla al Mérito en el Trabajo"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades y categorías."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y criterios de concesión."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos competentes para su concesión."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión de la medalla y "
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-8",
+      "Artículo 8. Periodicidad e imposición de la condecoraci"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-10",
+      "Artículo 10. Revocación de condecoraciones."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-12",
+      "Artículo 12. Efectos de la revocación."
     ]
   ],
   "pleito": [
@@ -33397,6 +33625,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-165",
+      "Artículo 165. Inexistencia de indicios de responsabilid"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-166",
+      "Artículo 166. Instrucción sumaria en caso de falta leve"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro y Catálogo nacionales de unidades "
     ]
   ],
   "planificara": [
@@ -33519,6 +33771,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Integración de la prevención de riesgos lab"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-40",
+      "Artículo 40. Planificación de necesidades."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias específicas, criterios de eva"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas, criterios de eva"
     ]
   ],
   "plenario": [
@@ -33721,6 +33997,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "plenarias": [
@@ -33959,6 +34241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-227",
       "Artículo 227."
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la determinación de la s"
     ]
   ],
   "plurianualidad": [
@@ -34729,6 +35017,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-40",
+      "Artículo 40. Planificación de necesidades."
     ]
   ],
   "pluviales": [
@@ -35265,6 +35559,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "plato": [
@@ -35679,6 +35979,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-101",
       "Artículo 101. Perjuicio estético de las secuelas."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
     ]
   ],
   "plantar": [
@@ -35913,6 +36225,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-75",
+      "Artículo 75. Estudios posteriores a la autorización."
     ]
   ],
   "plurinacionales": [
@@ -36013,6 +36331,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-93",
       "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "pluridisciplinar": [
@@ -37547,6 +37871,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
     ]
   ],
   "planificado": [
@@ -37687,6 +38017,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
     ]
   ],
   "plasencia": [
@@ -37781,6 +38117,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Inspección de buques de pasaje de tran"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "plaguicida": [
@@ -38459,6 +38801,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-16",
       "Artículo 16. Competencias clave."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias clave y Perfil de salida del "
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias clave y Perfil de salida del a"
     ]
   ],
   "planificadoras": [
@@ -38715,6 +39069,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "plagiar": [
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ]
 };

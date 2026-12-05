@@ -203,6 +203,42 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen jurídico de aplicación."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de las entidades beneficiarias"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-6",
+      "Artículo 6. Compatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-15",
+      "Artículo 15. Subcontratación."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-21",
+      "Artículo 21. Seguimiento de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-23",
+      "Artículo 23. Publicidad de las subvenciones."
     ]
   ]
 };

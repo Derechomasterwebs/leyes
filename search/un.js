@@ -2395,6 +2395,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unicamente": [
@@ -6973,6 +6979,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-11",
+      "Artículo 11. Muestreo y puntos de muestreo de los Plane"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
     ]
   ],
   "unidades": [
@@ -15601,6 +15619,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. El Patronato."
+    ],
+    [
+      "BOE-A-2022-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Comité Nac"
     ]
   ],
   "unidas": [
@@ -17015,6 +17039,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
       "Artículo único. Modificación de la Ley 14/2011, de 1 de"
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 45/1999, de 29 de no"
     ]
   ],
   "universalidad": [
@@ -19253,6 +19283,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones para el acceso y la consulta."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "unitaria": [
@@ -19735,6 +19771,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-21",
       "Artículo 21. Competencias."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuantía unitaria del aj"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de fijación de precio del mer"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-10",
+      "Artículo 10. Prestación de garantías."
     ]
   ],
   "unida": [
@@ -20025,6 +20085,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-124",
       "Artículo 124. Oficinas de cambio de divisas y módulos t"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-10",
+      "Artículo 10. Valoración de las necesidades de las perso"
     ]
   ],
   "unido": [
@@ -20447,6 +20513,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-99",
       "Artículo 99. Autorización para que la Sociedad Estatal "
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación de los complementos por mínimos"
     ]
   ],
   "unipersonales": [
@@ -22143,6 +22215,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-47",
       "Artículo 47. Expediente judicial electrónico."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
     ]
   ],
   "undecimo": [
@@ -24247,6 +24325,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-16",
       "Artículo 16. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de nombramiento."
     ]
   ],
   "uniforme": [
@@ -24945,6 +25029,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-58",
       "Artículo 58. Carné radiológico."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-28",
+      "Artículo 28. Corrección en el uso del uniforme."
     ]
   ],
   "unan": [
@@ -26449,6 +26539,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
     ]
   ],
   "unificadas": [
@@ -26975,6 +27077,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-12",
       "Artículo 12. Organización básica."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-7",
+      "Artículo 7. Complementos por mínimos en función de las "
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "unifican": [
@@ -28039,6 +28153,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-67",
       "Artículo 67. Coordinación de los órganos de la Administ"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-36",
+      "Artículo 36. Agentes del Sistema Español de Farmacovigi"
     ]
   ],
   "unipersonalidad": [
@@ -28195,6 +28315,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "unf": [

@@ -2657,6 +2657,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "exposiciones": [
@@ -7565,6 +7583,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-16",
+      "Artículo 16. Notificación previa de desechos de buques."
     ]
   ],
   "exclusivamente": [
@@ -10725,6 +10749,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
     ]
   ],
   "extranjeros": [
@@ -28755,6 +28785,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-24",
       "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-49",
+      "Artículo 49. Régimen de autorización."
     ]
   ],
   "extincion": [
@@ -32731,6 +32773,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Videovigilancia del Bienestar de"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades."
     ]
   ],
   "exploten": [
@@ -33039,6 +33087,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-29",
       "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen sancionador."
     ]
   ],
   "extremo": [
@@ -41665,6 +41725,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
     ]
   ],
   "existira": [
@@ -60877,6 +60943,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-15",
       "Artículo 15. Criterios para el establecimiento del núme"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterio y directrices sobre política y obj"
     ]
   ],
   "excedentes": [
@@ -61761,6 +61839,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-23",
       "Artículo 23. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-93",
+      "Artículo 93. Concurrencia de peticiones para cubrir vac"
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento excepcional en la gestión de "
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
     ]
   ],
   "excluir": [
@@ -62279,6 +62375,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-14",
       "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "extender": [
@@ -63527,6 +63629,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-27",
+      "Artículo 27. Prórroga del nombramiento."
     ]
   ],
   "explotaciones": [
@@ -67585,6 +67693,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-25",
       "Artículo 25. Respuesta a la solicitud de contacto recib"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-20",
+      "Artículo 20. Componentes de interoperabilidad."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "existen": [
@@ -68885,6 +69023,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-102",
       "Artículo 102. Gestión de los medios en materia de arbit"
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title3",
+      "art-8",
+      "Artículo 8. Particularidades del procedimiento."
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
     ]
   ],
   "expensas": [
@@ -69891,6 +70041,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-4",
+      "Artículo 4. Sustitución de la persona titular de la Fis"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "extrajudicial": [
@@ -78685,6 +78865,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Videovigilancia del Bienestar de"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones y condiciones específicas para l"
     ]
   ],
   "expedicion": [
@@ -82791,6 +82977,42 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Contabilidad."
+    ],
+    [
+      "BOE-A-2022-2977",
+      "title2",
+      "art-2",
+      "Artículo 2. Concesión de una ampliación de crédito dest"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de servicios de recepción de desec"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title4",
+      "art-22",
+      "Artículo 22. Inspecciones de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de notificaciones."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "explicitar": [
@@ -87251,6 +87473,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
     ]
   ],
   "expertos": [
@@ -89591,6 +89819,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Profesorado con más de una especialidad."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación del procedimiento de gestión de "
     ]
   ],
   "expertas": [
@@ -90487,6 +90721,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "experto": [
@@ -91589,6 +91829,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de autorización de las infraestruc"
     ]
   ],
   "excluida": [
@@ -93455,6 +93701,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-7",
+      "Artículo 7. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad."
     ]
   ],
   "experiencias": [
@@ -94093,6 +94357,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-13",
       "Artículo 13. Premios y jornadas de inclusión social."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
     ]
   ],
   "exclusiones": [
@@ -95537,6 +95819,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-51",
       "Artículo 51. Medidas adicionales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-97",
+      "Artículo 97. Otros permisos por causas justificadas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-12",
+      "Artículo 12. Faltas graves."
     ]
   ],
   "extraordinaria": [
@@ -99945,6 +100257,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-7",
+      "Artículo 7. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las instalaciones portuarias rec"
     ]
   ],
   "expresadas": [
@@ -100897,6 +101221,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-44",
       "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "extinguira": [
@@ -102729,6 +103059,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-47",
       "Artículo 47. Administración y gestión ordinaria del per"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-92",
+      "Artículo 92. Declaración de oficio en situación de exce"
     ]
   ],
   "externalizaciones": [
@@ -102785,6 +103121,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. Límites en materia de horas extraordinaria"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "exenciones": [
@@ -107581,6 +107923,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "expresar": [
@@ -110241,6 +110589,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Forma de practicar los asientos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-31",
+      "Artículo 31. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-26",
+      "Artículo 26. Actas de evaluación."
     ]
   ],
   "existiera": [
@@ -115595,6 +115955,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a exponer anuncios o comunicaciones"
     ]
   ],
   "exigiran": [
@@ -117965,6 +118331,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-14",
       "Artículo 14. Otras funcionalidades de la aplicación ele"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
     ]
   ],
   "extinguidos": [
@@ -119153,6 +119525,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "extingue": [
@@ -119593,6 +119977,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-156",
+      "Artículo 156. Extinción de la responsabilidad disciplin"
     ]
   ],
   "extinguiran": [
@@ -119919,6 +120309,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-24",
       "Artículo 24. Expedientes sancionadores y medidas provis"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas provisionales."
     ]
   ],
   "extiendan": [
@@ -123701,6 +124103,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación Nacional de España e Informe b"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-6",
+      "Artículo 6. Límite de ingresos y otros requisitos."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-13",
+      "Artículo 13. Actualización de las pensiones del extingu"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "exporten": [
@@ -125441,6 +125861,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitud del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-127",
+      "Artículo 127. Actividades docentes."
     ]
   ],
   "exencion": [
@@ -126755,6 +127181,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "extraterritorial": [
@@ -128303,6 +128741,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-35",
+      "Artículo 35. Fuentes de información en farmacovigilanci"
     ]
   ],
   "extraescolares": [
@@ -128769,6 +129219,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "expropiaciones": [
@@ -129693,6 +130149,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-9",
       "Artículo 9. Restricciones de dosis."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión de Seguimiento de las compensacion"
     ]
   ],
   "excelencia": [
@@ -130466,6 +130934,54 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-23",
+      "Artículo 23. Clases de recompensas, prohibición específ"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de Medalla al Mérito en el Trabajo"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades y categorías."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y criterios de concesión."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2022-2852",
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
@@ -134287,6 +134803,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-25",
       "Artículo 25. Subdirección General de Movilidad Oficial."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "existiere": [
@@ -135269,6 +135791,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-11",
       "Artículo 11. Exclusión de instalaciones que emiten meno"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-41",
+      "Artículo 41. Rehabilitación en los demás supuestos."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-17",
+      "Artículo 17. Extinción de la responsabilidad."
     ]
   ],
   "externalizado": [
@@ -135465,6 +135999,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinador o coordinadora del proyecto."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "externalizada": [
@@ -135515,6 +136055,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "externalizados": [
@@ -137539,6 +138085,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "excluyendo": [
@@ -138207,6 +138765,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quater. Procedimiento de registro simplific"
     ]
   ],
   "examinara": [
@@ -139043,6 +139613,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-51",
       "Artículo 51. Penalizaciones tras controles de subvencio"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-52",
+      "Artículo 52. Acreditación del conocimiento de idiomas c"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de nombramiento."
     ]
   ],
   "exponiendo": [
@@ -139267,6 +139849,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title6",
+      "art-42",
+      "Artículo 42. Obligaciones."
     ]
   ],
   "extrafinancieros": [
@@ -139445,6 +140033,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterio y directrices sobre política y obj"
     ]
   ],
   "excesos": [
@@ -140509,6 +141103,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-12",
       "Artículo 12. Notificación de transacciones sospechosas,"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento para la solicitud de las medi"
     ]
   ],
   "explicaran": [
@@ -140981,6 +141581,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-18",
       "Artículo 18. Externalización de actividades."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "expuesto": [
@@ -141517,6 +142123,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-81",
       "Artículo 81. Obligaciones de las compañías aéreas."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "exacto": [
@@ -143121,6 +143733,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-20",
+      "Artículo 20. Componentes de interoperabilidad."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "explotar": [
@@ -143615,6 +144239,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-25",
       "Artículo 25. Gestión de seguridad por los usuarios corp"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-7",
+      "Artículo 7. Remuneración."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-8",
+      "Artículo 8. Análisis de riesgos por los usuarios corpor"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-15",
+      "Artículo 15. Gestión de seguridad por los usuarios corp"
     ]
   ],
   "exclusividad": [
@@ -145141,6 +145789,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-14",
       "Artículo 14. Obligaciones de las instalaciones excluida"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
     ]
   ],
   "existieran": [
@@ -145743,6 +146397,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-25",
       "Artículo 25. Competencia para resolver sobre las oferta"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas para el llamamiento de candidatos i"
     ]
   ],
   "extendido": [
@@ -147193,6 +147853,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-14",
+      "Artículo 14. Exención del Plan de recepción y manipulac"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "excediera": [
@@ -147677,6 +148349,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de la fianza constituida en las"
     ]
   ],
   "excediese": [
@@ -149125,6 +149803,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-35",
+      "Artículo 35. Transparencia de las evaluaciones de confo"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-175",
+      "Artículo 175. Pliego de cargos y audiencia al interesad"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-176",
+      "Artículo 176. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "explotados": [
@@ -149503,6 +150205,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-22",
       "Artículo 22. Medidas comunes para la gestión de segurid"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los perceptores de peaje."
     ]
   ],
   "expropiado": [
@@ -150589,6 +151297,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "excluya": [
@@ -150741,6 +151461,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Transmisión de la explotación."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-21",
+      "Artículo 21. Causas de exclusión del proceso de selecci"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-23",
+      "Artículo 23. Propuesta de la comisión de valoración."
     ]
   ],
   "expresiva": [
@@ -151139,6 +151871,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-24",
       "Artículo 24. Informe anual de supervisión de la contrat"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-108",
+      "Artículo 108. Permiso por estudios para actualizar la f"
     ]
   ],
   "excluyente": [
@@ -152209,6 +152947,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-42",
       "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "expidieron": [
@@ -154237,6 +154981,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "exportado": [
@@ -155299,6 +156061,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "excluirse": [
@@ -155717,6 +156485,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-15",
+      "Artículo 15. Exención del canon de regulación y de la t"
     ]
   ],
   "explanacion": [
@@ -156151,6 +156925,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title11",
       "art-106",
       "Artículo 106. Bonificación de tasas a Universidades Púb"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades."
     ]
   ],
   "extemporaneamente": [
@@ -159121,6 +159901,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-36",
       "Artículo 36. Consecuencias de la exclusión del Registro"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-14",
+      "Artículo 14. Sanciones."
     ]
   ],
   "explotador": [
@@ -159381,6 +160167,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de las garantías."
     ]
   ],
   "extradicion": [
@@ -160569,6 +161361,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-12",
+      "Artículo 12. Efectos de la revocación."
     ]
   ],
   "exhibira": [
@@ -160947,6 +161745,48 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-24",
       "Artículo 24. Expedientes sancionadores y medidas provis"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-156",
+      "Artículo 156. Extinción de la responsabilidad disciplin"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-171",
+      "Artículo 171. Intervención del expedientado."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-173",
+      "Artículo 173. Suspensión cautelar."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-175",
+      "Artículo 175. Pliego de cargos y audiencia al interesad"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-176",
+      "Artículo 176. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-177",
+      "Artículo 177. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-178",
+      "Artículo 178. Duración del expediente. Plazos de caduci"
     ]
   ],
   "expedientada": [
@@ -160997,6 +161837,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-173",
       "Artículo 173. Contenido del acuerdo de incoación y su n"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
     ]
   ],
   "existido": [
@@ -162375,6 +163221,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de elegibilidad para el acceso "
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-31",
+      "Artículo 31. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-26",
+      "Artículo 26. Actas de evaluación."
     ]
   ],
   "existiran": [
@@ -163727,6 +164585,42 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-27",
+      "Artículo 27. Repetición del curso."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-28",
+      "Artículo 28. Nombramiento y adjudicación de destino."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-31",
+      "Artículo 31. Abogados Fiscales en expectativa de destin"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-64",
+      "Artículo 64. Obligación de concursar."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-81",
+      "Artículo 81. Servicio activo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
     ]
   ],
   "expresaren": [
@@ -163917,6 +164811,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
     ]
   ],
   "excusarse": [
@@ -164451,6 +165351,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-68",
+      "Artículo 68. Autorización para la realización de un ens"
     ]
   ],
   "extraprocesal": [
@@ -165425,6 +166331,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-10",
       "Artículo 10. Ejecución de las modificaciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-91",
+      "Artículo 91. Reingreso en determinados supuestos."
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades en la práctica de la nota ma"
     ]
   ],
   "exigieran": [
@@ -171073,6 +171997,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title32",
       "art-1647",
       "Artículo 1647."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de las garantías financieras a "
     ]
   ],
   "explicitas": [
@@ -171111,6 +172041,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
     ]
   ],
   "expidiesen": [
@@ -171303,6 +172239,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
     ]
   ],
   "excede": [
@@ -174707,6 +175649,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterio y directrices sobre el personal d"
     ]
   ],
   "examinarlos": [
@@ -175779,6 +176727,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-35",
       "Artículo 35. Admisión e inadmisión de las solicitudes d"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de inspecciones y visitas de inspecc"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-164",
+      "Artículo 164. Actuaciones preliminares."
     ]
   ],
   "expidiera": [
@@ -175985,6 +176945,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-131",
+      "Artículo 131. Tramitación y efectos."
     ]
   ],
   "exigiendosele": [
@@ -176749,6 +177715,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-13",
       "Artículo 13. Iniciativas para la promoción de la educac"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "excesivo": [
@@ -177591,6 +178581,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-4",
+      "Artículo 4. Sustitución de la persona titular de la Fis"
     ]
   ],
   "examinado": [
@@ -179059,6 +180055,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento para la revisión excepcional "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-128",
+      "Artículo 128. Actividades de investigación o asesoramie"
     ]
   ],
   "excederse": [
@@ -179719,6 +180727,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-29",
       "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "expidio": [
@@ -180141,6 +181155,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ],
   "expandido": [
@@ -181079,6 +182099,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades."
     ]
   ],
   "expropiatorios": [
@@ -181599,6 +182631,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Aplicación de las excepciones previstas en "
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-14",
+      "Artículo 14. Exención del Plan de recepción y manipulac"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de notificaciones."
     ]
   ],
   "exponen": [
@@ -181897,6 +182941,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-19",
+      "Artículo 19. Criterio y directrices de la política y pr"
     ]
   ],
   "explicadas": [
@@ -182265,6 +183315,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligación de declarar determinados excipi"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-62",
+      "Artículo 62. Calificación de medicamento en fase de inv"
     ]
   ],
   "experimentaciones": [
@@ -182315,6 +183377,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-21",
+      "Artículo 21. Autonomía de los centros."
     ]
   ],
   "extendidos": [
@@ -185997,6 +187071,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-124",
       "Artículo 124. Red Técnica Española de Televisión (RETEV"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "exhibidores": [
@@ -186217,6 +187297,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones docentes."
     ]
   ],
   "excedieren": [
@@ -188681,6 +189767,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "exoticos": [
@@ -189016,6 +190108,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -190193,6 +191291,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "expresandole": [
@@ -190733,6 +191837,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-49",
       "Artículo 49"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro y Catálogo nacionales de unidades "
     ]
   ],
   "exhibirse": [
@@ -191903,11 +193013,23 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "exprimidos": [
     [
       "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -192731,6 +193853,54 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ]
+  ],
+  "extracelulares": [
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "exente": [
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ]
+  ],
+  "extendiendolo": [
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-4",
+      "Artículo 4. Sustitución de la persona titular de la Fis"
+    ]
+  ],
+  "exhaustivas": [
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-46",
+      "Artículo 46. Conciencia informativa e investigaciones."
+    ]
+  ],
+  "experimentase": [
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-11",
+      "Artículo 11. Actualización de las pensiones del sistema"
+    ]
+  ],
+  "excretados": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

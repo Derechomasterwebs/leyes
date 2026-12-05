@@ -6569,6 +6569,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-141",
+      "Artículo 141. Jubilación voluntaria y anticipada."
     ]
   ],
   "elaboracion": [
@@ -16687,6 +16693,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Dirección General de Cuentas Nacionales"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "eliminar": [
@@ -19057,6 +19069,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-22",
       "Artículo 22. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades en la práctica de la nota ma"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitorización y desafección de las unidade"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan anual de sustituciones y desempeño de"
     ]
   ],
   "elaborada": [
@@ -19707,6 +19743,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-51",
       "Artículo 51. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la determinación de la s"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title4",
+      "art-25",
+      "Artículo 25. Registro de inspecciones."
     ]
   ],
   "electronicas": [
@@ -24747,6 +24795,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Empleo de recipientes reutilizables aptos "
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas vulnerables."
     ]
   ],
   "elegir": [
@@ -27559,6 +27619,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Selección y nombramiento del miembro nacion"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-25",
+      "Artículo 25. Aprobación de la lista de abogados fiscale"
     ]
   ],
   "electoral": [
@@ -32127,6 +32193,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. Duración."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-65",
+      "Artículo 65. Imposibilidad de concursar."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
     ]
   ],
   "electronicamente": [
@@ -35027,6 +35105,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-36",
       "Artículo 36. Votaciones y deliberaciones en el Pleno."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de actuación."
     ]
   ],
   "eligen": [
@@ -36479,6 +36563,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Española de Medica"
     ]
   ],
   "eleven": [
@@ -36975,6 +37077,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-5",
       "Artículo 5. Pérdida de la condición de vocal."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación y cuantía de la ayuda."
     ]
   ],
   "elevaran": [
@@ -37451,6 +37559,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14. Tramitación."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "elevado": [
@@ -38989,6 +39103,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "articulo-veintinueve-situaciones-de-los-funcionarios",
       "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-76",
+      "Artículo 76. Desplazamientos de los vocales del Consejo"
     ]
   ],
   "elaborarlo": [
@@ -39065,6 +39185,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-11",
+      "Artículo 11. Primera fase de evaluación."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-12",
+      "Artículo 12. Segunda fase de evaluación de las solicitu"
     ]
   ],
   "elementales": [
@@ -39181,6 +39313,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "electrica": [
@@ -42099,6 +42249,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Notificación de transacciones sospechosas,"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales del servicio de recarg"
     ]
   ],
   "elevando": [
@@ -45339,6 +45495,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-15",
       "Artículo 15. Cese definitivo de las pruebas."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-19",
+      "Artículo 19. Pago."
     ]
   ],
   "elusion": [
@@ -46197,6 +46365,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-tercero-modificacion-del-reglamento-electrotecnico-",
       "Artículo tercero.Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones del operador del pu"
     ]
   ],
   "electrodependencia": [
@@ -46905,6 +47079,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "electromecanicos": [
@@ -47029,6 +47215,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
     ]
   ],
   "elevarle": [
@@ -49095,6 +49293,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-55",
       "Artículo 55. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
     ]
   ],
   "eligiera": [
@@ -49881,6 +50085,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-25",
       "Artículo 25. Subdirección General de Movilidad Oficial."
+    ]
+  ],
+  "elarticulo": [
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
     ]
   ]
 };

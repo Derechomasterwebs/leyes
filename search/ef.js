@@ -23027,6 +23027,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
     ]
   ],
   "eficientes": [
@@ -23485,6 +23491,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "efectuando": [
@@ -23861,6 +23873,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-34",
       "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-39",
+      "Artículo 39. Tramitación del cese."
     ]
   ],
   "efectuaron": [

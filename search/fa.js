@@ -6015,6 +6015,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de eficiencia energética primero."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-21",
+      "Artículo 21. Autonomía de los centros."
     ]
   ],
   "favorables": [
@@ -6881,6 +6905,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-28",
       "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-148",
+      "Artículo 148. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-8",
+      "Artículo 8. Potestad disciplinaria."
     ]
   ],
   "favorecer": [
@@ -8157,6 +8199,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-14",
       "Artículo 14. Programas especiales de inspección."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
     ]
   ],
   "facultada": [
@@ -8513,6 +8561,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-33",
       "Artículo 33. Extinción del derecho a realizar sus activ"
+    ],
+    [
+      "BOE-A-2022-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Comité Nac"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
     ]
   ],
   "facturar": [
@@ -13243,6 +13303,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejercicio de las competencias del miembro "
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimiento y funciones."
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-10",
+      "Artículo 10. Pago de la cuantía resultante de la revisi"
     ]
   ],
   "faciliten": [
@@ -14999,6 +15071,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-55",
       "Artículo 55. Integración sociolaboral de las personas t"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-22",
+      "Artículo 22. Actuaciones de comprobación y control."
     ]
   ],
   "familiar": [
@@ -23095,6 +23197,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "facilitara": [
@@ -31455,6 +31563,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades."
     ]
   ],
   "falsa": [
@@ -32643,6 +32757,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "favorecida": [
@@ -37237,6 +37357,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Señalética informativa de los parques nacio"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales del servicio de recarg"
     ]
   ],
   "faculta": [
@@ -38685,6 +38811,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-46",
       "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-14",
+      "Artículo 14. Autonomía de los centros."
     ]
   ],
   "fabricas": [
@@ -39817,6 +39955,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "falsee": [
@@ -42809,6 +42953,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title13",
       "art-37",
       "Artículo 37. Gestión, ordenación y funcionamiento del R"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterio y directrices sobre la publicació"
     ]
   ],
   "facilitadas": [
@@ -43239,6 +43395,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones y objetivos."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
     ]
   ],
   "fabriquen": [
@@ -43759,6 +43927,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-4",
+      "Artículo 4. Carácter obligatorio de la autorización de "
     ]
   ],
   "facturacion": [
@@ -46443,6 +46623,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los perceptores de peaje."
     ]
   ],
   "favorablemente": [
@@ -48389,6 +48575,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-4",
+      "Artículo 4. De las medidas de prevención y respuesta fr"
     ]
   ],
   "falsificacion": [
@@ -50569,6 +50767,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Personas Académicas de Honor."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-22",
+      "Artículo 22. Autorización de la información contenida e"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos generales del prospecto."
     ]
   ],
   "faltando": [
@@ -51849,6 +52059,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones generales del productor del p"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro y Catálogo nacionales de unidades "
     ]
   ],
   "fallado": [
@@ -52911,6 +53133,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-29",
       "Artículo 29. Colaboración con las universidades y otras"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Española de Medica"
     ]
   ],
   "faltaren": [
@@ -53615,6 +53843,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-19",
       "Artículo 19. Incumplimiento de las obligaciones y condi"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-33",
+      "Artículo 33. Procedimiento de mediación."
     ]
   ],
   "facilitan": [
@@ -53725,6 +53959,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "favorecen": [
@@ -53793,6 +54033,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos subvencionables"
     ]
   ],
   "falseando": [
@@ -53937,6 +54189,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-59",
       "Artículo 59. Inscripción a petición de tercero interesa"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "faculte": [
@@ -54259,6 +54517,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-62",
+      "Artículo 62. Calificación de medicamento en fase de inv"
     ]
   ],
   "falseen": [
@@ -54615,6 +54885,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-19",
+      "Artículo 19. Información sobre las tarifas."
     ]
   ],
   "fajas": [
@@ -56301,6 +56577,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-16",
       "Artículo 16. En el ámbito del consumo."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fabricados": [
@@ -56951,6 +57233,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-18",
       "Artículo 18. Empleo de recipientes reutilizables aptos "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "fabricadas": [
@@ -58641,6 +58935,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
     ]
   ],
   "farmacopea": [
@@ -58769,6 +59069,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-16",
       "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización de comercialización."
     ]
   ],
   "factible": [
@@ -59729,6 +60041,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-31",
       "Artículo 31. Condiciones de suministro a distancia de m"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-50",
+      "Artículo 50. Requisitos personales y materiales del dis"
     ]
   ],
   "farmacologia": [
@@ -60257,6 +60575,102 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-32",
       "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Procedimiento de registro simplificado"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quater. Procedimiento de registro simplific"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistema Español de Farmacovigilancia de me"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-35",
+      "Artículo 35. Fuentes de información en farmacovigilanci"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-36",
+      "Artículo 36. Agentes del Sistema Español de Farmacovigi"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Española de Medica"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-38",
+      "Artículo 38. Participación de las comunidades autónomas"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-39",
+      "Artículo 39. Obligaciones de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los titulares de las autor"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-53",
+      "Artículo 53. Objeto de la evaluación de la solicitud."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-54",
+      "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-56",
+      "Artículo 56. Suspensión o revocación de la autorización"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-67",
+      "Artículo 67. Suspensión y revocación de la calificación"
     ]
   ],
   "farmacoepidemiologia": [
@@ -60333,6 +60747,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-41",
       "Artículo 41. Comisión Nacional de Coordinación del Cont"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-64",
+      "Artículo 64. Procedimiento de autorización y resolución"
     ]
   ],
   "farmacopeas": [
@@ -60365,6 +60785,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-38",
       "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización de comercialización."
     ]
   ],
   "farmacoepizootiologicos": [
@@ -60379,6 +60805,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. El Departamento de Medicamentos Veterinari"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Española de Medica"
     ]
   ],
   "facilitadora": [
@@ -60605,6 +61037,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
     ]
   ],
   "facilitadores": [
@@ -61147,6 +61585,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-47",
       "Artículo 47. Exámenes de salud periódicos."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-52",
+      "Artículo 52. Obligaciones del distribuidor mayorista."
     ]
   ],
   "facilitarlos": [
@@ -61897,6 +62341,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-21",
       "Artículo 21. Condición de autoridad e identificación."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-8",
+      "Artículo 8. Análisis de riesgos por los usuarios corpor"
     ]
   ],
   "facto": [
@@ -62303,6 +62765,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "faenas": [
@@ -62577,6 +63045,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-43",
       "Artículo 43. Inspecciones y medidas cautelares."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "farmacologicas": [
@@ -62999,6 +63473,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Avisos de llegada."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
     ]
   ],
   "falleciese": [
@@ -63413,6 +63893,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-112",
       "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "facturae": [
@@ -63429,6 +63915,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-99",
       "Artículo 99. Punto de contacto nacional."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-8",
+      "Artículo 8. Discrepancias en la clasificación de los ve"
     ]
   ],
   "farmacoterapeuticos": [
@@ -63753,6 +64245,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Integridad."
     ]
   ],
   "favoritismos": [
@@ -63967,6 +64465,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
   ],
   "farolillos": [
@@ -64427,6 +64931,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "facilitaria": [
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas sustitutivas de la sanción."
     ]
   ]
 };

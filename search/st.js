@@ -824,5 +824,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "star": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

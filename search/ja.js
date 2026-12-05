@@ -1153,6 +1153,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de datos personales."
     ]
   ],
   "javier": [
@@ -1283,6 +1289,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
     ]
   ],
   "jarcia": [

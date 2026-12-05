@@ -10289,6 +10289,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de la autoridad laboral en cas"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-142",
+      "Artículo 142. Clases de responsabilidad."
     ]
   ],
   "documento": [
@@ -13315,6 +13321,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-51",
       "Artículo 51. Subvención extraordinaria y temporal de la"
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión de Seguimiento de las compensacion"
     ]
   ],
   "dotaran": [
@@ -14177,6 +14189,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-11",
       "Artículo 11. El Consejo Académico. Composición y funcio"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "dominar": [
@@ -14955,6 +14973,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-13",
       "Artículo 13. Docencia."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "doctora": [
@@ -15131,6 +15155,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-288",
       "Artículo 288. Ponderación del voto."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "docente": [
@@ -17929,6 +17959,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "articulo-cincuenta-y-nueve",
       "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "dobles": [
@@ -19813,6 +19849,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Formación en materia de protección de los "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de servicios de recepción de desec"
     ]
   ],
   "documentara": [
@@ -20139,6 +20187,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-45",
       "Artículo 45. Suscripción del acuerdo de actividad."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-39",
+      "Artículo 39. Tramitación del cese."
     ]
   ],
   "domingos": [
@@ -20321,6 +20381,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-40",
       "Artículo 40. Recursos contra actos del Consejo General."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
     ]
   ],
   "domingo": [
@@ -20631,6 +20697,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-46",
       "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-103",
+      "Artículo 103. Permiso por fallecimiento, accidente o en"
     ]
   ],
   "dotados": [
@@ -21329,6 +21401,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los perceptores de peaje."
     ]
   ],
   "dotadas": [
@@ -22277,6 +22355,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Denominación, naturaleza jurídica y sede."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a presentar propuestas y dirigir pe"
     ]
   ],
   "dolor": [
@@ -22881,6 +22965,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title2",
+      "art-6",
+      "Artículo 6. Personas beneficiarias."
     ]
   ],
   "doctrina": [
@@ -23309,6 +23411,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-95",
       "Artículo 95. Asistencia jurídica a la Agencia Estatal d"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-4",
+      "Artículo 4. Sustitución de la persona titular de la Fis"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "documentales": [
@@ -24407,6 +24521,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión tripartita del Mecanismo RED secto"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones del operador del pu"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterio y directrices sobre la orientació"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterio y directrices sobre los recursos "
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterio y directrices sobre el análisis y"
     ]
   ],
   "documentar": [
@@ -24835,6 +24973,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-32",
       "Artículo 32. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
     ]
   ],
   "domiciliado": [
@@ -25661,6 +25805,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
     ]
   ],
   "dolencia": [
@@ -27279,6 +27435,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de pérdida de la condición de fisca"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-145",
+      "Artículo 145. Suspensión cautelar."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "dominadas": [
@@ -28437,6 +28611,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-12",
       "Artículo 12. Destrucción del tabaco crudo aprehendido."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de servicios de recepción de desec"
     ]
   ],
   "dotar": [
@@ -29129,6 +29309,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Experiencia."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-24",
+      "Artículo 24. Financiación de las medidas de apoyo al se"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-26",
+      "Artículo 26. Evaluación externa de los organismos de ge"
     ]
   ],
   "documentado": [
@@ -30371,6 +30563,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-12",
       "Artículo 12. Destrucción del tabaco crudo aprehendido."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-41",
+      "Artículo 41. Comunicaciones de asignación a las entidad"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "donativos": [
@@ -30729,6 +30933,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
     ]
   ],
   "dominante": [
@@ -33293,6 +33503,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico, adscripción, "
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dora": [
@@ -35183,6 +35405,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-18",
+      "Artículo 18. Tipo impositivo aplicable del Impuesto sob"
     ]
   ],
   "domino": [
@@ -35811,6 +36039,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dominicales": [
@@ -37021,6 +37255,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción en el Registro de Medicamentos"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos generales del prospecto."
     ]
   ],
   "dosificacion": [
@@ -37143,6 +37395,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "domesticas": [
@@ -37789,6 +38047,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
     ]
   ],
   "dotacionales": [
@@ -38673,6 +38937,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. Medios de expedición de las facturas."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "domos": [
@@ -39215,6 +39485,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-7",
+      "Artículo 7. Remuneración."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-11",
+      "Artículo 11. Oficina de contacto única."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los perceptores de peaje."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-18",
+      "Artículo 18. Servicio único y continuo."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-22",
+      "Artículo 22. Papel de las partes interesadas e interfac"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-29",
+      "Artículo 29. Aspectos generales."
     ]
   ],
   "dorso": [
@@ -39603,6 +39921,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-118",
       "Artículo 118. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterio y directrices sobre el personal d"
     ]
   ],
   "donasen": [
@@ -40955,6 +41279,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-73",
       "Artículo 73. Alcohol desnaturalizado. Normas generales."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "doto": [
@@ -41603,6 +41933,20 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Notificación de las importaciones."
+    ]
+  ],
+  "doc": [
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación ambiental."
     ]
   ]
 };

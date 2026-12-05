@@ -1689,6 +1689,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-39",
       "Artículo 39. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
     ]
   ],
   "ubicados": [
@@ -3729,6 +3741,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Elementos críticos de una red 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación de la Comisión consultiva para la "
     ]
   ],
   "ubicaciones": [
@@ -3983,6 +4007,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales del servicio de recarg"
     ]
   ],
   "ubiquen": [
@@ -6391,6 +6433,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-17",
       "Artículo 17. Resolución del procedimiento de concurrenc"
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a exponer anuncios o comunicaciones"
     ]
   ],
   "ubicar": [
@@ -6489,6 +6537,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-23",
       "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "ubicara": [
@@ -6563,6 +6617,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-14",
       "Artículo 14. Establecimiento de la región de los derech"
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
     ]
   ],
   "ubicuidad": [

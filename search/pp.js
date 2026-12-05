@@ -218,5 +218,75 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-95",
       "Artículo 95. Participación de las Comunidades Autónomas"
     ]
+  ],
+  "ppcl": [
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones de la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-11",
+      "Artículo 11. Muestreo y puntos de muestreo de los Plane"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-13",
+      "Artículo 13. Frecuencia mínima de muestreo."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title6",
+      "art-18",
+      "Artículo 18. Formación del personal."
+    ]
+  ],
+  "ppenind": [
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-13",
+      "Artículo 13. Precio final del mercado peninsular y de l"
+    ]
   ]
 };

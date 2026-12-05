@@ -673,6 +673,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-25",
       "Artículo 25. Subdirección General de Movilidad Oficial."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "flotante": [
@@ -789,6 +801,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fletes": [
@@ -1141,6 +1159,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-27",
       "Artículo 27. Actividades de construcción naval."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-7",
+      "Artículo 7. Certificado de aptitud de medios flotantes."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de recuperación de costes."
     ]
   ],
   "flote": [
@@ -1973,6 +2003,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-47",
       "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-28",
+      "Artículo 28. Centros de valoración inicial y derivación"
     ]
   ],
   "flexibilizar": [
@@ -2089,6 +2125,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-23",
+      "Artículo 23. Alumnado con altas capacidades intelectual"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-9",
+      "Artículo 9. Actuaciones en relación con la Política Agr"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con altas capacidades intelectual"
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-5",
+      "Artículo 5. Flexibilización de la oferta formativa de t"
     ]
   ],
   "flexibilidad": [
@@ -2595,6 +2661,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-20",
       "Artículo 20. Flexibilidad del sistema de Análisis de Pe"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios de funcionamiento de la Inspecc"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios alternativos de solución de los conf"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "flexible": [
@@ -3059,6 +3143,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros órganos ejecutivos."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-11",
+      "Artículo 11. Revisión periódica del diseño de estructur"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
     ]
   ],
   "flora": [
@@ -3523,6 +3631,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación y cooperación en la aplicación"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "flagrante": [
@@ -5103,6 +5241,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
     ]
   ],
   "fletamento": [
@@ -5875,6 +6019,72 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Consecuencias de la solicitud indebida por "
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de eficiencia energética primero."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-19",
+      "Artículo 19. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-21",
+      "Artículo 21. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-2",
+      "Artículo 2. Flexibilización de requisitos de los centro"
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-3",
+      "Artículo 3. Flexibilización de requisitos de los espaci"
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-4",
+      "Artículo 4. Flexibilización de requisitos de los formad"
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-5",
+      "Artículo 5. Flexibilización de la oferta formativa de t"
     ]
   ],
   "flexibles": [
@@ -6081,6 +6291,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterio y directrices sobre la orientació"
     ]
   ],
   "fluye": [
@@ -6855,6 +7083,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
     ]
   ],
   "fluctuacion": [
@@ -7725,6 +7959,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title21",
       "art-10-11",
       "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas vulnerables."
     ]
   ],
   "fluyan": [

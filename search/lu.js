@@ -4737,6 +4737,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-31",
       "Artículo 31. Depósito de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "luchar": [

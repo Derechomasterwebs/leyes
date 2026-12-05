@@ -3741,6 +3741,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
     ]
   ],
   "rigen": [
@@ -5997,6 +6009,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "riego": [
@@ -7209,6 +7227,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Autorizaciones de uso de los elementos bási"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "rite": [
@@ -7487,6 +7511,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-43",
       "Artículo 43. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
     ]
   ],
   "riegos": [
@@ -7791,6 +7821,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-79",
+      "Artículo 79. Sustitución de los miembros del Ministerio"
     ]
   ],
   "rigurosa": [
@@ -8413,6 +8449,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación del Observatorio de la Sostenibili"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-46",
+      "Artículo 46. Conciencia informativa e investigaciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "riberas": [
@@ -9739,6 +9787,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
     ]
   ],
   "ritmos": [
@@ -9789,6 +9849,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-19",
+      "Artículo 19. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-11",
+      "Artículo 11. Horario."
     ]
   ],
   "rindan": [
@@ -10137,6 +10227,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "rinda": [
@@ -10289,6 +10385,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-16",
       "Artículo 16. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-40",
+      "Artículo 40. Prevención de riesgos laborales."
     ]
   ],
   "rina": [
@@ -10875,6 +10977,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-95",
       "Artículo 95. Reducciones fiscales especiales para las a"
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Observatorio."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión ejecutiva permanente."
     ]
   ],
   "rico": [
@@ -11243,6 +11357,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title25",
       "art-964",
       "Artículo 964."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-23",
+      "Artículo 23. Respeto por la historia y tradiciones del "
     ]
   ],
   "ricas": [
@@ -11837,6 +11957,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ]
+  ],
+  "risf": [
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
     ]
   ]
 };

@@ -313,6 +313,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-10",
       "Artículo 10. Alta de los sujetos obligados."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
     ]
   ],
   "dnsh": [
@@ -351,6 +357,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionalidades del Observatorio de la Sost"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-24",
+      "Artículo 24. Incumplimiento y reintegro."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
     ]
   ],
   "dns": [

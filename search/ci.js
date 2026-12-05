@@ -5521,6 +5521,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. Información sobre instituciones públicas d"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-27",
+      "Artículo 27. Reserva respecto del servicio."
     ]
   ],
   "circunstancia": [
@@ -10543,6 +10549,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-5",
       "Artículo 5. Ajustes."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "cincuenta": [
@@ -17401,6 +17419,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "ciclo": [
@@ -21539,6 +21563,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para la solicitud de las sust"
     ]
   ],
   "citara": [
@@ -22581,6 +22617,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title3",
+      "art-11",
+      "Artículo 11. Derecho a acceder a los acuartelamientos e"
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title5",
+      "art-15",
+      "Artículo 15. Derecho a la libre circulación por las dep"
     ]
   ],
   "circunscrita": [
@@ -22729,6 +22777,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-28",
       "Artículo 28. Disposición de Activos financieros del Fon"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-25",
+      "Artículo 25. Evaluación externa del centro docente mili"
     ]
   ],
   "citaciones": [
@@ -27955,6 +28009,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y criterios de concesión."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-10",
+      "Artículo 10. Revocación de condecoraciones."
     ]
   ],
   "cinegeticos": [
@@ -35519,6 +35585,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-7",
+      "Artículo 7. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
     ]
   ],
   "circos": [
@@ -36493,6 +36577,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-10",
+      "Artículo 10. Educación en Valores Cívicos y Éticos."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "circuito": [
@@ -36939,6 +37041,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
     ]
   ],
   "circunstanciada": [
@@ -37395,6 +37503,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title14",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización del seguro de responsabilidad"
     ]
   ],
   "cia": [
@@ -38211,6 +38325,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-18",
       "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
     ]
   ],
   "circulan": [
@@ -40771,6 +40891,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-22",
+      "Artículo 22. Papel de las partes interesadas e interfac"
     ]
   ],
   "cimentaciones": [
@@ -41149,6 +41281,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones para el acceso y la consulta."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-23",
+      "Artículo 23. Gestión de riesgos en el Esquema Nacional "
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-26",
+      "Artículo 26. Apoyo a la I+D+i en ciberseguridad 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-28",
+      "Artículo 28. Facultades para la aplicación del Esquema "
     ]
   ],
   "circulada": [
@@ -41495,6 +41657,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos y obligaciones de los usuarios de"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-30",
+      "Artículo 30. Parámetros de clasificación de los vehícul"
     ]
   ],
   "circunscriba": [
@@ -41841,6 +42015,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistema Español de Farmacovigilancia de me"
     ]
   ],
   "cin": [
@@ -42177,6 +42357,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "circundado": [
@@ -42717,6 +42903,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad."
     ]
   ],
   "ciomc": [
@@ -44165,6 +44357,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
     ]
   ],
   "citandose": [
@@ -44319,6 +44517,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-16",
+      "Artículo 16. Autoevaluación del centro docente militar."
     ]
   ],
   "cistierna": [
@@ -44545,6 +44749,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
     ]
   ],
   "ciclologistica": [
@@ -44877,6 +45087,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "ciberresiliencia": [
@@ -45175,6 +45397,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-59",
       "Artículo 59. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "cianobacterias": [
@@ -45183,6 +45411,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ciervos": [
@@ -45591,6 +45825,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-15",
       "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
     ]
   ],
   "cifradas": [
@@ -46283,6 +46523,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación e investigación de supuestas "
     ]
   ],
   "ciaim": [
@@ -46439,6 +46685,38 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibición de la circulación de vegetales"
+    ]
+  ],
+  "cidetma": [
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-8",
+      "Artículo 8. Remisión de las solicitudes a la Comisión I"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-9",
+      "Artículo 9. Aprobación de cambios de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-11",
+      "Artículo 11. Revisión periódica del diseño de estructur"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación de los procedimientos civiles d"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title4",
+      "art-23",
+      "Artículo 23. Interacción entre los cambios de espacio a"
     ]
   ]
 };

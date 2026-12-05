@@ -141,6 +141,18 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
     ]
   ],
   "923p": [

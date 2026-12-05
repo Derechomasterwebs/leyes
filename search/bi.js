@@ -2345,6 +2345,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-14",
       "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-4",
+      "Artículo 4. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestras."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-62",
+      "Artículo 62. Calificación de medicamento en fase de inv"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-64",
+      "Artículo 64. Procedimiento de autorización y resolución"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-66",
+      "Artículo 66. Modificación de la calificación de un medi"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-69",
+      "Artículo 69. Solicitud de autorización de ensayo clínic"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-70",
+      "Artículo 70. Procedimiento de autorización y resolución"
     ]
   ],
   "bilateral": [
@@ -3151,6 +3199,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades responsables de la liquidación de"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las pensiones reconocidas"
     ]
   ],
   "biodiversidad": [
@@ -4915,6 +4987,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-102",
+      "Artículo 102. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Procedimiento de registro simplificado"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quater. Procedimiento de registro simplific"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-68",
+      "Artículo 68. Autorización para la realización de un ens"
     ]
   ],
   "bilaterales": [
@@ -5691,6 +5811,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Acuerdos bilaterales de carácter administra"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación en el mercado de las instalac"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las pensiones reconocidas"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-26",
+      "Artículo 26. Actualización de las pensiones reconocidas"
     ]
   ],
   "biologicas": [
@@ -6173,6 +6329,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "billete": [
@@ -6487,6 +6649,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-53",
       "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
     ]
   ],
   "billetes": [
@@ -7065,6 +7245,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-54",
       "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad de las medidas de apoyo."
     ]
   ],
   "bienal": [
@@ -10263,6 +10455,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Misión y fines."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
     ]
   ],
   "biometricos": [
@@ -11107,6 +11305,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia a juicios, vistas y comparecenc"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-118",
+      "Artículo 118. Derechos profesionales."
     ]
   ],
   "biotecnologia": [
@@ -11829,6 +12039,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
     ]
   ],
   "bibliografia": [
@@ -11879,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-57",
       "Artículo 57. Procedimiento de registro simplificado esp"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los titulares de las autor"
     ]
   ],
   "bibliotecaria": [
@@ -13093,6 +13321,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitación del precio máximo de venta de l"
     ]
   ],
   "biotecnologias": [
@@ -13935,6 +14169,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-16",
+      "Artículo 16. Uso de biocidas (desinfectantes)."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title6",
+      "art-18",
+      "Artículo 18. Formación del personal."
     ]
   ],
   "biomedica": [
@@ -14039,6 +14291,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-5516",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-14-2007-de-3-de-juli",
+      "Artículo segundo. Modificación de la Ley 14/2007, de 3 "
     ]
   ],
   "bilingue": [
@@ -14225,6 +14483,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-28",
       "Artículo 28. Información sobre el estado de la reutiliz"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "biografia": [
@@ -14325,6 +14589,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de diversificación curricular."
     ]
   ],
   "biopsicosocial": [
@@ -16099,6 +16381,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-30",
       "Artículo 30. Infracciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biocidal": [
@@ -16929,6 +17217,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de la revisión excepcional d"
     ]
   ],
   "biscarrues": [
@@ -17054,6 +17348,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
   "binomial": [
     [
       "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -17259,6 +17559,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
     ]
   ],
   "bisexual": [
@@ -17311,6 +17617,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ]
+  ],
+  "biodispersantes": [
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
+    ]
+  ],
+  "biocapa": [
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "biofilm": [
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

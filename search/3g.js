@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["3g"] = {
       "title6",
       "art-23",
       "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

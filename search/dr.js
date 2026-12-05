@@ -1303,6 +1303,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades docentes del Cuerpo de Profe"
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción del profesorado actual."
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de materias en las enseñanzas de"
     ]
   ],
   "drenajes": [

@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title4",
       "art-80",
       "Artículo 80. Concesión de un suplemento de crédito para"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-24",
+      "Artículo 24. Financiación de las medidas de apoyo al se"
     ]
   ]
 };

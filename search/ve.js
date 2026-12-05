@@ -11199,6 +11199,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-66",
+      "Artículo 66. Fiscales víctimas de violencia de género."
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "vendran": [
@@ -17345,6 +17375,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Experiencia."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-20",
+      "Artículo 20. Componentes de interoperabilidad."
     ]
   ],
   "veterinarios": [
@@ -24711,6 +24747,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación de los procedimientos civiles d"
     ]
   ],
   "ventas": [
@@ -26029,6 +26071,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-48",
       "Artículo 48. De la aportación de los colegios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-102",
+      "Artículo 102. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones del operador del pu"
     ]
   ],
   "veintidos": [
@@ -26661,6 +26721,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
       "Artículo único. Modificación de la Ley 14/2011, de 1 de"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
     ]
   ],
   "verificara": [
@@ -29321,6 +29393,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
       "Artículo único. Modificación de la Ley 14/2011, de 1 de"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 49/1960, de 21 de ju"
     ]
   ],
   "vencido": [
@@ -31253,6 +31331,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
     ]
   ],
   "veintisiete": [
@@ -32373,6 +32457,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
       "Artículo único. Modificación de la Ley 14/2011, de 1 de"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
     ]
   ],
   "ventilacion": [
@@ -33421,6 +33511,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Realización de los controles."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-22",
+      "Artículo 22. Papel de las partes interesadas e interfac"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-38",
+      "Artículo 38. Transparencia, comunicación e información "
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-29",
+      "Artículo 29. Toma de posesión y juramento o promesa."
     ]
   ],
   "vela": [
@@ -34673,6 +34781,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vecinos": [
@@ -35203,6 +35317,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes conjuntos de recepción y manipulaci"
     ]
   ],
   "vegueria": [
@@ -37669,6 +37789,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "verdadera": [
@@ -37911,6 +38037,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Honor."
     ]
   ],
   "vencimientos": [
@@ -40685,6 +40817,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-8",
+      "Artículo 8. Actualización de las pensiones del extingui"
     ]
   ],
   "ventajas": [
@@ -41775,6 +41919,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "verbalmente": [
@@ -42981,6 +43131,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-83",
+      "Artículo 83. Declaración y efectos de situación de serv"
     ]
   ],
   "verificables": [
@@ -43791,6 +43959,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-1",
+      "Artículo 1. Exención de la obligación de cotizar a favo"
     ]
   ],
   "velarse": [
@@ -49977,6 +50151,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-30",
       "Artículo 30. Jornada, horario, vacaciones, permisos, li"
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title4",
+      "art-14",
+      "Artículo 14. Normas sobre el uso del crédito de tiempo."
     ]
   ],
   "versan": [
@@ -50191,6 +50371,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Vestuario del personal de la Red de Parques"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-16",
+      "Artículo 16. Actuaciones."
     ]
   ],
   "verificarlos": [
@@ -50607,6 +50799,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-40",
       "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de las garantías financieras a "
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-9",
+      "Artículo 9. Vigencia de las garantías financieras y com"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
     ]
   ],
   "veintinueve": [
@@ -51699,6 +51909,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-26",
       "Artículo 26. Resolución."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-167",
+      "Artículo 167. Diligencias informativas."
     ]
   ],
   "venida": [
@@ -51975,6 +52191,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-131",
       "Artículo 131"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-4",
+      "Artículo 4. De las medidas de prevención y respuesta fr"
     ]
   ],
   "versaran": [
@@ -52805,6 +53027,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-16",
       "Artículo 16. Donación de alimentos."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "venza": [
@@ -52921,6 +53155,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Anotación de la nueva periodicidad de inspe"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades beneficiarias y requisitos."
     ]
   ],
   "vecindario": [
@@ -53571,6 +53811,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-14",
       "Artículo 14. Ajuste por el Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-16",
+      "Artículo 16. Notificación previa de desechos de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de notificaciones."
     ]
   ],
   "vertebracion": [
@@ -53687,6 +53945,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-33",
       "Artículo 33. Principios fundamentales del sistema de va"
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y criterios aplicables para la d"
     ]
   ],
   "velando": [
@@ -54265,6 +54529,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-18",
       "Artículo 18. Competencias y facultades de la Comisión D"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-148",
+      "Artículo 148. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-46",
+      "Artículo 46. Conciencia informativa e investigaciones."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-15",
+      "Artículo 15. Reglas para el llamamiento forzoso."
     ]
   ],
   "verdadero": [
@@ -54387,6 +54675,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-216",
       "Artículo 216."
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades en la práctica de la nota ma"
     ]
   ],
   "verificando": [
@@ -55879,6 +56173,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-8",
+      "Artículo 8. Actualización de las pensiones del extingui"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-13",
+      "Artículo 13. Actualización de las pensiones del extingu"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las pensiones reconocidas"
     ]
   ],
   "veda": [
@@ -56923,6 +57241,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-26",
       "Artículo 26. Derechos y obligaciones de los productores"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-9",
+      "Artículo 9. Vigencia de las garantías financieras y com"
     ]
   ],
   "vende": [
@@ -57169,6 +57493,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
     ]
   ],
   "ventanas": [
@@ -57817,6 +58147,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-40",
       "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de las garantías."
     ]
   ],
   "veterinaria": [
@@ -60909,6 +61245,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-21",
       "Artículo 21. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-12",
+      "Artículo 12. Organismos notificados."
     ]
   ],
   "ventruda": [
@@ -61919,6 +62261,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-45",
+      "Artículo 45. Trato a personas detenidas o bajo custodia"
     ]
   ],
   "velamen": [
@@ -63119,6 +63467,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas vulnerables."
     ]
   ],
   "veal316": [
@@ -63625,6 +63979,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-28",
+      "Artículo 28. Corrección en el uso del uniforme."
     ]
   ],
   "vendiere": [
@@ -64311,6 +64671,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ]
 };

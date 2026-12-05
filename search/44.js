@@ -237,6 +237,24 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
     ]
   ]
 };

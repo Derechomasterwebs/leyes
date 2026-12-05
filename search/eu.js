@@ -5887,6 +5887,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
   ],
   "euromediterranea": [
@@ -5921,6 +5933,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros órganos ejecutivos."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
     ]
   ],
   "eurorregion": [
@@ -6191,6 +6209,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-6",
+      "Artículo 6. Compatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
     ]
   ],
   "eurogrupo": [
@@ -6597,6 +6633,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "europaea": [
@@ -6907,6 +6949,66 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-26",
       "Artículo 26. Decisión en relación con el conflicto de j"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-73",
+      "Artículo 73. Comisión de servicio en órganos que no for"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-82",
+      "Artículo 82. Servicios especiales."
+    ]
+  ],
+  "euforgen": [
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-4",
+      "Artículo 4. Redes de unidades de conservación genética "
+    ]
+  ],
+  "eutrofizacion": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "eutrofizadas": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ]
+  ],
+  "eutrofico": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ]
+  ],
+  "eutrofizarse": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ]
+  ],
+  "eutanasicos": [
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestras."
     ]
   ]
 };

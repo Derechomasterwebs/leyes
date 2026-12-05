@@ -7309,6 +7309,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-16",
       "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title7",
+      "art-19",
+      "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "ampararse": [
@@ -7871,6 +7883,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-101",
+      "Artículo 101. Permiso por acogimiento, guarda con fines"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-102",
+      "Artículo 102. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2022-2977",
+      "title2",
+      "art-2",
+      "Artículo 2. Concesión de una ampliación de crédito dest"
     ]
   ],
   "ambientales": [
@@ -14409,6 +14451,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Evaluación previa de las solicitudes."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho de acceso a la información."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación de la documentación técnica y e"
     ]
   ],
   "amortizacion": [
@@ -17449,6 +17503,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-53",
       "Artículo 53. Vigilancia e Inspección."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de las garantías financieras a "
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la fianza."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-7",
+      "Artículo 7. Importe de la fianza y su actualización."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes de recepción y manipulación de dese"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de recuperación de costes."
     ]
   ],
   "amplio": [
@@ -18427,6 +18517,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-21",
+      "Artículo 21. Ampliación de la línea de financiación est"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-22",
+      "Artículo 22. Ampliación de la línea de financiación est"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "amplie": [
@@ -20151,6 +20265,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2022-2977",
+      "title2",
+      "art-2",
+      "Artículo 2. Concesión de una ampliación de crédito dest"
     ]
   ],
   "amenazados": [
@@ -20291,6 +20417,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Análisis de riesgo y zonificación del terri"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
     ]
   ],
   "amojonamiento": [
@@ -20849,6 +20981,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-15",
+      "Artículo 15. Exención del canon de regulación y de la t"
     ]
   ],
   "amateur": [
@@ -21291,6 +21435,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-70",
       "Artículo 70. Cancelación de la anotación de las sancion"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-14",
+      "Artículo 14. Sanciones."
     ]
   ],
   "amparada": [
@@ -22143,6 +22293,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-22",
+      "Artículo 22. Autorización de la información contenida e"
     ]
   ],
   "amplios": [
@@ -22223,6 +22379,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
     ]
   ],
   "ambulatorio": [
@@ -22899,6 +23061,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "aminoradas": [
@@ -23341,6 +23509,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-60",
       "Artículo 60. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-1",
+      "Artículo 1. Fondo de compensación y naturaleza."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos económicos."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión de Seguimiento de las compensacion"
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title2",
+      "art-6",
+      "Artículo 6. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title3",
+      "art-8",
+      "Artículo 8. Particularidades del procedimiento."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title3",
+      "art-9",
+      "Artículo 9. Recursos administrativos."
     ]
   ],
   "amenazadas": [
@@ -23613,6 +23823,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "america": [
@@ -24861,6 +25101,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones para el acceso y la consulta."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-7",
+      "Artículo 7. Análisis de riesgos por los suministradores"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-8",
+      "Artículo 8. Análisis de riesgos por los usuarios corpor"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-9",
+      "Artículo 9. Factores de riesgo a analizar por los sujet"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitorización y desafección de las unidade"
     ]
   ],
   "amparan": [
@@ -24947,6 +25229,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-15",
+      "Artículo 15. Exención del canon de regulación y de la t"
     ]
   ],
   "amigable": [
@@ -25303,6 +25591,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title2",
+      "art-2",
+      "Artículo 2. Aplazamiento en el ingreso de cuotas de la "
     ]
   ],
   "amortizando": [
@@ -26701,6 +26995,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento."
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades en la práctica de la nota ma"
     ]
   ],
   "amansado": [

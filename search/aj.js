@@ -6011,6 +6011,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ajusta": [
@@ -9639,6 +9645,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-12",
+      "Artículo 12. Segunda fase de evaluación de las solicitu"
     ]
   ],
   "ajustandose": [
@@ -10139,6 +10151,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios generales."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "ajusten": [
@@ -12461,6 +12485,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-49",
       "Artículo 49. Adecuación de documentos a la mención regi"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de la fianza constituida en la "
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización del seguro de responsabilidad"
     ]
   ],
   "ajeno": [
@@ -12949,6 +12985,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-13",
       "Artículo 13. Inicio del procedimiento de queja."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "ajuar": [

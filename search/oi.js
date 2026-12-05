@@ -1791,6 +1791,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-8",
       "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-173",
+      "Artículo 173. Suspensión cautelar."
     ]
   ],
   "oidos": [
@@ -2489,6 +2495,30 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-14",
       "Artículo 14. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-74",
+      "Artículo 74. Destacamentos temporales."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnado con necesidades educativas especi"
     ]
   ],
   "oidas": [
@@ -3229,6 +3259,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a exponer anuncios o comunicaciones"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-10",
+      "Artículo 10. Informe de situación."
     ]
   ],
   "oicvm": [
@@ -3805,6 +3847,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-26",
       "Artículo 26. Decisión en relación con el conflicto de j"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de nombramiento."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-73",
+      "Artículo 73. Comisión de servicio en órganos que no for"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-39",
+      "Artículo 39. Tramitación del cese."
     ]
   ],
   "oiran": [

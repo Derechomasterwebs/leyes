@@ -177,6 +177,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "iberico": [
@@ -347,6 +353,30 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title10",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuantía unitaria del aj"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de fijación de precio del mer"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-12",
+      "Artículo 12. Supervisión del mecanismo de ajuste de los"
     ]
   ],
   "ibericas": [
@@ -659,6 +689,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "ibc": [
@@ -965,6 +1007,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Observatorio."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión ejecutiva permanente."
     ]
   ],
   "iberoamericana": [

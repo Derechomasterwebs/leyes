@@ -945,6 +945,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-54",
+      "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-60",
+      "Artículo 60. Solicitudes."
     ]
   ],
   "ira": [
@@ -2827,6 +2851,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-9",
       "Artículo 9"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-148",
+      "Artículo 148. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-8",
+      "Artículo 8. Potestad disciplinaria."
     ]
   ],
   "irregulares": [
@@ -4439,6 +4475,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-63",
       "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos referentes a la infraestructura"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y ordenación."
     ]
   ],
   "irrevocable": [
@@ -4801,6 +4849,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-66",
       "Artículo 66. Impugnación de los actos y resoluciones de"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "irrelevante": [
@@ -5507,6 +5561,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-45",
+      "Artículo 45. Nombramientos y plazos posesorios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-68",
+      "Artículo 68. Carácter de los destinos."
     ]
   ],
   "irrelevantes": [
@@ -5793,6 +5859,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "irrogase": [
@@ -5895,6 +5967,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones específicas en relación con lo"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-106",
+      "Artículo 106. Permiso por enfermedad."
     ]
   ],
   "irr": [

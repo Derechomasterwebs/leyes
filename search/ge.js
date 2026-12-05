@@ -9153,6 +9153,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación del Observatorio de la Sostenibili"
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-1",
+      "Artículo 1. Fondo de compensación y naturaleza."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-26",
+      "Artículo 26. Lista de reserva general."
     ]
   ],
   "genere": [
@@ -10013,6 +10031,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-18",
+      "Artículo 18. Objeto del aseguramiento interno de la cal"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-6",
+      "Artículo 6. Límite de ingresos y otros requisitos."
     ]
   ],
   "gerentes": [
@@ -15615,6 +15651,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen del traslado temporal."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
     ]
   ],
   "geografico": [
@@ -17389,6 +17443,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "genetica": [
@@ -17883,6 +17967,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-4",
+      "Artículo 4. Redes de unidades de conservación genética "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro y Catálogo nacionales de unidades "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitorización y desafección de las unidade"
     ]
   ],
   "genealogico": [
@@ -19275,6 +19401,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de recuperación de costes."
     ]
   ],
   "generador": [
@@ -20633,6 +20771,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-35",
       "Artículo 35. Obligaciones de los productores."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de remisión de información."
     ]
   ],
   "generan": [
@@ -21083,6 +21245,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "articulo-veintinueve-situaciones-de-los-funcionarios",
       "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-84",
+      "Artículo 84. Excedencia voluntaria."
     ]
   ],
   "gestora": [
@@ -23307,6 +23475,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-15",
+      "Artículo 15. Evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación."
     ]
   ],
   "generada": [
@@ -25977,6 +26157,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Red 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generaus": [
@@ -26221,6 +26407,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-24",
       "Artículo 24. Mención “natural” en el etiquetado de los "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-69",
+      "Artículo 69. Solicitud de autorización de ensayo clínic"
     ]
   ],
   "gestoras": [
@@ -28141,6 +28345,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y actuaciones."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "generadoras": [
@@ -28837,6 +29053,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones de las Direcciones Territoriales"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-16",
+      "Artículo 16. Actuaciones."
     ]
   ],
   "generica": [
@@ -29391,6 +29613,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-41",
       "Artículo 41. Ejecución de obligaciones de hacer, no hac"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "generalmente": [
@@ -30703,6 +30931,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento del acceso y la consulta."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "generico": [
@@ -31155,6 +31389,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "geotecnico": [
@@ -31773,6 +32013,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las Oficinas de Transferencia "
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-13",
+      "Artículo 13. Precio final del mercado peninsular y de l"
     ]
   ],
   "gerencia": [
@@ -33705,6 +33951,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-7",
+      "Artículo 7. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-10",
+      "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-22",
+      "Artículo 22. Autorización de la información contenida e"
     ]
   ],
   "gestacion": [
@@ -34303,6 +34585,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-28",
       "Artículo 28. Gestión de servicios comunes."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de recuperación de costes."
     ]
   ],
   "geograficamente": [
@@ -34395,6 +34683,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "genital": [
@@ -34791,6 +35085,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "gerencias": [
@@ -35411,6 +35711,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-68",
+      "Artículo 68. Carácter de los destinos."
     ]
   ],
   "generaria": [
@@ -35737,6 +36043,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-44",
       "Artículo 44. Medidas en el ámbito registral."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas vulnerables."
     ]
   ],
   "generaliza": [
@@ -35939,6 +36251,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de diversificación curricular."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "geofisicos": [
@@ -37053,6 +37389,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
     ]
   ],
   "generarse": [
@@ -37205,6 +37547,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generaron": [
@@ -37785,6 +38133,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Supuestos de subsanación."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-8",
+      "Artículo 8. Discrepancias en la clasificación de los ve"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-47",
+      "Artículo 47. Supervisión."
     ]
   ],
   "germenes": [
@@ -38089,6 +38449,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "gestionarlos": [
@@ -38633,6 +38999,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "geologia": [
@@ -38689,6 +39061,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de diversificación curricular."
     ]
   ],
   "ged": [
@@ -38845,6 +39235,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "gerontologica": [
@@ -39351,6 +39747,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-4",
+      "Artículo 4. Redes de unidades de conservación genética "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro y Catálogo nacionales de unidades "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
     ]
   ],
   "geoespaciales": [
@@ -40885,6 +41347,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generation": [
@@ -40905,6 +41373,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-28",
       "Artículo 28. Objeto."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-23",
+      "Artículo 23. Publicidad de las subvenciones."
     ]
   ],
   "gestalgar": [
@@ -41251,6 +41731,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "generacional": [
@@ -41631,6 +42141,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
     ]
   ],
   "genealidad": [

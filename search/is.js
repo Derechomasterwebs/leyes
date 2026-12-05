@@ -1409,6 +1409,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-76",
       "Artículo 76. Estimación del promedio anual de la concen"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-11",
+      "Artículo 11. Muestreo y puntos de muestreo de los Plane"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-30",
+      "Artículo 30. Parámetros de clasificación de los vehícul"
     ]
   ],
   "isla": [
@@ -2203,6 +2227,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-98",
       "Artículo 98. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-25",
+      "Artículo 25. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-27",
+      "Artículo 27. Prórroga de aplazamiento del pago de cuota"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del Real Decreto-ley 20/2021,"
     ]
   ],
   "islenos": [
@@ -3677,6 +3725,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-47",
       "Artículo 47. Establecimiento obligatorio del sistema de"
+    ]
+  ],
+  "isotopicas": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ]
 };

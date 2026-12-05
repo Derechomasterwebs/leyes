@@ -205,6 +205,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title8",
       "art-76",
       "Artículo 76. Estimación del promedio anual de la concen"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-11",
+      "Artículo 11. Muestreo y puntos de muestreo de los Plane"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
     ]
   ],
   "iet": [
@@ -273,6 +285,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-12",
       "Artículo 12. Estimación del precio de los combustibles "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitación del precio máximo de venta de l"
     ]
   ],
   "ie2004": [

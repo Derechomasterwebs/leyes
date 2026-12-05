@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "smn": [

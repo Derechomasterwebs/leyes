@@ -1619,6 +1619,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinaciones entre los principales actor"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "ruct": [
@@ -1944,6 +1962,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2022-12508",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2022-1275",
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
@@ -3899,6 +3923,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-27",
       "Artículo 27. Retracto."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title3",
+      "art-5",
+      "Artículo 5. Exención del Impuesto sobre Bienes Inmueble"
     ]
   ],
   "rusticos": [
@@ -5183,6 +5213,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-10",
       "Artículo 10. Publicidad de las restricciones operativas"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title4",
+      "art-24",
+      "Artículo 24. Coordinación con otros instrumentos de car"
     ]
   ],
   "rumores": [
@@ -5388,6 +5424,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-2852",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -5879,6 +5921,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-59",
       "Artículo 59. Línea de ayudas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "rubricara": [
@@ -6463,6 +6511,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-19",
       "Artículo 19. Actuaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
     ]
   ],
   "ruices": [

@@ -619,6 +619,36 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 6/2022, d"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-27",
+      "Artículo 27. Prórroga de aplazamiento del pago de cuota"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades en la práctica de la nota ma"
     ]
   ],
   "ucranianas": [

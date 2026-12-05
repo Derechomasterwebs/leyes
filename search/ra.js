@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-38",
       "Artículo 38. Superación de los límites de dosis."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title6",
+      "art-42",
+      "Artículo 42. Obligaciones."
     ]
   ],
   "razon": [
@@ -3369,6 +3375,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Emisiones radioeléctricas."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
     ]
   ],
   "radioelectronico": [
@@ -6391,6 +6409,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-12",
+      "Artículo 12. Igualdad y no discriminación."
     ]
   ],
   "raciales": [
@@ -9689,6 +9713,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-12",
       "Artículo 12. Estructura."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
     ]
   ],
   "razonable": [
@@ -18133,6 +18163,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-26",
       "Artículo 26. Deporte, actividad física y educación depo"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas de Convivencia."
     ]
   ],
   "racional": [
@@ -19923,6 +19959,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
     ]
   ],
   "ratificadas": [
@@ -20859,6 +20901,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-14",
       "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación ambiental."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-176",
+      "Artículo 176. Propuesta de resolución."
     ]
   ],
   "ratio": [
@@ -21397,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales de actuación."
     ]
   ],
   "rangos": [
@@ -21899,6 +21959,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Control oficial del cumplimiento de la norm"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
     ]
   ],
   "racionalizar": [
@@ -22039,6 +22111,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "articulo-veintiocho-racionalizacion-de-las-plantillas-de-per",
       "Artículo veintiocho. Racionalización de las plantillas "
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-12",
+      "Artículo 12. Medidas administrativas excepcionales."
     ]
   ],
   "ramos": [
@@ -24467,6 +24545,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-61",
       "Artículo 61. Cooperación entre Administraciones Pública"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-16",
+      "Artículo 16. Subordinación."
     ]
   ],
   "racionales": [
@@ -24871,6 +24955,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-164",
+      "Artículo 164. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-173",
+      "Artículo 173. Suspensión cautelar."
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades en la práctica de la nota ma"
     ]
   ],
   "razonar": [
@@ -25147,6 +25249,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-51",
       "Artículo 51. Normas técnicas y de seguridad de las inst"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-26",
+      "Artículo 26. Eficacia y eficiencia."
     ]
   ],
   "radica": [
@@ -27915,6 +28023,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-39",
+      "Artículo 39. Obligaciones de los profesionales sanitari"
     ]
   ],
   "racionalmente": [
@@ -28145,6 +28259,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-36",
       "Artículo 36. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Valor."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-43",
+      "Artículo 43. Empleo de la fuerza."
     ]
   ],
   "ratificando": [
@@ -29099,6 +29225,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-4",
+      "Artículo 4. De las medidas de prevención y respuesta fr"
     ]
   ],
   "radiactivos": [
@@ -29967,6 +30099,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-115",
       "Artículo 115. Necesidad de autorización."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
     ]
   ],
   "radiaciones": [
@@ -31557,6 +31695,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-22",
       "Artículo 22. Información sobre las Enfermedades Raras."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "radioactivas": [
@@ -32689,6 +32833,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "rasantes": [
@@ -34433,6 +34583,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "ratificandola": [
@@ -35249,6 +35405,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-56",
       "Artículo 56. Juicios rápidos y juicios por delitos leve"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-4",
+      "Artículo 4. Disponibilidad de instalaciones portuarias "
     ]
   ],
   "radiofonicas": [
@@ -35457,6 +35619,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión, cambio de categ"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "radicase": [
@@ -36701,6 +36869,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "radiofarmaco": [
@@ -37325,6 +37499,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido y características del derecho mo"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-14",
+      "Artículo 14. Exención del Plan de recepción y manipulac"
     ]
   ],
   "radiodifusora": [
@@ -38267,6 +38447,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Resultado de las actuaciones de control."
+    ]
+  ],
+  "ratificarlo": [
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
+    ]
+  ],
+  "raee": [
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ]
 };

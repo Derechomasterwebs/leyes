@@ -7219,6 +7219,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-16",
+      "Artículo 16. Notificación previa de desechos de buques."
     ]
   ],
   "medidas": [
@@ -34499,6 +34505,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-77",
       "Artículo 77. Derivación judicial a mediación o a otros "
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimiento y funciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-33",
+      "Artículo 33. Procedimiento de mediación."
     ]
   ],
   "mejorara": [
@@ -39291,6 +39309,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-6",
+      "Artículo 6. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "meces": [
@@ -39515,6 +39551,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del Marco Español de Cualificaci"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-5",
+      "Artículo 5. Correspondencias con el Marco Español de Cu"
     ]
   ],
   "medira": [
@@ -39957,6 +40011,60 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Bienes y servicios de carácter educativo."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias clave y Perfil de salida del "
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-19",
+      "Artículo 19. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-21",
+      "Artículo 21. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
     ]
   ],
   "memorias": [
@@ -40709,6 +40817,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-22",
       "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "merezcan": [
@@ -40849,6 +40963,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-10",
       "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title7",
+      "art-19",
+      "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-154",
+      "Artículo 154. Competencia."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-13",
+      "Artículo 13. Resultados e informe de evaluación."
     ]
   ],
   "mediacion": [
@@ -49311,6 +49443,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-40",
+      "Artículo 40. Rehabilitación en el supuesto de jubilació"
     ]
   ],
   "meteorologicos": [
@@ -52167,6 +52305,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-29",
       "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "medicos": [
@@ -54567,6 +54711,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivo."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-32",
+      "Artículo 32. Cuidado de la salud."
     ]
   ],
   "metropolitanas": [
@@ -56175,6 +56337,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-62",
       "Artículo 62. Evacuación de efluentes radiactivos y resi"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "meteorologia": [
@@ -56647,6 +56821,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-30",
+      "Artículo 30. Parámetros de clasificación de los vehícul"
     ]
   ],
   "metodologias": [
@@ -59795,6 +59975,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Vigilancia continua y reevaluación periódi"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterio y directrices sobre el análisis y"
     ]
   ],
   "menoscabar": [
@@ -60019,6 +60205,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Actos de denigración."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title3",
+      "art-11",
+      "Artículo 11. Derecho a acceder a los acuartelamientos e"
     ]
   ],
   "meramente": [
@@ -61965,6 +62157,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. Bienes y servicios de carácter financiero,"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimiento y funciones."
     ]
   ],
   "metricas": [
@@ -62635,6 +62833,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-35",
       "Artículo 35. Estimaciones especiales de dosis."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title6",
+      "art-18",
+      "Artículo 18. Formación del personal."
     ]
   ],
   "metro": [
@@ -63219,6 +63423,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-66",
       "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones en relación con el coste del a"
     ]
   ],
   "merezca": [
@@ -64215,6 +64425,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-48",
       "Artículo 48. Afectación de los recursos."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-7",
+      "Artículo 7. Afectación de los recursos."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
     ]
   ],
   "mencionaran": [
@@ -64879,6 +65101,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Situación y utilización de los elementos d"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "metalico": [
@@ -65610,6 +65838,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-2852",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -66993,6 +67227,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Validez de las licencias y habilitaciones e"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
     ]
   ],
   "mentalmente": [
@@ -67201,6 +67441,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "mecenazgo": [
@@ -68027,6 +68273,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-84",
       "Artículo 84. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-33",
+      "Artículo 33. Renuncia a la carrera fiscal."
     ]
   ],
   "mentales": [
@@ -68331,6 +68583,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "medicinales": [
@@ -68543,6 +68801,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Procedimiento de registro simplificado"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización de comercialización."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-33",
+      "Artículo 33. Etiquetado y prospecto."
     ]
   ],
   "metodologica": [
@@ -69051,6 +69339,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Análisis territorial."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
     ]
   ],
   "menguadas": [
@@ -69869,6 +70163,84 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-54",
       "Artículo 54. Uniforme e insignias."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-la-medalla-y-la-",
+      "Artículo único. Aprobación del Reglamento de la Medalla"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de Medalla al Mérito en el Trabajo"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades y categorías."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y criterios de concesión."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos competentes para su concesión."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión de la medalla y "
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-8",
+      "Artículo 8. Periodicidad e imposición de la condecoraci"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-10",
+      "Artículo 10. Revocación de condecoraciones."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-12",
+      "Artículo 12. Efectos de la revocación."
     ]
   ],
   "merecer": [
@@ -69925,6 +70297,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title14",
       "art-316",
       "Artículo 316."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-23",
+      "Artículo 23. Clases de recompensas, prohibición específ"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-149",
+      "Artículo 149. Concurrencia de responsabilidad penal y d"
     ]
   ],
   "merecen": [
@@ -69981,6 +70365,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-138",
       "Artículo 138"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-22",
+      "Artículo 22. Espíritu de Cuerpo y compañerismo."
     ]
   ],
   "mensualidad": [
@@ -70691,6 +71081,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-82",
       "Artículo 82. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-27",
+      "Artículo 27. Prórroga de aplazamiento del pago de cuota"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title2",
+      "art-2",
+      "Artículo 2. Aplazamiento en el ingreso de cuotas de la "
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-3",
+      "Artículo 3. Importe de la actualización."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la actualización de las pensio"
     ]
   ],
   "mediadora": [
@@ -71001,6 +71415,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "menoscabe": [
@@ -71171,6 +71597,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-84",
+      "Artículo 84. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-126",
+      "Artículo 126. Requisitos generales de compatibilidad."
     ]
   ],
   "merman": [
@@ -71797,6 +72241,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación ambiental."
     ]
   ],
   "medibles": [
@@ -72581,6 +73037,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Punto de Contacto Nacional."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quater. Procedimiento de registro simplific"
     ]
   ],
   "mejorando": [
@@ -72763,6 +73243,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mejoraran": [
@@ -72929,6 +73415,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "metas": [
@@ -73153,6 +73645,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
     ]
   ],
   "mediatica": [
@@ -74077,6 +74575,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-14",
       "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
     ]
   ],
   "medicas": [
@@ -74811,6 +75315,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-27",
+      "Artículo 27. Asignación de recursos."
     ]
   ],
   "megavatios": [
@@ -76179,6 +76689,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización de comercialización."
     ]
   ],
   "mezcla": [
@@ -76919,6 +77441,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Comunicación de transacciones con particul"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitación del precio máximo de venta de l"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "metalurgicos": [
@@ -77097,6 +77637,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-34",
       "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "metal": [
@@ -77267,6 +77813,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "megavatio": [
@@ -77699,6 +78251,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-156",
+      "Artículo 156. Extinción de la responsabilidad disciplin"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "menoscabara": [
@@ -78049,6 +78613,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-17",
       "Artículo 17. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "metodologico": [
@@ -78755,6 +79325,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-15",
       "Artículo 15. Expedición y homologación del Certificado "
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de las entidades beneficiarias"
     ]
   ],
   "mejorarla": [
@@ -79049,6 +79625,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-29",
       "Artículo 29. Efectos de los títulos."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "memora": [
@@ -79515,6 +80097,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones del operador del pu"
     ]
   ],
   "metrologica": [
@@ -80683,6 +81271,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mercator": [
@@ -81019,6 +81613,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-135",
       "Artículo 135. Palomas mensajeras y las cestas en que ve"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
     ]
   ],
   "metraje": [
@@ -81299,6 +81899,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "mejoradas": [
@@ -82025,6 +82631,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "menus": [
@@ -82393,6 +83005,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "metabolica": [
@@ -83603,6 +84221,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-106",
       "Artículo 106. Rótulos o carteles de actividades mercant"
+    ],
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades en la práctica de la nota ma"
     ]
   ],
   "mermadas": [
@@ -84577,6 +85201,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación e investigación de supuestas "
     ]
   ],
   "merr": [
@@ -84803,6 +85433,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "melanomas": [
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
+    ]
+  ],
+  "measures": [
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ]
+  ],
+  "mezclandolas": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

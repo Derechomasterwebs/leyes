@@ -2021,6 +2021,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-15",
       "Artículo 15. Expedición y homologación del Certificado "
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "nacional": [
@@ -5371,6 +5377,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales de prestación de línea"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación e investigación de supuestas "
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-16",
+      "Artículo 16. Notificación previa de desechos de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "navales": [
@@ -8061,6 +8085,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "naval": [
@@ -8408,6 +8438,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
     ],
     [
       "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -11489,6 +11525,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Art. 5. Nacimiento del derecho."
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
     ]
   ],
   "navidad": [
@@ -12097,6 +12139,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Reducción del precio del Pase Interrail par"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
     ]
   ],
   "nacion": [
@@ -14301,6 +14349,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las demás unidades de la estr"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
     ]
   ],
   "navarra": [
@@ -17943,6 +18009,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-69",
+      "Artículo 69. Solicitud de autorización de ensayo clínic"
     ]
   ],
   "nacen": [
@@ -18267,6 +18345,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
     ]
   ],
   "nafo": [
@@ -19467,6 +19557,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalización de la formación militar."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "navios": [

@@ -4925,6 +4925,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-39",
       "Artículo 39. Actuaciones ante la puesta en marcha de un"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de las organizaciones de pro"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-7",
+      "Artículo 7. Asociaciones de organizaciones de productor"
     ]
   ],
   "situadas": [
@@ -18201,6 +18219,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-17",
+      "Artículo 17. Respeto y consideración a la pluralidad cu"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas de Convivencia."
     ]
   ],
   "situarse": [
@@ -20605,6 +20635,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "silvestres": [
@@ -21231,6 +21291,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
     ]
   ],
   "silencio": [
@@ -23799,6 +23889,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y ordenación."
     ]
   ],
   "siglas": [
@@ -24329,6 +24425,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "simultanea": [
@@ -25641,6 +25749,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Revocación de la licencia."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de la Inspección Fiscal."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitorización y desafección de las unidade"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos del procedimiento de autorización"
     ]
   ],
   "sincronicas": [
@@ -26449,6 +26575,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7311",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-23-2011-de-29-de-julio",
+      "Artículo único. Modificación de la Ley 23/2011, de 29 d"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación e investigación de supuestas "
     ]
   ],
   "siguiendo": [
@@ -30761,6 +30899,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección de datos."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-27",
+      "Artículo 27. Reserva respecto del servicio."
     ]
   ],
   "simultanearse": [
@@ -32105,6 +32249,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-94",
       "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title3",
+      "art-4",
+      "Artículo 4. Reducción en 2021 del rendimiento neto calc"
     ]
   ],
   "simultaneo": [
@@ -32761,6 +32911,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-56",
       "Artículo 56. Suministro simultáneo de oxígeno normobári"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-84",
+      "Artículo 84. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
     ]
   ],
   "siniestralidad": [
@@ -34741,6 +34903,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-54",
       "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-144",
+      "Artículo 144. Deber de informar y actuación de oficio d"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-157",
+      "Artículo 157. Prescripción de las faltas."
     ]
   ],
   "sirven": [
@@ -35109,6 +35283,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simplicidad": [
@@ -35419,6 +35605,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Enseñanza de perfeccionamiento y altos estu"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de las organizaciones de pro"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-7",
+      "Artículo 7. Asociaciones de organizaciones de productor"
     ]
   ],
   "similares": [
@@ -36911,6 +37109,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
     ]
   ],
   "singularidades": [
@@ -37141,6 +37345,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-118",
+      "Artículo 118. Derechos profesionales."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-17",
+      "Artículo 17. Respeto y consideración a la pluralidad cu"
     ]
   ],
   "situa": [
@@ -37245,6 +37467,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-50",
       "Artículo 50. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-27",
+      "Artículo 27. Asignación de recursos."
     ]
   ],
   "singularidad": [
@@ -37589,6 +37817,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "sirva": [
@@ -38329,6 +38563,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-139",
+      "Artículo 139. Jubilación forzosa por edad."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros de acogida de protección internaci"
     ]
   ],
   "simplificado": [
@@ -40823,6 +41069,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-33",
+      "Artículo 33. Etiquetado y prospecto."
     ]
   ],
   "simple": [
@@ -42057,6 +42309,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "simbolico": [
@@ -43121,6 +43379,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-23",
       "Artículo 23. Procedimientos simplificados de autorizaci"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "significativos": [
@@ -44823,6 +45087,90 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-14",
+      "Artículo 14. Control de la calidad del agua."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-10",
+      "Artículo 10. Cancelación de las garantías."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan Nacional de Conservación de Recursos G"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-4",
+      "Artículo 4. Redes de unidades de conservación genética "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro y Catálogo nacionales de unidades "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-8",
+      "Artículo 8. Monitorización y desafección de las unidade"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización y funcionamiento del Banco de"
     ]
   ],
   "sistemico": [
@@ -45095,6 +45443,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-63",
       "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "significativo": [
@@ -46775,6 +47129,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Actos de engaño."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de recuperación de costes."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "sistematica": [
@@ -47395,6 +47779,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterio y directrices sobre el personal d"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterio y directrices sobre el mantenimie"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterio y directrices sobre el personal d"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
     ]
   ],
   "significado": [
@@ -47877,6 +48285,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. La Dirección."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
     ]
   ],
   "simples": [
@@ -48347,6 +48767,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title7",
+      "art-19",
+      "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-6",
+      "Artículo 6. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-7",
+      "Artículo 7. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-4",
+      "Artículo 4. Presidencia."
     ]
   ],
   "sirvieron": [
@@ -48685,6 +49135,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-13",
       "Artículo 13. Validez de la inscripción."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-177",
+      "Artículo 177. Resolución del expediente."
     ]
   ],
   "siga": [
@@ -49413,6 +49869,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-10",
       "Artículo 10. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-24",
+      "Artículo 24. Fiabilidad y disponibilidad."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-145",
+      "Artículo 145. Suspensión cautelar."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-13",
+      "Artículo 13. Actualización de las pensiones del extingu"
     ]
   ],
   "simplificar": [
@@ -50701,6 +51175,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-125",
+      "Artículo 125. Actividades compatibles."
     ]
   ],
   "simbologia": [
@@ -51461,6 +51941,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-83",
+      "Artículo 83. Declaración y efectos de situación de serv"
     ]
   ],
   "sirviendose": [
@@ -52041,6 +52527,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8. Entrega de derechos de emisión."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación del procedimiento de gestión de "
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "simplificada": [
@@ -52613,6 +53111,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-7",
+      "Artículo 7. Evaluación ambiental de cambios de espacio "
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación ambiental."
     ]
   ],
   "sindrome": [
@@ -52865,6 +53375,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias clave y Perfil de salida del a"
     ]
   ],
   "siendoles": [
@@ -53889,6 +54405,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-24",
+      "Artículo 24. Procesos de aseguramiento externo de la ca"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-28",
+      "Artículo 28. Seguimiento sistemático."
     ]
   ],
   "simplificara": [
@@ -54929,6 +55457,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-117",
       "Artículo 117. Formalización del acta de inspección."
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la determinación de la s"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "siguiere": [
@@ -55059,6 +55599,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-60",
       "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de cálculo de la revisión excepci"
     ]
   ],
   "simultaneas": [
@@ -56071,6 +56617,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-30",
+      "Artículo 30. Juramento o promesa y toma posesión."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-46",
+      "Artículo 46. Juramento o promesa y toma de posesión."
     ]
   ],
   "sincrona": [
@@ -56305,6 +56863,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de clase y antigüedad en ella."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-83",
+      "Artículo 83. Declaración y efectos de situación de serv"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
     ]
   ],
   "simulaciones": [
@@ -56607,6 +57177,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterio y directrices sobre la publicació"
     ]
   ],
   "simplifiquen": [
@@ -58259,6 +58835,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Finalización."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-23",
+      "Artículo 23. Reconocimiento y determinación de compleme"
     ]
   ],
   "situarlas": [
@@ -60463,6 +61045,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de la empresa prove"
     ]
   ],
   "sinopsis": [
@@ -61195,6 +61783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-74",
       "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Lealtad."
     ]
   ],
   "sindromica": [
@@ -61765,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. De las Gerencias de Atención Sanitaria de "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
     ]
   ],
   "sinac": [
@@ -61839,6 +62439,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones y sanciones en materia de sal"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-11",
+      "Artículo 11. Muestreo y puntos de muestreo de los Plane"
     ]
   ],
   "sige": [
@@ -61879,6 +62485,38 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-11",
       "Artículo 11. Intercambio de información con Europol."
+    ]
+  ],
+  "siderurgicos": [
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de la revisión excepcional d"
+    ]
+  ],
+  "sid": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "simultanearan": [
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-181",
+      "Artículo 181. Nombramiento y cese."
+    ]
+  ],
+  "sintetizan": [
+    [
+      "BOE-A-2022-3477",
+      "title1",
+      "art-2",
+      "Artículo 2. Código de Conducta y decálogo del personal "
     ]
   ]
 };

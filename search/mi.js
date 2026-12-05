@@ -11771,6 +11771,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-10",
+      "Artículo 10. Actuaciones de la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "millon": [
@@ -15151,6 +15175,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-28",
+      "Artículo 28. Centros de valoración inicial y derivación"
     ]
   ],
   "micromodulos": [
@@ -22263,6 +22293,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minas": [
@@ -26361,6 +26403,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "minorara": [
@@ -27089,6 +27149,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Cupo líquido."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-13",
+      "Artículo 13. Actualización de las pensiones del extingu"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "mineras": [
@@ -27947,6 +28019,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-44",
+      "Artículo 44. Trato a las víctimas, testigos y colectivo"
     ]
   ],
   "microfilmes": [
@@ -29445,6 +29523,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Flexibilidad del sistema de Análisis de Pe"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto-ley 17/2021,"
     ]
   ],
   "minorista": [
@@ -31535,6 +31619,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
     ]
   ],
   "minoria": [
@@ -31813,6 +31909,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-70",
       "Artículo 70. Personas LGTBI menores de edad."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-13",
+      "Artículo 13. Actualización de las pensiones del extingu"
     ]
   ],
   "miras": [
@@ -32587,6 +32689,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
     ]
   ],
   "microempresas": [
@@ -33375,6 +33483,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto-ley 17/2021,"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-13",
+      "Artículo 13. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-15",
+      "Artículo 15. Gestión de seguridad por los usuarios corp"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido del Esquema Nacional de Segurida"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-22",
+      "Artículo 22. Análisis de riesgos en el Esquema Nacional"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-23",
+      "Artículo 23. Gestión de riesgos en el Esquema Nacional "
     ]
   ],
   "minimamente": [
@@ -33395,6 +33551,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas vulnerables."
     ]
   ],
   "microempresa": [
@@ -33711,6 +33873,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-21",
       "Artículo 21. Actividades de producción de energía eléct"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de eficiencia energética primero."
     ]
   ],
   "microrredes": [
@@ -34611,6 +34779,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Cantidad de agua de consumo suministrada."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-10",
+      "Artículo 10. Actualización de las pensiones concurrente"
     ]
   ],
   "mililitros": [
@@ -36347,6 +36521,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-11",
       "Artículo 11. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-19",
+      "Artículo 19. Atención a las diferencias individuales."
     ]
   ],
   "miercoles": [
@@ -37673,6 +37859,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-19",
+      "Artículo 19. Visitas a los centros o establecimientos. "
     ]
   ],
   "mitos": [
@@ -38729,6 +38921,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-40",
       "Artículo 40. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
     ]
   ],
   "mibgas": [
@@ -38749,6 +38953,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuantía unitaria del aj"
     ]
   ],
   "mitigadoras": [
@@ -39209,6 +39419,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-26",
       "Artículo 26. Incidencia tipo O."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "migas": [
@@ -39851,6 +40067,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Invenciones patentables."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Procedimiento de registro simplificado"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quater. Procedimiento de registro simplific"
     ]
   ],
   "microcredencial": [
@@ -40115,6 +40349,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ],
   "miera": [
@@ -40513,6 +40753,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-236",
       "Artículo 236."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
     ]
   ],
   "milagro": [
@@ -40607,6 +40853,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-8",
+      "Artículo 8. Discrepancias en la clasificación de los ve"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
     ]
   ],
   "minorandolo": [
@@ -40963,6 +41221,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "micelio": [

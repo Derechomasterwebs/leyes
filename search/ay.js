@@ -3159,6 +3159,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterio y directrices sobre el mantenimie"
     ]
   ],
   "ayuntamiento": [
@@ -4467,6 +4473,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
     ]
   ],
   "ayude": [

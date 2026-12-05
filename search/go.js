@@ -3135,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-36",
       "Artículo 36. Consecuencias de la exclusión del Registro"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de los proveedores del SET."
     ]
   ],
   "gobiernos": [
@@ -3599,6 +3605,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-9850",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho causante de la pensión de jubilación "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-82",
+      "Artículo 82. Servicios especiales."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
     ]
   ],
   "goce": [
@@ -6251,6 +6275,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-15",
       "Artículo 15. Comunicaciones electrónicas."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y ordenación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Procedimiento de registro simplificado"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quater. Procedimiento de registro simplific"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-54",
+      "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-60",
+      "Artículo 60. Solicitudes."
     ]
   ],
   "goya": [
@@ -7111,6 +7177,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "gondola": [
@@ -8273,6 +8345,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gouan": [

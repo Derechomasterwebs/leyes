@@ -205,6 +205,36 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title2",
       "art-14",
       "Artículo 14. Características del procedimiento de concu"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-18",
+      "Artículo 18. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuantía unitaria del aj"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación de precios de las unidades de adq"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-10",
+      "Artículo 10. Prestación de garantías."
     ]
   ],
   "mw2": [

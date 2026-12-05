@@ -115,6 +115,18 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title2",
       "art-7",
       "Artículo 7. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento integral de la seguridad."
     ]
   ],
   "uimp": [
@@ -131,6 +143,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title3",
       "art-51",
       "Artículo 51. Inventario Español de Espacios Naturales P"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "uif": [

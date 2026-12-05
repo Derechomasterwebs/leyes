@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["dc"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
     ]
   ],
   "dca": [

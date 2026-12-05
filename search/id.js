@@ -2507,6 +2507,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-23",
       "Artículo 23. Remisión a España de las actuaciones penal"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
     ]
   ],
   "identicas": [
@@ -3103,6 +3109,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-6",
       "Artículo 6. Servicios de representación a los Directore"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-50",
+      "Artículo 50. Financiación."
     ]
   ],
   "identificara": [
@@ -3891,6 +3909,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-19",
       "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido del Esquema Nacional de Segurida"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterio y directrices sobre la orientació"
     ]
   ],
   "identificados": [
@@ -5581,6 +5611,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Autorización de los medios de transporte y "
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-22",
+      "Artículo 22. Análisis de riesgos en el Esquema Nacional"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterio y directrices sobre el análisis y"
     ]
   ],
   "identificar": [
@@ -10645,6 +10687,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimientos de provisión de destinos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-44",
+      "Artículo 44. Solicitudes."
     ]
   ],
   "identico": [
@@ -12975,6 +13029,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General de Política Nacional."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-10",
+      "Artículo 10. Características de las cualificaciones de "
     ]
   ],
   "identificarse": [
@@ -13637,6 +13697,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-53",
       "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-39",
+      "Artículo 39. Identificación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-29",
+      "Artículo 29. Etiquetado y prospecto."
     ]
   ],
   "idoneos": [
@@ -16125,6 +16197,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-2",
       "Artículo 2. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-20",
+      "Artículo 20. Componentes de interoperabilidad."
     ]
   ],
   "ideologicas": [
@@ -16205,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligatoriedad de cumplimentación."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-13",
+      "Artículo 13. Neutralidad ideológica y política."
     ]
   ],
   "idae": [
@@ -17513,6 +17597,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-9",
+      "Artículo 9. Vigencia de las garantías financieras y com"
     ]
   ],
   "identificable": [
@@ -17737,6 +17833,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Manual de identidad corporativa de la Red d"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "idiomas": [
@@ -18324,6 +18426,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-52",
+      "Artículo 52. Acreditación del conocimiento de idiomas c"
+    ],
+    [
+      "BOE-A-2022-2852",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -19013,6 +19127,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento del acceso y la consulta."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de notificaciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-33",
+      "Artículo 33. Etiquetado y prospecto."
     ]
   ],
   "identificables": [
@@ -19491,6 +19623,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
     ]
   ],
   "idoneamente": [
@@ -20221,6 +20371,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Acceso al agua y población vulnerable."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención a las diferencias individuales."
     ]
   ],
   "identifica": [
@@ -20535,6 +20691,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Autorización de los medios de transporte y "
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias clave y Perfil de salida del a"
     ]
   ],
   "identificandose": [
@@ -21277,6 +21439,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-56",
       "Artículo 56. Derechos de los menores internados."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-13",
+      "Artículo 13. Neutralidad ideológica y política."
     ]
   ],
   "ideologia": [
@@ -21871,6 +22039,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones en relación con el coste del a"
     ]
   ],
   "idu": [

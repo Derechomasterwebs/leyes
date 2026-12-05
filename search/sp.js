@@ -121,6 +121,24 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-14",
+      "Artículo 14. Control de la calidad del agua."
     ]
   ],
   "spas": [

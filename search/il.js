@@ -2933,6 +2933,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-90",
       "Artículo 90"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
     ]
   ],
   "illes": [

@@ -16,5 +16,27 @@ window.BOE_SEARCH_SHARDS["fp"] = {
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
     ]
+  ],
+  "fpmz": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "fpd": [
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias y obligaciones en materia de "
+    ]
   ]
 };

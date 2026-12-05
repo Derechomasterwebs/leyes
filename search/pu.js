@@ -23423,6 +23423,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-38",
       "Artículo 38. Adquisición de vehículos."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitación del precio máximo de venta de l"
     ]
   ],
   "publicacion": [
@@ -27159,6 +27165,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Acceso a los datos del boletín estadístico "
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los perceptores de peaje."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterio y directrices sobre política y obj"
     ]
   ],
   "publicitaria": [
@@ -28239,6 +28257,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-15",
       "Artículo 15. De las Comisiones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de la Inspección Fiscal."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-122",
+      "Artículo 122. Deberes de los fiscales."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-5",
+      "Artículo 5. Modalidades de prestación del servicio de r"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones del operador del pu"
     ]
   ],
   "puestas": [
@@ -29421,6 +29463,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-5",
       "Artículo 5. Composición de las Juntas Arbitrales de Con"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title12",
+      "art-183",
+      "Artículo 183. Escalafón del Ministerio Fiscal."
     ]
   ],
   "publicaciones": [
@@ -31975,6 +32023,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos de revisión de la asignació"
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-6",
+      "Artículo 6. Casos susceptibles de revisión excepcional "
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-1",
+      "Artículo 1. Mecanismo de ajuste de costes de producción"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-71",
+      "Artículo 71. Cese."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones de la Agencia Española de Medica"
     ]
   ],
   "punibles": [
@@ -35363,6 +35435,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de los envíos en oficinas o depend"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-87",
+      "Artículo 87. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-40",
+      "Artículo 40. Planificación de necesidades."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-26",
+      "Artículo 26. Lista de reserva general."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "publicandolos": [
@@ -35813,6 +35915,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "publicitarios": [
@@ -37289,6 +37397,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ],
   "punible": [
@@ -37923,6 +38037,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-106",
+      "Artículo 106. Permiso por enfermedad."
     ]
   ],
   "pudiere": [
@@ -38809,6 +38929,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-26",
       "Artículo 26. Publicidad de las licitaciones."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-42",
+      "Artículo 42. Cálculo de la retribución."
     ]
   ],
   "pudo": [
@@ -40345,6 +40471,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-16",
       "Artículo 16. Autorizaciones especiales de uso de espaci"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "puntuaciones": [
@@ -40587,6 +40719,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-12",
+      "Artículo 12. Segunda fase de evaluación de las solicitu"
     ]
   ],
   "pulverulentos": [
@@ -40953,6 +41091,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pusieren": [
@@ -41005,6 +41149,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-46",
       "Artículo 46. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas."
     ]
   ],
   "puntal": [
@@ -41775,6 +41925,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pubicas": [
@@ -42173,6 +42329,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-51",
       "Artículo 51. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-11",
+      "Artículo 11. Primera fase de evaluación."
     ]
   ],
   "pupilo": [
@@ -42341,6 +42503,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pullorosis": [
@@ -42393,6 +42561,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-64",
       "Artículo 64. Medidas relativas a los procesos de selecc"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "puntuables": [
@@ -42501,6 +42675,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-47",
       "Artículo 47. Requisitos para la obtención de la beca y "
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "puntillero": [

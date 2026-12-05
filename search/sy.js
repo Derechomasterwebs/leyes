@@ -77,6 +77,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title3",
       "art-17",
       "Artículo 17. Operaciones de UAS en categoría «específic"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ]
 };

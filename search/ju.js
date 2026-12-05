@@ -24223,6 +24223,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos referentes a la infraestructura"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-4",
+      "Artículo 4. De las medidas de prevención y respuesta fr"
     ]
   ],
   "justifican": [
@@ -26221,6 +26233,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-84",
       "Artículo 84. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-138",
+      "Artículo 138. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-141",
+      "Artículo 141. Jubilación voluntaria y anticipada."
     ]
   ],
   "justifique": [
@@ -27821,6 +27845,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-28",
       "Artículo 28. Admisión de solicitudes, escritos y comuni"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-49",
+      "Artículo 49. Pago de la retribución."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-22",
+      "Artículo 22. Actuaciones de comprobación y control."
     ]
   ],
   "justificaron": [
@@ -29297,6 +29333,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de las organizaciones de pro"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-22",
+      "Artículo 22. Actuaciones de comprobación y control."
     ]
   ],
   "juntas": [
@@ -31011,6 +31059,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "justificandolo": [
@@ -31591,6 +31651,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos para participar en la convocato"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-21",
+      "Artículo 21. Causas de exclusión del proceso de selecci"
     ]
   ],
   "justa": [
@@ -32633,6 +32705,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Finalidad, alcance y elaboración."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales del servicio de recarg"
     ]
   ],
   "justificando": [
@@ -33139,6 +33217,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Acuerdo de adscripción."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para la solicitud de las sust"
     ]
   ],
   "justificados": [
@@ -38339,6 +38423,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-30",
+      "Artículo 30. Juramento o promesa y toma posesión."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-31",
+      "Artículo 31. Abogados Fiscales en expectativa de destin"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-33",
+      "Artículo 33. Renuncia a la carrera fiscal."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-39",
+      "Artículo 39. Rehabilitación en el supuesto de renuncia "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-46",
+      "Artículo 46. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-29",
+      "Artículo 29. Toma de posesión y juramento o promesa."
     ]
   ],
   "juventud": [
@@ -41315,6 +41435,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "justificante": [
@@ -42875,6 +43013,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de análisis y frecuencia de los cont"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructuras de espacio aéreo temporales."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinaciones entre los principales actor"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "justificables": [
@@ -43125,6 +43281,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Planificación y programación."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "jurado": [
@@ -44391,6 +44559,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-11",
       "Artículo 11. Valoración de la solicitud."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "justificase": [
@@ -44937,6 +45117,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-43",
       "Artículo 43. Inspecciones y medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas provisionales."
     ]
   ],
   "juezas": [
@@ -45293,6 +45479,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a un lenguaje claro en los actos, r"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "juzgando": [
@@ -46283,6 +46475,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-56",
       "Artículo 56. Juicios rápidos y juicios por delitos leve"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia a juicios, vistas y comparecenc"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-25",
+      "Artículo 25. Serenidad, prudencia y firmeza."
     ]
   ],
   "jubilados": [
@@ -46537,6 +46741,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "art-291",
       "Artículo 291."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de pérdida de la condición de fisca"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-40",
+      "Artículo 40. Rehabilitación en el supuesto de jubilació"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-140",
+      "Artículo 140. Jubilación por incapacidad permanente."
     ]
   ],
   "jurista": [
@@ -46683,6 +46911,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-21",
       "Artículo 21. Incomparecencia a reconocimiento médico."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
     ]
   ],
   "jubilarse": [
@@ -46709,6 +46943,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "art-291",
       "Artículo 291."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-141",
+      "Artículo 141. Jubilación voluntaria y anticipada."
     ]
   ],
   "juntos": [
@@ -47475,6 +47715,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-29",
       "Artículo 29. Generalidades."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión de la medalla y "
     ]
   ],
   "jurados": [
@@ -48525,6 +48771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title20",
       "art-178",
       "Artículo 178. Función social y desarrollo de la oferta "
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y criterios de concesión."
     ]
   ],
   "justificarlos": [
@@ -48845,6 +49097,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de la revisión y actualización d"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones en relación con el coste del a"
     ]
   ],
   "judicatura": [
@@ -49315,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title19",
       "art-321",
       "Artículo 321."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-46",
+      "Artículo 46. Juramento o promesa y toma de posesión."
     ]
   ],
   "justica": [
@@ -50439,6 +50703,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ]
+  ],
+  "jus": [
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
     ]
   ]
 };

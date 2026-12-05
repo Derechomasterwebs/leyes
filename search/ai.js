@@ -685,6 +685,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "aire": [
@@ -2443,6 +2455,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-63",
       "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-6",
+      "Artículo 6. Compatibilidad con otras ayudas."
     ]
   ],
   "aislada": [
@@ -3165,6 +3183,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación y desarrollo mediante "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aisladas": [
@@ -4393,6 +4417,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de inscripción."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ais": [
@@ -4729,6 +4759,42 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructuras de espacio aéreo permanentes."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-10",
+      "Artículo 10. Efectos."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructuras de espacio aéreo temporales."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-13",
+      "Artículo 13. Pruebas de innovación de espacio aéreo."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-21",
+      "Artículo 21. Efectos."
     ]
   ],
   "aiv": [
@@ -4783,6 +4849,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "aicv": [

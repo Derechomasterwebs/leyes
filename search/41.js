@@ -93,6 +93,24 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title2",
       "art-28",
       "Artículo 28. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-21",
+      "Artículo 21. Ampliación de la línea de financiación est"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-22",
+      "Artículo 22. Ampliación de la línea de financiación est"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-24",
+      "Artículo 24. Financiación de las medidas de apoyo al se"
     ]
   ],
   "415b": [
@@ -209,6 +227,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-11",
       "Artículo 11. Ayuda extraordinaria para incrementar la s"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-24",
+      "Artículo 24. Financiación de las medidas de apoyo al se"
     ]
   ],
   "414a": [

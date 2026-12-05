@@ -885,6 +885,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-71",
       "Artículo 71. Exenciones en el ámbito de la empresa alim"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-13",
+      "Artículo 13. Frecuencia mínima de muestreo."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "frente": [
@@ -4187,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-20",
       "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
     ]
   ],
   "fraude": [
@@ -5457,6 +5481,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las instalaciones portuarias rec"
     ]
   ],
   "fraccionada": [
@@ -5579,6 +5615,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-21",
+      "Artículo 21. Garantías de identificación e información."
     ]
   ],
   "fraccionaria": [
@@ -8315,6 +8357,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Informe trienal de supervisión de la contr"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "francesa": [
@@ -8511,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Europa Occidental, Ce"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
     ]
   ],
   "franceses": [
@@ -12781,6 +12841,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Acciones por violación de los derechos excl"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
     ]
   ],
   "fronterizas": [
@@ -14165,6 +14231,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-18",
       "Artículo 18. Recargos a favor del Consorcio."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-19",
+      "Artículo 19. Pago."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "franjas": [
@@ -15215,6 +15293,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de las garantías financieras a "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "francisco": [
@@ -15513,6 +15609,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-71",
       "Artículo 71. Régimen de la prestación."
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
     ]
   ],
   "fraudulento": [
@@ -15665,6 +15767,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frigorificos": [
@@ -15945,6 +16053,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
     ]
   ],
   "frenado": [
@@ -17171,6 +17285,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frustracion": [
@@ -17895,6 +18015,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-10",
+      "Artículo 10. Revocación de condecoraciones."
     ]
   ],
   "franquistas": [
@@ -18853,6 +18979,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraseologia": [
@@ -18907,6 +19039,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fractura": [
@@ -19053,6 +19191,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos específicos para los alimentos e"
+    ]
+  ],
+  "free": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "fra": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

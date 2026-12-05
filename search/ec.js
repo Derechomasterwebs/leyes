@@ -7719,6 +7719,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de las entidades beneficiarias"
     ]
   ],
   "economias": [
@@ -7799,6 +7817,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "eco": [
@@ -8061,6 +8085,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-62",
       "Artículo 62. Evacuación de efluentes radiactivos y resi"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
     ]
   ],
   "ecologicos": [
@@ -8909,6 +8945,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-12",
+      "Artículo 12. Medidas administrativas excepcionales."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-17",
+      "Artículo 17. Modificación de las normas de prelación en"
     ]
   ],
   "economatos": [
@@ -9699,6 +9747,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "economizando": [
@@ -10837,6 +10891,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ecr": [
@@ -12405,6 +12465,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-74",
       "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Sentido de la justicia."
     ]
   ],
   "ecvet": [
@@ -12421,6 +12487,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-34",
       "Artículo 34. Régimen de infracciones y sanciones."
+    ]
+  ],
+  "ecall": [
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos de funcionamiento y gestión."
     ]
   ]
 };

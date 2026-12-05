@@ -1592,5 +1592,13 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "art-12",
       "Artículo 12. Acceso e intercambio de información con el"
     ]
+  ],
+  "oleosos": [
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones portuari"
+    ]
   ]
 };

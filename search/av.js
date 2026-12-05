@@ -2529,6 +2529,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-15",
       "Artículo 15. Comunicaciones electrónicas."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aviso": [
@@ -3475,6 +3481,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-14",
       "Artículo 14. Personal instructor."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-63",
+      "Artículo 63. Solicitud de calificación de medicamento e"
     ]
   ],
   "avocacion": [
@@ -3819,6 +3831,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
     ]
   ],
   "avalados": [
@@ -3949,6 +3967,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de eficiencia energética primero."
     ]
   ],
   "avaladas": [
@@ -4113,6 +4137,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de la fianza constituida en las"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de la fianza constituida en la "
     ]
   ],
   "avalar": [
@@ -4417,6 +4453,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-37",
       "Artículo 37. I+D+i en ciberseguridad 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avalista": [
@@ -4527,6 +4569,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de la fianza constituida en las"
     ]
   ],
   "avances": [
@@ -5219,6 +5267,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-78",
       "Artículo 78. Comité del Plan Nacional contra el Radón."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-9",
+      "Artículo 9. Factores de riesgo a analizar por los sujet"
     ]
   ],
   "averias": [
@@ -7421,6 +7475,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Objetivos de reutilización."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-10",
+      "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "averiguacion": [
@@ -8693,6 +8765,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-79",
       "Artículo 79. Listado de términos municipales de actuaci"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
     ]
   ],
   "avanzados": [
@@ -11555,6 +11639,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de la fianza constituida en las"
     ]
   ],
   "avise": [
@@ -11581,6 +11677,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidades de los operadores de máq"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia a juicios, vistas y comparecenc"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-118",
+      "Artículo 118. Derechos profesionales."
     ]
   ],
   "avanzando": [
@@ -12595,6 +12703,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "avalanchas": [

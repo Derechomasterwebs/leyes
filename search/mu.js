@@ -9705,6 +9705,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones y sanciones en materia de sal"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-11",
+      "Artículo 11. Muestreo y puntos de muestreo de los Plane"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-13",
+      "Artículo 13. Frecuencia mínima de muestreo."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "muestre": [
@@ -10001,6 +10031,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionalidades del Observatorio de la Sost"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-22",
+      "Artículo 22. Papel de las partes interesadas e interfac"
     ]
   ],
   "multidisciplinar": [
@@ -10351,6 +10387,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-16",
       "Artículo 16. Las unidades."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-26",
+      "Artículo 26. Curso teórico-práctico."
     ]
   ],
   "multilingues": [
@@ -10553,6 +10595,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Prestación y difusión de los servicios."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas sustitutivas de la sanción."
     ]
   ],
   "multidisciplinares": [
@@ -10693,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-59",
       "Artículo 59. Protocolos de actuación en el ámbito de la"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivo."
     ]
   ],
   "mundial": [
@@ -11463,6 +11529,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Fórmulas magistrales y preparados oficinale"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los titulares de las autor"
     ]
   ],
   "musicales": [
@@ -15097,6 +15199,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-7",
       "Artículo 7. Justificación de las prácticas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-101",
+      "Artículo 101. Permiso por acogimiento, guarda con fines"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
     ]
   ],
   "muerte": [
@@ -19595,6 +19715,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Planificación, información al público y seg"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las pensiones reconocidas"
     ]
   ],
   "multimodal": [
@@ -19687,6 +19813,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-68",
       "Artículo 68. Regulación."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de remisión de información."
     ]
   ],
   "museos": [
@@ -24681,6 +24813,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones del Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades docentes del Cuerpo de Profe"
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción del profesorado actual."
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de materias en las enseñanzas de"
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación del trabajo de fin de estudios."
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-7",
+      "Artículo 7. Docencia en el Bachillerato."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del Marco Español de Cualificaci"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
     ]
   ],
   "multilateralidad": [
@@ -25243,6 +25435,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las demás unidades de la estr"
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Observatorio."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión ejecutiva permanente."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
     ]
   ],
   "multiplex": [
@@ -29405,6 +29621,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-165-2008-de-8-d",
       "Artículo único. Modificación del Real Decreto 165/2008,"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-13",
+      "Artículo 13. De la Comisión Permanente de Sequía de la "
     ]
   ],
   "musical": [
@@ -29605,6 +29827,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
     ]
   ],
   "municipalizacion": [
@@ -32569,6 +32797,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mueran": [
@@ -32699,6 +32933,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "multiplicadores": [
@@ -32938,6 +33178,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-2852",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -33671,6 +33917,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-12",
+      "Artículo 12. Guías de Usuario."
     ]
   ],
   "multiplicacion": [
@@ -33853,6 +34105,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
     ]
   ],
   "multiplicados": [
@@ -35325,6 +35589,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mutilados": [
@@ -35495,6 +35765,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-13",
+      "Artículo 13. Actualización de las pensiones del extingu"
     ]
   ],
   "mutatis": [
@@ -36647,6 +36923,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "multiviaje": [
@@ -36847,6 +37129,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
     ]
   ],
   "multinacional": [
@@ -37541,6 +37853,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "mudas": [
@@ -39909,6 +40227,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "multiusuarios": [
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-26",
+      "Artículo 26. Seguridad y protección de los datos person"
     ]
   ]
 };

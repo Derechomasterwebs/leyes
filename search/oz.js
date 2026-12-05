@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["oz"] = {
       "title1",
       "art-7",
       "Artículo 7. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones portuari"
     ]
   ]
 };

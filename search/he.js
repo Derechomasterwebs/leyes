@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-30",
       "Artículo 30. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas a incorporar en los programas de ac"
     ]
   ],
   "hecha": [
@@ -7465,6 +7471,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-9",
       "Artículo 9. Restricciones de dosis."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
     ]
   ],
   "herencia": [
@@ -9168,6 +9180,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-2852",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -11274,6 +11292,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2023-4652",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-2852",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."

@@ -75,6 +75,30 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title7",
       "art-35",
       "Artículo 35. Verificación, vigilancia y salvaguarda del"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación ambiental."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-22",
+      "Artículo 22. Mantenimiento continuo y revisión periódic"
     ]
   ],
   "oamr": [

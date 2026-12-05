@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "fondeados": [
@@ -13763,6 +13769,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-40",
+      "Artículo 40. Planificación de necesidades."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen sancionador."
     ]
   ],
   "formativas": [
@@ -16735,6 +16753,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Consejo de Participación de las Personas LG"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-7",
+      "Artículo 7. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-41",
+      "Artículo 41. Autoridad y acción de mando."
     ]
   ],
   "fondo": [
@@ -25655,6 +25703,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-26",
       "Artículo 26. Resolución sobre la oferta pública de adhe"
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title5",
+      "art-16",
+      "Artículo 16. Derecho a distribuir publicaciones referid"
     ]
   ],
   "formados": [
@@ -25999,6 +26053,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-17",
       "Artículo 17. Las unidades de valoración forense integra"
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de trabajo."
     ]
   ],
   "foro": [
@@ -37265,6 +37325,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito material de aplicación."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-21",
+      "Artículo 21. Ampliación de la línea de financiación est"
     ]
   ],
   "formalice": [
@@ -37867,6 +37933,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. Forma de practicar los asientos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-172",
+      "Artículo 172. Abstención y recusación."
     ]
   ],
   "formalizarse": [
@@ -42113,6 +42185,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-30",
       "Artículo 30. Endeudamiento y su autorización."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-24",
+      "Artículo 24. Procesos de aseguramiento externo de la ca"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-23",
+      "Artículo 23. Reconocimiento y determinación de compleme"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas vulnerables."
     ]
   ],
   "formulando": [
@@ -42367,6 +42457,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de la Inspección Fiscal."
     ]
   ],
   "formadas": [
@@ -42663,6 +42759,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-25",
       "Artículo 25. Intercambio de información censal."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "formal": [
@@ -43861,6 +43963,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de la revisión excepcional d"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de la fianza constituida en las"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejecución de las garantías."
     ]
   ],
   "formularan": [
@@ -44589,6 +44709,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-131",
+      "Artículo 131. Tramitación y efectos."
     ]
   ],
   "formulan": [
@@ -45225,6 +45357,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-9",
+      "Artículo 9. Concurrencia de pensiones."
     ]
   ],
   "foral": [
@@ -46861,6 +46999,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
     ]
   ],
   "forestales": [
@@ -54143,6 +54293,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "fortuitas": [
@@ -55199,6 +55355,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitud del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación e investigación de supuestas "
     ]
   ],
   "fotograficas": [
@@ -55561,6 +55729,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-11",
       "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de las garantías financieras a "
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
     ]
   ],
   "forzoso": [
@@ -56187,6 +56367,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title13",
       "art-290",
       "Artículo 290."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-65",
+      "Artículo 65. Imposibilidad de concursar."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-77",
+      "Artículo 77. Supuestos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-78",
+      "Artículo 78. Procedimiento para traslado forzoso."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-134",
+      "Artículo 134. Traslado forzoso por incompatibilidad."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-135",
+      "Artículo 135. Incompatibilidad sobrevenida."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-152",
+      "Artículo 152. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas para el llamamiento de candidatos i"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-15",
+      "Artículo 15. Reglas para el llamamiento forzoso."
     ]
   ],
   "fotocopias": [
@@ -56333,6 +56561,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-12",
       "Artículo 12. Documentación a presentar en la Jefatura d"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
     ]
   ],
   "formaciones": [
@@ -57433,6 +57667,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-78",
+      "Artículo 78. Procedimiento para traslado forzoso."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a convocar y a celebrar reuniones e"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-23",
+      "Artículo 23. Reconocimiento y determinación de compleme"
     ]
   ],
   "forzadas": [
@@ -58545,6 +58797,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "fomentando": [
@@ -59117,6 +59381,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "formulo": [
@@ -59875,6 +60157,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title35",
       "art-583",
       "Artículo 583."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-16",
+      "Artículo 16. Autoevaluación del centro docente militar."
     ]
   ],
   "formadores": [
@@ -60075,6 +60363,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-4",
+      "Artículo 4. Flexibilización de requisitos de los formad"
     ]
   ],
   "fotogrametria": [
@@ -60883,6 +61177,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-41",
       "Artículo 41. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2022-2977",
+      "title2",
+      "art-2",
+      "Artículo 2. Concesión de una ampliación de crédito dest"
     ]
   ],
   "forestalmente": [
@@ -61957,6 +62257,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-1",
+      "Artículo 1. Mecanismo de ajuste de costes de producción"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
     ]
   ],
   "formador": [
@@ -62497,6 +62809,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-33",
       "Artículo 33. Conducciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "foco": [
@@ -62885,6 +63203,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-53",
       "Artículo 53. Cambio de apellidos mediante declaración d"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
     ]
   ],
   "forzosamente": [
@@ -63257,6 +63581,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Registro general de fabricantes y otros ag"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros de acogida de protección internaci"
     ]
   ],
   "focales": [
@@ -63877,6 +64207,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "fonograficas": [
@@ -64267,6 +64609,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas de denegación de acceso a determin"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "forro": [
@@ -64641,6 +65001,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas respecto de la tasa del buque."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "fosos": [
@@ -64931,6 +65297,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "fosfuro": [
@@ -65023,6 +65395,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-34",
       "Artículo 34. Comunicaciones aeronáuticas."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de notificaciones."
     ]
   ],
   "fosfatasa": [
@@ -65163,6 +65541,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Excepciones relativas a la producción de pi"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "fondeadas": [
@@ -65877,6 +66261,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "formarlos": [
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ]
+  ],
+  "food": [
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
   ]
 };

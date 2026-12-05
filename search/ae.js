@@ -2111,6 +2111,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-18",
       "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias y obligaciones en materia de "
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinaciones entre los principales actor"
     ]
   ],
   "aereas": [
@@ -2773,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-81",
       "Artículo 81. Obligaciones de las compañías aéreas."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "aeronaves": [
@@ -4433,6 +4457,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-20",
       "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación de los procedimientos civiles d"
     ]
   ],
   "aeroportuarios": [
@@ -4759,6 +4789,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
     ]
   ],
   "aeroportuarias": [
@@ -7873,6 +7909,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructuras de espacio aéreo temporales."
     ]
   ],
   "aeronautica": [
@@ -8421,6 +8475,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-10",
       "Artículo 10. Publicidad de las restricciones operativas"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructuras de espacio aéreo permanentes."
     ]
   ],
   "aerodromo": [
@@ -8723,6 +8783,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-7",
+      "Artículo 7. Evaluación ambiental de cambios de espacio "
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinaciones entre los principales actor"
     ]
   ],
   "aerodromos": [
@@ -9133,6 +9223,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-35",
       "Artículo 35. Verificación, vigilancia y salvaguarda del"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación ambiental."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación de los procedimientos civiles d"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-22",
+      "Artículo 22. Mantenimiento continuo y revisión periódic"
     ]
   ],
   "aesa": [
@@ -9731,6 +9851,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-35",
       "Artículo 35. Verificación, vigilancia y salvaguarda del"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title4",
+      "art-24",
+      "Artículo 24. Coordinación con otros instrumentos de car"
     ]
   ],
   "aeroespaciales": [
@@ -9833,6 +9959,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-31",
       "Artículo 31. Vigilancia radiológica de los lugares de t"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
     ]
   ],
   "aeepp": [
@@ -11673,6 +11823,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Pericia en vuelo."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-22",
+      "Artículo 22. Mantenimiento continuo y revisión periódic"
     ]
   ],
   "aeronautico": [
@@ -12089,6 +12245,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-34",
       "Artículo 34. Autorizaciones de obstáculos."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title4",
+      "art-24",
+      "Artículo 24. Coordinación con otros instrumentos de car"
     ]
   ],
   "aeronavegabilidad": [
@@ -13833,6 +13995,28 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ]
+  ],
+  "aerosolizacion": [
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title6",
+      "art-18",
+      "Artículo 18. Formación del personal."
+    ]
+  ],
+  "aerovias": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

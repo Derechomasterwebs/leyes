@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title18",
       "art-64",
       "Artículo 64. Organización de asociaciones de antiguos e"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "egbcj": [
@@ -43,6 +49,18 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title18",
       "art-64",
       "Artículo 64. Organización de asociaciones de antiguos e"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-8",
+      "Artículo 8. Criterio y directrices sobre política y obj"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterio y directrices sobre la publicació"
     ]
   ],
   "eguia": [
@@ -87,6 +105,18 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos de funcionamiento y gestión."
     ]
   ],
   "egoistas": [
@@ -133,6 +163,18 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title3",
       "art-16",
       "Artículo 16. Aprobación de los currículos."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title1",
+      "art-4",
+      "Artículo 4. Inclusión del Código de Conducta en el sist"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto del aseguramiento interno de la cali"
     ]
   ],
   "egifweb": [
@@ -149,6 +191,14 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title1",
       "art-14",
       "Artículo 14. De la elaboración de la estadística defini"
+    ]
+  ],
+  "egresado": [
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ]
 };

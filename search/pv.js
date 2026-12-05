@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-28",
       "Artículo 28. Derecho a percepción del bono social por p"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
     ]
   ],
   "pvc": [
@@ -239,6 +245,14 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ]
+  ],
+  "pvb": [
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuantía unitaria del aj"
     ]
   ]
 };

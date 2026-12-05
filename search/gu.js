@@ -1401,6 +1401,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-34",
       "Artículo 34. Derechos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-4",
+      "Artículo 4. Sustitución de la persona titular de la Fis"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de procedimientos."
     ]
   ],
   "guias": [
@@ -4213,6 +4231,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-22",
+      "Artículo 22. Espíritu de Cuerpo y compañerismo."
     ]
   ],
   "guardadoras": [
@@ -4487,6 +4511,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-85",
       "Artículo 85. Tramitación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
     ]
   ],
   "guardador": [
@@ -4633,6 +4663,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-52",
       "Artículo 52. Requerimiento y medidas de control."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
     ]
   ],
   "guardadora": [
@@ -4889,6 +4925,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
     ]
   ],
   "guardar": [
@@ -6567,6 +6609,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Promotores."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes de recepción y manipulación de dese"
     ]
   ],
   "gubernativas": [
@@ -7153,6 +7201,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-9",
       "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-163",
+      "Artículo 163. Recepción de denuncias y quejas."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-11",
+      "Artículo 11. Actualización de las pensiones del sistema"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la actualización de las pensio"
     ]
   ],
   "guie": [
@@ -7859,6 +7925,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-50",
       "Artículo 50. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-25",
+      "Artículo 25. Tipología de recursos del sistema de acogi"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
     ]
   ],
   "guerra": [
@@ -9607,6 +9697,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title16",
       "art-327",
       "Artículo 327."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-17",
+      "Artículo 17. Atención a la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-122",
+      "Artículo 122. Deberes de los fiscales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-138",
+      "Artículo 138. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-165",
+      "Artículo 165. Inexistencia de indicios de responsabilid"
     ]
   ],
   "gubernativos": [
@@ -9675,6 +9795,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title12",
       "art-266",
       "Artículo 266."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-10",
+      "Artículo 10. Forma de los actos y resoluciones del Mini"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de la Inspección Fiscal."
     ]
   ],
   "guardias": [
@@ -10771,6 +10909,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-54",
       "Artículo 54. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-31",
+      "Artículo 31. Deberes en el desempeño de sus funciones."
     ]
   ],
   "guiara": [
@@ -10839,6 +10983,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-37",
       "Artículo 37. Comisión de deontología profesional."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-29",
+      "Artículo 29. Sostenibilidad corporativa."
     ]
   ],
   "guiada": [
@@ -11301,6 +11451,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-66",
       "Artículo 66. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
     ]
   ],
   "guinovart": [
@@ -11753,6 +11909,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de la revisión y actualización d"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-11",
+      "Artículo 11. Ámbito temporal y territorial de aplicació"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-15",
+      "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-23",
+      "Artículo 23. Relaciones con las Delegaciones del Gobier"
     ]
   ],
   "guadalquivir": [
@@ -12103,6 +12289,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de la revisión y actualización d"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-11",
+      "Artículo 11. Ámbito temporal y territorial de aplicació"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-13",
+      "Artículo 13. De la Comisión Permanente de Sequía de la "
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-14",
+      "Artículo 14. Atribuciones de la Presidencia de la Confe"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-15",
+      "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-23",
+      "Artículo 23. Relaciones con las Delegaciones del Gobier"
     ]
   ],
   "guardan": [
@@ -12599,6 +12833,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-14",
       "Artículo 14. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de las cualificaciones de n"
     ]
   ],
   "guardiamarina": [
@@ -12709,6 +12949,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-12",
+      "Artículo 12. Igualdad y no discriminación."
     ]
   ],
   "guiaran": [
@@ -13519,6 +13765,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "guirnaldas": [
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ]
 };

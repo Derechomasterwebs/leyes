@@ -4161,6 +4161,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-10",
       "Artículo 10. El consejo de dirección."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-20",
+      "Artículo 20. Reparto de trabajo."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterio y directrices sobre el análisis y"
     ]
   ],
   "equivalencia": [
@@ -7635,6 +7647,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-30",
       "Artículo 30. Protección frente a la discriminación de l"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-24",
+      "Artículo 24. De las categorías de la carrera fiscal."
     ]
   ],
   "equivalentes": [
@@ -11557,6 +11581,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación de los complementos por mínimos"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "equitativo": [
@@ -11943,6 +11979,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos referentes a la infraestructura"
     ]
   ],
   "equiparada": [
@@ -11993,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title34",
       "art-580",
       "Artículo 580."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos inherentes."
     ]
   ],
   "equipararse": [
@@ -12111,6 +12159,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-19",
       "Artículo 19. Rectificación de deficiencias e inmoviliza"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-22",
+      "Artículo 22. Papel de las partes interesadas e interfac"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equivalent": [
@@ -12657,6 +12723,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-16",
       "Artículo 16. Piezas de imposible o difícil obtención."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equiparable": [
@@ -13953,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-15",
       "Artículo 15. Condiciones de impartición de las ofertas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
     ]
   ],
   "equiparadas": [
@@ -14773,6 +14851,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligación de vender."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-19",
+      "Artículo 19. Información sobre las tarifas."
     ]
   ],
   "equivaldria": [

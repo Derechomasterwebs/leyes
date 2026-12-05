@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tmn": [
@@ -87,6 +93,12 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title8",
       "art-36",
       "Artículo 36. Determinación de las clases de espacio aér"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

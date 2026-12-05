@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["ke"] = {
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
+  ],
+  "key": [
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ]
   ]
 };

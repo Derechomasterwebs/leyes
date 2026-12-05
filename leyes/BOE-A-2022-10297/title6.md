@@ -1,0 +1,12 @@
+<!-- ART:art-18 -->
+# Artículo 18. Formación del personal.
+
+1. La persona titular de las instalaciones garantizará que todo el personal propio o externo implicado en las actividades recogidas en este real decreto, cuente con la formación requerida a la actividad que desempeña dentro del mismo.
+
+2. Sin perjuicio de los requisitos de la legislación nacional relativa a los programas de formación sectorial, el Programa de formación del personal propio de la instalación o de la empresa contratada, debe contemplar la relación de contenidos en función de las actividades vinculadas a los PPCL / PSL y de las funciones asignadas a las personas trabajadoras que intervengan en los mismos, así como el nivel de conocimiento y la forma de adquirirlo para cada una de ellas.
+
+3. El personal propio o de empresa de servicios a terceros que realice operaciones menores en la prevención y control de Legionella, en las instalaciones, tales como mediciones de temperatura, comprobación de los niveles de biocidas, control de pH, se incluirá dentro del plan de formación de la empresa titular de la instalación o de la empresa de servicios a terceros.
+
+4. La persona responsable técnica del PPCL o PSL deberá contar con la formación y los conocimientos suficientes para desempeñar las actividades establecidas en el artículo 5 de este real decreto y, en su caso, según lo establecido en el artículo 5 del Real Decreto 830/2010, de 25 de junio, por el que se establece la normativa reguladora de la capacitación para realizar tratamientos con biocidas.
+
+5. El personal propio o de la empresa de servicio a terceros que desempeña su actividad relativa al programa de tratamiento, sin perjuicio de lo establecido en el artículo 4 del Real Decreto 830/2010, de 25 de junio, deberá estar en posesión de la cualificación profesional relativa al mantenimiento higiénico-sanitario de instalaciones susceptibles de proliferación de Legionella y otros organismos nocivos y su diseminación por aerosolización (SEA492_2), recogida en el Real Decreto 1223/2010, de 1 de octubre, por el que se complementa el Catálogo Nacional de Cualificaciones Profesionales, mediante el establecimiento de tres cualificaciones profesionales correspondientes a la Familia Profesional Seguridad y Medio Ambiente o un certificado de profesionalidad que acredite las unidades de competencia correspondientes a la formación establecida en dicha cualificación.

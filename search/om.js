@@ -2033,6 +2033,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-5",
       "Artículo 5. Información sobre el uso del contenido de l"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de servicios de recepción de desec"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación e investigación de supuestas "
     ]
   ],
   "omitidos": [
@@ -2923,6 +2941,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-212",
       "Artículo 212."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-16",
+      "Artículo 16. Subordinación."
     ]
   ],
   "omitan": [
@@ -3167,6 +3191,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-4",
       "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
     ]
   ],
   "omitira": [

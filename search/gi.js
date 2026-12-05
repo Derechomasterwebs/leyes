@@ -2186,5 +2186,25 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "art-58",
       "Artículo 58."
     ]
+  ],
+  "gisis": [
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
+    ]
   ]
 };

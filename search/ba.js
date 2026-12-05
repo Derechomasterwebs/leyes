@@ -5077,6 +5077,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-27",
       "Artículo 27. Contabilidad."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "baja": [
@@ -7801,6 +7807,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de servicios de recepción de desec"
     ]
   ],
   "basico": [
@@ -10201,6 +10213,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-60",
       "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-6",
+      "Artículo 6. No discriminación y obligaciones de especif"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-22",
+      "Artículo 22. Mantenimiento continuo y revisión periódic"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
     ]
   ],
   "basada": [
@@ -12643,6 +12673,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-56",
       "Artículo 56. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-10",
+      "Artículo 10. Currículo."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-67",
+      "Artículo 67. Suspensión y revocación de la calificación"
     ]
   ],
   "basicas": [
@@ -14937,6 +14979,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-19",
       "Artículo 19. Lista de observación."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-21",
+      "Artículo 21. Seguimiento de las actuaciones."
     ]
   ],
   "baremar": [
@@ -16913,6 +16961,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-15",
       "Artículo 15. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-35",
+      "Artículo 35. Transparencia de las evaluaciones de confo"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ],
   "bajas": [
@@ -20843,6 +20903,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades responsables de la liquidación de"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
     ]
   ],
   "barcelona": [
@@ -21553,6 +21631,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad de las medidas de apoyo."
     ]
   ],
   "barcos": [
@@ -23977,6 +24061,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación y cuantía de la ayuda."
     ]
   ],
   "bancario": [
@@ -24435,6 +24525,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-13",
       "Artículo 13. Iniciativas para la promoción de la educac"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "basaran": [
@@ -24803,6 +24899,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-20",
       "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-36",
+      "Artículo 36. Relaciones con otras Fuerzas y Cuerpos de "
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones docentes."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de notificaciones."
     ]
   ],
   "bastantes": [
@@ -25685,6 +25811,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title14",
       "art-309",
       "Artículo 309."
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-10",
+      "Artículo 10. Pago de la cuantía resultante de la revisi"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
     ]
   ],
   "basen": [
@@ -27065,6 +27203,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-13",
       "Artículo 13. Emisiones radioeléctricas."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-30",
+      "Artículo 30. Parámetros de clasificación de los vehícul"
     ]
   ],
   "baremo": [
@@ -27751,6 +27895,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "barnices": [
@@ -27789,6 +27939,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "balneario": [
@@ -28339,6 +28495,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del Marco Español de Cualificaci"
     ]
   ],
   "bachillerato": [
@@ -31575,6 +31737,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
     ]
   ],
   "baterias": [
@@ -31691,6 +31859,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
     ]
   ],
   "bajada": [
@@ -32393,6 +32567,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Artículo 16. Evaluación de las solicitudes."
+    ],
+    [
+      "BOE-A-2022-17100",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión de Seguimiento de las compensacion"
     ]
   ],
   "barrera": [
@@ -32601,6 +32781,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-60",
       "Artículo 60. Plan Sanitario del Agua en las zonas de ab"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
     ]
   ],
   "bar": [
@@ -33457,6 +33643,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "bastare": [
@@ -35831,6 +36029,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones en relación con el coste del a"
     ]
   ],
   "barrancos": [
@@ -36235,6 +36439,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "bacarot": [
@@ -36885,6 +37095,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "barroco": [
@@ -37331,6 +37547,22 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-reordenacion-organica-de-los-archivos-histori",
       "Artículo único. Reordenación orgánica de los archivos h"
+    ]
+  ],
+  "bajorrelieve": [
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
+    ]
+  ],
+  "barnizada": [
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ]
 };

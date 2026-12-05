@@ -13153,6 +13153,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
     ]
   ],
   "vocalias": [
@@ -14257,6 +14263,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-7",
       "Artículo 7. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2022-10758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "volcanicas": [
@@ -14469,6 +14481,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-27",
+      "Artículo 27. Prórroga de aplazamiento del pago de cuota"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del Real Decreto-ley 20/2021,"
     ]
   ],
   "voluntariedad": [
@@ -14603,6 +14633,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-77",
       "Artículo 77. Derivación judicial a mediación o a otros "
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios alternativos de solución de los conf"
     ]
   ],
   "volado": [
@@ -14981,6 +15017,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-157",
+      "Artículo 157. Prescripción de las faltas."
     ]
   ],
   "voluntarios": [
@@ -15859,6 +15901,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen aplicable en caso de incumplimient"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-13",
+      "Artículo 13. Precio final del mercado peninsular y de l"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-68",
+      "Artículo 68. Carácter de los destinos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-93",
+      "Artículo 93. Concurrencia de peticiones para cubrir vac"
     ]
   ],
   "volante": [
@@ -16853,6 +16919,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-98",
       "Artículo 98. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-25",
+      "Artículo 25. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "volumenes": [
@@ -18593,6 +18671,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title4",
+      "art-13",
+      "Artículo 13. Derecho a disponer de tiempo para el desar"
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "voluminosos": [
@@ -18701,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
     ]
   ],
   "volatiles": [
@@ -19747,6 +19843,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso de animales a los establecimientos "
+    ]
+  ],
+  "vocacionales": [
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-13",
+      "Artículo 13. Tutoría y orientación."
     ]
   ]
 };

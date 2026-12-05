@@ -28085,6 +28085,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitación del precio máximo de venta de l"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-25",
+      "Artículo 25. Forma de ingreso."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-26",
+      "Artículo 26. Curso teórico-práctico."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-11",
+      "Artículo 11. Actualización de las pensiones del sistema"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la actualización de las pensio"
     ]
   ],
   "testigos": [
@@ -29127,6 +29157,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-65",
       "Artículo 65. Aplicación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "terrorismo": [
@@ -37303,6 +37339,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-35",
       "Artículo 35. Equipos terminales."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-23",
+      "Artículo 23. Gestión de riesgos en el Esquema Nacional "
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-24",
+      "Artículo 24. Deber de colaboración en la aprobación y e"
     ]
   ],
   "telematicos": [
@@ -39001,6 +39055,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-13",
       "Artículo 13. Funciones en los países de origen de los o"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-17",
+      "Artículo 17. Atención a la ciudadanía."
     ]
   ],
   "temporalidad": [
@@ -39371,6 +39431,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-10",
+      "Artículo 10. Actualización de las pensiones concurrente"
     ]
   ],
   "teorica": [
@@ -39925,6 +39991,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-34",
       "Artículo 34. Comunicaciones aeronáuticas."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-14",
+      "Artículo 14. Actualización de las pensiones reconocidas"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-26",
+      "Artículo 26. Actualización de las pensiones reconocidas"
     ]
   ],
   "tematicamente": [
@@ -41859,6 +41937,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-29",
       "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-16",
+      "Artículo 16. Propuesta de resolución provisional y defi"
     ]
   ],
   "tesis": [
@@ -41981,6 +42071,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title52",
       "art-897",
       "Artículo 897."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "tematica": [
@@ -42115,6 +42211,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-12",
+      "Artículo 12. Segunda fase de evaluación de las solicitu"
     ]
   ],
   "tenido": [
@@ -45279,6 +45381,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-87",
+      "Artículo 87. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "tejidos": [
@@ -45695,6 +45821,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-58",
       "Artículo 58. Carné radiológico."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "terminado": [
@@ -47885,6 +48023,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de cálculo de la revisión excepci"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-159",
+      "Artículo 159. Anotación y cancelación de las sanciones."
     ]
   ],
   "temas": [
@@ -50437,6 +50587,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-20",
       "Artículo 20. Entrega de los envíos certificados."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-44",
+      "Artículo 44. Trato a las víctimas, testigos y colectivo"
     ]
   ],
   "tenerla": [
@@ -54301,6 +54457,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructura."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-22",
+      "Artículo 22. Autorización de la información contenida e"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-54",
+      "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-57",
+      "Artículo 57. Modificaciones de la autorización."
     ]
   ],
   "termales": [
@@ -60315,6 +60501,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de actuación."
     ]
   ],
   "tendranla": [
@@ -64101,6 +64293,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los titulares de las autor"
     ]
   ],
   "tecnicamente": [
@@ -66211,6 +66409,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-7",
+      "Artículo 7. Análisis de riesgos por los suministradores"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-13",
+      "Artículo 13. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
     ]
   ],
   "ted": [
@@ -66801,6 +67041,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-18",
       "Artículo 18. Moratoria temporal en el pago del principa"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
     ]
   ],
   "terapeuticas": [
@@ -67139,6 +67385,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Información al paciente."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos generales."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-54",
+      "Artículo 54. Solicitud de autorización."
     ]
   ],
   "telex": [
@@ -67317,6 +67581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "tema": [
@@ -69871,6 +70141,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones del titular de la instalación."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-13",
+      "Artículo 13. Frecuencia mínima de muestreo."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-14",
+      "Artículo 14. Control de la calidad del agua."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title6",
+      "art-18",
+      "Artículo 18. Formación del personal."
     ]
   ],
   "tendido": [
@@ -70373,6 +70667,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas respecto de la tasa de ocupación."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "teu": [
@@ -70521,6 +70827,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-18",
       "Artículo 18. Del aprendizaje en la formación no reglada"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-25",
+      "Artículo 25. Forma de ingreso."
     ]
   ],
   "temarios": [
@@ -70881,6 +71193,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-20",
       "Artículo 20. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-71",
+      "Artículo 71. Cese."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-90",
+      "Artículo 90. Reingreso desde situaciones que no comport"
     ]
   ],
   "templo": [
@@ -72165,6 +72489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-11",
       "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad."
     ]
   ],
   "temporero": [
@@ -72529,6 +72859,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-23",
       "Artículo 23. Aprendizaje regulatorio."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-76",
+      "Artículo 76. Desplazamientos de los vocales del Consejo"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-119",
+      "Artículo 119. Derecho de asociación."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-38",
+      "Artículo 38. Requisitos exigibles."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-16",
+      "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento del sistema de aseguramient"
     ]
   ],
   "testamentaria": [
@@ -73093,6 +73459,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title20",
       "art-335",
       "Artículo 335."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "ternas": [
@@ -73821,6 +74199,90 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalización de la formación militar."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-4",
+      "Artículo 4. Sustitución de la persona titular de la Fis"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-11",
+      "Artículo 11. La Inspección Fiscal."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-24",
+      "Artículo 24. De las categorías de la carrera fiscal."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-47",
+      "Artículo 47. Procedimiento y requisitos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-49",
+      "Artículo 49. Duración del mandato y cese."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-50",
+      "Artículo 50. Plazas de nombramiento discrecional. Convo"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-51",
+      "Artículo 51. Requisitos de los solicitantes."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-55",
+      "Artículo 55. Duración del mandato."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-60",
+      "Artículo 60. Adscripción provisional."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-83",
+      "Artículo 83. Declaración y efectos de situación de serv"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-133",
+      "Artículo 133. Supuestos de incompatibilidad."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "telepresencia": [
@@ -74615,6 +75077,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-55",
+      "Artículo 55. Duración del mandato."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-57",
+      "Artículo 57. Remoción."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-58",
+      "Artículo 58. Renuncia."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-60",
+      "Artículo 60. Adscripción provisional."
     ]
   ],
   "teruel": [
@@ -74931,6 +75417,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-80",
       "Artículo 80. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-11",
+      "Artículo 11. Faltas muy graves."
     ]
   ],
   "terrenales": [
@@ -75439,6 +75931,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-21",
+      "Artículo 21. Alumnado con dificultades específicas de a"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-18",
+      "Artículo 18. Alumnado con dificultades específicas de a"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención a las diferencias individuales."
     ]
   ],
   "teledeteccion": [
@@ -76365,6 +76887,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
     ]
   ],
   "tenderse": [
@@ -78259,6 +78787,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización de comercialización."
     ]
   ],
   "terrazas": [
@@ -82795,6 +83335,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "teleformacion": [
@@ -83295,6 +83841,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-51",
       "Artículo 51. Medidas adicionales."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title7",
+      "art-45",
+      "Artículo 45. Procedimiento de suspensión y revocación a"
     ]
   ],
   "teorias": [
@@ -83321,6 +83873,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Invenciones patentables."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tentativa": [
@@ -84289,6 +84847,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnado con necesidades educativas especi"
     ]
   ],
   "tempestiva": [
@@ -84599,6 +85169,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-82",
       "Artículo 82. Prohibición de ayudas a asociaciones que c"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-62",
+      "Artículo 62. Calificación de medicamento en fase de inv"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-66",
+      "Artículo 66. Modificación de la calificación de un medi"
     ]
   ],
   "tecnologos": [
@@ -86599,6 +87181,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-16",
+      "Artículo 16. Uso de biocidas (desinfectantes)."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "terremoto": [
@@ -88425,6 +89019,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-68",
       "Artículo 68. Causas de suspensión y revocación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-67",
+      "Artículo 67. Suspensión y revocación de la calificación"
     ]
   ],
   "terrario": [
@@ -88445,6 +89045,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-26",
       "Artículo 26. Otros canales de venta de determinados med"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
     ]
   ],
   "terneros": [
@@ -88943,6 +89549,90 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Documentación del tipo de vehículo."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-3",
+      "Artículo 3. Implantación del servicio europeo de telepe"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-4",
+      "Artículo 4. Neutralidad frente a la potestad tarifaria "
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-6",
+      "Artículo 6. No discriminación y obligaciones de especif"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-12",
+      "Artículo 12. Organismos notificados."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los perceptores de peaje."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros requisitos de los sistemas de telepe"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-20",
+      "Artículo 20. Componentes de interoperabilidad."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-36",
+      "Artículo 36. Supervisión del proceso de transición."
     ]
   ],
   "teniendole": [
@@ -89733,6 +90423,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionalidades del Observatorio de la Sost"
+    ]
+  ],
+  "tenencias": [
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-57",
+      "Artículo 57. Remoción."
+    ]
+  ],
+  "temple": [
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-25",
+      "Artículo 25. Serenidad, prudencia y firmeza."
     ]
   ]
 };

@@ -4043,6 +4043,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-94",
       "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "tuvieran": [
@@ -5515,6 +5521,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-18",
+      "Artículo 18. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-13",
+      "Artículo 13. Tutoría y orientación."
     ]
   ],
   "tutora": [
@@ -5817,6 +5847,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-45",
       "Artículo 45. Suscripción del acuerdo de actividad."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-15",
+      "Artículo 15. Promoción."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-26",
+      "Artículo 26. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-14",
+      "Artículo 14. Autonomía de los centros."
     ]
   ],
   "tutor": [
@@ -9017,6 +9071,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-8",
       "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title4",
+      "art-14",
+      "Artículo 14. Normas sobre el uso del crédito de tiempo."
     ]
   ],
   "tuviese": [
@@ -9817,6 +9877,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-32",
       "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de la revisión excepcional d"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de la actualización."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-18",
+      "Artículo 18. Actualización de las pensiones de Clases P"
     ]
   ],
   "turno": [
@@ -11947,6 +12025,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11. Finalización de las propuestas y sugerenci"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-26",
+      "Artículo 26. Actualización de las pensiones reconocidas"
     ]
   ],
   "tuviesen": [
@@ -12555,6 +12645,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
     ]
   ],
   "tutelado": [
@@ -12933,6 +13035,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-70",
       "Artículo 70. Personas LGTBI menores de edad."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-29",
+      "Artículo 29. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-24",
+      "Artículo 24. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
     ]
   ],
   "turistico": [
@@ -13551,6 +13671,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "turisticas": [
@@ -14057,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-131",
       "Artículo 131. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "turquesa": [
@@ -14373,6 +14505,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-31",
       "Artículo 31. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-26",
+      "Artículo 26. Curso teórico-práctico."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-29",
+      "Artículo 29. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-24",
+      "Artículo 24. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
     ]
   ],
   "tutelando": [
@@ -15979,6 +16135,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones del profesorado titular."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-127",
+      "Artículo 127. Actividades docentes."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-18",
+      "Artículo 18. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-13",
+      "Artículo 13. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterio y directrices sobre la orientació"
     ]
   ],
   "tutoras": [
@@ -16083,6 +16269,102 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-18",
+      "Artículo 18. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-20",
+      "Artículo 20. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de diversificación curricular."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-29",
+      "Artículo 29. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-31",
+      "Artículo 31. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-33",
+      "Artículo 33. Historial académico."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-13",
+      "Artículo 13. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-17",
+      "Artículo 17. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-21",
+      "Artículo 21. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-24",
+      "Artículo 24. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-26",
+      "Artículo 26. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-28",
+      "Artículo 28. Historial académico."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-14",
+      "Artículo 14. Autonomía de los centros."
     ]
   ],
   "turbinacion": [
@@ -17473,6 +17755,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ]
+  ],
+  "tumores": [
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
     ]
   ]
 };

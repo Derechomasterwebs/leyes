@@ -4365,6 +4365,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-13",
       "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2022-9850",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho causante de la pensión de jubilación "
     ]
   ],
   "ignorancia": [
@@ -4519,6 +4525,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-42",
       "Artículo 42. Prueba."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
     ]
   ],
   "igc": [
@@ -5089,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-33",
       "Artículo 33. Operador del mercado."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-12",
+      "Artículo 12. Segunda fase de evaluación de las solicitu"
     ]
   ],
   "igualen": [
@@ -5161,6 +5179,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-33",
       "Artículo 33. Medidas."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y criterios de concesión."
     ]
   ],
   "igualitarias": [
@@ -5697,6 +5721,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-27",
       "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y ordenación."
     ]
   ],
   "ignora": [

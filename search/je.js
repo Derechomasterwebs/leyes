@@ -1677,6 +1677,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Comité Nac"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-22",
+      "Artículo 22. Análisis de riesgos en el Esquema Nacional"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-14",
+      "Artículo 14. Jerarquía."
     ]
   ],
   "jerarquica": [
@@ -2087,6 +2111,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-11",
       "Artículo 11. Las Abogacías del Estado en los departamen"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-5",
+      "Artículo 5. Dependencia jerárquica."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-46",
+      "Artículo 46. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-122",
+      "Artículo 122. Deberes de los fiscales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-133",
+      "Artículo 133. Supuestos de incompatibilidad."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-41",
+      "Artículo 41. Autoridad y acción de mando."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-31",
+      "Artículo 31. Deberes en el desempeño de sus funciones."
     ]
   ],
   "jerarquicamente": [
@@ -2419,6 +2479,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-14",
       "Artículo 14. Tramitación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-5",
+      "Artículo 5. Dependencia jerárquica."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-24",
+      "Artículo 24. De las categorías de la carrera fiscal."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-34",
+      "Artículo 34. Relaciones con las autoridades civiles."
     ]
   ],
   "jerarquico": [
@@ -2967,6 +3045,66 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-27",
       "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2022-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Comité Nac"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-76",
+      "Artículo 76. Desplazamientos de los vocales del Consejo"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-96",
+      "Artículo 96. Permisos por asuntos propios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-106",
+      "Artículo 106. Permiso por enfermedad."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-127",
+      "Artículo 127. Actividades docentes."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-132",
+      "Artículo 132. Cláusula de exclusión."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-14",
+      "Artículo 14. Jerarquía."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan anual de sustituciones y desempeño de"
     ]
   ],
   "jefatura": [
@@ -5037,6 +5175,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-117",
       "Artículo 117. Organización del departamento de segurida"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-122",
+      "Artículo 122. Deberes de los fiscales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-180",
+      "Artículo 180. Competencia y facultades."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Lealtad."
     ]
   ],
   "jefa": [
@@ -5551,6 +5707,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-16",
       "Artículo 16. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-57",
+      "Artículo 57. Remoción."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-83",
+      "Artículo 83. Declaración y efectos de situación de serv"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "jerez": [

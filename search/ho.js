@@ -669,6 +669,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-12",
       "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuantía unitaria del aj"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de fijación de precio del mer"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades responsables de la liquidación de"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen aplicable en caso de incumplimient"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
     ]
   ],
   "homologaciones": [
@@ -6461,6 +6497,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-22",
+      "Artículo 22. Papel de las partes interesadas e interfac"
     ]
   ],
   "homologado": [
@@ -8033,6 +8081,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-55",
       "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-13",
+      "Artículo 13. Currículo."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-14",
+      "Artículo 14. Horario."
     ]
   ],
   "hoja": [
@@ -11365,6 +11431,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-74",
       "Artículo 74. Personas intersexuales."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Honor."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-22",
+      "Artículo 22. Espíritu de Cuerpo y compañerismo."
     ]
   ],
   "horario": [
@@ -13073,6 +13151,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para el otorgamiento de la licen"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-10",
+      "Artículo 10. Prestación de garantías."
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-5",
+      "Artículo 5. Flexibilización de la oferta formativa de t"
     ]
   ],
   "hospitalizacion": [
@@ -13351,6 +13447,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Garantías del profesional de la abogacía."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-103",
+      "Artículo 103. Permiso por fallecimiento, accidente o en"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
     ]
   ],
   "hospitalizados": [
@@ -13533,6 +13647,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "articulo-treinta-permisos",
       "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
     ]
   ],
   "hospitalaria": [
@@ -14035,6 +14161,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "articulo-treinta-permisos",
       "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-102",
+      "Artículo 102. Permiso del progenitor diferente de la ma"
     ]
   ],
   "homogeneas": [
@@ -17007,6 +17145,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-34",
       "Artículo 34. Uso de medicamentos al margen de la autori"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
     ]
   ],
   "honorables": [
@@ -19289,6 +19433,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 49/1960, de 21 de ju"
     ]
   ],
   "honorarios": [
@@ -21767,6 +21917,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Protocolo, Cancillerí"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title10",
+      "art-138",
+      "Artículo 138. Disposiciones generales."
     ]
   ],
   "horarias": [
@@ -22125,6 +22287,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-87",
       "Artículo 87. Creación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-23",
+      "Artículo 23. Clases de recompensas, prohibición específ"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-181",
+      "Artículo 181. Nombramiento y cese."
     ]
   ],
   "honradez": [
@@ -22169,6 +22343,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Integridad."
     ]
   ],
   "horizontales": [
@@ -24197,6 +24377,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-66",
       "Artículo 66. Colaboración con las Fuerzas y Cuerpos de "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-23",
+      "Artículo 23. Clases de recompensas, prohibición específ"
     ]
   ],
   "honorifico": [
@@ -24259,6 +24445,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos inherentes."
     ]
   ],
   "horquillas": [
@@ -24667,6 +24859,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-27",
       "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-5",
+      "Artículo 5. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title2",
+      "art-3",
+      "Artículo 3. Marco general para la calidad de la enseñan"
     ]
   ],
   "homologando": [
@@ -24887,6 +25091,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes de actuación de los profesionales "
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Integridad."
     ]
   ],
   "hollin": [
@@ -25659,6 +25869,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-57",
       "Artículo 57. Procedimiento de registro simplificado esp"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de registro simplificado."
     ]
   ],
   "homeopaticos": [
@@ -25709,6 +25925,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-29",
+      "Artículo 29. Etiquetado y prospecto."
     ]
   ],
   "homeopatico": [
@@ -25753,6 +25975,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-29",
+      "Artículo 29. Etiquetado y prospecto."
     ]
   ],
   "hotelero": [
@@ -26435,6 +26663,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-59",
       "Artículo 59. Protocolos de actuación en el ámbito de la"
+    ]
+  ],
+  "honorificamente": [
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-23",
+      "Artículo 23. Clases de recompensas, prohibición específ"
     ]
   ]
 };

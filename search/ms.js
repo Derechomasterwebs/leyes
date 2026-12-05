@@ -126,5 +126,37 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "art-8",
       "Artículo 8. Vaciado de combustible en vuelo."
     ]
+  ],
+  "mscbs": [
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Procedimiento de registro simplificado"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quater. Procedimiento de registro simplific"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-54",
+      "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-60",
+      "Artículo 60. Solicitudes."
+    ]
   ]
 };

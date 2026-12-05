@@ -16581,6 +16581,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-76",
       "Artículo 76. Objeto y ámbito de aplicación de este títu"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-65",
+      "Artículo 65. Imposibilidad de concursar."
     ]
   ],
   "sancionado": [
@@ -19053,6 +19059,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-148",
+      "Artículo 148. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-155",
+      "Artículo 155. Recursos."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-8",
+      "Artículo 8. Potestad disciplinaria."
     ]
   ],
   "salazones": [
@@ -20247,6 +20271,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-9",
+      "Artículo 9. Espíritu de sacrificio."
     ]
   ],
   "sacrificado": [
@@ -25245,6 +25275,66 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-10",
+      "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias específicas, criterios de eva"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-13",
+      "Artículo 13. Currículo."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas, criterios de eva"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-11",
+      "Artículo 11. Currículo."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias, criterios de evaluación y sab"
     ]
   ],
   "salariales": [
@@ -25895,6 +25985,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-42",
+      "Artículo 42. Cálculo de la retribución."
     ]
   ],
   "salarial": [
@@ -28157,6 +28253,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-25",
       "Artículo 25. Reintegros."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerario de acogida."
     ]
   ],
   "salario": [
@@ -29271,6 +29373,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-15",
       "Artículo 15. Seguimiento de las pruebas."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-12",
+      "Artículo 12. Supervisión del mecanismo de ajuste de los"
     ]
   ],
   "satisfaga": [
@@ -33709,6 +33817,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-8",
+      "Artículo 8. Potestad disciplinaria."
     ]
   ],
   "satisfactoria": [
@@ -34607,6 +34721,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen sancionador."
     ]
   ],
   "sancionada": [
@@ -35173,6 +35293,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos para participar en la convocato"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-21",
+      "Artículo 21. Causas de exclusión del proceso de selecci"
     ]
   ],
   "sanguesa": [
@@ -36869,6 +37001,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de actuación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación de la documentación técnica y e"
     ]
   ],
   "salvaguardando": [
@@ -40151,6 +40295,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-4",
+      "Artículo 4. Disponibilidad de instalaciones portuarias "
     ]
   ],
   "sanguineo": [
@@ -40821,6 +40971,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-63",
       "Artículo 63"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-16",
+      "Artículo 16. Notificación previa de desechos de buques."
     ]
   ],
   "sake": [
@@ -41453,6 +41609,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "satisfara": [
@@ -43043,6 +43205,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-8",
+      "Artículo 8. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-15",
+      "Artículo 15. Graduación de las sanciones."
     ]
   ],
   "sabados": [
@@ -43225,6 +43399,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
     ]
   ],
   "sancione": [
@@ -45203,6 +45383,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "satelite": [
@@ -45499,6 +45685,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Estadísticas Económica"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos de funcionamiento y gestión."
     ]
   ],
   "saludables": [
@@ -45759,6 +45963,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "sancionen": [
@@ -47123,6 +47339,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-20",
       "Artículo 20. Entrega de los envíos certificados."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satisfacerlos": [
@@ -47879,6 +48101,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-2",
       "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y criterios de concesión."
     ]
   ],
   "sanas": [
@@ -49283,6 +49511,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas financieras dirigidas a los titula"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-21",
+      "Artículo 21. Ampliación de la línea de financiación est"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-22",
+      "Artículo 22. Ampliación de la línea de financiación est"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-6",
+      "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-7",
+      "Artículo 7. Actuaciones en relación con la financiación"
     ]
   ],
   "salut": [
@@ -49759,6 +50011,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-56",
       "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducción del precio de abonos y títulos m"
     ]
   ],
   "satisfaciendose": [
@@ -52013,6 +52271,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title16",
       "art-329",
       "Art. 329."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-31",
+      "Artículo 31. Saludo militar."
     ]
   ],
   "saqueo": [
@@ -52145,6 +52409,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 8/2021, d"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto-ley 8/2021, "
     ]
   ],
   "salvarlos": [
@@ -53509,6 +53779,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-25",
       "Artículo 25. Base de datos de inspecciones."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-12",
+      "Artículo 12. Guías de Usuario."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-14",
+      "Artículo 14. Exención del Plan de recepción y manipulac"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title4",
+      "art-22",
+      "Artículo 22. Inspecciones de buques."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de notificaciones."
     ]
   ],
   "satisfaciere": [
@@ -53685,6 +53991,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Elaboración de listas públicas."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-17",
+      "Artículo 17. Entrega de los desechos de buques."
     ]
   ],
   "salchicherias": [

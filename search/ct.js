@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title2",
       "art-4",
       "Artículo 4. Compatibilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
     ]
   ],
   "cts": [
@@ -103,6 +109,18 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
     ]
   ],
   "ctotal": [
@@ -153,6 +171,14 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ]
+  ],
+  "cta": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

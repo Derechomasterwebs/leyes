@@ -8485,6 +8485,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestras."
     ]
   ],
   "quality": [
@@ -8609,6 +8615,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-103",
+      "Artículo 103. Permiso por fallecimiento, accidente o en"
     ]
   ],
   "quinientos": [
@@ -12587,6 +12599,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-44",
       "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
     ]
   ],
   "quioscos": [
@@ -13469,6 +13493,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Finalización."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-5",
+      "Artículo 5. Dependencia jerárquica."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-163",
+      "Artículo 163. Recepción de denuncias y quejas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-164",
+      "Artículo 164. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-165",
+      "Artículo 165. Inexistencia de indicios de responsabilid"
     ]
   ],
   "quinto": [
@@ -15291,6 +15339,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Reservas de la Biosfera."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión de seguridad por las Administracio"
     ]
   ],
   "quebrantos": [
@@ -16693,6 +16747,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducción en el Impuesto sobre la Renta de "
     ]
   ],
   "quedo": [
@@ -17601,6 +17661,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-4",
+      "Artículo 4. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-14",
+      "Artículo 14. Control de la calidad del agua."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-62",
+      "Artículo 62. Calificación de medicamento en fase de inv"
     ]
   ],
   "quesos": [
@@ -18989,6 +19079,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-22",
       "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "querella": [
@@ -19435,6 +19531,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-23",
       "Artículo 23. Remisión a España de las actuaciones penal"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-144",
+      "Artículo 144. Deber de informar y actuación de oficio d"
     ]
   ],
   "quebrantamiento": [
@@ -20085,6 +20187,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
     ]
   ],
   "quimica": [
@@ -20609,6 +20717,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de diversificación curricular."
     ]
   ],
   "quimico": [
@@ -21145,6 +21271,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-64",
       "Artículo 64. Estimación de las dosis recibidas por los "
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
     ]
   ],
   "quiebra": [
@@ -21797,6 +21935,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-32",
       "Artículo 32. Deberes de las autoridades, funcionarios y"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quirurgicos": [
@@ -22611,6 +22755,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
     ]
   ],
   "quebrantare": [
@@ -22863,6 +23013,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-87",
       "Artículo 87. Resolución."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-25",
+      "Artículo 25. Aprobación de la lista de abogados fiscale"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-27",
+      "Artículo 27. Prórroga del nombramiento."
     ]
   ],
   "quirurgico": [
@@ -23821,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-8",
+      "Artículo 8. Potestad disciplinaria."
     ]
   ],
   "quitaran": [
@@ -23929,6 +24097,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-39",
       "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
     ]
   ],
   "quedarian": [

@@ -4849,6 +4849,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-29",
+      "Artículo 29. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-24",
+      "Artículo 24. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la actualización de las pensio"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "hijos": [
@@ -6847,6 +6895,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-8",
       "Artículo 8. Consideraciones generales de la incapacidad"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
     ]
   ],
   "historica": [
@@ -8769,6 +8829,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-13",
+      "Artículo 13. De la Comisión Permanente de Sequía de la "
     ]
   ],
   "hierbas": [
@@ -10679,6 +10751,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de diversificación curricular."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-17",
+      "Artículo 17. Respeto y consideración a la pluralidad cu"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-23",
+      "Artículo 23. Respeto por la historia y tradiciones del "
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "hidraulica": [
@@ -12279,6 +12393,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-16",
+      "Artículo 16. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de actuación."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
     ]
   ],
   "hidricos": [
@@ -12713,6 +12851,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Mesa Nacional del Regadío."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-12",
+      "Artículo 12. Medidas administrativas excepcionales."
     ]
   ],
   "hidraulico": [
@@ -15071,6 +15215,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-23",
+      "Artículo 23. Relaciones con las Delegaciones del Gobier"
     ]
   ],
   "hipotecarios": [
@@ -16209,6 +16371,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas de actuación."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de muestreo y seguimiento de la c"
     ]
   ],
   "hicieron": [
@@ -16349,6 +16529,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-20",
       "Artículo 20. Ejercicio, derechos, obligaciones y respon"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicación de las listas provisionales."
     ]
   ],
   "hipotecaria": [
@@ -19539,6 +19725,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-49",
       "Artículo 49. Historial clínico-laboral."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-22",
+      "Artículo 22. Alumnado con integración tardía en el sist"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-30",
+      "Artículo 30. Documentos e informes de evaluación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-33",
+      "Artículo 33. Historial académico."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-34",
+      "Artículo 34. Informe personal por traslado."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-19",
+      "Artículo 19. Alumnado con integración tardía en el sist"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-25",
+      "Artículo 25. Documentos e informes de evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-28",
+      "Artículo 28. Historial académico."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-29",
+      "Artículo 29. Informe personal por traslado."
     ]
   ],
   "hipotecar": [
@@ -20363,6 +20597,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title8",
+      "art-55",
+      "Artículo 55. Procedimiento de autorización y resolución"
     ]
   ],
   "hipotecarias": [
@@ -21927,6 +22173,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen jurídico de aplicación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-33",
+      "Artículo 33. Historial académico."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-28",
+      "Artículo 28. Historial académico."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-6",
+      "Artículo 6. Compatibilidad con otras ayudas."
     ]
   ],
   "hidroelectricos": [
@@ -22199,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-12",
+      "Artículo 12. Medidas administrativas excepcionales."
     ]
   ],
   "hiciese": [
@@ -24941,6 +25211,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-39",
       "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-14",
+      "Artículo 14. Atribuciones de la Presidencia de la Confe"
     ]
   ],
   "hidro": [
@@ -25185,6 +25461,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Mesa Nacional del Regadío."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-12",
+      "Artículo 12. Medidas administrativas excepcionales."
     ]
   ],
   "hidrogeologicas": [
@@ -26149,6 +26431,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-112",
       "Artículo 112. Enumeración de los servicios o sistemas y"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-33",
+      "Artículo 33. Renuncia a la carrera fiscal."
     ]
   ],
   "hibridadas": [
@@ -26563,6 +26851,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-18",
       "Artículo 18. Empleo de recipientes reutilizables aptos "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title6",
+      "art-18",
+      "Artículo 18. Formación del personal."
     ]
   ],
   "hibridada": [
@@ -26669,6 +26963,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-33",
       "Artículo 33. Incumplimiento de los límites en el consum"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "hibridas": [
@@ -27003,6 +27303,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-22",
+      "Artículo 22. Autorización de la información contenida e"
     ]
   ],
   "hibridaciones": [
@@ -27435,6 +27747,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "higienica": [
@@ -27815,6 +28139,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-71",
       "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-8",
+      "Artículo 8. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos subvencionables"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
     ]
   ],
   "hito": [
@@ -28231,6 +28573,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Utilización del fondo de reserva."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas vulnerables."
     ]
   ],
   "hipoteticos": [
@@ -30253,6 +30601,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión ejecutiva permanente."
     ]
   ],
   "hidroxidos": [
@@ -31195,6 +31555,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "hidroquimicas": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ]
 };

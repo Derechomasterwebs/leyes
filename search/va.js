@@ -11751,6 +11751,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-15",
       "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
     ]
   ],
   "validados": [
@@ -13611,6 +13617,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Planificación Estadíst"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación de los procedimientos civiles d"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-35",
+      "Artículo 35. Autenticidad, seguridad y confidencialidad"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-30",
+      "Artículo 30. Autenticidad, seguridad y confidencialidad"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes de recepción y manipulación de dese"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos subvencionables"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-9",
+      "Artículo 9. Validación de la solicitud y admisión a trá"
     ]
   ],
   "validada": [
@@ -13823,6 +13889,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-42",
       "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valorada": [
@@ -14185,6 +14257,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantías financieras de los sistemas cole"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-9",
+      "Artículo 9. Vigencia de las garantías financieras y com"
     ]
   ],
   "validaciones": [
@@ -15273,6 +15357,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones de aplicación de la ayuda para"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "validez": [
@@ -20845,6 +20935,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-13",
       "Artículo 13. Conductores de vehículos oficiales."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-114",
+      "Artículo 114. Incompatibilidad de permisos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-115",
+      "Artículo 115. Competencia para la concesión de permisos"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-118",
+      "Artículo 118. Derechos profesionales."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title4",
+      "art-14",
+      "Artículo 14. Normas sobre el uso del crédito de tiempo."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-32",
+      "Artículo 32. Permisos y licencias."
     ]
   ],
   "vacantes": [
@@ -22229,6 +22373,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-55",
       "Artículo 55. Control adecuado de las aguas en las zonas"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-84",
+      "Artículo 84. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
     ]
   ],
   "valoraciones": [
@@ -25021,6 +25183,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-8",
       "Artículo 8. El Consejo Rector. Composición y funciones."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-10",
+      "Artículo 10. Prestación de garantías."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-130",
+      "Artículo 130. Forma de la solicitud."
     ]
   ],
   "vagones": [
@@ -25479,6 +25653,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-11",
+      "Artículo 11. Primera fase de evaluación."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-12",
+      "Artículo 12. Segunda fase de evaluación de las solicitu"
     ]
   ],
   "vasco": [
@@ -26551,6 +26737,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-25",
       "Artículo 25. Funciones de los LNR."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-13",
+      "Artículo 13. Pruebas de innovación de espacio aéreo."
     ]
   ],
   "valorado": [
@@ -26985,6 +27177,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-21",
       "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-11",
+      "Artículo 11. Itinerario de acogida."
     ]
   ],
   "valoren": [
@@ -27161,6 +27359,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-33",
       "Artículo 33. Principios fundamentales del sistema de va"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variar": [
@@ -27571,6 +27775,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
     ]
   ],
   "valorativas": [
@@ -28303,6 +28513,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "varien": [
@@ -28961,6 +29177,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la fianza."
     ]
   ],
   "variantes": [
@@ -29543,6 +29765,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de nombramiento."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "valorados": [
@@ -30025,6 +30259,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-22",
       "Artículo 22. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-28",
+      "Artículo 28. Derecho del alumnado a una evaluación obje"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión de la medalla y "
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-23",
+      "Artículo 23. Derecho del alumnado a una evaluación obje"
     ]
   ],
   "valorizacion": [
@@ -30639,6 +30891,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las Oficinas de Transferencia "
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vaciados": [
@@ -30841,6 +31099,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title7",
+      "art-45",
+      "Artículo 45. Procedimiento de suspensión y revocación a"
     ]
   ],
   "valencia": [
@@ -31383,6 +31647,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-63",
       "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-8",
+      "Artículo 8. Compatibilidad de las medidas de apoyo."
     ]
   ],
   "valenciana": [
@@ -32253,6 +32523,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-62",
       "Artículo 62. Requisitos generales para la estancia o re"
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la determinación de la s"
     ]
   ],
   "vaque": [
@@ -32611,6 +32887,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. La Secretaría."
+    ],
+    [
+      "BOE-A-2022-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Comité Nac"
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-4",
+      "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-5",
+      "Artículo 5. Vicepresidencia."
+    ],
+    [
+      "BOE-A-2022-1275",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría."
     ]
   ],
   "valora": [
@@ -32703,6 +33003,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-131",
       "Artículo 131. Multiplicando en caso de lesionados con d"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "vacacional": [
@@ -32741,6 +33047,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-42",
       "Artículo 42. Períodos de actividad académica."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
     ]
   ],
   "validado": [
@@ -32881,6 +33193,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-47",
       "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
     ]
   ],
   "variabilidad": [
@@ -33087,6 +33405,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-40",
+      "Artículo 40. Planificación de necesidades."
     ]
   ],
   "valuable": [
@@ -33927,6 +34251,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-13",
       "Art. 13. Reanudación del derecho."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-130",
+      "Artículo 130. Forma de la solicitud."
     ]
   ],
   "variedades": [
@@ -35941,6 +36271,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-84",
       "Artículo 84. Revisión de las tasas aplicables al sistem"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-145",
+      "Artículo 145. Suspensión cautelar."
     ]
   ],
   "valvulas": [
@@ -36951,6 +37287,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "varietales": [
@@ -37369,6 +37717,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-49",
       "Artículo 49. Servicio de custodia de llaves."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-15",
+      "Artículo 15. Evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación."
     ]
   ],
   "valide": [
@@ -37697,6 +38063,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-36",
       "Artículo 36. Derecho de resolución de determinados cont"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vacunacion": [
@@ -38287,6 +38659,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea directa de ayuda a personas físicas "
     ]
   ],
   "vall": [
@@ -38433,6 +38817,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
     ]
   ],
   "valladolid": [
@@ -38853,6 +39243,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-66",
       "Artículo 66. Los hermanos."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "valiera": [
@@ -39385,6 +39781,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "valorizara": [
@@ -40475,6 +40877,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones en relación con el coste del a"
     ]
   ],
   "valbona": [
@@ -40753,6 +41161,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Pauta de vacunación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-66",
+      "Artículo 66. Modificación de la calificación de un medi"
     ]
   ],
   "vacunales": [

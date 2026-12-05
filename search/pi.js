@@ -1371,6 +1371,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-18",
+      "Artículo 18. Servicio único y continuo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-154",
+      "Artículo 154. Competencia."
     ]
   ],
   "piensos": [
@@ -2147,6 +2159,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-19",
       "Artículo 19. Puntos de entrada designados de vehículos "
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "pienso": [
@@ -2275,6 +2293,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "pierda": [
@@ -3485,6 +3509,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de pérdida de la condición de fisca"
     ]
   ],
   "pignoracion": [
@@ -3811,6 +3841,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-19",
       "Artículo 19. Objetos de arte y antigüedades."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la industria gas intens"
     ]
   ],
   "pintados": [
@@ -6487,6 +6523,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-23",
       "Artículo 23. Aprendizaje regulatorio."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pie": [
@@ -6987,6 +7029,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title4",
+      "art-10",
+      "Artículo 10. Actuaciones en relación con el coste del a"
     ]
   ],
   "pilas": [
@@ -7127,6 +7175,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión de las instalaciones portuarias rec"
     ]
   ],
   "pidan": [
@@ -12293,6 +12347,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para la autorización"
+    ]
+  ],
+  "pivistea": [
+    [
+      "BOE-A-2022-17100",
+      "title3",
+      "art-8",
+      "Artículo 8. Particularidades del procedimiento."
     ]
   ]
 };

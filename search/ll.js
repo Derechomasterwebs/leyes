@@ -7445,6 +7445,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-29",
       "Artículo 29. Prácticas agresivas por acoso."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-30",
+      "Artículo 30. Incompatibilidades y prohibiciones."
     ]
   ],
   "llevando": [
@@ -7861,6 +7867,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción de la condecoración."
     ]
   ],
   "llevan": [
@@ -8373,6 +8385,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de salvaguarda."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterio y directrices sobre el mantenimie"
     ]
   ],
   "llamamiento": [
@@ -8837,6 +8867,90 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-21",
       "Artículo 21. Compromiso de mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de preferencia."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de control presupuestario."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para la solicitud de las sust"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen del traslado temporal."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-12",
+      "Artículo 12. Desempeño de la sustitución o medida de ap"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas para el llamamiento de candidatos i"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-15",
+      "Artículo 15. Reglas para el llamamiento forzoso."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos para participar en la convocato"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-21",
+      "Artículo 21. Causas de exclusión del proceso de selecci"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-26",
+      "Artículo 26. Lista de reserva general."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-29",
+      "Artículo 29. Toma de posesión y juramento o promesa."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-38",
+      "Artículo 38. Motivos del cese."
     ]
   ],
   "llegue": [
@@ -13149,6 +13263,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-23",
       "Artículo 23. Dependencia académica del alumnado en los "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de las garantías financieras a "
     ]
   ],
   "llevaron": [
@@ -13657,6 +13783,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-16",
+      "Artículo 16. Notificación previa de desechos de buques."
     ]
   ],
   "llegaren": [
@@ -13871,6 +14003,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-11",
       "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
     ]
   ],
   "llengua": [
@@ -14477,6 +14615,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
     ]
   ],
   "llamamientos": [
@@ -14563,6 +14707,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-15",
+      "Artículo 15. Reglas para el llamamiento forzoso."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-21",
+      "Artículo 21. Causas de exclusión del proceso de selecci"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
     ]
   ],
   "llevados": [
@@ -15033,6 +15195,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-11",
       "Artículo 11. Vehículos oficiales."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title4",
+      "art-22",
+      "Artículo 22. Análisis de riesgos en el Esquema Nacional"
     ]
   ],
   "llamados": [
@@ -15323,6 +15497,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-5",
+      "Artículo 5. La sustitución o desempeño de medidas de ap"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-25",
+      "Artículo 25. Aprobación de la lista de abogados fiscale"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-30",
+      "Artículo 30. Incompatibilidades y prohibiciones."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspección y evaluación."
     ]
   ],
   "llamando": [
@@ -15483,6 +15693,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title52",
       "art-897",
       "Artículo 897."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
     ]
   ],
   "llamado": [
@@ -15797,6 +16013,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas para el llamamiento de candidatos i"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-28",
+      "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos subvencionables"
     ]
   ],
   "llamaran": [
@@ -16001,6 +16235,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-41",
       "Artículo 41. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de inspecciones y visitas de inspecc"
     ]
   ],
   "llevare": [

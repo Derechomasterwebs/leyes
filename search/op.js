@@ -3045,6 +3045,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-32",
+      "Artículo 32. Cuidado de la salud."
     ]
   ],
   "optimizacion": [
@@ -9619,6 +9625,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-17",
       "Artículo 17. Condiciones de los operadores que manejen "
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "operador": [
@@ -10721,6 +10733,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "operadores": [
@@ -12581,6 +12599,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
     ]
   ],
   "opciones": [
@@ -14537,6 +14567,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
     ]
   ],
   "oportuna": [
@@ -16815,6 +16857,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-102",
+      "Artículo 102. Permiso del progenitor diferente de la ma"
     ]
   ],
   "optar": [
@@ -19359,6 +19407,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantías financieras de los sistemas cole"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos para participar en la convocato"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-8",
+      "Artículo 8. Actualización de las pensiones del extingui"
     ]
   ],
   "opta": [
@@ -19757,6 +19841,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-66",
+      "Artículo 66. Fiscales víctimas de violencia de género."
     ]
   ],
   "opte": [
@@ -20551,6 +20641,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-25",
       "Artículo 25. Garantías financieras de los sistemas indi"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-13",
+      "Artículo 13. Frecuencia mínima de muestreo."
     ]
   ],
   "opiniones": [
@@ -24341,6 +24437,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "operaran": [
@@ -25047,6 +25149,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Emisiones radioeléctricas."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la fianza."
     ]
   ],
   "operar": [
@@ -26785,6 +26893,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Experiencia."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-13",
+      "Artículo 13. Pruebas de innovación de espacio aéreo."
     ]
   ],
   "operativas": [
@@ -28107,6 +28221,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "operarse": [
@@ -29107,6 +29227,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejercicio de las competencias del miembro "
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento disciplinario."
     ]
   ],
   "optase": [
@@ -30825,6 +30951,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-25",
+      "Artículo 25. Forma de ingreso."
     ]
   ],
   "optativo": [
@@ -31541,6 +31673,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de eficiencia energética primero."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
     ]
   ],
   "operatividad": [
@@ -31783,6 +31927,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos bajo los que se pueden conceder e"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title3",
+      "art-22",
+      "Artículo 22. Mantenimiento continuo y revisión periódic"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title3",
+      "art-14",
+      "Artículo 14. Suministradores 5G de alto riesgo y de rie"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones técnicas, administrativas, logís"
     ]
   ],
   "optimicen": [
@@ -32349,6 +32523,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Estrategia estatal para la igualdad de tra"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-26",
+      "Artículo 26. Eficacia y eficiencia."
     ]
   ],
   "oponible": [
@@ -33681,6 +33867,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-6",
+      "Artículo 6. Legalidad."
     ]
   ],
   "optica": [
@@ -34119,6 +34311,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización de los tres primeros cursos."
     ]
   ],
   "operados": [
@@ -34193,6 +34391,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-35",
       "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "optoacoplador": [
@@ -34681,6 +34885,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterio y directrices sobre el despliegue"
     ]
   ],
   "opiaceos": [
@@ -35225,6 +35435,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-38",
       "Artículo 38. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-11",
+      "Artículo 11. Primera fase de evaluación."
     ]
   ],
   "opps": [
@@ -35535,6 +35751,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales."
+    ]
+  ],
+  "operarias": [
+    [
+      "BOE-A-2022-10297",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title5",
+      "art-17",
+      "Artículo 17. Uso de otros tratamientos."
+    ]
+  ],
+  "optaren": [
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-51",
+      "Artículo 51. Requisitos de los solicitantes."
+    ]
+  ],
+  "opondran": [
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Integridad."
     ]
   ]
 };

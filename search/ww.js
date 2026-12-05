@@ -451,6 +451,18 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-10",
       "Artículo 10. Alta de los sujetos obligados."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y ordenación."
     ]
   ]
 };

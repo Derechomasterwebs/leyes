@@ -23,6 +23,12 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "title8",
       "art-36",
       "Artículo 36. Determinación de las clases de espacio aér"
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rmax": [

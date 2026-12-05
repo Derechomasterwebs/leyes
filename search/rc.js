@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title2",
       "art-4",
       "Artículo 4. Plan metodológico de seguimiento."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
     ]
   ],
   "rco": [

@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title31",
       "art-407",
       "Artículo 407."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias clave y Perfil de salida del a"
     ]
   ],
   "xxii": [

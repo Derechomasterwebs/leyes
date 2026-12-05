@@ -15695,6 +15695,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title13",
       "art-37",
       "Artículo 37. Gestión, ordenación y funcionamiento del R"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-16",
+      "Artículo 16. Atención a las diferencias individuales."
     ]
   ],
   "ordinarios": [
@@ -21517,6 +21523,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-15",
+      "Artículo 15. Promoción."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-11",
+      "Artículo 11. Horario."
     ]
   ],
   "orientara": [
@@ -21821,6 +21845,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-40",
       "Artículo 40. Libro de Visitas electrónico de la Inspecc"
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 23/2015, de 21 de ju"
     ]
   ],
   "ordenadas": [
@@ -22629,6 +22659,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las Oficinas de Transferencia "
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas sustitutivas de la sanción."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-12",
+      "Artículo 12. Evaluación."
     ]
   ],
   "organolepticas": [
@@ -23143,6 +23185,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-24",
       "Artículo 24. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Educación Infantil en el marco "
     ]
   ],
   "ordenados": [
@@ -23505,6 +23553,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-26",
       "Artículo 26. Tesorería."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
     ]
   ],
   "orientadores": [
@@ -23633,6 +23687,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-18",
+      "Artículo 18. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Aprobación de las unidades de conservación "
     ]
   ],
   "ordenara": [
@@ -24825,6 +24891,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-131",
+      "Artículo 131. Tramitación y efectos."
+    ],
+    [
+      "BOE-A-2022-3476",
+      "title3",
+      "art-11",
+      "Artículo 11. Derecho a acceder a los acuartelamientos e"
     ]
   ],
   "organizativas": [
@@ -26859,6 +26937,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
     ]
   ],
   "organizarse": [
@@ -27077,6 +27161,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-12",
       "Artículo 12. Organización funcional de los institutos."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-24",
+      "Artículo 24. Fiabilidad y disponibilidad."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Educación Primaria en el marco "
     ]
   ],
   "organizan": [
@@ -27349,6 +27445,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "articulo-veintitres-conceptos-retributivos",
       "Artículo veintitrés. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
     ]
   ],
   "ordenando": [
@@ -27795,6 +27897,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Fabricación de productos por hospitales par"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-166",
+      "Artículo 166. Instrucción sumaria en caso de falta leve"
     ]
   ],
   "ordenado": [
@@ -32187,6 +32295,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-95",
+      "Artículo 95. Permiso de vacaciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-114",
+      "Artículo 114. Incompatibilidad de permisos."
     ]
   ],
   "organizados": [
@@ -32987,6 +33107,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-107",
+      "Artículo 107. Permiso para la realización de estudios."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2022-4973",
+      "title2",
+      "art-6",
+      "Artículo 6. Análisis de riesgos por los operadores 5G."
     ]
   ],
   "orientados": [
@@ -33529,6 +33673,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros de acogida de protección internaci"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de diversificación curricular."
     ]
   ],
   "ordinariamente": [
@@ -34353,6 +34509,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-11",
       "Artículo 11. Actualización de los datos del Registro y "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-40",
+      "Artículo 40. Rehabilitación en el supuesto de jubilació"
     ]
   ],
   "organiza": [
@@ -34655,6 +34823,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-5",
+      "Artículo 5. Dependencia jerárquica."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Educación Secundaria Obligatori"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Educación Primaria en el marco "
     ]
   ],
   "organicas": [
@@ -35317,6 +35503,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2022-12014",
+      "title1",
+      "art-7",
+      "Artículo 7. Docencia en el Bachillerato."
     ]
   ],
   "organicamente": [
@@ -35931,6 +36123,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-8",
       "Artículo 8. El Consejo Rector. Composición y funciones."
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y Adscripción."
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-5",
+      "Artículo 5. Oficina de Coordinación para la Presidencia"
     ]
   ],
   "ordenan": [
@@ -36511,6 +36715,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-26",
       "Artículo 26. Autorización y organización de los Servici"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title1",
+      "art-4",
+      "Artículo 4. Inclusión del Código de Conducta en el sist"
     ]
   ],
   "originaria": [
@@ -38299,6 +38509,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-8",
       "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-21",
+      "Artículo 21. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "orientar": [
@@ -38925,6 +39153,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de elegibilidad para el acceso "
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-17",
+      "Artículo 17. Título de Graduado en Educación Secundaria"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-18",
+      "Artículo 18. Tutoría y orientación."
     ]
   ],
   "originarios": [
@@ -40239,6 +40491,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejecución de las medidas adoptadas."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title9",
+      "art-125",
+      "Artículo 125. Actividades compatibles."
     ]
   ],
   "orienta": [
@@ -40295,6 +40553,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "oralmente": [
@@ -40633,6 +40897,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Garantías de la libertad de expresión del "
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "oral": [
@@ -41903,6 +42173,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-24",
       "Artículo 24. Gratuidad del cargo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-111",
+      "Artículo 111. Permisos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
     ]
   ],
   "organizativo": [
@@ -42481,6 +42763,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-61",
+      "Artículo 61. Nombramiento y cese de Fiscales decanos."
     ]
   ],
   "ordenadores": [
@@ -42573,6 +42861,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de la compensación equitativa"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "originar": [
@@ -42863,6 +43157,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title7",
+      "art-45",
+      "Artículo 45. Procedimiento de suspensión y revocación a"
     ]
   ],
   "organizado": [
@@ -43447,6 +43747,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso de los almacenamientos subterráneos bás"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-24",
+      "Artículo 24. De las categorías de la carrera fiscal."
     ]
   ],
   "orfandad": [
@@ -44055,6 +44361,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-6",
+      "Artículo 6. Límite de ingresos y otros requisitos."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title3",
+      "art-17",
+      "Artículo 17. Actualización de las pensiones no contribu"
     ]
   ],
   "ordene": [
@@ -44861,6 +45191,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-24",
       "Artículo 24. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de inspecciones y visitas de inspecc"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-9",
+      "Artículo 9. Vigencia de las garantías financieras y com"
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "ordenador": [
@@ -45285,6 +45633,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-117",
+      "Artículo 117. Denegación."
     ]
   ],
   "originalidad": [
@@ -45341,6 +45695,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-14",
       "Artículo 14. Norma general."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-12",
+      "Artículo 12. Segunda fase de evaluación de las solicitu"
     ]
   ],
   "originara": [
@@ -45475,6 +45835,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Recursos contra la matrícula."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
     ]
   ],
   "originariamente": [
@@ -45983,6 +46349,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "ornamentacion": [
@@ -46805,6 +47177,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-33-bis",
       "Art. 33 bis. Fraccionamiento del pago de las deudas der"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-97",
+      "Artículo 97. Otros permisos por causas justificadas."
+    ],
+    [
+      "BOE-A-2022-2849",
+      "title1",
+      "art-1",
+      "Artículo 1. Exención de la obligación de cotizar a favo"
     ]
   ],
   "ortopedias": [
@@ -47577,6 +47961,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "organizadores": [
@@ -49355,6 +49751,54 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y objetivos."
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-2",
+      "Artículo 2. Presidencia."
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-3",
+      "Artículo 3. El Pleno del Comité Organizador."
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-5",
+      "Artículo 5. Oficina de Coordinación para la Presidencia"
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-6",
+      "Artículo 6. Convocatoria y funcionamiento."
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-7",
+      "Artículo 7. Asistencia a las reuniones del Comité Organ"
+    ],
+    [
+      "BOE-A-2022-491",
+      "title1",
+      "art-8",
+      "Artículo 8. Extinción."
     ]
   ],
   "ordenante": [
@@ -49943,6 +50387,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-36",
+      "Artículo 36. Incapacidad para el ejercicio de las funci"
     ]
   ],
   "originarias": [
@@ -50437,6 +50887,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-73",
+      "Artículo 73. Comisión de servicio en órganos que no for"
     ]
   ],
   "organizada": [
@@ -50943,6 +51399,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Intercambio de información financiera relat"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de recuperación de costes."
     ]
   ],
   "orense": [
@@ -51369,6 +51837,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-69",
       "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-118",
+      "Artículo 118. Derechos profesionales."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "originaron": [
@@ -52505,6 +52985,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General de Política Nacional."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento del sistema de aseguramient"
     ]
   ],
   "originando": [
@@ -53149,6 +53635,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Naturaleza y efectos de las comunicaciones "
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias, criterios de evaluación y sab"
     ]
   ],
   "ornamentales": [
@@ -53277,6 +53769,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
     ]
   ],
   "orientarse": [
@@ -54055,6 +54553,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Directrices para la planificación y conserv"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Educación Secundaria Obligatori"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-18",
+      "Artículo 18. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-25",
+      "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-27",
+      "Artículo 27. Evaluación de diagnóstico."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-22",
+      "Artículo 22. Evaluación de diagnóstico."
     ]
   ],
   "orientadora": [
@@ -54297,6 +54831,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-21",
       "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseño de estructuras de espacio aéreo perm"
     ]
   ],
   "origenes": [
@@ -56643,6 +57183,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-15",
+      "Artículo 15. Exención del canon de regulación y de la t"
     ]
   ],
   "oropesa": [
@@ -56731,6 +57277,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-52",
       "Artículo 52. Signos externos de disciplina, cortesía mi"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-22",
+      "Artículo 22. Espíritu de Cuerpo y compañerismo."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-28",
+      "Artículo 28. Corrección en el uso del uniforme."
     ]
   ],
   "originadoras": [
@@ -56917,6 +57475,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-53",
       "Artículo 53. Cambio de apellidos mediante declaración d"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantía de correcta identificación: nombr"
     ]
   ],
   "ortograficamente": [
@@ -57009,6 +57573,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-11",
       "Artículo 11. Valoración de las solicitudes."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-13",
+      "Artículo 13. Resultados e informe de evaluación."
     ]
   ],
   "ordenarla": [
@@ -57193,6 +57763,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Fabricación de productos a medida."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de la actualización."
     ]
   ],
   "ortoprotesis": [
@@ -57389,6 +57965,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "organisations": [
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
   ]
 };

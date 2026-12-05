@@ -87,6 +87,18 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito material de aplicación."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para poder llevar a cabo la neg"
     ]
   ],
   "tfts": [

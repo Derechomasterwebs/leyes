@@ -651,6 +651,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorización de almacenistas de gases fluor"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación temporal de la fórmula aplica"
     ]
   ],
   "kilovatio": [
@@ -1725,6 +1731,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-12",
+      "Artículo 12. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-16",
+      "Artículo 16. Actuaciones."
     ]
   ],
   "kindelan": [

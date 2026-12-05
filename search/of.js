@@ -4831,6 +4831,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-122",
       "Artículo 122. Centro Nacional de Información Geográfica"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-27",
+      "Artículo 27. Reserva respecto del servicio."
     ]
   ],
   "oficinas": [
@@ -9463,6 +9469,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Información y asesoramiento sobre ofertas "
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterio y directrices sobre la calidad de "
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterio y directrices sobre la orientació"
     ]
   ],
   "ofertados": [
@@ -9819,6 +9837,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-28",
+      "Artículo 28. Nombramiento y adjudicación de destino."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterio y directrices sobre la publicació"
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-5",
+      "Artículo 5. Flexibilización de la oferta formativa de t"
     ]
   ],
   "oficina": [
@@ -11371,6 +11407,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidades de los operadores de máq"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-12",
+      "Artículo 12. Guías de Usuario."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterio y directrices sobre los recursos "
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterio y directrices sobre la publicació"
     ]
   ],
   "ofertan": [
@@ -11409,6 +11463,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-32",
       "Artículo 32. Concepto."
+    ],
+    [
+      "BOE-A-2022-1274",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ofrecerse": [
@@ -12049,6 +12109,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-28",
+      "Artículo 28. Nombramiento y adjudicación de destino."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-70",
+      "Artículo 70. Criterios especiales para la provisión de "
     ]
   ],
   "ofertada": [
@@ -12201,6 +12273,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-81",
+      "Artículo 81. Servicio activo."
     ]
   ],
   "ofertar": [
@@ -13015,6 +13093,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. Centros de sanidad marítima."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-3",
+      "Artículo 3. Implantación del servicio europeo de telepe"
     ]
   ],
   "ofensas": [
@@ -14985,6 +15069,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title13",
       "art-38",
       "Artículo 38. Adquisición de vehículos."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-19",
+      "Artículo 19. Información sobre las tarifas."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "oferentes": [
@@ -16067,6 +16163,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-28",
+      "Artículo 28. Nombramiento y adjudicación de destino."
     ]
   ],
   "ofreciera": [
@@ -16601,6 +16703,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-39",
+      "Artículo 39. Rehabilitación en el supuesto de renuncia "
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-69",
+      "Artículo 69. Resolución del concurso."
     ]
   ],
   "oficinales": [
@@ -16753,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-43",
       "Artículo 43. Inspecciones y medidas cautelares."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "oferte": [
@@ -17035,6 +17155,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-14",
       "Artículo 14. Modalidades de oferta."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de fijación de precio del mer"
     ]
   ],
   "ofendido": [
@@ -17371,6 +17497,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-28",
+      "Artículo 28. Nombramiento y adjudicación de destino."
     ]
   ],
   "oficios": [
@@ -17655,6 +17787,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Auxilio judicial y otros actos de cooperaci"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ofimaticos": [
@@ -18285,6 +18423,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
     ]
   ],
   "ofrecerla": [
@@ -18987,6 +19131,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-10",
       "Artículo 10. Distribución del número máximo de expedien"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Integridad."
     ]
   ],
   "ofrecerlos": [

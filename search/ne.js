@@ -5051,6 +5051,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-100",
+      "Artículo 100. Permiso por riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de las entidades beneficiarias"
     ]
   ],
   "necesario": [
@@ -11883,6 +11895,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-38",
       "Artículo 38. Comunicación de la apertura de negociacion"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimiento y funciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title5",
+      "art-33",
+      "Artículo 33. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "necrofaga": [
@@ -13001,6 +13031,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-74",
       "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones adicionales para llevar a cabo"
     ]
   ],
   "negociadora": [
@@ -15717,6 +15753,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones del fabricante, importador o u"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-21",
+      "Artículo 21. Espíritu benemérito."
     ]
   ],
   "negociar": [
@@ -16397,6 +16451,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de desarrollo del periodo de con"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para poder llevar a cabo la neg"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones adicionales para llevar a cabo"
     ]
   ],
   "neonato": [
@@ -16417,6 +16489,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "articulo-treinta-permisos",
       "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-99",
+      "Artículo 99. Permiso por embarazo y parto."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-102",
+      "Artículo 102. Permiso del progenitor diferente de la ma"
     ]
   ],
   "negocios": [
@@ -18017,6 +18101,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-11",
       "Artículo 11. Delegaciones del INE."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title2",
+      "art-4",
+      "Artículo 4. Neutralidad frente a la potestad tarifaria "
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Imparcialidad y neutralidad."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-13",
+      "Artículo 13. Neutralidad ideológica y política."
     ]
   ],
   "negociarse": [
@@ -19619,6 +19721,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones generales para la prestación de"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para poder llevar a cabo la neg"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones adicionales para llevar a cabo"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-14",
+      "Artículo 14. Mandato de negociación."
     ]
   ],
   "negociaran": [
@@ -21799,6 +21919,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Cantidad de agua de consumo suministrada."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-7",
+      "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-8",
+      "Artículo 8. Incorporación progresiva del coste de ajust"
     ]
   ],
   "necesiten": [
@@ -22341,6 +22473,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-23",
       "Artículo 23. Controles de la Comisión Europea."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
     ]
   ],
   "netos": [
@@ -23219,6 +23357,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "negativos": [
@@ -24097,6 +24253,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2022-2852",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "necesitadas": [
@@ -25187,6 +25361,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-17",
       "Artículo 17. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-31",
+      "Artículo 31. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-26",
+      "Artículo 26. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones de notificación y entrega de de"
     ]
   ],
   "negare": [
@@ -25613,6 +25805,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-12",
       "Artículo 12. Registro de matrículas y documentación de "
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
     ]
   ],
   "negar": [
@@ -26311,6 +26509,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negros": [
@@ -26603,6 +26807,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones generales de los gestores de "
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución de la fianza."
     ]
   ],
   "negados": [
@@ -26679,6 +26895,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe de impacto de las posibles medidas"
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "neutro": [
@@ -27461,6 +27683,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-38",
       "Artículo 38. Penalizaciones derivadas de los controles "
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-14",
+      "Artículo 14. Uso de las rentas de congestión para el pa"
     ]
   ],
   "necesitase": [
@@ -27588,6 +27816,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     ],
     [
       "BOE-A-2011-7630",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -28263,6 +28497,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-28",
       "Artículo 28. Objeto."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-23",
+      "Artículo 23. Publicidad de las subvenciones."
     ]
   ],
   "nep": [
@@ -28467,6 +28707,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-14",
+      "Artículo 14. Control de la calidad del agua."
     ]
   ],
   "neurologica": [
@@ -28989,6 +29235,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-56",
       "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-33",
+      "Artículo 33. Renuncia a la carrera fiscal."
     ]
   ],
   "nerales": [
@@ -29285,6 +29537,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-36",
       "Artículo 36. Tratamiento de potabilización."
+    ]
+  ],
+  "nebulizacion": [
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
     ]
   ]
 };

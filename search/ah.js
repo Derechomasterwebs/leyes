@@ -1365,6 +1365,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de eficiencia energética primero."
     ]
   ],
   "ahorradores": [

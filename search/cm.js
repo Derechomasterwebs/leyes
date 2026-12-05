@@ -222,5 +222,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
+  ],
+  "cmo": [
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ]
   ]
 };

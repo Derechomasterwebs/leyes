@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ds"] = {
       "art-1",
       "Artículo 1. Organización general del Departamento."
     ]
+  ],
+  "dsrc": [
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-30",
+      "Artículo 30. Parámetros de clasificación de los vehícul"
+    ]
   ]
 };

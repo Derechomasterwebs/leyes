@@ -396,5 +396,13 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-10",
       "Artículo 10. Criterios de valoración."
     ]
+  ],
+  "eexa": [
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-10",
+      "Artículo 10. Prestación de garantías."
+    ]
   ]
 };

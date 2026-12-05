@@ -829,6 +829,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
     ]
   ],
   "otorgado": [
@@ -8395,6 +8401,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title11",
       "art-225",
       "Artículo 225."
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de Concesiones."
     ]
   ],
   "otorgara": [
@@ -9617,6 +9629,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-20",
       "Artículo 20. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de revocación."
     ]
   ],
   "otorgaron": [
@@ -10013,6 +10031,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-19",
       "Artículo 19. Incumplimiento de las obligaciones y condi"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-37",
+      "Artículo 37. Disposiciones generales."
     ]
   ],
   "otorgantes": [
@@ -11121,6 +11145,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-46",
       "Artículo 46. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas."
     ]
   ],
   "otorgarlos": [
@@ -11905,6 +11935,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-7",
       "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización del seguro de responsabilidad"
     ]
   ],
   "otorgable": [

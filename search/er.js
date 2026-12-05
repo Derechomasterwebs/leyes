@@ -3403,6 +3403,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-97",
       "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-27",
+      "Artículo 27. Prórroga de aplazamiento del pago de cuota"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación del Real Decreto-ley 20/2021,"
     ]
   ],
   "erario": [
@@ -4049,6 +4067,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-22",
       "Artículo 22. Derecho a la Accesibilidad Universal."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title1",
+      "art-2",
+      "Artículo 2. Código de Conducta y decálogo del personal "
     ]
   ],
   "erroneamente": [
@@ -4181,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-68",
       "Artículo 68. Causas de suspensión y revocación."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-67",
+      "Artículo 67. Suspensión y revocación de la calificación"
     ]
   ],
   "erupcion": [
@@ -4393,6 +4423,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-98",
       "Artículo 98. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-25",
+      "Artículo 25. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title3",
+      "art-26",
+      "Artículo 26. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "erigidos": [

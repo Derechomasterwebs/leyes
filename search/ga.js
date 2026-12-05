@@ -6521,6 +6521,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones y condiciones específicas para l"
     ]
   ],
   "garantizara": [
@@ -10611,6 +10629,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-14",
       "Artículo 14. Pérdida del reconocimiento y cancelación d"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-112",
+      "Artículo 112. Efectos económicos y profesionales de los"
+    ],
+    [
+      "BOE-A-2022-5142",
+      "title1",
+      "art-9",
+      "Artículo 9. Vigencia de las garantías financieras y com"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-15",
+      "Artículo 15. Evaluación."
     ]
   ],
   "garantizando": [
@@ -13191,6 +13227,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-19",
       "Artículo 19. Puntos de entrada designados de vehículos "
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas a incorporar en los programas de ac"
     ]
   ],
   "ganado": [
@@ -16595,6 +16637,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos mínimos de las organizaciones de"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para poder llevar a cabo la neg"
     ]
   ],
   "garantiza": [
@@ -18285,6 +18345,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-18",
+      "Artículo 18. Principios del procedimiento disciplinario"
     ]
   ],
   "garantizado": [
@@ -23653,6 +23719,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos de instalaciones."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-30",
+      "Artículo 30. Autenticidad, seguridad y confidencialidad"
     ]
   ],
   "garante": [
@@ -29113,6 +29191,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-42",
       "Artículo 42. Modificación temporal de la fórmula aplica"
+    ],
+    [
+      "BOE-A-2022-10557",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación temporal de la fórmula aplica"
     ]
   ],
   "gaseoso": [
@@ -29139,6 +29223,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-38",
       "Artículo 38. Reintroducción en el establecimiento de or"
+    ],
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ganada": [
@@ -31517,6 +31607,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestigio."
     ]
   ],
   "gangas": [
@@ -31661,6 +31757,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title15",
       "art-14-6",
       "Artículo 14. Reserva de potencial hidroeléctrico."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-15",
+      "Artículo 15. Exención del canon de regulación y de la t"
     ]
   ],
   "gallinera": [
@@ -31739,6 +31841,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ganar": [
@@ -32071,6 +32179,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-16",
+      "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2022-3675",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos de funcionamiento y gestión."
     ]
   ],
   "garantizandosele": [
@@ -32353,6 +32473,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Registro de Concesiones de la Orden del Mér"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-8",
+      "Artículo 8. Periodicidad e imposición de la condecoraci"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de Concesiones."
     ]
   ],
   "galardon": [
@@ -32367,6 +32499,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-13",
       "Artículo 13. Personas Académicas Correspondientes Insti"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-10",
+      "Artículo 10. Revocación de condecoraciones."
     ]
   ],
   "gamos": [
@@ -32427,6 +32565,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ]
+  ],
+  "gaj": [
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-10",
+      "Artículo 10. Prestación de garantías."
     ]
   ]
 };

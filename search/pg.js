@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
     ]
+  ],
+  "pgn": [
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuantía unitaria del aj"
+    ]
   ]
 };

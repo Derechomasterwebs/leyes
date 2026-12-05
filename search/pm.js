@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipologías de demanda."
+    ],
+    [
+      "BOE-A-2022-7843",
+      "title1",
+      "art-10",
+      "Artículo 10. Prestación de garantías."
     ]
   ],
   "pmj": [
@@ -119,6 +125,14 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title6",
       "art-12",
       "Artículo 12. Registro de matrículas y documentación de "
+    ]
+  ],
+  "pmp": [
+    [
+      "BOE-A-2022-6763",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento excepcional en la gestión de "
     ]
   ]
 };

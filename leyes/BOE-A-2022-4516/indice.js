@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2022-4516 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2022-4516"] = {
+  "idBoe": "BOE-A-2022-4516",
+  "titulo": "Ley Orgánica 2/2022, de 21 de marzo, de mejora de la protección de las personas huérfanas víctimas de la violencia de género.",
+  "rango": "Ley Orgánica",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20220321",
+  "fechaPublicacion": "20220322",
+  "fechaVigencia": "20220323",
+  "fechaActualizacionBoe": "20251220T151304Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/lo/2022/03/21/2",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero",
+      "titulo": "Artículo primero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-4516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo",
+      "titulo": "Artículo segundo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-4516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero",
+      "titulo": "Artículo tercero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-4516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto",
+      "titulo": "Artículo cuarto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-4516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto",
+      "titulo": "Artículo quinto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-4516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto",
+      "titulo": "Artículo sexto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-4516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

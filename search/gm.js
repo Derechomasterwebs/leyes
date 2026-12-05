@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["gm"] = {
       "articulo-cuarto-tasa-por-los-servicios-de-expedicion-de-cert",
       "Artículo cuarto. Tasa por los servicios de expedición d"
     ]
+  ],
+  "gm1": [
+    [
+      "BOE-A-2022-7319",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de cambio de espacio aéreo perman"
+    ]
   ]
 };

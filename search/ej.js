@@ -3541,6 +3541,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de preferencia."
     ]
   ],
   "ejercera": [
@@ -11293,6 +11299,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-11",
+      "Artículo 11. Primera fase de evaluación."
     ]
   ],
   "ejecutar": [
@@ -20313,6 +20325,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-66",
       "Artículo 66. Acción civil."
+    ],
+    [
+      "BOE-A-2022-3290",
+      "title2",
+      "art-10",
+      "Artículo 10. Pago de la cuantía resultante de la revisi"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-26",
+      "Artículo 26. Curso teórico-práctico."
     ]
   ],
   "ejercitarse": [
@@ -22027,6 +22051,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-79",
       "Artículo 79. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "ejecutivos": [
@@ -27951,6 +27981,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-54",
       "Artículo 54. Reducciones de la ayuda en las intervencio"
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title9",
+      "art-67",
+      "Artículo 67. Suspensión y revocación de la calificación"
     ]
   ],
   "ejecutado": [
@@ -29635,6 +29671,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-56",
       "Artículo 56. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-10",
+      "Artículo 10. Externalización de actividades por parte d"
     ]
   ],
   "ejecutara": [
@@ -30081,6 +30123,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-54",
       "Artículo 54. Reducciones de la ayuda en las intervencio"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-42",
+      "Artículo 42. Cálculo de la retribución."
     ]
   ],
   "ejecutarla": [
@@ -30185,6 +30233,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-105",
       "Artículo 105. Recaudación en vía de apremio de las deud"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-9",
+      "Artículo 9. Tipos de procedimientos."
     ]
   ],
   "ejecutando": [
@@ -30737,6 +30791,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidad."
     ]
   ],
   "ejecutarlas": [
@@ -32955,6 +33015,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-26",
+      "Artículo 26. Curso teórico-práctico."
     ]
   ],
   "ejercerlo": [
@@ -33277,6 +33343,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-85",
+      "Artículo 85. Efectos económicos y administrativos de la"
     ]
   ],
   "ejercidos": [
@@ -33443,6 +33515,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-64",
       "Artículo 64"
+    ],
+    [
+      "BOE-A-2022-4360",
+      "title1",
+      "art-10",
+      "Artículo 10. Revocación de condecoraciones."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones docentes."
     ]
   ],
   "ejercientes": [
@@ -33861,6 +33945,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de selección."
     ]
   ],
   "ejercitando": [
@@ -33965,6 +34055,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title3",
+      "art-6",
+      "Artículo 6. Legalidad."
     ]
   ],
   "ejercitasen": [
@@ -34139,6 +34235,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title37",
       "art-784",
       "Artículo 784."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-89",
+      "Artículo 89. Reingreso desde situaciones que comportan "
     ]
   ],
   "ejercitaran": [
@@ -34395,6 +34497,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title4",
+      "art-37",
+      "Artículo 37. Disposiciones generales."
     ]
   ],
   "ejecutante": [
@@ -36643,6 +36751,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Ascensos."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructura."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title3",
+      "art-29",
+      "Artículo 29. Otras evaluaciones."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "ejercieren": [
@@ -37631,6 +37757,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Ascensos."
+    ],
+    [
+      "BOE-A-2022-10787",
+      "title1",
+      "articulo-unico-denominacion-del-ejercito-del-aire",
+      "Artículo único. Denominación del Ejército del Aire."
     ]
   ],
   "ejido": [
@@ -37935,6 +38067,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Reglas generales."
+    ]
+  ],
+  "ejemplarmente": [
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-47",
+      "Artículo 47. Comportamiento en misiones de carácter mil"
     ]
   ]
 };

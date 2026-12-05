@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["aw"] = {
       "art-18",
       "Artículo 18. La Dirección de Seguridad y Planificación."
     ]
+  ],
+  "awy": [
+    [
+      "BOE-A-2022-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

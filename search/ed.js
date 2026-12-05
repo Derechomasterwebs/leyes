@@ -8203,6 +8203,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-53",
       "Artículo 53. Protección para personas en formación y es"
+    ],
+    [
+      "BOE-A-2022-3296",
+      "title1",
+      "art-8",
+      "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2022-1654",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
     ]
   ],
   "edificio": [
@@ -14253,6 +14265,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-59",
       "Artículo 59. Plan Sanitario del Agua."
+    ]
+  ],
+  "edibase": [
+    [
+      "BOE-A-2022-10297",
+      "title4",
+      "art-11",
+      "Artículo 11. Muestreo y puntos de muestreo de los Plane"
+    ]
+  ],
+  "edge": [
+    [
+      "BOE-A-2022-4973",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "edafico": [
+    [
+      "BOE-A-2022-860",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas afectadas por la contaminación por ni"
     ]
   ]
 };

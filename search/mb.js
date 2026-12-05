@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "art-48",
       "Artículo 48. Estudios geográficos."
     ]
+  ],
+  "mbt": [
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de no causar da"
+    ]
   ]
 };

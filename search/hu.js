@@ -9067,6 +9067,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-4975",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "huelga": [
@@ -9369,6 +9375,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Art. 3. Duración de la prestación."
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas de Convivencia."
     ]
   ],
   "huespedes": [
@@ -10079,6 +10091,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-25",
       "Artículo 25. Colaboración internacional."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-43",
+      "Artículo 43. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-49",
+      "Artículo 49. Pago de la retribución."
     ]
   ],
   "huelgas": [
@@ -11195,6 +11219,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2022-3477",
+      "title3",
+      "art-48",
+      "Artículo 48. La Guardia Civil como instrumento de la ac"
     ]
   ],
   "humanidad": [
@@ -13875,6 +13905,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de registro simplificado."
     ]
   ],
   "huron": [
@@ -13963,6 +13999,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-34",
       "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huyen": [
@@ -14061,6 +14103,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-37-bis",
       "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-2022-1189",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "humeda": [
@@ -14609,6 +14657,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de las Gerencias de Atención San"
+    ]
+  ],
+  "humectadores": [
+    [
+      "BOE-A-2022-10297",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos de las instalaciones"
     ]
   ]
 };

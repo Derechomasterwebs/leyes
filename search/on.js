@@ -2621,6 +2621,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-43",
       "Artículo 43. Información, comunicación y visibilidad. P"
+    ],
+    [
+      "BOE-A-2022-2850",
+      "title3",
+      "art-33",
+      "Artículo 33. Formación."
     ]
   ],
   "ondas": [
@@ -2933,6 +2939,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-22",
       "Artículo 22. Dirección de Acción Humanitaria."
+    ],
+    [
+      "BOE-A-2022-2465",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes de recepción y manipulación de dese"
     ]
   ],
   "onoro": [

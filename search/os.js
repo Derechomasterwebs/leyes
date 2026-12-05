@@ -4005,6 +4005,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2022-9838",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2022-9382",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Observatorio."
+    ],
+    [
+      "BOE-A-2022-4630",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2022-2223",
+      "title4",
+      "art-30",
+      "Artículo 30. Enseñanza de formación."
     ]
   ],
   "ostentada": [
@@ -5529,6 +5553,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-25",
       "Artículo 25. Sesiones a distancia."
+    ],
+    [
+      "BOE-A-2022-4136",
+      "title5",
+      "art-13",
+      "Artículo 13. De la Comisión Permanente de Sequía de la "
     ]
   ],
   "ostentando": [
@@ -6393,6 +6423,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title33",
       "art-507",
       "Artículo 507."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title8",
+      "art-121",
+      "Artículo 121. Honores, tratamiento y protocolo."
     ]
   ],
   "oscura": [
@@ -6497,6 +6533,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-124",
       "Artículo 124. Red Técnica Española de Televisión (RETEV"
+    ],
+    [
+      "BOE-A-2022-859",
+      "title2",
+      "art-8",
+      "Artículo 8. Retirada del reconocimiento."
     ]
   ],
   "oscuridad": [
@@ -6649,6 +6691,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-24",
       "Artículo 24. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title11",
+      "art-156",
+      "Artículo 156. Extinción de la responsabilidad disciplin"
     ]
   ],
   "oscilaran": [
@@ -6819,6 +6867,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-55",
       "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ]
+  ],
+  "ostentasen": [
+    [
+      "BOE-A-2022-7184",
+      "title5",
+      "art-57",
+      "Artículo 57. Remoción."
     ]
   ]
 };

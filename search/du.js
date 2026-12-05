@@ -2205,6 +2205,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-16",
       "Artículo 16. En el ámbito del consumo."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title6",
+      "art-86",
+      "Artículo 86. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2022-7184",
+      "title7",
+      "art-104",
+      "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2022-2978",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento ante la Comisión de Conviven"
     ]
   ],
   "duplicacion": [
@@ -2533,6 +2551,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-35",
       "Artículo 35. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-36",
+      "Artículo 36. Principios rectores de la acción concertad"
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-50",
+      "Artículo 50. Financiación."
     ]
   ],
   "duplicidades": [
@@ -4553,6 +4583,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2022-4361",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones del operador del pu"
     ]
   ],
   "duplicados": [
@@ -4795,6 +4831,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-94",
       "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duda": [
@@ -5283,6 +5325,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-11",
       "Artículo 11. Régimen común de las autorizaciones."
+    ],
+    [
+      "BOE-A-2021-21662",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad."
     ]
   ],
   "duren": [
@@ -7109,6 +7157,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-49",
       "Artículo 49. Adecuación de documentos a la mención regi"
+    ],
+    [
+      "BOE-A-2022-3717",
+      "title3",
+      "art-9",
+      "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
     ]
   ],
   "duodecimo": [
@@ -8363,6 +8417,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Departamentos y servicios."
+    ],
+    [
+      "BOE-A-2022-10297",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duenos": [
@@ -9477,6 +9537,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "duraderos": [
@@ -9779,6 +9845,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title22",
       "art-286",
       "Artículo 286."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title3",
+      "art-7",
+      "Artículo 7. Características del sistema de acogida de p"
     ]
   ],
   "duplicaciones": [
@@ -10311,6 +10383,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-50",
+      "Artículo 50. Financiación."
     ]
   ],
   "dudosas": [
@@ -10399,6 +10477,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-31",
       "Artículo 31. Acogida de los solicitantes de protección "
+    ],
+    [
+      "BOE-A-2022-4978",
+      "title6",
+      "art-50",
+      "Artículo 50. Financiación."
     ]
   ],
   "durina": [

@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T09:35:29.542522+00:00",
-  "totalNormas": 1380,
+  "actualizado": "2026-12-05T10:05:13.200055+00:00",
+  "totalNormas": 1430,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -185132,6 +185132,5624 @@ window.BOE_CATALOGO = {
           "slug": "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
           "titulo": "Artículo único. Modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.",
           "nota": "«4.ª Cometer el delito por motivos racistas, antisemitas, antigitanos u otra clase de discriminación referente a la ideología, religión o creencias de la víctima, la etnia, raza o nación a la que pertenezca, su sexo, edad, orientación o identidad sexual o de género, razones de género, de aporofobia o de exclusión social, la enfermedad que padezca o su discapacidad, con independencia de que tales condiciones o circunstancias concurran efectivamente en la persona sobre la que recaiga la conducta.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-12014": {
+      "idBoe": "BOE-A-2022-12014",
+      "titulo": "Real Decreto 588/2022, de 19 de julio, por el que se establecen las especialidades docentes de los Cuerpos de Profesores y de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas de Arte Dramático.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220719",
+      "fechaPublicacion": "20220720",
+      "fechaActualizacionBoe": "20251220T151338Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/07/19/588",
+      "indiceScript": "leyes/BOE-A-2022-12014/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-12014 (vigencia 2022-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Especialidades docentes del Cuerpo de Profesores de Música y Artes Escénicas y del Cuerpo de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas de Arte Dramático.",
+          "nota": "Ref. BOE-A-2022-12014 (vigencia 2022-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Adscripción del profesorado actual.",
+          "nota": "Ref. BOE-A-2022-12014 (vigencia 2022-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Asignación de materias en las enseñanzas de Arte Dramático establecidas en el artículo 55 de la Ley Orgánica 2/2006, de Educación.",
+          "nota": "Ref. BOE-A-2022-12014 (vigencia 2022-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Asignación del trabajo de fin de estudios.",
+          "nota": "Ref. BOE-A-2022-12014 (vigencia 2022-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Atribución docente.",
+          "nota": "Ref. BOE-A-2022-12014 (vigencia 2022-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Docencia en el Bachillerato.",
+          "nota": "Ref. BOE-A-2022-12014 (vigencia 2022-08-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-11132": {
+      "idBoe": "BOE-A-2022-11132",
+      "titulo": "Real Decreto-ley 12/2022, de 5 de julio, por el que se modifica la Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220705",
+      "fechaPublicacion": "20220706",
+      "fechaActualizacionBoe": "20251220T151337Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/07/05/12",
+      "indiceScript": "leyes/BOE-A-2022-11132/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-55-2003-de-16-de-dicie",
+          "titulo": "Artículo único. Modificación de la Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud.",
+          "nota": "«Artículo 9. Personal estatutario temporal.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-10756": {
+      "idBoe": "BOE-A-2022-10756",
+      "titulo": "Ley Orgánica 5/2022, de 28 de junio, complementaria de la Ley 11/2022, de 28 de junio, General de Telecomunicaciones, de modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220628",
+      "fechaPublicacion": "20220629",
+      "fechaActualizacionBoe": "20251220T151336Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2022/06/28/5",
+      "indiceScript": "leyes/BOE-A-2022-10756/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+          "nota": "«Artículo 58.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-10758": {
+      "idBoe": "BOE-A-2022-10758",
+      "titulo": "Real Decreto 427/2022, de 7 de junio, por el que se establecen las normas de funcionamiento de la Red Contable Agraria Nacional, y se determinan las funciones, la composición y las normas de funcionamiento de su Comité Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220607",
+      "fechaPublicacion": "20220629",
+      "fechaActualizacionBoe": "20251220T151336Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220719",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/06/07/427",
+      "indiceScript": "leyes/BOE-A-2022-10758/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-10758 (vigencia 2022-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones del Comité Nacional de la RECAN y del Órgano de Enlace.",
+          "nota": "Ref. BOE-A-2022-10758 (vigencia 2022-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición y funcionamiento del Comité Nacional de la RECAN.",
+          "nota": "Ref. BOE-A-2022-10758 (vigencia 2022-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comités Regionales.",
+          "nota": "Ref. BOE-A-2022-10758 (vigencia 2022-07-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-10787": {
+      "idBoe": "BOE-A-2022-10787",
+      "titulo": "Real Decreto 524/2022, de 27 de junio, por el que se dispone el cambio de denominación del Ejército del Aire por la de Ejército del Aire y del Espacio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220627",
+      "fechaPublicacion": "20220629",
+      "fechaActualizacionBoe": "20251220T151336Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/06/27/524",
+      "indiceScript": "leyes/BOE-A-2022-10787/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-denominacion-del-ejercito-del-aire",
+          "titulo": "Artículo único. Denominación del Ejército del Aire.",
+          "nota": "Ref. BOE-A-2022-10787 (vigencia 2022-06-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-10557": {
+      "idBoe": "BOE-A-2022-10557",
+      "titulo": "Real Decreto-ley 11/2022, de 25 de junio, por el que se adoptan y se prorrogan determinadas medidas para responder a las consecuencias económicas y sociales de la guerra en Ucrania, para hacer frente a situaciones de vulnerabilidad social y económica, y para la recuperación económica y social de la isla de La Palma.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220625",
+      "fechaPublicacion": "20220626",
+      "fechaActualizacionBoe": "20251220T151335Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220627",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/06/25/11",
+      "indiceScript": "leyes/BOE-A-2022-10557/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del Real Decreto-ley 6/2022, de 29 de marzo, por el que se adoptan medidas urgentes en el marco del Plan Nacional de respuesta a las consecuencias económicas y sociales de la guerra en Ucrania.",
+          "nota": "3. A estos efectos, el número máximo de modificaciones permitidas de caudal y peajes referidas en los apartados 1.a y 1.b de la citada disposición adicional quinta del Real Decreto-ley 29/2021, de 21 de diciembre, a realizar desde la entrada en vigor de la presente disposición y hasta el 30 de junio de 2022 será de 3 y de 1 respectivamente. Desde el periodo que comprende el 1 de julio de 2022 hasta el 31 de diciembre de 2022 el número máximo de modificaciones permitidas de caudal y peajes será de 3 y 1 respectivamente.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ayudas directas al transporte de viajeros.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Créditos extraordinarios.",
+          "nota": "Se modifican los apartados 4 y 5 y se añaden los apartados 6 y 7 por la disposición final 2.1 Real Decreto-ley 16/2022, de 6 de septiembre. Ref. BOE-A-2022-14680#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gestión de las ayudas.",
+          "nota": "Se modifica el apartado 1 por la disposición final 2.2 Real Decreto-ley 16/2022, de 6 de septiembre. Ref. BOE-A-2022-14680#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cofinanciación por las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Afectación de los recursos.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Compatibilidad de las medidas de apoyo.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Compensación a las entidades u operadores de transporte que realicen los descuentos efectivos a los que se refiere este capítulo.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reducción del precio de abonos y títulos multiviaje por parte de Renfe Viajeros SME SA.",
+          "nota": "Se modifican los apartados 2 y 3 por la disposición final 2.3 Real Decreto-ley 16/2022, de 6 de septiembre. Ref. BOE-A-2022-14680#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reducción del precio de los títulos multiviaje en las concesiones de transporte regular de viajeros por carretera competencia de la Administración General del Estado.",
+          "nota": "Se modifica el apartado 1 por el art. 7.4 del Real Decreto-ley 14/2022, de 1 de agosto. Ref. BOE-A-2022-12925#a7",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley 15/2009, de 11 de noviembre, del contrato de transporte terrestre de mercancías en relación con el precio del transporte.",
+          "nota": "«Disposición adicional octava. Facturación del transporte por carretera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación temporal de la fórmula aplicable para la revisión del precio del transporte por carretera en función de la variación del precio del combustible.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de la Ley 15/2012, de 27 de diciembre, de medidas fiscales para la sostenibilidad energética.",
+          "nota": "«Artículo 6. Base imponible.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del Real Decreto-ley 8/2021, de 4 de mayo, por el que se adoptan medidas urgentes en el orden sanitario, social y jurisdiccional, a aplicar tras la finalización de la vigencia del estado de alarma declarado por el Real Decreto 926/2020, de 25 de octubre, por el que se declara el estado de alarma para contener la propagación de infecciones causadas por el SARS-CoV-2.",
+          "nota": "«1. Hasta el 31 de diciembre de 2022 inclusive, no podrá suspenderse el suministro de energía eléctrica, gas natural y agua a aquellos consumidores en los que concurra la condición de consumidor vulnerable, vulnerable severo o en riesgo de exclusión social definidas en los artículos 3 y 4 del Real Decreto 897/2017, de 6 de octubre, por el que se regula la figura del consumidor vulnerable, el bono social y otras medidas de protección para los consumidores domésticos. Para acreditar la condición de consumidor vulnerable ante las empresas suministradoras de gas natural y agua bastará la presentación de la última factura de electricidad en la que se refleje la percepción del bono social de electricidad.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del Real Decreto-ley 17/2021, de 14 de septiembre, de medidas urgentes para mitigar el impacto de la escalada de precios del gas natural en los mercados minoristas de gas y electricidad.",
+          "nota": "«Artículo 4. Minoración de la retribución de la actividad de producción de energía eléctrica.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del Real Decreto-ley 29/2021, de 21 de diciembre, por el que se adoptan medidas urgentes en el ámbito energético para el fomento de la movilidad eléctrica, el autoconsumo y el despliegue de energías renovables.",
+          "nota": "«Disposición adicional primera. Prórroga de medidas tributarias.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Tipo impositivo aplicable del Impuesto sobre el Valor Añadido a determinadas entregas, importaciones y adquisiciones intracomunitarias de energía eléctrica.",
+          "nota": "Se modifica por el art. 3 del Real Decreto-ley 20/2022, de 27 de diciembre. Ref. BOE-A-2022-22685#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Limitación del precio máximo de venta de los gases licuados del petróleo envasados.",
+          "nota": "Se modifica por el art. 36 del Real Decreto-ley 8/2023, de 27 de diciembre. Ref. BOE-A-2023-26452#a3-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas de apoyo a la industria gas intensiva.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ampliación de la línea de financiación establecida en el artículo 6 del Real Decreto-ley 4/2022, de 15 de marzo, por el que se adoptan medidas urgentes de apoyo al sector agrario por causa de la sequía.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ampliación de la línea de financiación establecida en el artículo 7 del Real Decreto-ley 4/2022, de 15 de marzo, por el que se adoptan medidas urgentes de apoyo al sector agrario por causa de la sequía.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Medidas de apoyo al sector agrario a través del Seguro Agrario.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Financiación de las medidas de apoyo al sector agrario.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Prórroga de los expedientes de regulación temporal de empleo vinculados a la situación de fuerza mayor temporal en el supuesto de empresas y personas trabajadoras de las islas Canarias afectadas por la erupción volcánica registrada en la zona de Cumbre Vieja.",
+          "nota": "Ref. BOE-A-2022-10557 (vigencia 2022-06-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-10297": {
+      "idBoe": "BOE-A-2022-10297",
+      "titulo": "Real Decreto 487/2022, de 21 de junio, por el que se establecen los requisitos sanitarios para la prevención y el control de la legionelosis.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220621",
+      "fechaPublicacion": "20220622",
+      "fechaActualizacionBoe": "20251220T151334Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/06/21/487",
+      "indiceScript": "leyes/BOE-A-2022-10297/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 7,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica el apartado 18 por el art. único.1 del Real Decreto 614/2024, de 2 de julio. Ref. BOE-A-2024-13422",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prevención de riesgos laborales.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidades.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 614/2024, de 2 de julio. Ref. BOE-A-2024-13422",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos específicos de las instalaciones o equipos y de la calidad del agua.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuaciones del titular de la instalación.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plan de Prevención y Control de Legionella (PPCL).",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan Sanitario frente a Legionella (PSL).",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuaciones de la autoridad sanitaria.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Muestreo y puntos de muestreo de los Planes de control frente a Legionella (PPCL o PSL).",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 614/2024, de 2 de julio. Ref. BOE-A-2024-13422",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Laboratorios y métodos de análisis.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Frecuencia mínima de muestreo.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Control de la calidad del agua.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Actuaciones ante casos o brotes de legionelosis.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Uso de biocidas (desinfectantes).",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Uso de otros tratamientos.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 614/2024, de 2 de julio. Ref. BOE-A-2024-13422",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Formación del personal.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones.",
+          "nota": "Ref. BOE-A-2022-10297 (vigencia 2023-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-17100": {
+      "idBoe": "BOE-A-2022-17100",
+      "titulo": "Ley 21/2022, de 19 de octubre, de creación de un fondo de compensación para las víctimas del amianto.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20221019",
+      "fechaPublicacion": "20221020",
+      "fechaActualizacionBoe": "20251220T151332Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20221109",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/10/19/21",
+      "indiceScript": "leyes/BOE-A-2022-17100/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Fondo de compensación y naturaleza.",
+          "nota": "Se modifica por la disposición final 10 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Se modifica por la disposición final 10 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Compensaciones.",
+          "nota": "Ref. BOE-A-2022-17100 (vigencia 2022-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Recursos económicos.",
+          "nota": "Se modifica por la disposición final 10 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comisión de Seguimiento de las compensaciones para las víctimas del amianto.",
+          "nota": "Se modifica por la disposición final 10 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2022-17100 (vigencia 2022-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ordenación del procedimiento de gestión de las compensaciones económicas.",
+          "nota": "Se modifica por la disposición final 10 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Particularidades del procedimiento.",
+          "nota": "Se modifica por la disposición final 10 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Recursos administrativos.",
+          "nota": "Ref. BOE-A-2022-17100 (vigencia 2022-11-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-3675": {
+      "idBoe": "BOE-A-2022-3675",
+      "titulo": "Real Decreto 183/2022, de 8 de marzo, por el que se regula la interoperabilidad de los sistemas de telepeaje en las carreteras españolas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220308",
+      "fechaPublicacion": "20220309",
+      "fechaActualizacionBoe": "20251220T151328Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220310",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/08/183",
+      "indiceScript": "leyes/BOE-A-2022-3675/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Implantación del servicio europeo de telepeaje.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Neutralidad frente a la potestad tarifaria del Estado y de las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protección de datos personales.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. No discriminación y obligaciones de especificación abierta y pública.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Remuneración.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Discrepancias en la clasificación de los vehículos, EIB invalidados y notificaciones de peaje.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contabilidad.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro de los proveedores del SET.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Oficina de contacto única.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Organismos notificados.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de los proveedores del SET.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de los perceptores de peaje.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derechos y obligaciones de los usuarios del SET.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tecnologías admisibles en el SET.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Otros requisitos de los sistemas de telepeaje.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Servicio único y continuo.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Elementos adicionales relativos al SET.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Componentes de interoperabilidad.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Conformidad con las especificaciones e idoneidad para su uso.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Papel de las partes interesadas e interfaces del SET.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Criterios de implantación del SET en España y coordinación con la Comisión Europea.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Fiabilidad y disponibilidad.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Compatibilidad técnica.",
+          "nota": "Ref. BOE-A-2022-3675 (vigencia 2022-03-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-3290": {
+      "idBoe": "BOE-A-2022-3290",
+      "titulo": "Real Decreto-ley 3/2022, de 1 de marzo, de medidas para la mejora de la sostenibilidad del transporte de mercancías por carretera y del funcionamiento de la cadena logística, y por el que se transpone la Directiva (UE) 2020/1057, de 15 de julio de 2020, por la que se fijan normas específicas con respecto a la Directiva 96/71/CE y la Directiva 2014/67/UE para el desplazamiento de los conductores en el sector del transporte por carretera, y de medidas excepcionales en materia de revisión de precios en los contratos públicos de obras.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220301",
+      "fechaPublicacion": "20220302",
+      "fechaActualizacionBoe": "20251220T151327Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/03/01/3",
+      "indiceScript": "leyes/BOE-A-2022-3290/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 2,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres.",
+          "nota": "«6. El Ministerio de Transportes, Movilidad y Agenda Urbana podrá encargar a organismos públicos y a sociedades mercantiles estatales que tengan la condición de medio propio instrumental y servicio técnico de la Administración General del Estado y de sus organismos y entidades de derecho público, la ejecución de actuaciones propias de la Inspección en cuanto a la comprobación del cumplimiento de las condiciones y requisitos técnicos o especializados que afecten a la ordenación del transporte terrestre.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 15/2009, de 11 de noviembre, del contrato de transporte terrestre de mercancías.",
+          "nota": "«1. Las operaciones de carga de las mercancías a bordo de los vehículos, así como las de descarga de éstos, serán por cuenta, respectivamente, del cargador y del destinatario, salvo que antes de la efectiva presentación del vehículo para su carga se haya pactado por escrito que corresponden al porteador contra el pago de un suplemento respecto del precio del transporte. En ausencia de formalización por escrito de dicho pacto, se presumirá no acordado.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 45/1999, de 29 de noviembre, sobre el desplazamiento de trabajadores en el marco de una prestación de servicios transnacional.",
+          "nota": "1. Un conductor no se considerará trabajador desplazado a efectos de esta ley cuando realice operaciones de transporte bilateral de viajeros a que se refiere el Reglamento (CE) 1073/2009 del Parlamento Europeo y del Consejo, de 21 de octubre de 2009, por el que se establecen normas comunes de acceso al mercado internacional de los servicios de autocares y autobuses y por el que se modifica el Reglamento (CE) 561/2006, recogiendo viajeros en el Estado miembro de establecimiento y dejándolos en España, o bien recogiéndolos en España y dejándolos en el Estado miembro de establecimiento, o recogiéndolos y dejándolos en el Estado miembro de establecimiento con el fin de realizar excursiones locales en España, de conformidad con el citado reglamento.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del texto refundido de la Ley sobre Infracciones y Sanciones en el Orden Social, aprobado por el Real Decreto Legislativo 5/2000, de 4 de agosto.",
+          "nota": "«3. Son infracciones muy graves:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley 23/2015, de 21 de julio, Ordenadora del Sistema de Inspección de Trabajo y Seguridad Social.",
+          "nota": "«7. Las autoridades competentes en materia de transporte terrestre facilitarán a la Inspección de Trabajo y Seguridad Social la información de que dispongan con trascendencia en el ejercicio de la función inspectora y, en particular, la necesaria para la vigilancia, en el ámbito de sus competencias, del cumplimiento de lo previsto en el capítulo V de la Ley 45/1999, de 29 de noviembre, sobre desplazamiento de trabajadores en el marco de una prestación de servicios transnacional.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Casos susceptibles de revisión excepcional de precios en los contratos de obras.",
+          "nota": "Se modifica por el art. 15 del Real Decreto-ley 14/2022, de 1 de agosto. Ref. BOE-A-2022-12925#a1-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reconocimiento de la revisión excepcional de precios.",
+          "nota": "Se modifica por la disposición final 9 del Real Decreto-ley 14/2022, de 1 de agosto. Ref. BOE-A-2022-12925#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterios de cálculo de la revisión excepcional de precios.",
+          "nota": "Se modifican los apartados a) y b) por la disposición final 37.4 del Real Decreto-ley 6/2022, de 29 de marzo. Ref. BOE-A-2022-4972#df-37",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento para la revisión excepcional de precios.",
+          "nota": "Se modifica el apartado 1 por la disposición final 37.5 del Real Decreto-ley 6/2022, de 29 de marzo. Ref. BOE-A-2022-4972#df-37",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pago de la cuantía resultante de la revisión excepcional de precios.",
+          "nota": "Ref. BOE-A-2022-3290 (vigencia 2022-03-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-9850": {
+      "idBoe": "BOE-A-2022-9850",
+      "titulo": "Real Decreto 453/2022, de 14 de junio, por el que se regula la determinación del hecho causante y los efectos económicos de la pensión de jubilación en su modalidad contributiva y de la prestación económica de ingreso mínimo vital, y se modifican diversos reglamentos del sistema de la Seguridad Social que regulan distintos ámbitos de la gestión.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220614",
+      "fechaPublicacion": "20220615",
+      "fechaActualizacionBoe": "20251220T151324Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220616",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/06/14/453",
+      "indiceScript": "leyes/BOE-A-2022-9850/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-9850 (vigencia 2022-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-9850 (vigencia 2022-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Hecho causante de la pensión de jubilación en su modalidad contributiva.",
+          "nota": "Ref. BOE-A-2022-9850 (vigencia 2022-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Imprescriptibilidad y efectos económicos de la pensión de jubilación en su modalidad contributiva.",
+          "nota": "Ref. BOE-A-2022-9850 (vigencia 2022-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Hecho causante de la prestación económica de ingreso mínimo vital.",
+          "nota": "Ref. BOE-A-2022-9850 (vigencia 2022-06-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-9838": {
+      "idBoe": "BOE-A-2022-9838",
+      "titulo": "Ley 10/2022, de 14 de junio, de medidas urgentes para impulsar la actividad de rehabilitación edificatoria en el contexto del Plan de Recuperación, Transformación y Resiliencia.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220614",
+      "fechaPublicacion": "20220615",
+      "fechaActualizacionBoe": "20251220T151323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220616",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/06/14/10",
+      "indiceScript": "leyes/BOE-A-2022-9838/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Deducción en el Impuesto sobre la Renta de las Personas Físicas por obras de mejora de eficiencia energética en viviendas.",
+          "nota": "A estos efectos, se considerarán como cantidades satisfechas por las obras realizadas aquellas necesarias para su ejecución, incluyendo los honorarios profesionales, costes de redacción de proyectos técnicos, dirección de obras, coste de ejecución de obras o instalaciones, inversión en equipos y materiales y otros gastos necesarios para su desarrollo, así como la emisión de los correspondientes certificados de eficiencia energética. En todo caso, no se considerarán en dichas cantidades los costes relativos a la instalación o sustitución de equipos que utilicen combustibles de origen fósil.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 49/1960, de 21 de julio, sobre propiedad horizontal.",
+          "nota": "«2. Sin perjuicio de lo establecido en el artículo 10.1.b), la realización de obras o el establecimiento de nuevos servicios comunes que tengan por finalidad la supresión de barreras arquitectónicas que dificulten el acceso o movilidad de personas con discapacidad y, en todo caso, el establecimiento de los servicios de ascensor, incluso cuando impliquen la modificación del título constitutivo, o de los estatutos, requerirá el voto favorable de la mayoría de los propietarios, que, a su vez, representen la mayoría de las cuotas de participación.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del texto refundido de la Ley de Suelo y Rehabilitación Urbana, aprobado por Real Decreto Legislativo 7/2015, de 30 de octubre.",
+          "nota": "«a) Actuar en el mercado inmobiliario con plena capacidad jurídica para todas las operaciones, incluidas las crediticias, relacionadas con el cumplimiento del deber de conservación, rehabilitación y mejora de los edificios, así como con la participación en la ejecución de actuaciones de rehabilitación y en las de regeneración y renovación urbanas que correspondan. A tal efecto podrán elaborar, por propia iniciativa o por encargo del responsable de la gestión de la actuación de que se trate, los correspondientes planes o proyectos de gestión correspondientes a la actuación que, en su caso, deberán tener en cuenta el contenido del libro del edificio existente para la rehabilitación, con objeto de atender al potencial de mejora de las prestaciones de los edificios.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aprobación de una línea de avales para la cobertura parcial por cuenta del Estado de la financiación de obras de rehabilitación que contribuyan a la mejora de la eficiencia energética.",
+          "nota": "Ref. BOE-A-2022-9838 (vigencia 2022-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principio de eficiencia energética primero.",
+          "nota": "Ref. BOE-A-2022-9838 (vigencia 2022-06-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-9382": {
+      "idBoe": "BOE-A-2022-9382",
+      "titulo": "Real Decreto 431/2022, de 7 de junio, para la creación del Observatorio Global del Español.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220607",
+      "fechaPublicacion": "20220608",
+      "fechaActualizacionBoe": "20251220T151321Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220609",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/06/07/431",
+      "indiceScript": "leyes/BOE-A-2022-9382/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-9382 (vigencia 2022-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y Adscripción.",
+          "nota": "Ref. BOE-A-2022-9382 (vigencia 2022-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2022-9382 (vigencia 2022-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición del Observatorio.",
+          "nota": "Ref. BOE-A-2022-9382 (vigencia 2022-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comisión ejecutiva permanente.",
+          "nota": "Ref. BOE-A-2022-9382 (vigencia 2022-06-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-7843": {
+      "idBoe": "BOE-A-2022-7843",
+      "titulo": "Real Decreto-ley 10/2022, de 13 de mayo, por el que se establece con carácter temporal un mecanismo de ajuste de costes de producción para la reducción del precio de la electricidad en el mercado mayorista.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220513",
+      "fechaPublicacion": "20220514",
+      "fechaActualizacionBoe": "20251220T151318Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/05/13/10",
+      "indiceScript": "leyes/BOE-A-2022-7843/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Mecanismo de ajuste de costes de producción para la reducción del precio de la electricidad en el mercado mayorista.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.1 del Real Decreto-ley 3/2023, de 28 de marzo. Ref. BOE-A-2023-7937#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 1 por el art. 16 del Real Decreto-ley 20/2022, de 27 de diciembre. Ref. BOE-A-2022-22685#a1-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Determinación de la cuantía unitaria del ajuste.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.2 del Real Decreto-ley 3/2023, de 28 de marzo. Ref. BOE-A-2023-7937#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Participación en el mercado de las instalaciones de producción con derecho al mecanismo de ajuste.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento de fijación de precio del mercado diario ibérico y participación en los mercados intradiarios y en los servicios de ajuste del sistema.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Entidades responsables de la liquidación del mecanismo de ajuste.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Liquidación del mecanismo de ajuste.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incorporación progresiva del coste de ajuste para la energía sujeta a instrumentos de cobertura.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formación de precios de las unidades de adquisición.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prestación de garantías.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen aplicable en caso de incumplimientos.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Supervisión del mecanismo de ajuste de los costes de producción de energía eléctrica en lo relativo a España.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Precio final del mercado peninsular y de los territorios no peninsulares.",
+          "nota": "Ref. BOE-A-2022-7843 (vigencia 2022-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Uso de las rentas de congestión para el pago del coste total del mecanismo de ajuste.",
+          "nota": "Se modifica el párrafo tercero del apartado 1 por la disposición final 1.3 del Real Decreto-ley 3/2023, de 28 de marzo. Ref. BOE-A-2023-7937#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-7490": {
+      "idBoe": "BOE-A-2022-7490",
+      "titulo": "Real Decreto 272/2022, de 12 de abril, por el que se establece el Marco Español de Cualificaciones para el Aprendizaje Permanente.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220412",
+      "fechaPublicacion": "20220507",
+      "fechaActualizacionBoe": "20251220T151316Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220508",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/04/12/272",
+      "indiceScript": "leyes/BOE-A-2022-7490/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura del Marco Español de Cualificaciones para el Aprendizaje Permanente.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Correspondencias con el Marco Español de Cualificaciones para la Educación Superior.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Características de las cualificaciones de nivel 1.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Características de las cualificaciones de nivel 2.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Características de las cualificaciones de nivel 3.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Características de las cualificaciones de nivel 4.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Características de las cualificaciones de nivel 5.",
+          "nota": "Ref. BOE-A-2022-7490 (vigencia 2022-05-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-7319": {
+      "idBoe": "BOE-A-2022-7319",
+      "titulo": "Real Decreto 310/2022, de 3 de mayo, por el que se completa el régimen jurídico para la aprobación de los cambios de espacio aéreo y los procedimientos civiles de vuelo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220503",
+      "fechaPublicacion": "20220505",
+      "fechaActualizacionBoe": "20251220T151315Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220506",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/05/03/310",
+      "indiceScript": "leyes/BOE-A-2022-7319/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructuras de espacio aéreo permanentes.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Diseño de estructuras de espacio aéreo permanentes.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitud de cambio de espacio aéreo permanente.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Evaluación ambiental de cambios de espacio aéreo que incluyan procedimientos civiles de vuelo nuevos, modificación de existentes o supongan un cambio en la operación de un aeródromo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Remisión de las solicitudes a la Comisión Interministerial entre los Ministerios de Defensa y Transportes, Movilidad y Agenda Urbana.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Aprobación de cambios de espacio aéreo permanentes.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Efectos.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Revisión periódica del diseño de estructuras de espacio aéreo permanentes.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estructuras de espacio aéreo temporales.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Pruebas de innovación de espacio aéreo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Certificación de proveedor de servicios de diseño de procedimientos de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias y obligaciones en materia de procedimientos civiles de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Solicitud de establecimiento o modificación de procedimientos civiles de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Diseño de procedimientos civiles de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Coordinaciones entre los principales actores involucrados.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Evaluación ambiental.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aprobación de los procedimientos civiles de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Efectos.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Mantenimiento continuo y revisión periódica del diseño de los procedimientos civiles de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Interacción entre los cambios de espacio aéreo y los procedimientos civiles de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Coordinación con otros instrumentos de carácter aeronáutico.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Financiación en el proceso de establecimiento o modificación de estructuras de espacio aéreo o procedimientos civiles de vuelo.",
+          "nota": "Ref. BOE-A-2022-7319 (vigencia 2022-05-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-7184": {
+      "idBoe": "BOE-A-2022-7184",
+      "titulo": "Real Decreto 305/2022, de 3 de mayo, por el que se aprueba el Reglamento del Ministerio Fiscal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220503",
+      "fechaPublicacion": "20220504",
+      "fechaActualizacionBoe": "20251220T151314Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220524",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/05/03/305",
+      "indiceScript": "leyes/BOE-A-2022-7184/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 184,
+      "totalBloques": 12,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 184,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sustitución de la persona titular de la Fiscalía General del Estado y unidad de actuación.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dependencia jerárquica.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Legalidad.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Imparcialidad.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios generales.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tipos de procedimientos.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Forma de los actos y resoluciones del Ministerio Fiscal.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Inspección Fiscal.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Principios de funcionamiento de la Inspección Fiscal.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones de la Inspección Fiscal.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Organización y funcionamiento de la Inspección Fiscal.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Plan anual de actuación de la Inspección Fiscal.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tipos de inspecciones y visitas de inspección.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Atención a la ciudadanía.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asistencia a juicios, vistas y comparecencias.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Visitas a los centros o establecimientos. .",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Reparto de trabajo.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Despachos de trabajo y locales anexos.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tratamiento de datos.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Clases de recompensas, prohibición específica y procedimiento.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. De las categorías de la carrera fiscal.",
+          "nota": "Ref. BOE-A-2022-7184 (vigencia 2022-05-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-7311": {
+      "idBoe": "BOE-A-2022-7311",
+      "titulo": "Ley 8/2022, de 4 de mayo, por la que se modifica la Ley 23/2011, de 29 de julio, de depósito legal.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220504",
+      "fechaPublicacion": "20220505",
+      "fechaActualizacionBoe": "20251220T151314Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/05/04/8",
+      "indiceScript": "leyes/BOE-A-2022-7311/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-23-2011-de-29-de-julio",
+          "titulo": "Artículo único. Modificación de la Ley 23/2011, de 29 de julio, de depósito legal.",
+          "nota": "«Publicación en línea: Información o contenido de cualquier naturaleza difundido en un soporte electrónico no tangible, archivado en un formato determinado y susceptible de identificación y tratamiento diferenciado, que sea objeto de difusión. Los sitios web se consideran publicaciones en línea.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-6763": {
+      "idBoe": "BOE-A-2022-6763",
+      "titulo": "Real Decreto-ley 9/2022, de 26 de abril, por el que se adoptan medidas hipotecarias y de gestión de pagos en el exterior en el marco de la aplicación de las medidas restrictivas aprobadas por la Unión Europea en respuesta a la invasión de Ucrania.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220426",
+      "fechaPublicacion": "20220427",
+      "fechaActualizacionBoe": "20251220T151313Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/04/26/9",
+      "indiceScript": "leyes/BOE-A-2022-6763/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Especialidades en la práctica de la nota marginal prevista en la normativa por la que se crea el Órgano Centralizado de Prevención del blanqueo de capitales y de la financiación del terrorismo del Colegio de Registradores de la Propiedad, Mercantiles y de Bienes Muebles.",
+          "nota": "Ref. BOE-A-2022-6763 (vigencia 2022-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Procedimiento excepcional en la gestión de los fondos disponibles en los servicios del exterior.",
+          "nota": "Ref. BOE-A-2022-6763 (vigencia 2022-04-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-5516": {
+      "idBoe": "BOE-A-2022-5516",
+      "titulo": "Real Decreto-ley 8/2022, de 5 de abril, por el que se adoptan medidas urgentes en el ámbito de la contratación laboral del Sistema Español de Ciencia, Tecnología e Innovación.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220405",
+      "fechaPublicacion": "20220406",
+      "fechaActualizacionBoe": "20251220T151309Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220406",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/04/05/8",
+      "indiceScript": "leyes/BOE-A-2022-5516/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-14-2011-de-1-de-juni",
+          "titulo": "Artículo primero. Modificación de la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación.",
+          "nota": "«Artículo 23 bis. Contrato de actividades científico-técnicas.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-14-2007-de-3-de-juli",
+          "titulo": "Artículo segundo. Modificación de la Ley 14/2007, de 3 de julio, de investigación biomédica.",
+          "nota": "«5. Los centros del Sistema Nacional de Salud o vinculados o concertados con este y las fundaciones y consorcios de investigación biomédica podrán contratar personal técnico de apoyo a la investigación y a la transferencia de conocimiento de conformidad con lo dispuesto en el artículo 23 bis de la Ley 14/2011, de 1 de junio.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4978": {
+      "idBoe": "BOE-A-2022-4978",
+      "titulo": "Real Decreto 220/2022, de 29 de marzo, por el que se aprueba el Reglamento por el que se regula el sistema de acogida en materia de protección internacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220329",
+      "fechaPublicacion": "20220330",
+      "fechaActualizacionBoe": "20251220T151308Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/29/220",
+      "indiceScript": "leyes/BOE-A-2022-4978/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-por-el-que-se-regul",
+          "titulo": "Artículo único. Aprobación del reglamento por el que se regula el sistema de acogida en materia de protección internacional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial de aplicación.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gestión del sistema de acogida de protección internacional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios generales de actuación.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Características del sistema de acogida de protección internacional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cooperación interinstitucional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de acceso al sistema de acogida de protección internacional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Valoración de las necesidades de las personas en situación de vulnerabilidad durante su permanencia en el sistema de acogida de protección internacional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Itinerario de acogida.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos y deberes de las personas destinatarias del sistema de acogida de protección internacional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Información.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Finalización del itinerario de acogida.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Objetivo.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actuaciones.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Duración.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Objetivo.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Duración.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Objetivo.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuaciones.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Duración.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cooperación para la inclusión social de las personas beneficiarias de protección internacional.",
+          "nota": "Ref. BOE-A-2022-4978 (vigencia 2022-03-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-5142": {
+      "idBoe": "BOE-A-2022-5142",
+      "titulo": "Real Decreto 208/2022, de 22 de marzo, sobre las garantías financieras en materia de residuos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220322",
+      "fechaPublicacion": "20220401",
+      "fechaActualizacionBoe": "20251220T151308Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220421",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/22/208",
+      "indiceScript": "leyes/BOE-A-2022-5142/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades de las garantías financieras a formalizar.",
+          "nota": "Se modifica el apartado 3 por el art. 3.1 del Real Decreto 34/2023, de 24 de enero. Ref. BOE-A-2023-2026",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Constitución de la fianza.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condiciones de la fianza constituida en las modalidades de aval o garantía en efectivo.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones de la fianza constituida en la modalidad de seguro de caución.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Importe de la fianza y su actualización.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formalización del seguro de responsabilidad civil por daños a terceros o garantía financiera equivalente para hacer frente a las responsabilidades por daños a las personas o las cosas.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Vigencia de las garantías financieras y comprobación del cumplimiento de sus requisitos.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cancelación de las garantías.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejecución de las garantías.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Suministro de información.",
+          "nota": "Ref. BOE-A-2022-5142 (vigencia 2022-04-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4973": {
+      "idBoe": "BOE-A-2022-4973",
+      "titulo": "Real Decreto-ley 7/2022, de 29 de marzo, sobre requisitos para garantizar la seguridad de las redes y servicios de comunicaciones electrónicas de quinta generación.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220329",
+      "fechaPublicacion": "20220330",
+      "fechaActualizacionBoe": "20251220T151307Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/03/29/7",
+      "indiceScript": "leyes/BOE-A-2022-4973/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tratamiento integral de la seguridad.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Análisis de riesgos por los operadores 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Análisis de riesgos por los suministradores 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Análisis de riesgos por los usuarios corporativos 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Factores de riesgo a analizar por los sujetos previstos en el artículo 4.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Confidencialidad de la información sobre análisis de riesgos.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deber de gestionar los riesgos de seguridad.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gestión de seguridad por los operadores 5G.",
+          "nota": "Se modifica por la disposición final 5.1 a 3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Gestión de seguridad por los suministradores 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Suministradores 5G de alto riesgo y de riesgo medio.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Gestión de seguridad por los usuarios corporativos 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Condiciones de cumplimiento de las obligaciones.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gestión de seguridad por las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cumplimiento de la normativa sobre inversiones extranjeras y sobre competencia.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Confidencialidad de la información sobre gestión de riesgos.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contenido del Esquema Nacional de Seguridad de redes y servicios 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Aprobación y revisión del Esquema Nacional de Seguridad de redes y servicios 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Análisis de riesgos en el Esquema Nacional de Seguridad de redes y servicios 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gestión de riesgos en el Esquema Nacional de Seguridad de redes y servicios 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Deber de colaboración en la aprobación y ejecución del Esquema Nacional de Seguridad de redes y servicios 5G.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cooperación internacional.",
+          "nota": "Ref. BOE-A-2022-4973 (vigencia 2022-03-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4975": {
+      "idBoe": "BOE-A-2022-4975",
+      "titulo": "Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220329",
+      "fechaPublicacion": "20220330",
+      "fechaActualizacionBoe": "20251220T151307Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/29/217",
+      "indiceScript": "leyes/BOE-A-2022-4975/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La etapa de Educación Secundaria Obligatoria en el marco del sistema educativo.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios pedagógicos.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objetivos.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización de los tres primeros cursos.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Organización del cuarto curso.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Educación en Valores Cívicos y Éticos.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias clave y Perfil de salida del alumnado al término de la enseñanza básica.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias específicas, criterios de evaluación y saberes básicos.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Currículo.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Horario.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Evaluación.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Promoción.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Título de Graduado en Educación Secundaria Obligatoria.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 85, de 9 de abril de 2022. Ref. BOE-A-2022-5813",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Tutoría y orientación.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Atención a las diferencias individuales.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Alumnado con necesidades educativas especiales.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Alumnado con dificultades específicas de aprendizaje.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Alumnado con integración tardía en el sistema educativo español.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Alumnado con altas capacidades intelectuales.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Programas de diversificación curricular.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ciclos Formativos de Grado Básico.",
+          "nota": "Ref. BOE-A-2022-4975 (vigencia 2022-03-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4630": {
+      "idBoe": "BOE-A-2022-4630",
+      "titulo": "Real Decreto 209/2022, de 22 de marzo, por el que se establece el procedimiento para la determinación de las sedes físicas de las entidades pertenecientes al sector público institucional estatal y se crea la Comisión consultiva para la determinación de las sedes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220322",
+      "fechaPublicacion": "20220324",
+      "fechaActualizacionBoe": "20251220T151305Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220325",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/22/209",
+      "indiceScript": "leyes/BOE-A-2022-4630/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios y criterios aplicables para la determinación de las sedes.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Creación de la Comisión consultiva para la determinación de las sedes y establecimiento de sus funciones.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición de la Comisión.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funcionamiento de la Comisión.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento para la determinación de la sede física de las entidades del sector público institucional estatal.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cumplimiento de los compromisos adquiridos.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Desplazamiento de empleados públicos.",
+          "nota": "Ref. BOE-A-2022-4630 (vigencia 2022-03-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4516": {
+      "idBoe": "BOE-A-2022-4516",
+      "titulo": "Ley Orgánica 2/2022, de 21 de marzo, de mejora de la protección de las personas huérfanas víctimas de la violencia de género.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220321",
+      "fechaPublicacion": "20220322",
+      "fechaActualizacionBoe": "20251220T151304Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220323",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2022/03/21/2",
+      "indiceScript": "leyes/BOE-A-2022-4516/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero",
+          "titulo": "Artículo primero.",
+          "nota": "«Artículo 87 ter.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo",
+          "titulo": "Artículo segundo.",
+          "nota": "«Artículo 807. Competencia.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero",
+          "titulo": "Artículo tercero.",
+          "nota": "«Artículo 104. Naturaleza y hecho imponible. Supuestos de no sujeción.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto",
+          "titulo": "Artículo cuarto.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 95, de 21 de abril de 2022. Ref. BOE-A-2022-6497",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto",
+          "titulo": "Artículo quinto.",
+          "nota": "«3. Asimismo, en caso de muerte, tendrán derecho a una prestación de orfandad las hijas e hijos de la causante fallecida como consecuencia de violencia contra la mujer, en los términos en que se defina por la ley o por los instrumentos internacionales ratificados por España, siempre que se hallen en circunstancias equiparables a una orfandad absoluta, con las excepciones establecidas en los artículos siguientes, y que no reúnan los requisitos necesarios para causar una pensión de orfandad, en los términos establecidos reglamentariamente.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto",
+          "titulo": "Artículo sexto.",
+          "nota": "«10. Cuando la muerte por violencia contra la mujer de la causante de la pensión de orfandad hubiera sido producida por un agresor distinto del progenitor de los hijos e hijas de la causante, se reconocerá el derecho a la pensión de orfandad con el incremento que correspondiese cuando los rendimientos de la unidad de convivencia en que se integran, divididos por el número de miembros que la componen, incluidas las personas huérfanas, no superen en cómputo anual el 75 por ciento del Salario Mínimo Interprofesional vigente en cada momento, excluida la parte proporcional de las pagas extraordinarias. En otro caso, se suspenderá el derecho a su percibo.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4360": {
+      "idBoe": "BOE-A-2022-4360",
+      "titulo": "Real Decreto 153/2022, de 22 de febrero, por el que se aprueba el Reglamento de la Medalla y la Placa al Mérito en el Trabajo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220222",
+      "fechaPublicacion": "20220319",
+      "fechaActualizacionBoe": "20251220T151303Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220320",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/02/22/153",
+      "indiceScript": "leyes/BOE-A-2022-4360/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-medalla-y-la-",
+          "titulo": "Artículo único. Aprobación del Reglamento de la Medalla y la Placa al Mérito en el Trabajo.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto de Medalla al Mérito en el Trabajo y de Placa al Mérito en el Trabajo.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modalidades y categorías.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Descripción de la condecoración.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos inherentes.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos y criterios de concesión.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos competentes para su concesión.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de concesión de la medalla y de la placa.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Periodicidad e imposición de la condecoración.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registro de Concesiones.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Revocación de condecoraciones.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento de revocación.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Efectos de la revocación.",
+          "nota": "Ref. BOE-A-2022-4360 (vigencia 2022-03-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4361": {
+      "idBoe": "BOE-A-2022-4361",
+      "titulo": "Real Decreto 184/2022, de 8 de marzo, por el que se regula la actividad de prestación de servicios de recarga energética de vehículos eléctricos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220308",
+      "fechaPublicacion": "20220319",
+      "fechaActualizacionBoe": "20251220T151303Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220320",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/08/184",
+      "indiceScript": "leyes/BOE-A-2022-4361/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales del servicio de recarga energética.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modalidades de prestación del servicio de recarga energética.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos y obligaciones del operador del punto de recarga.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos y obligaciones de la empresa proveedora de servicios para la movilidad eléctrica.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acuerdos de interoperabilidad.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de la empresa de distribución de energía eléctrica.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de remisión de información.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen de autorización de las infraestructuras eléctricas de puntos de recarga de vehículos eléctricos de potencia superior a 3.000 kW.",
+          "nota": "Se modifica el apartado 1 por la disposición final 18 de la Ley 9/2025, de 3 de diciembre. Ref. BOE-A-2025-24545#df-18",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2022-4361 (vigencia 2022-03-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-4136": {
+      "idBoe": "BOE-A-2022-4136",
+      "titulo": "Real Decreto-ley 4/2022, de 15 de marzo, por el que se adoptan medidas urgentes de apoyo al sector agrario por causa de la sequía.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220315",
+      "fechaPublicacion": "20220316",
+      "fechaActualizacionBoe": "20251220T151302Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/03/15/4",
+      "indiceScript": "leyes/BOE-A-2022-4136/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Aplazamiento en el ingreso de cuotas de la Seguridad Social y por conceptos de recaudación conjunta.",
+          "nota": "Se modifica por la disposición final 38.1 del Real Decreto-ley 6/2022, de 29 de marzo. Ref. BOE-A-2022-4972#df-38",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reducción del número mínimo de jornadas reales cotizadas para acceder al subsidio por desempleo o a la renta agraria a favor de trabajadores eventuales agrarios residentes en el territorio de las Comunidades Autónomas de Andalucía y Extremadura.",
+          "nota": "Se deroga, con efectos de 1 de noviembre de 2022, por la disposición derogatoria única.d) del Real Decreto-ley 18/2022, de 18 de octubre. Ref. BOE-A-2022-17040#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reducción en 2021 del rendimiento neto calculado por el método de estimación objetiva en el Impuesto sobre la Renta de las Personas Físicas para las actividades agrícolas y ganaderas y del Impuesto sobre el Valor Añadido.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Exención del Impuesto sobre Bienes Inmuebles de naturaleza rústica.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actuaciones en relación con la financiación del sector primario.",
+          "nota": "Se añaden las letras c) y d) al apartado 2 por el art. 193 de Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-105",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuaciones en relación con la financiación de avales en explotaciones agrarias.",
+          "nota": "Téngase en cuenta que se amplía en 2 millones de euros la dotación establecida en este artículo, por el art. 22.1 del Real Decreto-ley 11/2022, de 25 de junio. Ref. BOE-A-2022-10557#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dotación del Plan de Seguros Agrarios Combinados.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuaciones en relación con la Política Agrícola Común (PAC).",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuaciones en relación con el coste del agua desalada procedente de las Instalaciones Desaladoras de Agua Marina (IDAM) de titularidad de la Administración General del Estado y con el coste del agua en la Conducción Júcar-Vinalopó.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito temporal y territorial de aplicación.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas administrativas excepcionales.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De la Comisión Permanente de Sequía de la Demarcación Hidrográfica del Guadalquivir.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Atribuciones de la Presidencia de la Confederación Hidrográfica del Guadalquivir.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exención del canon de regulación y de la tarifa de utilización del agua recogidos en el artículo 114 del texto refundido de la Ley de Aguas aprobado por Real Decreto Legislativo 1/2001.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Puesta en servicio y ejecución de sondeos de la cuenca del Guadalquivir.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación de las normas de prelación en los contratos de cesión de derechos de usos de agua.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Carácter no indemnizable de las medidas adoptadas.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Suministro de información.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tramitación de los procedimientos afectados por la aplicación de las medidas excepcionales.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas provisionales.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Relaciones con las Delegaciones del Gobierno.",
+          "nota": "Ref. BOE-A-2022-4136 (vigencia 2022-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-3712": {
+      "idBoe": "BOE-A-2022-3712",
+      "titulo": "Ley 5/2022, de 9 de marzo, por la que se modifican la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades, y el texto refundido de la Ley del Impuesto sobre la Renta de no Residentes, aprobado mediante Real Decreto Legislativo 5/2004, de 5 de marzo, en relación con las asimetrías híbridas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220309",
+      "fechaPublicacion": "20220310",
+      "fechaActualizacionBoe": "20251220T151301Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220311",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/03/09/5",
+      "indiceScript": "leyes/BOE-A-2022-3712/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-27-2014-de-27-de-nov",
+          "titulo": "Artículo primero. Modificación de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades.",
+          "nota": "«Artículo 15 bis. Asimetrías híbridas.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo segundo. Modificación del texto refundido de la Ley del Impuesto sobre la Renta de no Residentes, aprobado mediante Real Decreto Legislativo 5/2004, de 5 de marzo.",
+          "nota": "«6. No serán fiscalmente deducibles:",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-3717": {
+      "idBoe": "BOE-A-2022-3717",
+      "titulo": "Real Decreto 159/2022, de 1 de marzo, sobre conservación de los recursos genéticos forestales y de la flora silvestre y por el que se modifica el Real Decreto 1424/2008, de 14 de agosto, por el que se determinan la composición y las funciones de la Comisión Estatal para el Patrimonio Natural y la Biodiversidad, se dictan las normas que regulan su funcionamiento y se establecen los comités especializados adscritos a la misma, y el Real Decreto 1269/2018, de 11 de octubre, por el que se determinan la composición, las funciones y las normas de funcionamiento del Consejo Forestal Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220301",
+      "fechaPublicacion": "20220310",
+      "fechaActualizacionBoe": "20251220T151301Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220330",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/01/159",
+      "indiceScript": "leyes/BOE-A-2022-3717/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Plan Nacional de Conservación de Recursos Genéticos Forestales.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Redes de unidades de conservación genética in situ.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Aprobación de las unidades de conservación genética in situ.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Gestión de las unidades de conservación genética in situ.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro y Catálogo nacionales de unidades de conservación in situ de recursos genéticos forestales.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Monitorización y desafección de las unidades de conservación genética in situ.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Banco Nacional de Germoplasma Forestal y de Flora Silvestre.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Banco de Germoplasma Forestal y de Flora Silvestre en Red.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Organización y funcionamiento del Banco de Germoplasma Forestal y de Flora Silvestre en Red.",
+          "nota": "Ref. BOE-A-2022-3717 (vigencia 2022-03-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-3476": {
+      "idBoe": "BOE-A-2022-3476",
+      "titulo": "Real Decreto 175/2022, de 4 de marzo, por el que se desarrollan los derechos de las asociaciones profesionales de guardias civiles, de sus representantes y de los miembros del Consejo de la Guardia Civil elegidos en representación de los miembros del Cuerpo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220304",
+      "fechaPublicacion": "20220305",
+      "fechaActualizacionBoe": "20251220T151300Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220306",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/04/175",
+      "indiceScript": "leyes/BOE-A-2022-3476/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derecho a presentar propuestas y dirigir peticiones.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho a promover candidaturas.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho a exponer anuncios o comunicaciones en espacios habilitados al efecto.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho a convocar y a celebrar reuniones en centros oficiales de la Guardia Civil.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho a ser informadas y consultadas sobre los proyectos normativos.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho a participar en comisiones y grupos de trabajo.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho de acceso a la información.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho a presentar propuestas, peticiones, informes y quejas.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho a acceder a los acuartelamientos e instalaciones para participar en actividades propias del asociacionismo profesional.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho a disponer de tiempo para el desarrollo de actividades relacionadas con la condición de vocal.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a disponer de tiempo para el desarrollo de actividades relacionadas con la condición de representante.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Normas sobre el uso del crédito de tiempo.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derecho a la libre circulación por las dependencias de su unidad electoral.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho a distribuir publicaciones referidas a cuestiones profesionales o asociativas.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho a la no discriminación en la promoción profesional.",
+          "nota": "Ref. BOE-A-2022-3476 (vigencia 2022-03-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-3477": {
+      "idBoe": "BOE-A-2022-3477",
+      "titulo": "Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del personal de la Guardia Civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220304",
+      "fechaPublicacion": "20220305",
+      "fechaActualizacionBoe": "20251220T151300Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220325",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/04/176",
+      "indiceScript": "leyes/BOE-A-2022-3477/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Código de Conducta y decálogo del personal de la Guardia Civil.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal de aplicación.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Inclusión del Código de Conducta en el sistema de enseñanza de la Guardia Civil y en las actividades que se desarrollan en sus unidades.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Inclusión del Código de Conducta en los procesos selectivos para acceso a las diferentes escalas de la Guardia Civil..",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Fomento y promoción de la deontología profesional.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Honor.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Integridad.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-2",
+          "titulo": "Artículo 3. Lealtad.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-2",
+          "titulo": "Artículo 4. Valor.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-2",
+          "titulo": "Artículo 5. Sentido de la justicia.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-2",
+          "titulo": "Artículo 6. Imparcialidad y neutralidad.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsabilidad.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dignidad.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Espíritu de sacrificio.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Defensa de la Constitución.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Respeto de los derechos fundamentales y libertades públicas.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Igualdad y no discriminación.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Neutralidad ideológica y política.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Jerarquía.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Disciplina.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Subordinación.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Respeto y consideración a la pluralidad cultural de España.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Formación y competencia profesional.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cooperación.",
+          "nota": "Ref. BOE-A-2022-3477 (vigencia 2022-03-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-3296": {
+      "idBoe": "BOE-A-2022-3296",
+      "titulo": "Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220301",
+      "fechaPublicacion": "20220302",
+      "fechaActualizacionBoe": "20251220T151259Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220303",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/03/01/157",
+      "indiceScript": "leyes/BOE-A-2022-3296/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La etapa de Educación Primaria en el marco del sistema educativo.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios pedagógicos.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objetivos.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Áreas.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias clave y Perfil de salida del alumnado al término de la enseñanza básica.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias específicas, criterios de evaluación y saberes básicos.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Currículo.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Horario.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tutoría y orientación.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Evaluación.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Promoción.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Atención a las diferencias individuales.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Alumnado con necesidades educativas especiales.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Alumnado con dificultades específicas de aprendizaje.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Alumnado con integración tardía en el sistema educativo español.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Alumnado con altas capacidades intelectuales.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Autonomía de los centros.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Evaluación de diagnóstico.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derecho del alumnado a una evaluación objetiva.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Participación y derecho a la información de madres, padres, tutoras o tutores legales.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Documentos e informes de evaluación.",
+          "nota": "Ref. BOE-A-2022-3296 (vigencia 2022-03-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-2849": {
+      "idBoe": "BOE-A-2022-2849",
+      "titulo": "Real Decreto-ley 2/2022, de 22 de febrero, por el que se adoptan medidas urgentes para la protección de los trabajadores autónomos, para la transición hacia los mecanismos estructurales de defensa del empleo, y para la recuperación económica y social de la isla de La Palma, y se prorrogan determinadas medidas para hacer frente a situaciones de vulnerabilidad social y económica.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220222",
+      "fechaPublicacion": "20220223",
+      "fechaActualizacionBoe": "20251220T151257Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2022/02/22/2",
+      "indiceScript": "leyes/BOE-A-2022-2849/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Exención de la obligación de cotizar a favor de los trabajadores autónomos que hayan percibido alguna modalidad de prestación por cese de actividad al amparo de lo dispuesto en el Real Decreto-ley 18/2021, de 28 de septiembre, de medidas urgentes para la protección del empleo, la recuperación económica y la mejora del mercado de trabajo.",
+          "nota": "Ref. BOE-A-2022-2849 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Prestación extraordinaria por cese de actividad para los trabajadores autónomos afectados por una suspensión temporal de toda la actividad como consecuencia de una resolución de la autoridad competente como medida de contención de la propagación de la COVID-19.",
+          "nota": "Ref. BOE-A-2022-2849 (vigencia 2022-02-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-2850": {
+      "idBoe": "BOE-A-2022-2850",
+      "titulo": "Real Decreto 147/2022, de 22 de febrero, por el que se regula el régimen de sustituciones y de medidas de apoyo o refuerzo en el Ministerio Fiscal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220222",
+      "fechaPublicacion": "20220223",
+      "fechaActualizacionBoe": "20251220T151257Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/02/22/147",
+      "indiceScript": "leyes/BOE-A-2022-2850/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Supuestos de aplicación.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios de preferencia.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sustituciones profesionales y desempeño de medidas de apoyo o refuerzo por fiscales de carrera.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La sustitución o desempeño de medidas de apoyo o refuerzo por abogados fiscales sustitutos.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas de control presupuestario.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la solicitud de las sustituciones.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento para la solicitud de las medidas de apoyo o refuerzo.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Supuestos.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen del traslado temporal.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Principios generales.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Desempeño de la sustitución o medida de apoyo o refuerzo.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Plan anual de sustituciones y desempeño de medidas de refuerzo. Elaboración de las listas.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reglas para el llamamiento de candidatos incluidos en las listas de sustitución o medidas de refuerzo.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reglas para el llamamiento forzoso.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Convocatoria pública.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos para participar en la convocatoria.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La comisión de valoración.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Criterios de selección.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Causas de exclusión del proceso de selección.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Publicación de las listas provisionales.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Propuesta de la comisión de valoración.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Propuesta de la persona titular de la Fiscalía General del Estado.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Aprobación de la lista de abogados fiscales sustitutos.",
+          "nota": "Ref. BOE-A-2022-2850 (vigencia 2022-02-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-2852": {
+      "idBoe": "BOE-A-2022-2852",
+      "titulo": "Real Decreto 154/2022, de 22 de febrero, por el que se establecen los umbrales de renta y patrimonio familiar y las cuantías de las becas y ayudas al estudio para el curso 2022-2023, y se modifica parcialmente el Real Decreto 1721/2007, de 21 de diciembre, por el que se establece el régimen de las becas y ayudas al estudio personalizadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220222",
+      "fechaPublicacion": "20220223",
+      "fechaActualizacionBoe": "20251220T151257Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/02/22/154",
+      "indiceScript": "leyes/BOE-A-2022-2852/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras a) a i) del artículo 2.1.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras j), k) y l) del artículo 2.1.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuantía variable.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantías adicionales.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estudios comprendidos, cuantías y umbral de renta.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Umbrales de renta familiar.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cálculo de la renta familiar.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deducciones de la renta familiar.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Otros umbrales indicativos.",
+          "nota": "Ref. BOE-A-2022-2852 (vigencia 2022-02-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-2977": {
+      "idBoe": "BOE-A-2022-2977",
+      "titulo": "Ley 2/2022, de 24 de febrero, de medidas financieras de apoyo social y económico y de cumplimiento de la ejecución de sentencias.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220224",
+      "fechaPublicacion": "20220225",
+      "fechaActualizacionBoe": "20251220T151257Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220225",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/02/24/2",
+      "indiceScript": "leyes/BOE-A-2022-2977/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Tratamiento en el Impuesto sobre la Renta de las Personas Físicas del ingreso mínimo vital.",
+          "nota": "«y) La prestación de la Seguridad Social del Ingreso Mínimo Vital, las prestaciones económicas establecidas por las Comunidades Autónomas en concepto de renta mínima de inserción para garantizar recursos económicos de subsistencia a las personas que carezcan de ellos, así como las demás ayudas establecidas por estas o por entidades locales para atender, con arreglo a su normativa, a colectivos en riesgo de exclusión social, situaciones de emergencia social, necesidades habitacionales de personas sin recursos o necesidades de alimentación, escolarización y demás necesidades básicas de menores o personas con discapacidad cuando ellos y las personas a su cargo, carezcan de medios económicos suficientes, hasta un importe máximo anual conjunto de 1,5 veces el indicador público de rentas de efectos múltiples.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concesión de una ampliación de crédito destinada al Ministerio de Hacienda y Función Pública.",
+          "nota": "Ref. BOE-A-2022-2977 (vigencia 2022-02-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-2978": {
+      "idBoe": "BOE-A-2022-2978",
+      "titulo": "Ley 3/2022, de 24 de febrero, de convivencia universitaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220224",
+      "fechaPublicacion": "20220225",
+      "fechaActualizacionBoe": "20251220T151257Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220226",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/02/24/3",
+      "indiceScript": "leyes/BOE-A-2022-2978/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normas de Convivencia.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De las medidas de prevención y respuesta frente a la violencia, la discriminación o el acoso.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medios alternativos de solución de los conflictos de convivencia.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión de Convivencia.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Del régimen disciplinario.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Potestad disciplinaria.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Responsabilidad disciplinaria.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Faltas disciplinarias.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Faltas muy graves.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Faltas graves.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Faltas leves.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sanciones.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Otras medidas.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Extinción de la responsabilidad.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Principios del procedimiento disciplinario.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento disciplinario.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas sustitutivas de la sanción.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas provisionales.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Procedimiento ante la Comisión de Convivencia.",
+          "nota": "Ref. BOE-A-2022-2978 (vigencia 2022-02-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-2465": {
+      "idBoe": "BOE-A-2022-2465",
+      "titulo": "Real Decreto 128/2022, de 15 de febrero, sobre instalaciones portuarias receptoras de desechos de buques.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220215",
+      "fechaPublicacion": "20220216",
+      "fechaActualizacionBoe": "20251220T151256Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220217",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/02/15/128",
+      "indiceScript": "leyes/BOE-A-2022-2465/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disponibilidad de instalaciones portuarias receptoras.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Capacidad de las instalaciones portuarias receptoras.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Gestión de las instalaciones portuarias receptoras.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Certificado de aptitud de medios flotantes.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Clasificación de las instalaciones portuarias receptoras.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registro de servicios de recepción de desechos de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Notificación e investigación de supuestas deficiencias de las instalaciones portuarias receptoras.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Planes de recepción y manipulación de desechos de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Guías de Usuario.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes conjuntos de recepción y manipulación de desechos de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Exención del Plan de recepción y manipulación de desechos de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formación del personal.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Notificación previa de desechos de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Entrega de los desechos de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Sistemas de recuperación de costes.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Información sobre las tarifas.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Seguimiento sobre los desechos pescados de manera no intencionada.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Exenciones de notificación y entrega de desechos de buque.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Inspecciones de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inmovilización de buques.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Supervisión de cumplimiento.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Registro de inspecciones.",
+          "nota": "Ref. BOE-A-2022-2465 (vigencia 2022-02-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-2223": {
+      "idBoe": "BOE-A-2022-2223",
+      "titulo": "Real Decreto 93/2022, de 1 de febrero, por el que se aprueba el Reglamento de la calidad de la enseñanza militar y de su evaluación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220201",
+      "fechaPublicacion": "20220212",
+      "fechaActualizacionBoe": "20251220T151255Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220304",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/02/01/93",
+      "indiceScript": "leyes/BOE-A-2022-2223/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-calidad-de-la",
+          "titulo": "Artículo único. Aprobación del reglamento de la calidad de la enseñanza militar y de su evaluación.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Marco general para la calidad de la enseñanza en las Fuerzas Armadas y su evaluación.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Finalidad.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objeto del aseguramiento interno de la calidad en los centros docentes militares.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterio y directrices sobre política y objetivos de calidad.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Criterio y directrices sobre la calidad de los currículos.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterio y directrices sobre la orientación de las enseñanzas al alumnado.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterio y directrices sobre el personal de los centros docentes militares.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Criterio y directrices sobre los recursos y servicios de los centros docentes militares.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Criterio y directrices sobre el análisis y utilización de la información de los resultados que obtienen los procesos del sistema de aseguramiento interno de la calidad del centro docente militar.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Criterio y directrices sobre la publicación de información de las actividades y currículos de los centros docentes militares.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Criterio y directrices sobre el mantenimiento y actualización del sistema de aseguramiento interno de la calidad de los centros docentes militares.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autoevaluación del centro docente militar.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reconocimiento del sistema de aseguramiento interno de la calidad de los centros docentes militares.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Objeto del aseguramiento interno de la calidad en los organismos de gestión de la enseñanza.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Criterio y directrices de la política y procesos de aseguramiento de la calidad de los organismos de gestión de la enseñanza.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Criterio y directrices sobre el personal de los organismos de gestión de la enseñanza.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Criterio y directrices sobre los recursos de los organismos de gestión de la enseñanza.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Criterio y directrices sobre el despliegue del sistema de aseguramiento interno de la calidad de los organismos de gestión de la enseñanza.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Objeto del aseguramiento externo de la calidad.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procesos de aseguramiento externo de la calidad.",
+          "nota": "Ref. BOE-A-2022-2223 (vigencia 2022-03-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-1654": {
+      "idBoe": "BOE-A-2022-1654",
+      "titulo": "Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220201",
+      "fechaPublicacion": "20220202",
+      "fechaActualizacionBoe": "20251220T151254Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/02/01/95",
+      "indiceScript": "leyes/BOE-A-2022-1654/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La etapa de Educación Infantil en el marco del sistema educativo.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios pedagógicos.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objetivos.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Áreas.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias, criterios de evaluación y saberes básicos.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Currículo.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Horario.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Evaluación.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Atención a las diferencias individuales.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Autonomía de los centros.",
+          "nota": "Ref. BOE-A-2022-1654 (vigencia 2022-02-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-1189": {
+      "idBoe": "BOE-A-2022-1189",
+      "titulo": "Real Decreto 65/2022, de 25 de enero, sobre actualización de las pensiones del sistema de la Seguridad Social, de las pensiones de Clases Pasivas y de otras prestaciones sociales públicas para el ejercicio 2022.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220125",
+      "fechaPublicacion": "20220126",
+      "fechaActualizacionBoe": "20251220T151253Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/01/25/65",
+      "indiceScript": "leyes/BOE-A-2022-1189/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Importe de la actualización.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aplicación de la actualización.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Complementos por mínimos de las pensiones contributivas.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Límite de ingresos y otros requisitos.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Complementos por mínimos en función de las diferentes modalidades de convivencia y dependencia económica.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actualización de las pensiones del extinguido Seguro Obligatorio de Vejez e Invalidez.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concurrencia de pensiones.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actualización de las pensiones concurrentes del sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actualización de las pensiones del sistema de la Seguridad Social concurrentes con otras pensiones públicas.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aplicación de los complementos por mínimos en los supuestos de concurrencia de pensiones.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actualización de las pensiones del extinguido Seguro Obligatorio de Vejez e Invalidez en concurrencia con otras pensiones.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actualización de las pensiones reconocidas al amparo de los reglamentos de la Unión Europea sobre la coordinación de los sistemas de seguridad social o de otras normas internacionales.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Financiación de la actualización de las pensiones.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Reconocimiento del derecho a la actualización.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actualización de las pensiones no contributivas y otras prestaciones de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actualización de las pensiones de Clases Pasivas.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Pensiones que no se actualizan durante el año 2022.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Reglas para la actualización de las pensiones de Clases Pasivas.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento para la actualización.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Complementos económicos para las pensiones de Clases Pasivas.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Reconocimiento y determinación de complementos económicos.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prohibición de concesión de complementos económicos en Clases Pasivas.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Concurrencia de pensiones.",
+          "nota": "Ref. BOE-A-2022-1189 (vigencia 2022-01-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-1274": {
+      "idBoe": "BOE-A-2022-1274",
+      "titulo": "Real Decreto 62/2022, de 25 de enero, de flexibilización de los requisitos exigibles para impartir ofertas de formación profesional conducentes a la obtención de certificados de profesionalidad, así como de la oferta de formación profesional en centros del sistema educativo y de formación profesional para el empleo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220125",
+      "fechaPublicacion": "20220127",
+      "fechaActualizacionBoe": "20251220T151253Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220128",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/01/25/62",
+      "indiceScript": "leyes/BOE-A-2022-1274/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-1274 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Flexibilización de requisitos de los centros para impartir certificados de profesionalidad y otras acciones formativas vinculadas al Catálogo Nacional de Cualificaciones Profesionales.",
+          "nota": "Ref. BOE-A-2022-1274 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Flexibilización de requisitos de los espacios, instalaciones y equipamientos requeridos para la impartición de certificados de profesionalidad.",
+          "nota": "Ref. BOE-A-2022-1274 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Flexibilización de requisitos de los formadores de certificados de profesionalidad.",
+          "nota": "Ref. BOE-A-2022-1274 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Flexibilización de la oferta formativa de títulos de formación profesional.",
+          "nota": "Ref. BOE-A-2022-1274 (vigencia 2022-01-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-1275": {
+      "idBoe": "BOE-A-2022-1275",
+      "titulo": "Real Decreto 64/2022, de 25 de enero, por el que se regulan la organización y funciones de la Comisión de seguimiento del ingreso mínimo vital.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220125",
+      "fechaPublicacion": "20220127",
+      "fechaActualizacionBoe": "20251220T151253Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220128",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/01/25/64",
+      "indiceScript": "leyes/BOE-A-2022-1275/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presidencia.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Vicepresidencia.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Vocalías.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secretaría.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen económico.",
+          "nota": "Ref. BOE-A-2022-1275 (vigencia 2022-01-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-859": {
+      "idBoe": "BOE-A-2022-859",
+      "titulo": "Real Decreto 1154/2021, de 28 de diciembre, por el que se regula el reconocimiento de las organizaciones de productores y sus asociaciones de determinados sectores ganaderos y se establecen las condiciones para la negociación contractual por parte de estas organizaciones y sus asociaciones.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20211228",
+      "fechaPublicacion": "20220120",
+      "fechaActualizacionBoe": "20251220T151249Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2021/12/28/1154",
+      "indiceScript": "leyes/BOE-A-2022-859/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos mínimos de las organizaciones de productores para el reconocimiento.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estatutos de las organizaciones de productores.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Período mínimo de adhesión.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reconocimiento de las organizaciones de productores.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Asociaciones de organizaciones de productores.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Retirada del reconocimiento.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Exenciones y condiciones específicas para las entidades cooperativas.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Externalización de actividades por parte de las organizaciones y asociaciones de productores reconocidas.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acuerdos, decisiones y prácticas concertadas entre las organizaciones de productores y/o sus asociaciones.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos para poder llevar a cabo la negociación contractual.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones adicionales para llevar a cabo la negociación contractual.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Mandato de negociación.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Deber de información en relación a la negociación contractual.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro nacional de organizaciones de productores y sus asociaciones en los sectores ganaderos.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Control oficial.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2022-859 (vigencia 2022-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-860": {
+      "idBoe": "BOE-A-2022-860",
+      "titulo": "Real Decreto 47/2022, de 18 de enero, sobre protección de las aguas contra la contaminación difusa producida por los nitratos procedentes de fuentes agrarias.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220118",
+      "fechaPublicacion": "20220120",
+      "fechaActualizacionBoe": "20251220T151249Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/01/18/47",
+      "indiceScript": "leyes/BOE-A-2022-860/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aguas afectadas por la contaminación por nitratos.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Zonas vulnerables.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Códigos de buenas prácticas agrarias.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Programas de actuación.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas a incorporar en los programas de actuación.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas adicionales y acciones reforzadas.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Programas de muestreo y seguimiento de la calidad de las aguas.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Informe de situación.",
+          "nota": "Ref. BOE-A-2022-860 (vigencia 2022-01-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-491": {
+      "idBoe": "BOE-A-2022-491",
+      "titulo": "Real Decreto 41/2022, de 12 de enero, por el que se crea el Comité Organizador de la Presidencia Española de la Unión Europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20220112",
+      "fechaPublicacion": "20220113",
+      "fechaActualizacionBoe": "20251220T151246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/01/12/41",
+      "indiceScript": "leyes/BOE-A-2022-491/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y objetivos.",
+          "nota": "Ref. BOE-A-2022-491 (vigencia 2022-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Presidencia.",
+          "nota": "Ref. BOE-A-2022-491 (vigencia 2022-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. El Pleno del Comité Organizador.",
+          "nota": "Se modifican las letras i) y j) del apartado 2 y se reordenan las anteriores i) a k) como K) a m) por el art. único del Real Decreto 331/2023, de 28 de abril. Ref. BOE-A-2023-10340",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones del Pleno.",
+          "nota": "Ref. BOE-A-2022-491 (vigencia 2022-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Oficina de Coordinación para la Presidencia Española de la Unión Europea.",
+          "nota": "Ref. BOE-A-2022-491 (vigencia 2022-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Convocatoria y funcionamiento.",
+          "nota": "Ref. BOE-A-2022-491 (vigencia 2022-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Asistencia a las reuniones del Comité Organizador.",
+          "nota": "Ref. BOE-A-2022-491 (vigencia 2022-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Extinción.",
+          "nota": "Ref. BOE-A-2022-491 (vigencia 2022-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2021-21660": {
+      "idBoe": "BOE-A-2021-21660",
+      "titulo": "Real Decreto 1155/2021, de 28 de diciembre, por el que se establecen las bases reguladoras de las subvenciones a agrupaciones de entidades que realicen proyectos en materia de crecimiento azul en el sector pesquero y de la acuicultura, y se convocan para 2022 y 2023.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20211228",
+      "fechaPublicacion": "20211229",
+      "fechaActualizacionBoe": "20251220T144050Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20211230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2021/12/28/1155",
+      "indiceScript": "leyes/BOE-A-2021-21660/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Entidades beneficiarias y requisitos.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones de las entidades beneficiarias.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de los proyectos subvencionables de crecimiento azul en el sector pesquero y acuícola.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Financiación y cuantía de la ayuda.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Compatibilidad con otras ayudas.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Iniciación del procedimiento, presentación de las solicitudes y del resto de documentación a lo largo del proceso de evaluación.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instrucción y ordenación.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Evaluación de las solicitudes.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisión de evaluación.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Primera fase de evaluación.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Segunda fase de evaluación de las solicitudes.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Resultados e informe de evaluación.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gastos subvencionables.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Subcontratación.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Propuesta de resolución provisional y definitiva.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Resolución.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación de la resolución.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Pago.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Justificación de las subvenciones.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Seguimiento de las actuaciones.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuaciones de comprobación y control.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Publicidad de las subvenciones.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Incumplimiento y reintegro.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cumplimiento del principio de no causar daño significativo y del etiquetado climático y digital.",
+          "nota": "Ref. BOE-A-2021-21660 (vigencia 2021-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2021-21662": {
+      "idBoe": "BOE-A-2021-21662",
+      "titulo": "Real Decreto 1157/2021, de 28 de diciembre, por el que se regulan los medicamentos veterinarios fabricados industrialmente.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20211228",
+      "fechaPublicacion": "20211229",
+      "fechaActualizacionBoe": "20251220T144050Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220128",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2021/12/28/1157",
+      "indiceScript": "leyes/BOE-A-2021-21662/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 79,
+      "totalBloques": 9,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 79,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se añaden las letras t), u), v) y w) por el art. 1.1 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Carácter obligatorio de la autorización de comercialización y del registro de medicamentos veterinarios.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos del solicitante de una autorización de comercialización o de un registro simplificado.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitud de autorización de comercialización o de registro simplificado.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objetivos del procedimiento de autorización.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Garantías de confidencialidad.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Validación de la solicitud y admisión a trámite.",
+          "nota": "Se modifica el apartado 4 por el art. 1.2 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Evaluación de la documentación técnica y emisión del correspondiente informe de evaluación.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Dictamen del Comité de Medicamentos Veterinarios.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Causas de denegación y propuesta de resolución.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Resolución.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inscripción en el Registro de Medicamentos.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Condiciones de prescripción y uso de los medicamentos veterinarios.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorizaciones excepcionales de uso de medicamentos veterinarios por razones sanitarias.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Transparencia.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Mantenimiento en el mercado.",
+          "nota": "Se añade el apartado 7 por el art. 1.3 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Publicidad.",
+          "nota": "Se modifica la letra g) del apartado 3 por el art. 1.4 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Muestras.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Garantías de identificación e información.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Autorización de la información contenida en el etiquetado y prospecto.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Garantía de correcta identificación: nombre del medicamento.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Obligación de declarar determinados excipientes.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Requisitos generales.",
+          "nota": "Ref. BOE-A-2021-21662 (vigencia 2022-01-28)",
           "derogado": false
         }
       ],
