@@ -2623,6 +2623,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Pleno."
     ]
   ],
   "unicamente": [
@@ -14281,6 +14293,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "unilaterales": [
@@ -15575,6 +15599,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-6",
+      "Artículo 6. Información a los usuarios."
     ]
   ],
   "unanimemente": [
@@ -16473,6 +16509,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-109",
       "Artículo 109. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-18",
+      "Artículo 18. Resolución."
     ]
   ],
   "universalmente": [
@@ -16999,6 +17041,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Excepciones a la oferta pública de exclusi"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-64",
+      "Artículo 64. Votaciones."
     ]
   ],
   "unidas": [
@@ -18659,6 +18707,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "universalidad": [
@@ -19185,6 +19239,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title2",
+      "art-3",
+      "Artículo 3. Constitución de las juntas arbitrales de ig"
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación de la subcontratación."
     ]
   ],
   "unitario": [
@@ -20227,6 +20293,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-10",
       "Artículo 10. De las comisiones técnicas de cooperación."
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-1",
+      "Artículo 1. Funciones del Organismo Autónomo Parques Na"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Comité Español"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Comité Español del Programa M"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Comité Español del Programa"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos adscritos al Comité Español del Pro"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Científico."
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento del Comité Español del Progr"
     ]
   ],
   "univocamente": [
@@ -21919,6 +22033,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unida": [
@@ -22877,6 +23003,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "unipersonales": [
@@ -23485,6 +23617,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-4",
       "Artículo 4. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "unspsc": [
@@ -24841,6 +24979,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen de recursos en relación con actos "
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de asignación e imputación de lo"
     ]
   ],
   "univoca": [
@@ -29149,6 +29293,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
     ]
   ],
   "unificar": [
@@ -29795,6 +29957,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-127",
       "Artículo 127. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-7",
+      "Artículo 7. Funcionamiento del Pleno."
     ]
   ],
   "unidos": [
@@ -30313,6 +30481,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Participación de control."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de colegiación."
     ]
   ],
   "unificadas": [
@@ -31079,6 +31253,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2007, de 15 de mar"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "unifican": [

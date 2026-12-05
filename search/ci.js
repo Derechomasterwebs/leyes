@@ -22355,6 +22355,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-50",
       "Artículo 50. Penalización por incumplimiento del rendim"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-11",
+      "Artículo 11. El pacto de permanencia."
     ]
   ],
   "citara": [
@@ -23697,6 +23703,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-44",
       "Artículo 44. Relación de medidas básicas."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "circunscrita": [
@@ -28765,6 +28777,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "circunscripcion": [
@@ -34561,6 +34579,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Revisión."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "cinematograficas": [
@@ -35839,6 +35869,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Instalaciones de máquinas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "cigarrillos": [
@@ -37303,6 +37339,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "cientificas": [
@@ -40821,6 +40863,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Instalaciones de máquinas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "circunstanciada": [
@@ -41815,6 +41863,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "cinematografia": [
@@ -45523,6 +45577,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen general de los debates."
     ]
   ],
   "citarse": [
@@ -48297,6 +48357,78 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Marcado."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas relativas a la"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de especímenes CITES intervenidos."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-6",
+      "Artículo 6. Devolución a origen de especímenes CITES vi"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-10",
+      "Artículo 10. Enajenación de especímenes CITES."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-11",
+      "Artículo 11. Comiso de especímenes CITES por otras Admi"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-12",
+      "Artículo 12. Intercambio y suministro de información."
     ]
   ],
   "ciberbullying": [
@@ -49713,6 +49845,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
     ]
   ],
   "circulaciones": [
@@ -50761,6 +50899,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-21",
       "Artículo 21. Conservación de la naturaleza y gestión de"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "ciclismo": [
@@ -53767,6 +53911,34 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "cidef": [
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-1",
+      "Artículo 1. Delegaciones de Defensa."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
+    ]
+  ],
+  "cimbreo": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ]
 };

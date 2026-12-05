@@ -4917,6 +4917,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title10",
       "art-43",
       "Artículo 43. Inspecciones y medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
     ]
   ],
   "euro": [
@@ -6829,6 +6835,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-12",
       "Artículo 12. Préstamos convenidos: Características."
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "euromediterraneo": [
@@ -8153,6 +8165,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la integridad de la persona."
+    ]
+  ],
+  "euromab": [
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
     ]
   ]
 };

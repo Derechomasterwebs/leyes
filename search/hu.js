@@ -4161,6 +4161,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-35",
       "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "hundimiento": [
@@ -4265,6 +4271,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "hundido": [
@@ -9435,6 +9447,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "huida": [
@@ -9625,6 +9643,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "huelga": [
@@ -10183,6 +10207,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "humos": [
@@ -10323,6 +10353,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "humanitaria": [
@@ -10889,6 +10925,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de concesión."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
     ]
   ],
   "huelgas": [
@@ -11337,6 +11397,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de concesión."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
+      "Artículo séptimo. La gestión de la deuda externa y la c"
     ]
   ],
   "huevos": [
@@ -12281,6 +12353,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Normativa aplicable y procedimiento de conc"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen Jurídico."
     ]
   ],
   "humanidad": [
@@ -13347,6 +13425,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantías de abastecimiento y dispensación."
     ]
   ],
   "humanizacion": [
@@ -13539,6 +13623,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "humedas": [

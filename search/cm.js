@@ -161,6 +161,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
     ]
   ],
   "cma": [

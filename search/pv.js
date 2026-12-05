@@ -189,6 +189,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-5",
       "Artículo 5. Características físicas."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-8-2",
+      "Artículo 8. Equipos de protección individual."
     ]
   ],
   "pvlref": [
@@ -323,6 +329,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-2",
       "Articulo 2. Márgenes y deducciones correspondientes a l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-bis",
+      "Artículo 94 bis. Aportación de los usuarios y sus benef"
     ]
   ],
   "pvb": [

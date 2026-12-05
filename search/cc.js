@@ -456,5 +456,19 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-3",
       "Artículo 3. Características de los vehículos."
     ]
+  ],
+  "ccs": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-5",
+      "Artículo 5. Identidades del Sistema Mundial de Socorro "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
+    ]
   ]
 };

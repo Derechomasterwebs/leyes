@@ -237,6 +237,18 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "ebu": [

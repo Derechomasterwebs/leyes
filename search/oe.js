@@ -117,6 +117,18 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title2",
       "art-6",
       "Artículo 6. Descanso adicional por efecto de las difere"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "oepm": [

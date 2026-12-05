@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["zz"] = {
       "title3",
       "art-8",
       "Artículo 8. Número de identificación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zzzz": [

@@ -12227,6 +12227,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-45",
       "Artículo 45. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-97",
+      "Artículo 97. Plazos de prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-104",
+      "Artículo 104. Prescripción."
     ]
   ],
   "votado": [
@@ -15605,6 +15617,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen económico y de colaboración."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-14",
+      "Artículo 14. Principios."
     ]
   ],
   "volado": [
@@ -16151,6 +16175,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
     ]
   ],
   "voluntarios": [
@@ -17615,6 +17645,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-27",
       "Artículo 27. Suspensión de derechos políticos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-66",
+      "Artículo 66. Moción de censura."
     ]
   ],
   "votarse": [
@@ -17751,6 +17787,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-41",
       "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-46",
+      "Artículo 46. Ejercicio del voto y escrutinio."
     ]
   ],
   "votara": [
@@ -21983,6 +22025,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "vomiten": [

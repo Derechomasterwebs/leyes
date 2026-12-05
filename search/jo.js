@@ -3409,6 +3409,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-16",
       "Artículo 16. Apoyo a la agricultura territorial."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-45",
+      "Artículo 45. Mesa Electoral y campaña electoral."
     ]
   ],
   "joyas": [

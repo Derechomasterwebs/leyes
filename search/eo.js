@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "eolicas": [

@@ -5333,6 +5333,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "llevarse": [
@@ -7763,6 +7781,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligación de conservar datos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llevando": [
@@ -9165,6 +9189,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-17-bis",
       "Artículo 17 bis. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "llamamiento": [
@@ -10603,6 +10639,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-47",
       "Artículo 47. Información previa a la realización de aná"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen aplicable a los controles sobre la"
     ]
   ],
   "llevadas": [
@@ -12769,6 +12811,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización especial para conducir vehícu"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesiones de dominio público radioeléctri"
     ]
   ],
   "llegasen": [
@@ -13927,6 +13981,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
     ]
   ],
   "llegado": [
@@ -14649,6 +14709,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-42",
       "Artículo 42. Solicitud de constitución de la comisión c"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución del órgano de representación "
     ]
   ],
   "llevaron": [
@@ -15301,6 +15367,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-3",
       "Artículo 3. Competencias de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "llegaren": [
@@ -15795,6 +15867,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Integración de la prevención de riesgos lab"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "llamada": [
@@ -16385,6 +16463,78 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligación de conservar datos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-5",
+      "Artículo 5. Identidades del Sistema Mundial de Socorro "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-58",
+      "Artículo 58. Zona de navegación 3."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
     ]
   ],
   "llamamientos": [
@@ -16507,6 +16657,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2006-18869",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2006-18869",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "llevados": [
@@ -17151,6 +17313,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-44",
       "Artículo 44. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
     ]
   ],
   "llamados": [
@@ -17727,6 +17895,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen general de los debates."
     ]
   ],
   "llamado": [
@@ -18131,6 +18305,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen general de los debates."
     ]
   ],
   "llamaran": [
@@ -18663,6 +18843,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de asignación e imputación de lo"
     ]
   ],
   "llevarlos": [
@@ -19231,6 +19417,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "llull": [
@@ -19825,6 +20029,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llaves": [
@@ -20073,6 +20289,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llevo": [
@@ -20129,6 +20369,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-27",
       "Artículo 27. Actas de inspección y dictámenes técnicos."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de conformidad."
     ]
   ],
   "llama": [
@@ -20397,6 +20643,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Recepción y despedida."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "llegarse": [
@@ -20545,6 +20797,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-23",
+      "Artículo 23. Laudo conciliatorio."
     ]
   ],
   "llubi": [
@@ -21479,6 +21737,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-77",
       "Artículo 77. Expedientes de regulación temporal de empl"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "llenador": [
@@ -21971,6 +22235,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title26",
       "art-7-9",
       "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "llevaren": [
@@ -22185,6 +22455,22 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "llenables": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
+    ]
+  ],
+  "llenaran": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ]
 };

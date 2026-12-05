@@ -1041,6 +1041,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "artefacto": [
@@ -1253,6 +1259,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
     ]
   ],
   "arsenales": [
@@ -1863,6 +1875,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción de la industria editorial y del c"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "areas": [
@@ -6785,6 +6809,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-18",
       "Artículo 18. Reconocimientos y certificados."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-39",
+      "Artículo 39. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
     ]
   ],
   "armador": [
@@ -9627,6 +9675,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Vocalías."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-90",
+      "Artículo 90. Fijación de precios."
     ]
   ],
   "articulara": [
@@ -10157,6 +10217,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-87",
       "Artículo 87. Adscripción temporal de especialistas."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la designación de los ce"
     ]
   ],
   "articula": [
@@ -13229,6 +13307,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-11",
       "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen aplicable a los controles sobre la"
     ]
   ],
   "arbitral": [
@@ -20083,6 +20167,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title2",
+      "art-3",
+      "Artículo 3. Constitución de las juntas arbitrales de ig"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las juntas arbitrales de igual"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-11",
+      "Artículo 11. Designación y acreditación de los árbitros"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-12",
+      "Artículo 12. Composición de los colegios arbitrales."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-14",
+      "Artículo 14. Principios."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-20",
+      "Artículo 20. Designación del colegio arbitral."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-23",
+      "Artículo 23. Laudo conciliatorio."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-24",
+      "Artículo 24. Pruebas."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-25",
+      "Artículo 25. Falta de comparecencia de las partes."
     ]
   ],
   "arbitro": [
@@ -20325,6 +20469,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-11",
+      "Artículo 11. Designación y acreditación de los árbitros"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-12",
+      "Artículo 12. Composición de los colegios arbitrales."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-15",
+      "Artículo 15. Normas aplicables a la solución del litigi"
     ]
   ],
   "articularse": [
@@ -32631,6 +32799,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-85",
       "Artículo 85. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "arquitectura": [
@@ -33455,6 +33629,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-33",
       "Artículo 33. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "art": [
@@ -37829,6 +38009,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. De la Secretaría General."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "arrendamientos": [
@@ -39737,6 +39923,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "artisticos": [
@@ -40309,6 +40501,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "arroz": [
@@ -42625,6 +42823,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-28",
       "Artículo 28. Sociedades constituidas después de la soli"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de colegiación."
     ]
   ],
   "armonia": [
@@ -42891,6 +43095,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-1",
       "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
     ]
   ],
   "arco": [
@@ -45125,6 +45335,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
     ]
   ],
   "armonizar": [
@@ -45493,6 +45709,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
+      "Artículo séptimo. La gestión de la deuda externa y la c"
     ]
   ],
   "aragones": [
@@ -47083,6 +47305,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Plazo de validez."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-20",
+      "Artículo 20. Memorias y cuentas anuales de los Fondos."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los abogados."
     ]
   ],
   "armonizado": [
@@ -47357,6 +47591,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis. Sistemas de información para apoyo a l"
     ]
   ],
   "armonico": [
@@ -48333,6 +48573,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "arborea": [
@@ -49835,6 +50087,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "armonizara": [
@@ -50733,6 +50997,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "arboladas": [
@@ -53473,6 +53743,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-379",
       "Artículo 379. Poder de representación."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-20",
+      "Artículo 20. Designación del colegio arbitral."
     ]
   ],
   "aridas": [
@@ -55207,6 +55489,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title30",
       "art-17-5",
       "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
     ]
   ],
   "articulandose": [
@@ -55787,6 +56075,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-1",
+      "Artículo 1. Operaciones del Fondo para Inversiones en e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-8",
+      "Artículo 8. Límites a la participación del Fondo para O"
     ]
   ],
   "arrendar": [
@@ -59497,6 +59797,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-141",
       "Artículo 141. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title2",
+      "art-6",
+      "Artículo 6. Prácticas externas."
     ]
   ],
   "articulo102": [
@@ -61245,6 +61551,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "arquitecturas": [
@@ -63099,6 +63417,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "aromatizacion": [
@@ -63223,6 +63547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Matrícula de los buques y embarcaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "arribase": [
@@ -63311,6 +63641,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. Hoja electrónica registral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "arbitrados": [
@@ -64205,6 +64541,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-2",
+      "Artículo 2. Accesos a los edificios."
     ]
   ],
   "arnes": [
@@ -65535,6 +65877,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "archivandolos": [
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-112",
+      "Artículo 112. Servicio de atención a los consumidores o"
     ]
   ]
 };

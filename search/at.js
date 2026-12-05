@@ -7099,6 +7099,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-106",
       "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-87",
+      "Artículo 87. Faltas muy graves."
     ]
   ],
   "ateniendose": [
@@ -7335,6 +7341,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-45",
       "Artículo 45. Acceso a la red postal de los operadores p"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
     ]
   ],
   "atribuciones": [
@@ -11175,6 +11187,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Convenios con empresas para facilitar la c"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
     ]
   ],
   "atiendan": [
@@ -13167,6 +13185,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-2",
+      "Artículo 2. Encuadramiento en la Seguridad Social."
     ]
   ],
   "atenuar": [
@@ -13505,6 +13529,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "atribuir": [
@@ -14329,6 +14359,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-18",
       "Artículo 18. Convenios de colaboración con las entidade"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-17",
+      "Artículo 17. Normas especiales para las sociedades de c"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-54",
+      "Artículo 54. El Bibliotecario."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades procesales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "atribuyendose": [
@@ -14681,6 +14747,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
     ]
   ],
   "atribuira": [
@@ -16535,6 +16607,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-14",
       "Artículo 14. De los Vocales."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-10",
+      "Artículo 10. Acreditación de la formación preventiva de"
     ]
   ],
   "atendera": [
@@ -18875,6 +18953,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen aplicable a las ayudas a personas f"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-79",
+      "Artículo 79. Gestión financiera."
     ]
   ],
   "atribuirle": [
@@ -22755,6 +22839,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-16",
       "Artículo 16. Terminación mediante acuerdo entre las aut"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
     ]
   ],
   "atenuantes": [
@@ -23563,6 +23653,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-46",
       "Artículo 46. Instalaciones de co-combustión de biomasa "
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-17",
+      "Artículo 17. Normas especiales para las sociedades de c"
     ]
   ],
   "atribuyera": [
@@ -24023,6 +24119,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
     ]
   ],
   "atraido": [
@@ -25241,6 +25343,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "atomica": [
@@ -26199,6 +26313,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Normativa de funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "atribuyese": [
@@ -26433,6 +26553,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de la subcontratación."
     ]
   ],
   "atenderan": [
@@ -27275,6 +27401,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-38",
       "Artículo 38. Reglas de distribución y prorrateo."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
     ]
   ],
   "atribuyendoles": [
@@ -29349,6 +29481,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-12",
       "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "atentar": [
@@ -29977,6 +30127,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-40",
+      "Artículo 40. Normativa de aplicación."
     ]
   ],
   "atraviesen": [
@@ -32173,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-42",
       "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-11",
+      "Artículo 11. Resolución."
     ]
   ],
   "atributo": [
@@ -32549,6 +32717,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "aterrizaje": [
@@ -33855,6 +34029,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Prestación de servicios de control y AFIS e"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-bis",
+      "Artículo 94 bis. Aportación de los usuarios y sus benef"
     ]
   ],
   "aterrizajes": [

@@ -40771,6 +40771,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-44",
       "Artículo 44. Plazo de aceptación de las ofertas competi"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
     ]
   ],
   "firmeza": [
@@ -46371,6 +46377,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-28",
       "Artículo 28. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación de juramento o promesa."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-20",
+      "Artículo 20. Memorias y cuentas anuales de los Fondos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
     ]
   ],
   "finalizado": [
@@ -52995,6 +53019,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title5",
+      "art-15",
+      "Artículo 15. Descansos, vacaciones, fiestas y permisos."
     ]
   ],
   "fijen": [
@@ -56661,6 +56691,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Documentación y puesta en servicio de las "
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de instalaciones."
     ]
   ],
   "finiquito": [
@@ -57099,6 +57135,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-40",
       "Artículo 40. Resolución de la admisión de inicio por pa"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title3",
+      "art-16",
+      "Artículo 16. Situación legal de desempleo por finalizac"
     ]
   ],
   "firmas": [
@@ -61631,6 +61673,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "financieramente": [
@@ -62433,6 +62487,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-24-bis",
       "Artículo 24 bis. Estructura informática del registro de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-62",
+      "Artículo 62. Convocatoria de Juntas extraordinarias."
     ]
   ],
   "fiscalizacion": [
@@ -65205,6 +65265,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "figuras": [
@@ -65993,6 +66059,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Zonificación acústica y planeamiento."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "fiscalia": [
@@ -72153,6 +72225,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-16",
+      "Artículo 16. Reembolso de la cuota de liquidación."
     ]
   ],
   "financiado": [
@@ -72911,6 +72989,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-7",
+      "Artículo 7. Residencia superior a tres meses de ciudada"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-88",
+      "Artículo 88. Principio de igualdad territorial y proced"
     ]
   ],
   "figurando": [
@@ -75809,6 +75905,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Procedimiento de tramitación de solicitude"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "figurase": [
@@ -75997,6 +76099,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición de certificado por el Registro."
     ]
   ],
   "filial": [
@@ -81999,6 +82107,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-11",
       "Artículo 11. De la secretaría permanente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-101",
+      "Artículo 101. Actas."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title3",
+      "art-7",
+      "Artículo 7. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del órgano de representación "
     ]
   ],
   "filatelico": [
@@ -84919,6 +85051,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title8",
+      "art-24",
+      "Artículo 24. La responsabilidad disciplinaria de los ab"
     ]
   ],
   "ficticios": [
@@ -85319,6 +85457,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-82",
+      "Artículo 82. Gastos de Asambleas y Reuniones nacionales"
     ]
   ],
   "fiador": [
@@ -85907,6 +86051,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
     ]
   ],
   "fijase": [
@@ -86403,6 +86553,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Criterios fundamentales de inclusión e"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93-bis",
+      "Artículo 93 bis. Sistema de precios seleccionados."
     ]
   ],
   "figueres": [
@@ -87449,6 +87611,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Otorgamiento de la garantía del Estado a la"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición de certificado por el Registro."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
     ]
   ],
   "filas": [
@@ -87917,6 +88091,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-3",
+      "Artículo 3. Controles oficiales."
     ]
   ],
   "finas": [
@@ -88671,6 +88857,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-30",
       "Artículo 30. Instrumentos de medida."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "figurativos": [
@@ -89121,6 +89319,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "fitogeneticos": [
@@ -92163,6 +92367,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-56",
       "Artículo 56. Modificación de la Ley 66/1997, de 30 de d"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
     ]
   ],
   "fitosanitarias": [
@@ -93451,6 +93661,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-48",
+      "Artículo 48. El Presidente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "figuradas": [
@@ -94005,6 +94227,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "fideicomisaria": [
@@ -94891,6 +95119,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93-bis",
+      "Artículo 93 bis. Sistema de precios seleccionados."
     ]
   ],
   "fieles": [
@@ -95321,6 +95555,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-77",
+      "Artículo 77. La receta médica y la prescripción hospita"
     ]
   ],
   "filantropicas": [
@@ -95355,6 +95595,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "fitoplasmas": [
@@ -95703,6 +95949,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-61",
       "Artículo 61. Prohibiciones posteriores a la finalizació"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "figalet": [

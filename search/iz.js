@@ -441,6 +441,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "izado": [

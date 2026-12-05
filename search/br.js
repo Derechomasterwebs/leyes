@@ -5327,6 +5327,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "brillo": [
@@ -5967,6 +5973,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
       "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-109",
+      "Artículo 109. Exenciones."
     ]
   ],
   "brea": [

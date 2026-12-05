@@ -4333,6 +4333,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-73",
       "Artículo 73. Comprobación de datos relativos a la activ"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
     ]
   ],
   "guardadoras": [
@@ -7861,6 +7867,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-7",
+      "Artículo 7. Residencia superior a tres meses de ciudada"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-17",
+      "Artículo 17. Admisión de las solicitudes."
     ]
   ],
   "guie": [
@@ -8771,6 +8789,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8",
       "Artículo 8. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Comité Español del Programa"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
     ]
   ],
   "guerra": [
@@ -10377,6 +10407,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de Seguimiento del contrato Gobier"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "guipuzcoa": [
@@ -10959,6 +10995,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title9",
+      "art-109",
+      "Artículo 109. Relaciones con las Administraciones Públi"
     ]
   ],
   "guardias": [
@@ -12231,6 +12273,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-1",
       "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-quinto-la-conversion-de-deuda",
+      "Artículo quinto. La conversión de deuda."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "guiada": [
@@ -13337,6 +13391,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "guadalquivir": [
@@ -13807,6 +13873,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "guardan": [
@@ -13881,6 +13959,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-24",
       "Artículo 24. Centinela."
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de protocolo familiar y su publi"
     ]
   ],
   "guiarse": [
@@ -14221,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-8-2",
+      "Artículo 8. Equipos de protección individual."
     ]
   ],
   "guecho": [
@@ -14727,6 +14817,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "guisos": [
@@ -15721,6 +15817,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-8",
       "Artículo 8. Construcción, integridad de estanqueidad y "
+    ]
+  ],
+  "guardamar": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ]
 };

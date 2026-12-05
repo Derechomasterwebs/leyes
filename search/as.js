@@ -6777,6 +6777,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title2",
+      "art-6",
+      "Artículo 6. Prácticas externas."
     ]
   ],
   "asistencia": [
@@ -13795,6 +13801,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-32",
       "Artículo 32. Limitaciones del ámbito temporal de la gar"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-6",
+      "Artículo 6. Remisión de datos por las entidades asegura"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición de certificado por el Registro."
     ]
   ],
   "aseguradas": [
@@ -25795,6 +25813,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los abogados."
     ]
   ],
   "asistencial": [
@@ -28233,6 +28257,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Código de identificación del movimiento."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de asignación e imputación de lo"
     ]
   ],
   "aspecto": [
@@ -39649,6 +39685,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-103",
       "Artículo 103. Límite de endeudamiento y prohibición de "
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-6",
+      "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "asumiendo": [
@@ -47679,6 +47727,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Sesiones del Patronato."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-11",
+      "Artículo 11. Indumentaria."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-66",
+      "Artículo 66. Moción de censura."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades procesales."
     ]
   ],
   "asamblea": [
@@ -49213,6 +49285,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-48",
+      "Artículo 48. El Presidente."
     ]
   ],
   "asunto": [
@@ -53375,6 +53453,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-55",
+      "Artículo 55. Funcionamiento de la Junta de Gobierno."
     ]
   ],
   "asistentes": [
@@ -59661,6 +59745,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
     ]
   ],
   "asimila": [
@@ -59741,6 +59831,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-15",
+      "Artículo 15. Transmisiones forzosas y mortis causa."
     ]
   ],
   "asimilacion": [
@@ -60157,6 +60253,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-36",
       "Artículo 36. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción protectora."
     ]
   ],
   "ascensores": [
@@ -60585,6 +60687,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-5",
+      "Artículo 5. Espacios situados en diferentes niveles."
     ]
   ],
   "asesorara": [
@@ -60815,6 +60923,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-57",
       "Artículo 57. Comisiones asesoras."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-56",
+      "Artículo 56. Objetividad en la evaluación de la segurid"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
     ]
   ],
   "asesoria": [
@@ -61543,6 +61663,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-7",
+      "Artículo 7. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-11",
+      "Artículo 11. Asesoramiento jurídico e intervención."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "aspira": [
@@ -70431,6 +70569,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-41",
       "Artículo 41. Autorización de la oferta competidora."
+    ],
+    [
+      "BOE-A-2006-22169",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación de las enfermedades profesiona"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones."
     ]
   ],
   "asegurado": [
@@ -75863,6 +76019,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-19",
       "Artículo 19. Presencia del inspeccionado en las actuaci"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de funcionamiento del órgano de re"
     ]
   ],
   "asegurables": [
@@ -76227,6 +76389,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-15",
+      "Artículo 15. Clases de colegiados."
     ]
   ],
   "asimiladas": [
@@ -77145,6 +77313,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-80",
       "Artículo 80. Duración del mandato y ejercicio del cargo"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
     ]
   ],
   "ascendera": [
@@ -77705,6 +77879,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-63",
       "Artículo 63. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación e incentivos a la cont"
     ]
   ],
   "astillado": [
@@ -80977,6 +81157,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-66",
       "Artículo 66. Organización del biobanco."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "asistieren": [
@@ -81433,6 +81619,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-15575",
+      "title2",
+      "art-8",
+      "Artículo 8. Asesoramiento."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-109",
+      "Artículo 109. Exenciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "ascienda": [
@@ -82831,6 +83035,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento y número máximo de convocato"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "aspiren": [
@@ -83087,6 +83297,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de la inscripción."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
     ]
   ],
   "asignarles": [
@@ -83303,6 +83519,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "asumiendolas": [
@@ -83511,6 +83733,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Estabilidad y francobordo."
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Definición de zona de servicio."
     ]
   ],
   "asequible": [
@@ -84349,6 +84583,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Objeto."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-quinto-la-conversion-de-deuda",
+      "Artículo quinto. La conversión de deuda."
     ]
   ],
   "aseguramientos": [
@@ -84707,6 +84947,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-64",
+      "Artículo 64. Votaciones."
     ]
   ],
   "asemejaran": [
@@ -85289,6 +85535,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "asalariado": [
@@ -86003,6 +86255,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-6",
+      "Artículo 6. Utilización accesible."
     ]
   ],
   "asesoras": [
@@ -87361,6 +87619,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Presidente/a."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-56",
+      "Artículo 56. Comisión Permanente, Comisiones y Ponencia"
     ]
   ],
   "asequibles": [
@@ -88543,6 +88807,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-5",
+      "Artículo 5. Espacios situados en diferentes niveles."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
     ]
   ],
   "asalariada": [
@@ -88745,6 +89021,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "asunciones": [
@@ -89257,6 +89539,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-77",
+      "Artículo 77. La receta médica y la prescripción hospita"
     ]
   ],
   "asas": [
@@ -89895,6 +90183,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "asimilar": [
@@ -91461,6 +91755,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de funcionamiento del órgano de re"
     ]
   ],
   "asocian": [
@@ -91553,6 +91859,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-76",
+      "Artículo 76. Objetividad y calidad de la información y "
     ]
   ],
   "asesorias": [
@@ -91585,6 +91897,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-54",
       "Artículo 54. ICEX España Exportación e Inversiones (ICE"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-109",
+      "Artículo 109. Exenciones."
     ]
   ],
   "asegurarle": [
@@ -93109,6 +93427,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-76",
+      "Artículo 76. Convocatoria y finalidad."
     ]
   ],
   "asistirla": [

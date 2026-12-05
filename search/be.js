@@ -5683,6 +5683,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-20",
       "Artículo 20. Protección de las personas que no tengan c"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "bellas": [
@@ -6099,6 +6105,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "beneficas": [
@@ -6389,6 +6407,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-96",
       "Artículo 96. Destino de los bienes en caso de disolució"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de los colegiados."
     ]
   ],
   "benefico": [
@@ -11395,6 +11419,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-57",
       "Artículo 57. Instrucción y resolución en la primera fas"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
     ]
   ],
   "benefician": [
@@ -13645,6 +13675,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-36",
       "Artículo 36. Efectos de la concesión del derecho de asi"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento de bonificaciones."
     ]
   ],
   "betillas": [
@@ -13909,6 +13945,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-21",
       "Artículo 21. Investigación en personas incapaces de con"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-79",
+      "Artículo 79. Garantías en la publicidad de productos co"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "beneficiase": [
@@ -14899,6 +14947,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Chalecos salvavidas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "beps": [

@@ -17433,6 +17433,84 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión directa por las comunidades autónom"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Sistema de modulación."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Definición de zona de servicio."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Definición de zona de cobertura."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-6",
+      "Artículo 6. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-7",
+      "Artículo 7. Polarización de las emisiones."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-8",
+      "Artículo 8. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-9",
+      "Artículo 9. Intensidad de campo protegida."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de los transmiso"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-11",
+      "Artículo 11. Gestión directa por el Estado."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-12",
+      "Artículo 12. Gestión directa por las comunidades autóno"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-14",
+      "Artículo 14. Gestión indirecta por personas físicas o j"
     ]
   ],
   "modifica": [
@@ -31951,6 +32029,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de la subcontratación."
     ]
   ],
   "motivadora": [
@@ -32091,6 +32175,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de la subcontratación."
     ]
   ],
   "monoparentalidad": [
@@ -33591,6 +33681,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-23",
       "Artículo 23. Plazo de aceptación."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title8",
+      "art-25",
+      "Artículo 25. Procedimiento sancionador."
     ]
   ],
   "moderar": [
@@ -34055,6 +34163,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Presidente del Patronato."
     ]
   ],
   "motivar": [
@@ -39713,6 +39827,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-23",
       "Artículo 23. Responsabilidad del Presidente y de los Co"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-66",
+      "Artículo 66. Moción de censura."
     ]
   ],
   "mociones": [
@@ -43277,6 +43397,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Criterios modificativos de la responsabili"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-11",
+      "Artículo 11. Oferta de canales."
     ]
   ],
   "movimiento": [
@@ -49685,6 +49811,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-262",
       "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-81",
+      "Artículo 81. Recursos económicos."
     ]
   ],
   "motiven": [
@@ -51527,6 +51659,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "monumentos": [
@@ -53201,6 +53339,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Supuestos excluidos de la oferta obligatori"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-15",
+      "Artículo 15. Transmisiones forzosas y mortis causa."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-16",
+      "Artículo 16. Reembolso de la cuota de liquidación."
     ]
   ],
   "motorizados": [
@@ -55907,6 +56057,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-42",
       "Artículo 42. Condiciones de la oferta competidora."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "motivaciones": [
@@ -56455,6 +56611,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación del Plan técnico nacional de rad"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesiones de dominio público radioeléctri"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de solicitudes y objetivos de "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias y canalización."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Sistema de modulación."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
     ]
   ],
   "motivaba": [
@@ -56897,6 +57095,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-3",
+      "Artículo 3. Costes con destinos específicos."
     ]
   ],
   "modulo": [
@@ -58529,6 +58733,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title5",
+      "art-15",
+      "Artículo 15. Descansos, vacaciones, fiestas y permisos."
     ]
   ],
   "modernizar": [
@@ -58821,6 +59031,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-26",
       "Artículo 26. Convenios y moratorias."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "mobiliarias": [
@@ -59811,6 +60027,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-10",
+      "Artículo 10. Participación en beneficios y pérdidas."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94",
+      "Artículo 94. Obligaciones de los pacientes."
     ]
   ],
   "mozos": [
@@ -62441,6 +62669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-20",
+      "Artículo 20. Memorias y cuentas anuales de los Fondos."
     ]
   ],
   "monodosis": [
@@ -63197,6 +63431,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title14",
       "art-21-2",
       "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "moleculas": [
@@ -63381,6 +63621,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "modulares": [
@@ -64157,6 +64403,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-21",
+      "Artículo 21. La extinción del contrato de trabajo."
     ]
   ],
   "moralidad": [
@@ -64759,6 +65011,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Venta a distancia y otras formas de venta."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "morales": [
@@ -64967,6 +65225,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-2",
+      "Artículo 2. Participación en el Fondo para Inversiones "
     ]
   ],
   "modificandolo": [
@@ -66431,6 +66695,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de la subcontratación."
     ]
   ],
   "modificare": [
@@ -68357,6 +68627,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-36",
       "Artículo 36. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
     ]
   ],
   "monitorizada": [
@@ -68703,6 +68979,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
     ]
   ],
   "montado": [
@@ -70167,6 +70449,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "mofa": [
@@ -70317,6 +70605,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "motocultores": [
@@ -71611,6 +71905,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-20",
       "Artículo 20. Emisión de ruido de embarcaciones de recre"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "monofasico": [
@@ -72241,6 +72541,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona Periférica de Protección."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen económico y de colaboración."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrumentos de programación y planificaci"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación de la sociedad."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "molesten": [
@@ -72881,6 +73235,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
       "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "modelista": [
@@ -72969,6 +73329,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "montos": [
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
+      "Artículo séptimo. La gestión de la deuda externa y la c"
+    ]
+  ],
+  "modu": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "monofonica": [
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Sistema de modulación."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-4-2",
+      "Artículo 4. Calidad de servicio."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-9",
+      "Artículo 9. Intensidad de campo protegida."
     ]
   ]
 };

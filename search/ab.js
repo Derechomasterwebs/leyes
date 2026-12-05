@@ -211,6 +211,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Realización de obras o modificaciones marít"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "abanderamiento": [
@@ -603,6 +615,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Inspección y control para el abanderamient"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "abril": [
@@ -6495,6 +6513,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones del centinela."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "abandonado": [
@@ -8429,6 +8453,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Abuso de posición dominante."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "abono": [
@@ -12387,6 +12423,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-11",
+      "Artículo 11. El pacto de permanencia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
     ]
   ],
   "absorcion": [
@@ -18281,6 +18329,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-25",
+      "Artículo 25. Pérdida."
     ]
   ],
   "abandonar": [
@@ -19063,6 +19117,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-18",
+      "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "abuso": [
@@ -20389,6 +20455,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Definición de zona de cobertura."
     ]
   ],
   "abstenerse": [
@@ -22593,6 +22665,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-12",
       "Artículo 12. Comités de Ética de la Investigación."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-94",
+      "Artículo 94. Ejecución."
     ]
   ],
   "abonada": [
@@ -23363,6 +23441,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-3",
+      "Artículo 3. Inclusión en el Registro de Contratos de Se"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-113",
+      "Artículo 113. Pago."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-114",
+      "Artículo 114. Supuestos de devolución de tasas."
     ]
   ],
   "abogacia": [
@@ -26159,6 +26255,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-50",
       "Artículo 50. Presentación y tramitación de las solicitu"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación social."
     ]
   ],
   "abiotica": [
@@ -26499,6 +26601,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-45",
       "Artículo 45. Resolución."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "absolutos": [
@@ -31059,6 +31167,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-16",
       "Artículo 16. Alcance y límites de las medidas."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
     ]
   ],
   "abran": [
@@ -31847,6 +31961,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Distribución y venta."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-21",
+      "Artículo 21. Relaciones con el Tesoro Público."
     ]
   ],
   "abonarsele": [
@@ -36645,6 +36765,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-1-2004-de-28-",
       "Artículo único. Modificación de la Ley Orgánica 1/2004,"
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "absteniendose": [
@@ -37013,6 +37139,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
     ]
   ],
   "abonandose": [
@@ -38523,6 +38655,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-61",
       "Artículo 61. Nulidad de acuerdos colegiales."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-106",
+      "Artículo 106. Nulidad."
     ]
   ],
   "abastezca": [
@@ -40807,6 +40945,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "abrazaderas": [
@@ -41759,6 +41903,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "abordando": [
@@ -43613,6 +43763,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
     ]
   ],
   "abandonarian": [
@@ -44373,6 +44541,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
     ]
   ],
   "abanderarlo": [
@@ -44929,6 +45109,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-16",
       "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-34",
+      "Artículo 34. Exclusividad de datos."
     ]
   ],
   "abordado": [
@@ -45597,6 +45783,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title16",
       "art-18-3",
       "Artículo 18. Zonas de protección especial de determinad"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "about": [
@@ -46079,6 +46271,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de análisis y frecuencia de los cont"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "abrasamiento": [
@@ -46927,6 +47125,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "abonadoras": [
@@ -47245,6 +47455,28 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-28",
       "Artículo 28. Donación de embriones y fetos humanos."
+    ]
+  ],
+  "abordo": [
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-43",
+      "Artículo 43. Registros radioeléctricos."
+    ]
+  ],
+  "abeja": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ]
 };

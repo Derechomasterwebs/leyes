@@ -3921,6 +3921,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-10",
       "Artículo 10. Potencia de los proyectos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "ubicaciones": [
@@ -4247,6 +4253,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Definición de zona de cobertura."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-9",
+      "Artículo 9. Intensidad de campo protegida."
     ]
   ],
   "ubiquen": [
@@ -5095,6 +5113,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Comité Español del Programa"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-6",
+      "Artículo 6. Delegado de Defensa."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-7",
+      "Artículo 7. Subdelegado de Defensa."
     ]
   ],
   "ubica": [
@@ -7609,6 +7645,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-33",
       "Artículo 33. La zona de asistencia sanitaria, social y "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-55",
+      "Artículo 55. Fuentes de energía."
     ]
   ],
   "ubicar": [
@@ -7995,6 +8043,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-31",
       "Artículo 31. Evaluación y presentación del estado de la"
+    ]
+  ],
+  "ubicarlas": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ]
 };

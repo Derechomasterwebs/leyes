@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2007-744 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2007-744"] = {
+  "idBoe": "BOE-A-2007-744",
+  "titulo": "Real Decreto 4/2007, de 12 de enero, por el que se aprueban los métodos de análisis cuantitativos de mezclas binarias de fibras textiles.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20070112",
+  "fechaPublicacion": "20070113",
+  "fechaVigencia": "20070114",
+  "fechaActualizacionBoe": "20251219T111905Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2007/01/12/4",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-744/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Muestra reducida y muestra de análisis.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-744/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Controles oficiales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-744/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Mezclas binarias para las que no exista método de análisis uniforme.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-744/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Potestad sancionadora.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-744/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Muestras oficiales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-744/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

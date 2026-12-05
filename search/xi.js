@@ -673,6 +673,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-31",
       "Artículo 31. Participación en el mercado."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "xiv": [
@@ -1101,6 +1107,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "xiii": [
@@ -1631,6 +1643,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-33",
       "Artículo 33. Participación en los servicios de ajuste d"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "xiphias": [

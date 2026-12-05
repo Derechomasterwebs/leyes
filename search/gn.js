@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "gnc": [
@@ -363,6 +369,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "gnss": [

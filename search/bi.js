@@ -2657,6 +2657,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-49",
       "Artículo 49. Derecho a la información y derecho a no se"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-45",
+      "Artículo 45. Vacunas y demás medicamentos biológicos."
     ]
   ],
   "bilateral": [
@@ -5857,6 +5887,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-62",
       "Artículo 62. Informe del Comité de Ética de la Investig"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
     ]
   ],
   "bilaterales": [
@@ -9191,6 +9233,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-15",
       "Artículo 15. Seguimiento externo."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-6",
+      "Artículo 6. Información a los usuarios."
     ]
   ],
   "biblioteca": [
@@ -12101,6 +12149,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-54",
+      "Artículo 54. El Bibliotecario."
     ]
   ],
   "bibliografico": [
@@ -13131,6 +13185,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayuda a la diversificación."
     ]
   ],
   "bingo": [
@@ -13477,6 +13537,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
     ]
   ],
   "biotecnologia": [
@@ -14523,6 +14601,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-67",
       "Artículo 67. Registro Nacional de Biobancos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
     ]
   ],
   "bibliografia": [
@@ -16639,6 +16729,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "biorresiduos": [
@@ -17475,6 +17571,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-28",
       "Artículo 28. Exenciones de constitución de garantía fin"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "biomedica": [
@@ -17975,6 +18083,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-89",
       "Artículo 89. Cooperación entre los sectores público y p"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "bilingue": [
@@ -18209,6 +18323,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-16",
       "Artículo 16. Presidente."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición de la Comisión Técnica."
     ]
   ],
   "biografia": [
@@ -18639,6 +18765,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "bioetica": [
@@ -19921,6 +20053,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-1",
+      "Artículo 1. Funciones del Organismo Autónomo Parques Na"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Comité Español del Programa M"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Comité Español del Programa"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos adscritos al Comité Español del Pro"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Científico."
     ]
   ],
   "bilbao": [
@@ -20381,6 +20549,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
     ]
   ],
   "bibliometria": [
@@ -20403,6 +20583,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "biotecnologica": [
@@ -21541,6 +21727,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-10",
       "Artículo 10. Excepciones a la aplicación de las deducci"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85",
+      "Artículo 85. Prescripción de medicamentos y productos s"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93",
+      "Artículo 93. Sistema de precios de referencia."
     ]
   ],
   "biodisponibilidad": [
@@ -21579,6 +21777,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-86",
+      "Artículo 86. Sustitución por el farmacéutico."
     ]
   ],
   "bioequivalencia": [
@@ -21611,6 +21827,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "biosimilares": [
@@ -21625,6 +21859,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-86",
+      "Artículo 86. Sustitución por el farmacéutico."
     ]
   ],
   "bioinformaticos": [
@@ -21809,6 +22049,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
     ]
   ],
   "bianual": [
@@ -22299,6 +22551,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-41",
       "Artículo 41. Profundidad máxima."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-3",
+      "Artículo 3. Controles oficiales."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-4",
+      "Artículo 4. Mezclas binarias para las que no exista mét"
     ]
   ],
   "binominal": [
@@ -23197,6 +23467,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Consejo de Relaciones Laborales y de Negoci"
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-9",
+      "Artículo 9. Representantes de los trabajadores."
     ]
   ],
   "bicarbonato": [
@@ -23323,6 +23599,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "bicentenarios": [

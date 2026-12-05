@@ -13605,6 +13605,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura del registro."
     ]
   ],
   "formulados": [
@@ -26959,6 +26965,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "foro": [
@@ -33881,6 +33893,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-1",
+      "Artículo 1. Operaciones del Fondo para Inversiones en e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos y actividades del Fondo para Oper"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-11",
+      "Artículo 11. Oferta de canales."
     ]
   ],
   "for": [
@@ -44173,6 +44203,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del Pleno."
     ]
   ],
   "formadas": [
@@ -46899,6 +46935,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-72",
       "Artículo 72. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-15",
+      "Artículo 15. Solicitudes."
     ]
   ],
   "formulan": [
@@ -55705,6 +55753,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1988, de 29 de ju"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
     ]
   ],
   "formalizaran": [
@@ -56821,6 +56875,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-9",
       "Artículo 9. El precio fijo."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-11",
+      "Artículo 11. Tarjeta de residencia permanente para miem"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación requerida."
     ]
   ],
   "formularse": [
@@ -58121,6 +58193,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura del registro."
     ]
   ],
   "fotograficos": [
@@ -59689,6 +59767,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
     ]
   ],
   "forzoso": [
@@ -61495,6 +61591,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-24",
       "Artículo 24. Nomenclátor Geográfico Básico de España."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrumentos de programación y planificaci"
     ]
   ],
   "forzado": [
@@ -64481,6 +64583,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-27",
       "Artículo 27. Seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "formulo": [
@@ -65393,6 +65507,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "fortalezas": [
@@ -66339,6 +66459,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-48",
       "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-15",
+      "Artículo 15. Transmisiones forzosas y mortis causa."
     ]
   ],
   "fotovoltaicas": [
@@ -66455,6 +66581,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de los productores en régimen"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-9",
+      "Artículo 9. Precio de la primera verificación y de la t"
     ]
   ],
   "fotovoltaico": [
@@ -70153,6 +70285,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-8",
+      "Artículo 8. Límites a la participación del Fondo para O"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
     ]
   ],
   "formase": [
@@ -70939,6 +71083,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-164",
       "Artículo 164."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "fondeara": [
@@ -70967,6 +71117,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title31",
       "art-1575",
       "Artículo 1575."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de la subcontratación."
     ]
   ],
   "fondeadero": [
@@ -72157,6 +72313,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-52",
       "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-14",
+      "Artículo 14. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
     ]
   ],
   "fosfatasa": [
@@ -73645,6 +73825,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "formalismos": [
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-14",
+      "Artículo 14. Principios."
     ]
   ]
 };

@@ -22423,6 +22423,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Porcentaje mínimo de trabajadores contrata"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-12",
+      "Artículo 12. El pacto de no competencia postcontractual"
     ]
   ],
   "designaran": [
@@ -34417,6 +34423,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "declaracion": [
@@ -64335,6 +64347,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-51",
       "Artículo 51. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-113",
+      "Artículo 113. Pago."
     ]
   ],
   "deudas": [
@@ -65971,6 +65989,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-19",
       "Artículo 19. Información a los consumidores."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 12/2001, de 9 de ju"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "determinen": [
@@ -67127,6 +67157,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-28",
       "Artículo 28. Vigilantes."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-84",
+      "Artículo 84. Oficinas de farmacia."
     ]
   ],
   "deberes": [
@@ -68613,6 +68649,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Actos y resoluciones del Director."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
     ]
   ],
   "denegar": [
@@ -78719,6 +78767,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-54",
       "Artículo 54. Prohibición del abuso de derecho."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "denominarse": [
@@ -79045,6 +79111,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Nueva denominación del Museo Nacional Coleg"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
     ]
   ],
   "defender": [
@@ -79743,6 +79821,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los abogados."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de exclusividad."
     ]
   ],
   "denominadas": [
@@ -80189,6 +80291,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Caracterización de las demandas de agua."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
     ]
   ],
   "determinados": [
@@ -81467,6 +81581,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusividad del objeto social."
     ]
   ],
   "debida": [
@@ -96305,6 +96425,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-84",
       "Artículo 84. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "devengadas": [
@@ -97535,6 +97661,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
     ]
   ],
   "deliberada": [
@@ -97801,6 +97933,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-87",
+      "Artículo 87. Faltas muy graves."
     ]
   ],
   "detencion": [
@@ -108993,6 +109131,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-70",
       "Artículo 70. Derechos de los sujetos fuente."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-21",
+      "Artículo 21. Relaciones con el Tesoro Público."
     ]
   ],
   "desconocidos": [
@@ -109199,6 +109343,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
     ]
   ],
   "declarados": [
@@ -112591,6 +112741,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-12",
       "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mantenimiento a título personal del derecho"
     ]
   ],
   "destruidos": [
@@ -113903,6 +114059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "demanda": [
@@ -117007,6 +117169,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones del Consejo Rector de Incentivos"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "desean": [
@@ -118007,6 +118175,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "desarrollados": [
@@ -134659,6 +134839,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrumentos de programación y planificaci"
     ]
   ],
   "despiece": [
@@ -138123,6 +138309,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Corte de hojas y numeración de cartografía "
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Científico."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-43",
+      "Artículo 43. Votaciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-64",
+      "Artículo 64. Votaciones."
     ]
   ],
   "define": [
@@ -141417,6 +141621,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-7",
+      "Artículo 7. Comprobaciones e inspecciones de la Comisió"
     ]
   ],
   "declarada": [
@@ -143981,6 +144191,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. Responsabilidades."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-6",
+      "Artículo 6. Devolución a origen de especímenes CITES vi"
     ]
   ],
   "defectos": [
@@ -146579,6 +146795,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones y sanciones en el ámbito del "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-87",
+      "Artículo 87. Faltas muy graves."
     ]
   ],
   "depende": [
@@ -154301,6 +154529,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-5",
       "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "despejada": [
@@ -154809,6 +155049,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desea": [
@@ -157859,6 +158111,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitud de arbitraje."
     ]
   ],
   "deshabilitar": [
@@ -162055,6 +162313,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de asignación e imputación de lo"
     ]
   ],
   "definitivo": [
@@ -165989,6 +166253,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "denominados": [
@@ -166507,6 +166777,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
     ]
   ],
   "democraticos": [
@@ -167079,6 +167355,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y ámbito."
     ]
   ],
   "decida": [
@@ -169895,6 +170177,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-57",
       "Artículo 57. Comisiones asesoras."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de los colegiados."
     ]
   ],
   "definitorios": [
@@ -175319,6 +175607,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-77",
       "Artículo 77. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-41",
+      "Artículo 41. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
     ]
   ],
   "desestimatoria": [
@@ -179777,6 +180077,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Registro administrativo de instalaciones de"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "demuestre": [
@@ -183253,6 +183559,114 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Precisiones específicas del contrato."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-34",
+      "Artículo 34. Registro de despachos colectivos."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-2",
+      "Artículo 2. Fuentes de la relación laboral especial."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto de la relación laboral especial."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujetos de la relación laboral especial."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los abogados."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-6",
+      "Artículo 6. El ejercicio del poder de dirección de los "
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title3",
+      "art-8",
+      "Artículo 8. Duración del contrato y periodo de prueba."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title3",
+      "art-9",
+      "Artículo 9. El contrato en prácticas."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de exclusividad."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-11",
+      "Artículo 11. El pacto de permanencia."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-13",
+      "Artículo 13. La clientela."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-16",
+      "Artículo 16. Formación permanente."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-17",
+      "Artículo 17. Promoción profesional y económica."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-18",
+      "Artículo 18. Retribuciones."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-19",
+      "Artículo 19. Derechos colectivos."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title8",
+      "art-24",
+      "Artículo 24. La responsabilidad disciplinaria de los ab"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title8",
+      "art-25",
+      "Artículo 25. Procedimiento sancionador."
     ]
   ],
   "deriven": [
@@ -185125,6 +185539,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Exclusión, suspensión, minoración y pérdida"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "desempenadas": [
@@ -185709,6 +186129,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-4",
       "Artículo 4. Cargas del Estado no asumidas por la Comuni"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-17",
+      "Artículo 17. Promoción profesional y económica."
     ]
   ],
   "dedicado": [
@@ -186515,6 +186947,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación del Sistema Especial para Trabajad"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "desempenada": [
@@ -187779,6 +188217,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Facultades del director de la demostración "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
     ]
   ],
   "despedido": [
@@ -188403,6 +188853,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title3",
+      "art-7",
+      "Artículo 7. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title5",
+      "art-15",
+      "Artículo 15. Descansos, vacaciones, fiestas y permisos."
     ]
   ],
   "desistimiento": [
@@ -189421,6 +189883,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-39",
       "Artículo 39. Continuidad de la cobertura de la garantía"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "definitivas": [
@@ -190489,6 +190957,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones del operador en materia de pr"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los representantes de los t"
     ]
   ],
   "desconexion": [
@@ -194033,6 +194507,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del órgano de representación "
     ]
   ],
   "descanso": [
@@ -199697,6 +200177,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-58",
       "Artículo 58. Instrucción y resolución en la segunda fas"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-8",
+      "Artículo 8. Límites a la participación del Fondo para O"
     ]
   ],
   "decaigan": [
@@ -201391,6 +201883,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Servidumbres acústicas y planeamiento terr"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
     ]
   ],
   "desplazamientos": [
@@ -204311,6 +204815,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-42",
       "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparto competencial."
     ]
   ],
   "deduce": [
@@ -205559,6 +206075,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-18",
       "Artículo 18. Procedimiento del organismo notificado."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-103",
+      "Artículo 103. Recurso de alzada."
     ]
   ],
   "desaparezca": [
@@ -205771,6 +206293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "definitivamente": [
@@ -213319,6 +213847,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-49",
+      "Artículo 49. El Vicepresidente o Vicepresidentes."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-59",
+      "Artículo 59. Orden del día."
     ]
   ],
   "depositandose": [
@@ -213881,6 +214427,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Emisión del informe de participación volunt"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-4",
+      "Artículo 4. Entrada."
     ]
   ],
   "denegaciones": [
@@ -214581,6 +215133,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Información reservada."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas supletorias sobre vigencia, prórrog"
     ]
   ],
   "decaeran": [
@@ -215155,6 +215713,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-31",
       "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
     ]
   ],
   "desaparicion": [
@@ -222149,6 +222713,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Promoción de la lectura."
+    ],
+    [
+      "BOE-A-2007-5674",
+      "title1",
+      "art-2",
+      "Artículo 2. División material de Registros de la Propie"
     ]
   ],
   "decisorias": [
@@ -229635,6 +230205,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "dependera": [
@@ -233333,6 +233909,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18869",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "desequilibrio": [
@@ -233503,6 +234097,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-24",
       "Artículo 24. Incumplimiento del equilibrio financiero p"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "designo": [
@@ -233703,6 +234303,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-45",
       "Artículo 45. Fecha de efectividad de la fusión y fecha "
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-6",
+      "Artículo 6. Revisión de la designación de los centros, "
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los centros, servicios o un"
     ]
   ],
   "destinos": [
@@ -237079,6 +237691,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-112",
       "Artículo 112. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "determinarse": [
@@ -238271,6 +238889,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-32",
       "Artículo 32. Donación de ovocitos y preembriones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
     ]
   ],
   "derivaren": [
@@ -239335,6 +239959,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Comisión Permanente."
     ]
   ],
   "decisorio": [
@@ -245487,6 +246117,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de especímenes CITES intervenidos."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
     ]
   ],
   "demostrada": [
@@ -245765,6 +246419,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "degusten": [
@@ -247213,6 +247873,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "depositario": [
@@ -248651,6 +249317,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-16",
       "Artículo 16. Desembolso de los fondos."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-2",
+      "Artículo 2. Participación en el Fondo para Inversiones "
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-10",
+      "Artículo 10. Participación en el Fondo para Operaciones"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-21",
+      "Artículo 21. Relaciones con el Tesoro Público."
     ]
   ],
   "depositaria": [
@@ -253773,6 +254457,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación e incentivos a la cont"
     ]
   ],
   "debate": [
@@ -256637,6 +257327,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-2",
+      "Artículo 2. Participación en el Fondo para Inversiones "
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-10",
+      "Artículo 10. Participación en el Fondo para Operaciones"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de instalaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-71",
+      "Artículo 71. Director técnico."
     ]
   ],
   "demarcaciones": [
@@ -259223,6 +259943,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "deleguen": [
@@ -259615,6 +260347,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-16",
       "Artículo 16. Convenios de colaboración con Comunidades "
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Científico."
     ]
   ],
   "delegando": [
@@ -261861,6 +262605,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-72",
       "Artículo 72. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-100",
+      "Artículo 100. Disposiciones generales."
     ]
   ],
   "democracia": [
@@ -262645,6 +263395,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona Periférica de Protección."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-primero-objeto-de-la-ley-concepto-de-deuda-externa",
+      "Artículo primero. Objeto de la ley. Concepto de deuda e"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-17",
+      "Artículo 17. Verificación."
     ]
   ],
   "despilfarro": [
@@ -262841,6 +263615,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Entrada y residencia de otros familiare"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-10",
+      "Artículo 10. Enajenación de especímenes CITES."
     ]
   ],
   "democratica": [
@@ -264419,6 +265217,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title3",
+      "art-11",
+      "Artículo 11. Cancelación de datos del Registro."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-12",
+      "Artículo 12. Solicitud de certificado."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-25",
+      "Artículo 25. Pérdida."
     ]
   ],
   "defensores": [
@@ -266805,6 +267627,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "depositados": [
@@ -268537,6 +269371,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-14",
       "Artículo 14. Intercambio de información y sistema de in"
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-5",
+      "Artículo 5. Fichero automatizado."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-2",
+      "Artículo 2. Puesta en fuera de servicio."
     ]
   ],
   "desamparados": [
@@ -268781,6 +269627,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-124",
       "Artículo 124. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "densidad": [
@@ -269647,6 +270499,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-1",
+      "Artículo 1. Delegaciones de Defensa."
     ]
   ],
   "delegarla": [
@@ -269703,6 +270561,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title15",
       "art-529-10",
       "Artículo 529 duovicies. Aprobación de las operaciones v"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-48",
+      "Artículo 48. El Presidente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "declaran": [
@@ -271399,6 +272269,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-18",
       "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "decimales": [
@@ -272485,6 +273373,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
     ]
   ],
   "desestimar": [
@@ -272655,6 +273549,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-10",
+      "Artículo 10. Excepciones."
     ]
   ],
   "desglose": [
@@ -277223,6 +278123,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Designación del personal para el ejercicio "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los representantes de los t"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
     ]
   ],
   "determinandose": [
@@ -279241,6 +280171,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-21",
+      "Artículo 21. Relaciones con el Tesoro Público."
     ]
   ],
   "descontaran": [
@@ -281465,6 +282401,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Interrupción y alteración del servicio."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
     ]
   ],
   "deducidas": [
@@ -282789,6 +283731,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de información a remitir."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-14",
+      "Artículo 14. Accidentes."
     ]
   ],
   "denegara": [
@@ -283887,6 +284835,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-18",
       "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "dejen": [
@@ -286051,6 +287005,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-31",
       "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-106",
+      "Artículo 106. Nulidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "deficitaria": [
@@ -286663,6 +287629,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-10",
+      "Artículo 10. Enajenación de especímenes CITES."
     ]
   ],
   "devengada": [
@@ -290163,6 +291141,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-111",
+      "Artículo 111. Memoria anual."
     ]
   ],
   "destinatario": [
@@ -291217,6 +292201,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-54",
       "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del Comité Ejecutivo del Fondo p"
     ]
   ],
   "delimitador": [
@@ -293435,6 +294425,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-5",
       "Artículo 5. Mecanismo de reconocimiento y control de la"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-21",
+      "Artículo 21. Relaciones con el Tesoro Público."
     ]
   ],
   "detectada": [
@@ -294117,6 +295113,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Sesiones del Patronato."
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones y expertos."
     ]
   ],
   "describen": [
@@ -294683,6 +295685,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios finales."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona Periférica de Protección."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones y responsabilidades."
     ]
   ],
   "demoras": [
@@ -294973,6 +295993,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Métodos aplicables."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripciones funcionales."
     ]
   ],
   "desgloses": [
@@ -296749,6 +297775,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-41",
+      "Artículo 41. Aplicación de las disposiciones subsidiari"
     ]
   ],
   "dejando": [
@@ -298235,6 +299273,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso al Registro nacional de instruccione"
     ]
   ],
   "determinarlo": [
@@ -300307,6 +301351,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen de recursos en relación con actos "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de colegiación."
     ]
   ],
   "decidiendo": [
@@ -300537,6 +301587,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-21",
       "Artículo 21. Extensión de efectos de la resolución firm"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-76",
+      "Artículo 76. Convocatoria y finalidad."
     ]
   ],
   "desestimara": [
@@ -304171,6 +305227,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-118",
       "Artículo 118. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "desglosara": [
@@ -304807,6 +305869,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Principios generales."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías exigibles para la autorización d"
     ]
   ],
   "desajustes": [
@@ -305351,6 +306425,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. La zona de conservación y de custodia de o"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "devuelta": [
@@ -307465,6 +308545,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-21",
       "Artículo 21. Retirada de equipos."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "definidores": [
@@ -308167,6 +309253,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-61",
       "Artículo 61. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "desprendieran": [
@@ -310475,6 +311567,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
     ]
   ],
   "dejandose": [
@@ -311423,6 +312521,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "desglosen": [
@@ -313729,6 +314839,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "debatirse": [
@@ -315617,6 +316733,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "demolicion": [
@@ -317103,6 +318225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Inaplicación del régimen económico."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-9",
+      "Artículo 9. Reintegro de los beneficios."
     ]
   ],
   "desahucio": [
@@ -319101,6 +320229,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-46",
       "Artículo 46. Permisos y licencias de conducción ordinar"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripciones funcionales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "destinandose": [
@@ -319199,6 +320339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-18",
+      "Artículo 18. Ingresos de los Fondos."
     ]
   ],
   "denominara": [
@@ -319699,6 +320845,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Registro de preasignación de retribución."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
     ]
   ],
   "desistir": [
@@ -323083,6 +324235,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-8-2",
+      "Artículo 8. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
     ]
   ],
   "depurar": [
@@ -324241,6 +325405,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "detalla": [
@@ -325029,6 +326199,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-2",
+      "Artículo 2. Revisión de tarifas y precios regulados."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "devengar": [
@@ -326299,6 +327481,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "despegue": [
@@ -330177,6 +331365,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-15",
+      "Artículo 15. Tolerancia de los resultados."
     ]
   ],
   "demostraciones": [
@@ -330467,6 +331661,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-37",
       "Artículo 37. Exhibiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "desgravacion": [
@@ -333571,6 +334777,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Pérdida de puestos en el escalafón."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "debieran": [
@@ -333945,6 +335157,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-43",
       "Artículo 43. Competencias y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de exclusividad."
     ]
   ],
   "debian": [
@@ -338305,6 +339523,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
     ]
   ],
   "deterioradas": [
@@ -338638,6 +339862,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2007-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-17",
+      "Artículo 17. Verificación."
+    ],
+    [
+      "BOE-A-2006-18205",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -340249,6 +341503,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-39",
       "Artículo 39. De las garantías."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
     ]
   ],
   "destrezas": [
@@ -344059,6 +345319,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "decimocuarto": [
@@ -344357,6 +345623,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
       "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title3",
+      "art-11",
+      "Artículo 11. Cancelación de datos del Registro."
     ]
   ],
   "delimitaran": [
@@ -344485,6 +345757,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-59",
       "Artículo 59. Situaciones hidrológicas extremas."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "defendera": [
@@ -345819,6 +347103,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-32",
+      "Artículo 32. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-41",
+      "Artículo 41. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
     ]
   ],
   "desplegarse": [
@@ -345991,6 +347317,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "denegada": [
@@ -347087,6 +348419,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-41",
+      "Artículo 41. Aplicación de las disposiciones subsidiari"
     ]
   ],
   "denegado": [
@@ -347419,6 +348763,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Planes y programas de producción cartográf"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-103",
+      "Artículo 103. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-41",
+      "Artículo 41. Exenciones."
     ]
   ],
   "denegaran": [
@@ -347655,6 +349011,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramitación de los permisos de investigació"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
     ]
   ],
   "devuelto": [
@@ -348017,6 +349379,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Protección en caso de devolución, expulsió"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantías de abastecimiento y dispensación."
     ]
   ],
   "detenidas": [
@@ -348421,6 +349789,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Acceso a la documentación de los Archivos "
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para otorgar las autorizacion"
     ]
   ],
   "dele": [
@@ -349015,6 +350389,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación requerida."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-17",
+      "Artículo 17. Verificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "desplegara": [
@@ -349795,6 +351193,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el nacimiento del derecho a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "desplazadas": [
@@ -351995,6 +353399,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-35",
       "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-4",
+      "Artículo 4. Comité de designación de centros, servicios"
     ]
   ],
   "decretada": [
@@ -352681,6 +354091,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Normas de desarrollo y aplicación a Regímen"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "desplazado": [
@@ -353527,6 +354943,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
     ]
   ],
   "detenido": [
@@ -355285,6 +356707,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "desestimarlas": [
@@ -360393,6 +361821,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-46",
       "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del órgano de representación "
     ]
   ],
   "desestime": [
@@ -361223,6 +362663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-41",
       "Artículo 41. Modificación de la Ley 14/1986, de 25 de a"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
     ]
   ],
   "decisoria": [
@@ -363473,6 +364919,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-17",
       "Artículo 17. Biobanco en red y redes de biobancos."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Pleno."
     ]
   ],
   "deberian": [
@@ -363637,6 +365095,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de autenticidad y calidad de los "
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "dependiesen": [
@@ -364087,6 +365551,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Concurrencia de derechos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-29",
+      "Artículo 29. Comunicación de incompatibilidades y recur"
     ]
   ],
   "determino": [
@@ -364335,6 +365805,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de incumplimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "declararla": [
@@ -365225,6 +366701,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-46",
       "Artículo 46. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "desestimatorio": [
@@ -366129,6 +367611,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-6",
+      "Artículo 6. Revisión de la designación de los centros, "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-21",
+      "Artículo 21. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-36",
+      "Artículo 36. Validez de la autorización."
     ]
   ],
   "describe": [
@@ -370985,6 +372485,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-ter",
+      "Artículo 85 ter. Exclusión de la prestación farmacéutic"
     ]
   ],
   "dependieran": [
@@ -375501,6 +377007,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-66",
       "Artículo 66. Organización del biobanco."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "descendente": [
@@ -376755,6 +378267,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2007-8351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "deficitario": [
@@ -378701,6 +380219,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-7",
       "Artículo 7. Denuncia."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas supletorias sobre vigencia, prórrog"
     ]
   ],
   "delimitaciones": [
@@ -379107,6 +380631,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97-ter",
+      "Artículo 97 ter. Fomento de la competencia y la competi"
     ]
   ],
   "denunciantes": [
@@ -379369,6 +380899,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
     ]
   ],
   "desatendiendo": [
@@ -380047,6 +381583,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "describir": [
@@ -380379,6 +381921,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
     ]
   ],
   "decae": [
@@ -380751,6 +382299,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-45",
       "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento del Comité Español del Progr"
     ]
   ],
   "demostrables": [
@@ -381465,6 +383019,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-9",
+      "Artículo 9. Desarrollo de la actividad profesional y re"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-87",
+      "Artículo 87. Faltas muy graves."
     ]
   ],
   "designarlos": [
@@ -381835,6 +383407,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-77",
+      "Artículo 77. La receta médica y la prescripción hospita"
     ]
   ],
   "desinversion": [
@@ -382411,6 +383989,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "demorar": [
@@ -383415,6 +385005,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-41",
       "Artículo 41. Avales."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
     ]
   ],
   "desburocratizacion": [
@@ -383667,6 +385263,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-17",
       "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "democratizar": [
@@ -384489,6 +386091,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "decanas": [
@@ -384515,6 +386123,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "desplegar": [
@@ -386115,6 +387729,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "desalacion": [
@@ -386341,6 +387961,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "deteriore": [
@@ -386421,6 +388053,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
     ]
   ],
   "desaladas": [
@@ -387913,6 +389569,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "deterioren": [
@@ -388989,6 +390651,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-10",
       "Artículo 10. Instrumentos de control."
+    ],
+    [
+      "BOE-A-2006-15575",
+      "title3",
+      "art-11",
+      "Artículo 11. Elaboración, contenido y aprobación del Pl"
     ]
   ],
   "deformaciones": [
@@ -389435,6 +391103,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. Modificaciones urgentes por razones de seg"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-109",
+      "Artículo 109. Exenciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "descendiente": [
@@ -389959,6 +391639,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-73",
       "Artículo 73. Contabilidad, resultados y reservas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-81",
+      "Artículo 81. Recursos económicos."
     ]
   ],
   "derramas": [
@@ -390219,6 +391905,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-46",
       "Artículo 46. Extinción de la responsabilidad disciplina"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y deberes de los admitidos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-78",
+      "Artículo 78. Recursos económicos."
     ]
   ],
   "desinversiones": [
@@ -390293,6 +391997,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Activos del Fondo."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-18",
+      "Artículo 18. Ingresos de los Fondos."
     ]
   ],
   "devengaron": [
@@ -390797,6 +392525,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "devendra": [
@@ -393601,6 +395335,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-48",
       "Artículo 48. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
     ]
   ],
   "definiendose": [
@@ -398877,6 +400617,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-34",
+      "Artículo 34. Competencia."
     ]
   ],
   "declarandose": [
@@ -399181,6 +400927,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desalojo": [
@@ -400563,6 +402315,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-20",
+      "Artículo 20. Designación del colegio arbitral."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "desprovista": [
@@ -400647,6 +402411,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-21",
       "Artículo 21. Competencias del Secretario."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-56",
+      "Artículo 56. Comisión Permanente, Comisiones y Ponencia"
     ]
   ],
   "denunciase": [
@@ -400833,6 +402603,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Comité de Seguridad y Salud."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-90-bis",
+      "Artículo 90 bis. Del Comité Asesor para la Financiación"
     ]
   ],
   "defectuosos": [
@@ -401051,6 +402827,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
     ]
   ],
   "despojado": [
@@ -403551,6 +405333,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
     ]
   ],
   "despachare": [
@@ -404655,6 +406443,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de colegiación."
     ]
   ],
   "decretados": [
@@ -406391,6 +408185,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title27",
       "art-12-5",
       "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-17",
+      "Artículo 17. Verificación."
     ]
   ],
   "dehu": [
@@ -406961,6 +408761,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-14",
+      "Artículo 14. Exclusión de socios profesionales."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-110",
+      "Artículo 110. Ventanilla única."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-111",
+      "Artículo 111. Memoria anual."
     ]
   ],
   "departamental": [
@@ -407549,6 +409373,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-18",
       "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-10",
+      "Artículo 10. Enajenación de especímenes CITES."
     ]
   ],
   "denegandola": [
@@ -407727,6 +409557,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-84",
       "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
     ]
   ],
   "desmontables": [
@@ -408011,6 +409847,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desmontes": [
@@ -408779,6 +410621,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. Responsabilidades."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-103",
+      "Artículo 103. Otras medidas."
     ]
   ],
   "descargador": [
@@ -410135,6 +411983,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-95",
+      "Artículo 95. Valoración de la prescripción."
     ]
   ],
   "desechados": [
@@ -410501,6 +412355,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones y responsabilidades."
     ]
   ],
   "desiste": [
@@ -411105,6 +412965,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-39",
       "Artículo 39. Competencias sancionadoras de los colegios"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los abogados."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title3",
+      "art-7",
+      "Artículo 7. Evaluación."
     ]
   ],
   "desabastecimiento": [
@@ -411299,6 +413171,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-18",
       "Artículo 18. Procedimiento para el acceso individualiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-86",
+      "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93-bis",
+      "Artículo 93 bis. Sistema de precios seleccionados."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "descriptores": [
@@ -411941,6 +413837,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-87",
+      "Artículo 87. Garantías de trazabilidad."
     ]
   ],
   "desacoplamiento": [
@@ -412345,6 +414247,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
     ]
   ],
   "destituidos": [
@@ -414197,6 +416105,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
     ]
   ],
   "desaparecidos": [
@@ -415007,6 +416921,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
     ]
   ],
   "desempenos": [
@@ -415751,6 +417671,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Definición de zona de cobertura."
     ]
   ],
   "desease": [
@@ -416951,6 +418877,60 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas relativas a la"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de especímenes CITES intervenidos."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-6",
+      "Artículo 6. Devolución a origen de especímenes CITES vi"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-10",
+      "Artículo 10. Enajenación de especímenes CITES."
     ]
   ],
   "decimosexta": [
@@ -418349,6 +420329,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones administrativas."
     ]
   ],
   "desarme": [
@@ -418897,6 +420883,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-43",
       "Artículo 43. Ejercicio de la jurisdicción civil."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "demasias": [
@@ -420147,6 +422139,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "desembolsa": [
@@ -420413,6 +422411,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "desautorizar": [
@@ -420523,6 +422527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "desiguales": [
@@ -420699,6 +422709,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-11",
+      "Artículo 11. Oferta de canales."
     ]
   ],
   "deviniendo": [
@@ -422393,6 +424409,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley 32/2006, de 18 de o"
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos exigibles a los contratistas y s"
     ]
   ],
   "detraerse": [
@@ -422991,6 +425013,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-111",
+      "Artículo 111. Memoria anual."
     ]
   ],
   "delegatarios": [
@@ -424099,6 +426127,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de solicitudes y objetivos de "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-11",
+      "Artículo 11. Gestión directa por el Estado."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-12",
+      "Artículo 12. Gestión directa por las comunidades autóno"
     ]
   ],
   "despoblados": [
@@ -424371,6 +426417,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-54",
       "Artículo 54. Directrices para la protección de acuífero"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "demorada": [
@@ -425061,6 +427113,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "deficientes": [
@@ -425123,6 +427181,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. Control del contenido efectivo."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "desembarcada": [
@@ -425571,6 +427635,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "determinaren": [
@@ -426881,6 +428951,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9190",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de publicación."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
     ]
   ],
   "desalentar": [
@@ -427233,6 +429315,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-18",
       "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de control."
     ]
   ],
   "desconozcan": [
@@ -427405,6 +429493,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-7",
+      "Artículo 7. Gastos subvencionables."
     ]
   ],
   "defenderla": [
@@ -427797,6 +429891,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Transporte marítimo."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "desaconseja": [
@@ -427955,6 +430055,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-59",
       "Artículo 59. Requisitos generales."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "decapodos": [
@@ -428765,6 +430871,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
     ]
   ],
   "destilan": [
@@ -431771,6 +433883,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-87",
+      "Artículo 87. Garantías de trazabilidad."
     ]
   ],
   "deusto": [
@@ -431937,6 +434067,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-67",
       "Artículo 67. Decomiso del material."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas relativas a la"
     ]
   ],
   "despachantes": [
@@ -432609,6 +434745,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-14",
       "Artículo 14. Subsidiación de préstamos convenidos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "destacando": [
@@ -433151,6 +435293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "denia": [
@@ -433251,6 +435399,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
     ]
   ],
   "desvalidas": [
@@ -433397,6 +435551,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "decenio": [
@@ -433785,6 +435945,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "desapareceran": [
@@ -435547,6 +437713,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "derramamientos": [
@@ -435953,6 +438125,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Sujeción al Código de Buenas Prácticas por"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "despliegan": [
@@ -436745,6 +438923,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimoprimero-modificacion-del-estatuto-de-la-bibli",
       "Artículo decimoprimero. Modificación del Estatuto de la"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "desactivaran": [
@@ -437175,6 +439359,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
     ]
   ],
   "depositandola": [
@@ -437333,6 +439523,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "detector": [
@@ -438463,6 +440659,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "delas": [
@@ -438573,6 +440775,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-39",
       "Artículo 39. Limpieza de los equipos de tratamiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "decantacion": [
@@ -438797,6 +441011,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "desalinizadas": [
@@ -439003,6 +441223,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-2",
+      "Artículo 2. Accesos a los edificios."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "derredor": [
@@ -439609,6 +441841,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "desembarcarlos": [
@@ -439747,6 +441985,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Cancelación, rectificación y acceso a los d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-7",
+      "Artículo 7. Medicamentos legalmente reconocidos."
     ]
   ],
   "designandoseles": [
@@ -440165,6 +442409,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
     ]
   ],
   "decencia": [
@@ -440623,6 +442873,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías de independencia."
     ]
   ],
   "detenidamente": [
@@ -440643,6 +442899,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "defraudar": [
@@ -440681,6 +442943,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "denominarlas": [
@@ -441241,6 +443509,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "descargaran": [
@@ -441635,6 +443909,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
     ]
   ],
   "deslumbrados": [
@@ -444077,6 +446357,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "desnudas": [
@@ -444091,6 +446383,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "depurara": [
@@ -444585,6 +446883,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-216",
       "Artículo 216."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "detraida": [
@@ -445919,6 +448223,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-88",
+      "Artículo 88. Faltas graves."
     ]
   ],
   "deguello": [
@@ -448179,6 +450489,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-11",
+      "Artículo 11. Asesoramiento jurídico e intervención."
     ]
   ],
   "destinables": [
@@ -448921,6 +451237,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "derogando": [
@@ -449627,6 +451955,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-14",
+      "Artículo 14. Accidentes."
     ]
   ],
   "descriptor": [
@@ -451423,6 +453757,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-64",
+      "Artículo 64. Votaciones."
     ]
   ],
   "desencadenado": [
@@ -451479,6 +453819,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-17",
       "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
     ]
   ],
   "deslumbrarles": [
@@ -452611,6 +454957,112 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias del Pleno."
+    ]
+  ],
+  "detectables": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-17",
+      "Artículo 17. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-7",
+      "Artículo 7. Aparatos y material."
+    ]
+  ],
+  "desconcentren": [
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-1",
+      "Artículo 1. Delegaciones de Defensa."
+    ]
+  ],
+  "dentada": [
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
+    ]
+  ],
+  "dencia": [
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-50",
+      "Artículo 50. El Secretario."
+    ]
+  ],
+  "desobedeciera": [
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen general de los debates."
+    ]
+  ],
+  "decomise": [
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-11",
+      "Artículo 11. Comiso de especímenes CITES por otras Admi"
+    ]
+  ],
+  "desmontado": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
+    ]
+  ],
+  "desguazado": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ]
+  ],
+  "densimetro": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "destilada": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
+    ]
+  ],
+  "detergente": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ]
 };

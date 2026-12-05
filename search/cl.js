@@ -6097,6 +6097,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-287",
       "Artículo 287. Concepto."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejercicio profesional ilegal o clandestino"
     ]
   ],
   "cliente": [
@@ -12357,6 +12363,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
     ]
   ],
   "clases": [
@@ -14205,6 +14223,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejercicio profesional ilegal o clandestino"
     ]
   ],
   "clubes": [
@@ -17979,6 +18003,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de reexpedición."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
     ]
   ],
   "clave": [
@@ -19751,6 +19793,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-72",
       "Artículo 72. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Pleno."
     ]
   ],
   "clemencia": [
@@ -23041,6 +23089,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Matrícula de los buques y embarcaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
     ]
   ],
   "clinicos": [
@@ -25093,6 +25147,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-38",
       "Artículo 38. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-81",
+      "Artículo 81. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "cliches": [
@@ -28611,6 +28707,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-19",
       "Artículo 19. Composición y competencias del Claustro de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "clasico": [
@@ -31045,6 +31147,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
     ]
   ],
   "clasificables": [
@@ -31891,6 +31999,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "cl2014m": [

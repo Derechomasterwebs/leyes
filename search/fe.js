@@ -6391,6 +6391,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-11",
       "Artículo 11. Porcentaje mínimo de trabajadores contrata"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-108",
+      "Artículo 108. Notificaciones de acuerdos y resoluciones"
     ]
   ],
   "fenomenos": [
@@ -15559,6 +15565,66 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-sobre-almacenamient",
+      "Artículo único. Aprobación del Reglamento sobre almacen"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-4",
+      "Artículo 4. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-9",
+      "Artículo 9. Formación del personal."
     ]
   ],
   "fermentada": [
@@ -18707,6 +18773,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-12",
       "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "fechado": [
@@ -20831,6 +20915,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayuda a la diversificación."
     ]
   ],
   "feaga": [
@@ -21689,6 +21779,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "fechara": [

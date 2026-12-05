@@ -3099,6 +3099,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las embarcaciones de pesca"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-34",
+      "Artículo 34. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-54",
+      "Artículo 54. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-55",
+      "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "militar": [
@@ -15733,6 +15775,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. La Subdirección General de Estadística e I"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "micromodulos": [
@@ -24775,6 +24823,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "mineros": [
@@ -25775,6 +25829,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-20",
       "Artículo 20. Emisión de ruido de embarcaciones de recre"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "mixta": [
@@ -30363,6 +30423,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y duración de los proyectos de e"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación e incentivos a la cont"
     ]
   ],
   "minorias": [
@@ -34817,6 +34883,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de conformidad."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio del método de análisis."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de ensayo."
     ]
   ],
   "minoria": [
@@ -38611,6 +38695,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Normas de desarrollo y aplicación a Regímen"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "minoritarios": [
@@ -40665,6 +40755,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "mililitro": [
@@ -41645,6 +41747,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title8",
+      "art-24",
+      "Artículo 24. La responsabilidad disciplinaria de los ab"
     ]
   ],
   "miedo": [
@@ -42089,6 +42197,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
     ]
   ],
   "minimicen": [
@@ -42749,6 +42863,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-1",
+      "Artículo 1. Operaciones del Fondo para Inversiones en e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos y actividades del Fondo para Oper"
     ]
   ],
   "minimizaran": [
@@ -43197,6 +43323,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "migrantes": [
@@ -43295,6 +43427,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-19",
       "Artículo 19. Visitas a los centros o establecimientos. "
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "mitos": [
@@ -43943,6 +44081,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Composición de los órganos de gobierno, adm"
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "minusvaloren": [
@@ -45611,6 +45761,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "migas": [
@@ -47257,6 +47413,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "miv": [
@@ -48281,6 +48443,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "microrred": [
@@ -48667,6 +48835,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. Potencial de cogeneración de alta eficienci"
+    ]
+  ],
+  "mitramiss": [
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
+    ]
+  ],
+  "milimetrado": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-13",
+      "Artículo 13. Expresión de resultados."
     ]
   ]
 };

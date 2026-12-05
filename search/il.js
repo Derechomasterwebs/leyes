@@ -469,6 +469,60 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-2",
+      "Artículo 2. Accesos a los edificios."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-7",
+      "Artículo 7. Información y señalización."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-17",
+      "Artículo 17. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de ensayo."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "ilicitas": [
@@ -2301,6 +2355,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "ilicito": [
@@ -3089,6 +3149,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-49",
+      "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-102",
+      "Artículo 102. Sanciones."
     ]
   ],
   "ilegalidad": [
@@ -3423,6 +3501,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-252",
       "Artículo 252. Administración de la sociedad comanditari"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ilegalidades": [
@@ -6033,6 +6117,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de los Colegios."
     ]
   ],
   "ilustrativa": [
@@ -6163,6 +6253,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-38",
       "Artículo 38. Correspondencia entre infracciones y sanci"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
     ]
   ],
   "ilimitado": [
@@ -6451,6 +6547,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "ilegalizacion": [
@@ -6643,6 +6745,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "ilevadas": [
@@ -6903,6 +7017,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-61",
       "Artículo 61. Carácter de las condecoraciones y tratamie"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-10",
+      "Articulo 10. Tratamiento de los Presidentes de los Cole"
     ]
   ],
   "ilusoria": [

@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-60",
+      "Artículo 60. Zona de navegación 5."
     ]
   ],
   "iet": [

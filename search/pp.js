@@ -229,6 +229,30 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-2",
+      "Artículo 2. Puesta en fuera de servicio."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones y responsabilidades."
     ]
   ],
   "ppi": [

@@ -589,6 +589,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-11",
       "Artículo 11. Control y gestión de accesos y de ventas d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-49",
+      "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "psicologicos": [
@@ -5357,6 +5375,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-49",
+      "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-82",
+      "Artículo 82. Estructuras de soporte para el uso raciona"
     ]
   ],
   "psicotropicos": [
@@ -6127,6 +6175,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-61",
       "Artículo 61. Plan Sanitario del Agua en edificios prior"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
     ]
   ],
   "psiquiatrica": [
@@ -6505,6 +6559,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del director técnico farmacéutico"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "psitacidas": [

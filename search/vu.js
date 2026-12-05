@@ -313,6 +313,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-6",
+      "Artículo 6. El ejercicio del poder de dirección de los "
     ]
   ],
   "vulnerar": [
@@ -647,6 +653,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-21",
+      "Artículo 21. La extinción del contrato de trabajo."
     ]
   ],
   "vuelva": [

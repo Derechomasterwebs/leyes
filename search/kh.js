@@ -97,6 +97,66 @@ window.BOE_SEARCH_SHARDS["kh"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias y canalización."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Sistema de modulación."
     ]
   ]
 };

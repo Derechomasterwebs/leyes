@@ -2015,6 +2015,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-25",
       "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
     ]
   ],
   "uso": [
@@ -7177,6 +7189,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-10",
       "Artículo 10. Finalidad, funciones y relaciones entre lo"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "usando": [
@@ -8471,6 +8489,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-11",
       "Artículo 11. Estándares aplicables."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-11",
+      "Artículo 11. Indumentaria."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-8-2",
+      "Artículo 8. Equipos de protección individual."
     ]
   ],
   "usuaria": [
@@ -9423,6 +9453,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-6",
       "Artículo 6. Artículos objeto de catalogación e inclusió"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "usufructuario": [
@@ -10451,6 +10487,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usual": [
@@ -10627,6 +10669,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-99",
       "Artículo 99. Pago aplazado."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
     ]
   ],
   "usura": [
@@ -10843,6 +10897,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
     ]
   ],
   "usa": [
@@ -11273,6 +11339,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
     ]
   ],
   "usb": [

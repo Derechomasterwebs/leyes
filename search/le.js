@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "lecho": [
@@ -12299,6 +12305,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Formatos disponibles para la reutilización."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
     ]
   ],
   "legitimo": [
@@ -15695,6 +15713,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-28",
       "Artículo 28. Admisión de inicio."
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-5",
+      "Artículo 5. Constancia registral de los protocolos."
     ]
   ],
   "lesiona": [
@@ -18965,6 +18989,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Denegación de colegiación."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "legitimacion": [
@@ -20583,6 +20613,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-34",
       "Artículo 34. Normativa aplicable al inicio, desarrollo "
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "legitima": [
@@ -29187,6 +29223,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-52",
       "Artículo 52. Alcance e interpretación de los derechos y"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-6",
+      "Artículo 6. Constitución de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución del órgano de representación "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-16",
+      "Artículo 16. Composición del órgano de representación d"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-23",
+      "Artículo 23. Protección de los representantes de los tr"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-27",
+      "Artículo 27. Ámbito de aplicación de las disposiciones "
     ]
   ],
   "leve": [
@@ -31631,6 +31715,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-195",
       "Artículo 195. Prórroga de las sesiones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-64",
+      "Artículo 64. Votaciones."
     ]
   ],
   "lenas": [
@@ -32295,6 +32385,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas supletorias sobre vigencia, prórrog"
     ]
   ],
   "leyendas": [
@@ -33599,6 +33695,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
     ]
   ],
   "lectora": [
@@ -35055,6 +35157,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Adelanto de la solicitud."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-84",
+      "Artículo 84. Oficinas de farmacia."
     ]
   ],
   "lesa": [
@@ -37291,6 +37405,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. Memoria anual."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "legitimas": [
@@ -37787,6 +37913,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-241",
       "Artículo 241. Acción individual de responsabilidad."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-106",
+      "Artículo 106. Nulidad."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title3",
+      "art-9",
+      "Artículo 9. Distintivo de adhesión al sistema arbitral."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-106",
+      "Artículo 106. Acción de cesación."
     ]
   ],
   "legitime": [
@@ -38813,6 +38957,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-14",
       "Artículo 14. Habilitación del Libro de Subcontratación."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
     ]
   ],
   "leerse": [
@@ -38987,6 +39137,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "levantada": [
@@ -40159,6 +40315,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-5",
+      "Artículo 5. Personal en régimen de dedicación a tiempo "
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores asociados y visitantes."
     ]
   ],
   "lechos": [
@@ -40747,6 +40915,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-34",
       "Artículo 34. Efectos legales en España de las decisione"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-50",
+      "Artículo 50. El Secretario."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-78",
+      "Artículo 78. Recursos económicos."
     ]
   ],
   "leon": [
@@ -42199,6 +42379,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-106",
+      "Artículo 106. Acción de cesación."
     ]
   ],
   "lesbianas": [
@@ -43091,6 +43277,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "ler": [
@@ -44103,6 +44295,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16. Contratación del socio único con la socied"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "lex": [
@@ -44973,6 +45171,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Ordenación, custodia y conservación de los "
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura del registro."
     ]
   ],
   "lechera": [
@@ -46873,6 +47077,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "lectoras": [
@@ -48013,6 +48223,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-14",
       "Artículo 14. Actuaciones derivadas de la resolución de "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
     ]
   ],
   "lemas": [
@@ -48615,6 +48831,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho a la propiedad."
+    ]
+  ],
+  "lepe": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ]
 };

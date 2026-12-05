@@ -391,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-99",
+      "Artículo 99. Medidas cautelares."
     ]
   ],
   "razon": [
@@ -3651,6 +3657,138 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-14",
+      "Artículo 14. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-34",
+      "Artículo 34. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-37",
+      "Artículo 37. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-43",
+      "Artículo 43. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-46",
+      "Artículo 46. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripciones funcionales."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-53",
+      "Artículo 53. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-54",
+      "Artículo 54. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-61",
+      "Artículo 61. Embarcaciones dedicadas a regatas náuticas"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
     ]
   ],
   "radioelectronico": [
@@ -3731,6 +3869,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-31",
       "Artículo 31. Requisitos de titulación del personal de l"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "radioelectronica": [
@@ -3805,6 +3955,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "radas": [
@@ -3855,6 +4023,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "rango": [
@@ -9217,6 +9403,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones a prevención."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "razonables": [
@@ -12179,6 +12371,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Subcomisión Técnica de Seguimiento."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-11",
+      "Artículo 11. Designación y acreditación de los árbitros"
     ]
   ],
   "racionalizacion": [
@@ -13069,6 +13267,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Objeto."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-88",
+      "Artículo 88. Principio de igualdad territorial y proced"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "razonada": [
@@ -14477,6 +14687,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-29",
       "Artículo 29. Ayudas para las salas de exhibición cinema"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
     ]
   ],
   "ratificados": [
@@ -15109,6 +15325,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Dispositivos de salvamento y protección de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-14",
+      "Artículo 14. Honores y recompensas."
     ]
   ],
   "razonablemente": [
@@ -17239,6 +17467,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido del informe de participación vol"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-10",
+      "Artículo 10. Participación en beneficios y pérdidas."
     ]
   ],
   "ratificar": [
@@ -17595,6 +17829,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-90",
       "Artículo 90. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "rastrojeras": [
@@ -18541,6 +18781,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación del Plan técnico nacional de rad"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesiones de dominio público radioeléctri"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de solicitudes y objetivos de "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión directa por las comunidades autónom"
     ]
   ],
   "radio": [
@@ -19991,6 +20261,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10-bis",
       "Artículo 10 bis. Comunicación por parte de los matadero"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-4",
+      "Artículo 4. Comunidades Autónomas con lengua propia."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "racismo": [
@@ -22947,6 +23235,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para otorgar las autorizacion"
     ]
   ],
   "radiofonica": [
@@ -23021,6 +23315,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2010, de 31 de mar"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-12",
+      "Artículo 12. Gestión directa por las comunidades autóno"
     ]
   ],
   "rama": [
@@ -25519,6 +25819,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-88",
+      "Artículo 88. Principio de igualdad territorial y proced"
     ]
   ],
   "ramos": [
@@ -28673,6 +28979,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de los capitanes marítimos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "racionales": [
@@ -29263,6 +29575,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de asignación e imputación de lo"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
     ]
   ],
   "razonar": [
@@ -36643,6 +36979,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-6",
+      "Artículo 6. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
     ]
   ],
   "rastreo": [
@@ -37037,6 +37391,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-5",
+      "Artículo 5. Espacios situados en diferentes niveles."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "radios": [
@@ -37245,6 +37611,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-65",
       "Artículo 65. Almacenes subterráneos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-5",
+      "Artículo 5. Espacios situados en diferentes niveles."
     ]
   ],
   "radiofarmaceuticas": [
@@ -37527,6 +37899,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones de los órganos competentes."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
     ]
   ],
   "radioactivas": [
@@ -38231,6 +38609,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "radioelectricas": [
@@ -38953,6 +39337,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-55",
+      "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-6",
+      "Artículo 6. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
     ]
   ],
   "rasantes": [
@@ -39045,6 +39489,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-120",
       "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-14",
+      "Artículo 14. Urbanización de frentes de parcela."
     ]
   ],
   "ratificandolo": [
@@ -39149,6 +39599,114 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-39",
+      "Artículo 39. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-48",
+      "Artículo 48. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-67",
+      "Artículo 67. Otros equipos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "rabera": [
@@ -39255,6 +39813,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "ratas": [
@@ -39861,6 +40425,156 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-53",
+      "Artículo 53. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-58",
+      "Artículo 58. Zona de navegación 3."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "radiocomunicaciones": [
@@ -40331,6 +41045,216 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Autocertificación anual."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del reglamento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-14",
+      "Artículo 14. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-31",
+      "Artículo 31. Preceptos del Convenio SOLAS aplicables."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-36",
+      "Artículo 36. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-40",
+      "Artículo 40. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-45",
+      "Artículo 45. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripciones funcionales."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-53",
+      "Artículo 53. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-55",
+      "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de solicitudes y objetivos de "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Definición de zona de servicio."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-8",
+      "Artículo 8. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-11",
+      "Artículo 11. Gestión directa por el Estado."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-12",
+      "Artículo 12. Gestión directa por las comunidades autóno"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-14",
+      "Artículo 14. Gestión indirecta por personas físicas o j"
     ]
   ],
   "ralentizaran": [
@@ -41071,6 +41995,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-14",
+      "Artículo 14. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "radioenlaces": [
@@ -41691,6 +42657,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-21",
       "Artículo 21. Garantía por daños a las personas, a los b"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "radiactiva": [
@@ -42285,6 +43257,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-27",
       "Artículo 27. Obligaciones del Jefe de Servicio."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
     ]
   ],
   "rastreos": [
@@ -42963,6 +43941,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Nacionalidad y domicilio."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-2",
+      "Artículo 2. Implantación territorial."
     ]
   ],
   "radioelectronicos": [
@@ -43391,6 +44375,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "rambla": [
@@ -43417,6 +44407,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "rafael": [
@@ -43561,6 +44557,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "radiologico": [
@@ -43991,6 +44993,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-16",
       "Artículo 16. Criterios de estimación de dosis."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "radioactive": [
@@ -44561,6 +45569,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "radiofarmaco": [
@@ -44635,6 +45649,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "radiofarmacia": [
@@ -44661,6 +45681,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "rancio": [
@@ -44779,6 +45805,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-77",
       "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "rajada": [
@@ -45439,6 +46489,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-57",
       "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-6",
+      "Artículo 6. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-7",
+      "Artículo 7. Polarización de las emisiones."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
     ]
   ],
   "radiotelevisivo": [
@@ -45517,6 +46585,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "rastrojo": [
@@ -46185,6 +47259,96 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-58",
+      "Artículo 58. Zona de navegación 3."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-67",
+      "Artículo 67. Otros equipos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "radioterapico": [
@@ -47223,6 +48387,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-5",
+      "Artículo 5. Identidades del Sistema Mundial de Socorro "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "ratafia": [
@@ -47263,6 +48493,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-59",
+      "Artículo 59. Zona de navegación 4."
     ]
   ],
   "rasamiento": [
@@ -47405,6 +48647,238 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "radiotelefonia": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-60",
+      "Artículo 60. Zona de navegación 5."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ]
+  ],
+  "radiotelefonicos": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ]
+  ],
+  "radiomaritimo": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ]
+  ],
+  "radiomaritima": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
+    ]
+  ],
+  "radiogoniometro": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-39",
+      "Artículo 39. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ]
+  ],
+  "radiotelefonos": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ]
+  ],
+  "radiotelefonista": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-53",
+      "Artículo 53. Personal de radiocomunicaciones."
+    ]
+  ],
+  "radiotelefonico": [
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
     ]
   ]
 };

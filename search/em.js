@@ -8283,6 +8283,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Dictámenes."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
     ]
   ],
   "emitir": [
@@ -10791,6 +10797,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-48",
+      "Artículo 48. El Presidente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "emergencias": [
@@ -15663,6 +15681,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen de recursos en relación con actos "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización y registro."
     ]
   ],
   "emanadas": [
@@ -21013,6 +21037,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-28",
       "Artículo 28. Limitación de la actuación de los órganos "
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición de empresa obligada a llevar cue"
     ]
   ],
   "empleabilidad": [
@@ -23861,6 +23891,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación e incentivos a la cont"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujetos de la relación laboral especial."
     ]
   ],
   "empresarios": [
@@ -26505,6 +26547,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los representantes de los t"
     ]
   ],
   "empleadas": [
@@ -29413,6 +29467,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
     ]
   ],
   "empleado": [
@@ -30815,6 +30875,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-39",
+      "Artículo 39. Ámbito de aplicación del capítulo."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de realización del método instrum"
     ]
   ],
   "empleara": [
@@ -31615,6 +31705,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-9",
       "Artículo 9. Compensación por riesgo de tipo de interés."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "emitidos": [
@@ -33215,6 +33311,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión de documentación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "empleando": [
@@ -40411,6 +40513,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
     ]
   ],
   "emita": [
@@ -44151,6 +44265,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
     ]
   ],
   "emprendedores": [
@@ -46307,6 +46427,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-190",
       "Artículo 190. Competencias."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
     ]
   ],
   "emplazamientos": [
@@ -47029,6 +47155,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title3",
+      "art-4-2",
+      "Artículo 4. Emplazamientos."
     ]
   ],
   "empieza": [
@@ -48923,6 +49055,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-11",
+      "Artículo 11. Gestión directa por el Estado."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-12",
+      "Artículo 12. Gestión directa por las comunidades autóno"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-14",
+      "Artículo 14. Gestión indirecta por personas físicas o j"
     ]
   ],
   "emisor": [
@@ -54377,6 +54533,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-56",
       "Artículo 56. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title2",
+      "art-4",
+      "Artículo 4. Conservación de la información."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title3",
+      "art-9",
+      "Artículo 9. El contrato en prácticas."
     ]
   ],
   "emitiendose": [
@@ -57279,6 +57447,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-6",
+      "Artículo 6. Profesores eméritos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-42",
+      "Artículo 42. Electores y elegibles."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-46",
+      "Artículo 46. Ejercicio del voto y escrutinio."
     ]
   ],
   "embalses": [
@@ -59059,6 +59251,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-6",
+      "Artículo 6. Profesores eméritos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-15",
+      "Artículo 15. Clases de colegiados."
     ]
   ],
   "embarazada": [
@@ -61287,6 +61491,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
     ]
   ],
   "empoderamiento": [
@@ -62091,6 +62301,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de concesión."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-10",
+      "Artículo 10. Tramitación."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-11",
+      "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del plazo de justificación."
     ]
   ],
   "ema": [
@@ -65119,6 +65365,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Red de alerta rápida para los piensos."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-20",
+      "Artículo 20. Memorias y cuentas anuales de los Fondos."
     ]
   ],
   "embriotoxicidad": [
@@ -65131,6 +65383,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
     [
       "BOE-A-2015-8343",
       "title4",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
     ]
@@ -65667,6 +65931,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "emporda": [

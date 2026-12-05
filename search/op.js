@@ -17701,6 +17701,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-12",
       "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-90",
+      "Artículo 90. Fijación de precios."
     ]
   ],
   "optara": [
@@ -17889,6 +17895,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-53",
       "Artículo 53. Resoluciones del Consejo de la Comisión Na"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-14",
+      "Artículo 14. Urbanización de frentes de parcela."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "optar": [
@@ -21113,6 +21131,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
     ]
   ],
   "opte": [
@@ -22881,6 +22911,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-24",
       "Artículo 24. Informe del órgano de administración de la"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oportunidad": [
@@ -26251,6 +26287,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-110",
       "Artículo 110. Pliego de condiciones particulares."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "opere": [
@@ -30357,6 +30399,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. La Subdirección General de Gestión Financie"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "operarse": [
@@ -32893,6 +32941,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Normalización de criterios de producción c"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-10",
+      "Artículo 10. Mejoras en los procedimientos, formatos y "
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-16",
+      "Artículo 16. Informe de la Abogacía del Estado."
     ]
   ],
   "oponga": [
@@ -33621,6 +33681,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title2",
+      "art-3",
+      "Artículo 3. Constitución de las juntas arbitrales de ig"
     ]
   ],
   "oponen": [
@@ -33909,6 +33975,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-25",
       "Artículo 25. Forma de ingreso."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-15",
+      "Artículo 15. Normas aplicables a la solución del litigi"
     ]
   ],
   "optativo": [
@@ -35045,6 +35117,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-15",
       "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-95",
+      "Artículo 95. Valoración de la prescripción."
     ]
   ],
   "operatividad": [
@@ -35563,6 +35641,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de construcciones en los bienes inmue"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "optimicen": [
@@ -36067,6 +36157,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
     ]
   ],
   "optima": [
@@ -38381,6 +38483,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
     ]
   ],
   "opcionales": [
@@ -41023,6 +41131,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ]
+  ],
+  "operatorio": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ]
 };

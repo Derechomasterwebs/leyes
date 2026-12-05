@@ -2357,6 +2357,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-11",
       "Artículo 11. Inventario de recursos hídricos naturales."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrumentos de programación y planificaci"
     ]
   ],
   "zonificaran": [
@@ -2919,6 +2925,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-35",
+      "Artículo 35. Causas de denegación, suspensión o revocac"
     ]
   ],
   "zootecnicos": [
@@ -3819,6 +3831,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
     ]
   ],
   "zoo": [
@@ -4267,6 +4285,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-120",
       "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "zoosanitarias": [
@@ -4351,6 +4375,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "zonificaciones": [

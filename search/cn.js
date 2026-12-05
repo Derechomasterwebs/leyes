@@ -619,6 +619,42 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-2",
+      "Artículo 2. Fecha de aplicación de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Cambios en la estructura de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplicación de la CNAE-2009 en el ámbito est"
     ]
   ],
   "cnig": [
@@ -2953,6 +2989,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligación de notificación y de comunicaci"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-5",
+      "Artículo 5. Identidades del Sistema Mundial de Socorro "
     ]
   ],
   "cncs1": [

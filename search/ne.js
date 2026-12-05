@@ -5285,6 +5285,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de solicitudes y objetivos de "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
     ]
   ],
   "necesario": [
@@ -11523,6 +11541,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-44",
       "Artículo 44. Información, pruebas y comparecencias."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "negra": [
@@ -12723,6 +12759,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-37",
       "Artículo 37. Supuestos de ampliación de los plazos y su"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-5",
+      "Artículo 5. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-10",
+      "Artículo 10. Duración de las negociaciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución del órgano de representación "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
     ]
   ],
   "necrofaga": [
@@ -14665,6 +14743,156 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-6",
+      "Artículo 6. Constitución de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-10",
+      "Artículo 10. Duración de las negociaciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del acuerdo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficacia jurídica del acuerdo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas supletorias sobre vigencia, prórrog"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución del órgano de representación "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-21",
+      "Artículo 21. Forma de cálculo del número de trabajadore"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-23",
+      "Artículo 23. Protección de los representantes de los tr"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-24",
+      "Artículo 24. Capacidad de la comisión negociadora y del"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-26",
+      "Artículo 26. Efectos en el caso de constitución de la S"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los representantes de los t"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de los representantes de los tr"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-32",
+      "Artículo 32. Eficacia jurídica en España de las disposi"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-34",
+      "Artículo 34. Competencia."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-35",
+      "Artículo 35. Legitimación procesal."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades procesales."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-41",
+      "Artículo 41. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-46",
+      "Artículo 46. Eficacia jurídica en España de las disposi"
     ]
   ],
   "negociadoras": [
@@ -17343,6 +17571,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-14",
       "Artículo 14. Habilitación del Libro de Subcontratación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "negociar": [
@@ -23669,6 +23909,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantías de la oferta."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
     ]
   ],
   "neta": [
@@ -25329,6 +25575,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
     ]
   ],
   "netos": [
@@ -27393,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negase": [
@@ -27717,6 +27987,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Compensaciones por daños y su aseguramient"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-61",
+      "Artículo 61. Garantías de asunción de responsabilidades"
     ]
   ],
   "negativas": [
@@ -28815,6 +29091,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-10",
       "Artículo 10. Supuestos que legitiman el tratamiento o c"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/1998, de 13 de abr"
     ]
   ],
   "necesitan": [
@@ -29549,6 +29831,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-468",
       "Artículo 468. Cláusulas de jurisdicción y arbitraje."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "neutralizacion": [
@@ -29957,6 +30245,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     [
       "BOE-A-2010-11154",
       "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
       "art-3",
       "Artículo 3. Definiciones."
     ]
@@ -31593,6 +31887,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-21",
       "Artículo 21. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "negandoles": [
@@ -32651,6 +32951,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Maternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-4",
+      "Artículo 4. Entrada."
     ]
   ],
   "neutrones": [

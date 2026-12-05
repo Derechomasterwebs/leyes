@@ -3923,6 +3923,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-19",
       "Artículo 19. Autocertificación anual."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-61",
+      "Artículo 61. Embarcaciones dedicadas a regatas náuticas"
     ]
   ],
   "navegaciones": [
@@ -4237,6 +4243,156 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-34",
+      "Artículo 34. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-37",
+      "Artículo 37. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-41",
+      "Artículo 41. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-46",
+      "Artículo 46. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-54",
+      "Artículo 54. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-55",
+      "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-58",
+      "Artículo 58. Zona de navegación 3."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-60",
+      "Artículo 60. Zona de navegación 5."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-61",
+      "Artículo 61. Embarcaciones dedicadas a regatas náuticas"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "nacionales": [
@@ -7983,6 +8139,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "nacionalidad": [
@@ -9019,6 +9181,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-43",
       "Artículo 43. Ejercicio de la jurisdicción civil."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "nautica": [
@@ -11215,6 +11419,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-32",
+      "Artículo 32. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripciones funcionales."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-59",
+      "Artículo 59. Zona de navegación 4."
     ]
   ],
   "navegabilidad": [
@@ -16379,6 +16613,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "nauticos": [
@@ -16603,6 +16849,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-14",
       "Artículo 14. Normas específicas de seguridad."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-48",
+      "Artículo 48. Equipos de seguridad de la navegación."
     ]
   ],
   "naciones": [
@@ -19461,6 +19725,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. No discriminación."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "nace": [
@@ -19757,6 +20027,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Cambios en la estructura de la CNAE-2009."
     ]
   ],
   "navegado": [
@@ -20837,6 +21119,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
     ]
   ],
   "nacimientos": [
@@ -22251,6 +22545,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Realización de obras o modificaciones marít"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
     ]
   ],
   "naufragar": [
@@ -22323,6 +22623,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Vocalías y Secretaría."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
     ]
   ],
   "nasas": [
@@ -22411,6 +22717,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Modalidades de utilización."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
     ]
   ],
   "narrajera": [
@@ -22433,6 +22745,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-36",
+      "Artículo 36. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-45",
+      "Artículo 45. Personal de radiocomunicaciones."
     ]
   ],
   "nasa": [
@@ -22683,6 +23007,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "nazantini": [
@@ -23605,6 +23935,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "navio": [
@@ -24283,6 +24625,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-67",
+      "Artículo 67. Otros equipos."
     ]
   ],
   "naufraguen": [

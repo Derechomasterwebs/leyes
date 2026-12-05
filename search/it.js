@@ -3835,6 +3835,54 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-21",
       "Artículo 21. Inspecciones periódicas de las líneas."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-4",
+      "Artículo 4. Materiales, equipos y aparatos de gas."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-9",
+      "Artículo 9. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas."
     ]
   ],
   "itaca": [

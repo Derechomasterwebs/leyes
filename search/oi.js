@@ -2675,6 +2675,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-82",
       "Artículo 82. Instrucciones y recomendaciones técnicas c"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-10",
+      "Artículo 10. Gestor de área funcional."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-76",
+      "Artículo 76. Convocatoria y finalidad."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-14",
+      "Artículo 14. Difusión de canales de operadores independ"
     ]
   ],
   "oidas": [
@@ -4597,6 +4615,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "oirles": [
@@ -4659,6 +4683,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "oie": [

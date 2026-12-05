@@ -13141,6 +13141,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-1",
+      "Artículo 1. Delegaciones de Defensa."
     ]
   ],
   "notorio": [
@@ -13419,6 +13425,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-88",
+      "Artículo 88. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-89",
+      "Artículo 89. Faltas leves."
     ]
   ],
   "normalidad": [
@@ -24421,6 +24439,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "notaria": [
@@ -28179,6 +28209,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "normalmente": [
@@ -33665,6 +33701,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-3",
+      "Artículo 3. Inclusión en el Registro de Contratos de Se"
     ]
   ],
   "notificaciones": [
@@ -36169,6 +36211,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-17",
+      "Artículo 17. Normas especiales para las sociedades de c"
     ]
   ],
   "nomenclatura": [
@@ -38601,6 +38649,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-10",
       "Artículo 10. Cálculo de los costes arancelarios."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-7",
+      "Artículo 7. Gastos subvencionables."
     ]
   ],
   "nombrarle": [
@@ -42459,6 +42513,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-12",
       "Artículo 12. Actividades de recogida, transporte y alma"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-14",
+      "Artículo 14. Accidentes."
     ]
   ],
   "normalizados": [
@@ -43681,6 +43741,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-26",
       "Artículo 26. Infraestructura Nacional de Información Ge"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "nominados": [
@@ -44001,6 +44067,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-17",
+      "Artículo 17. Admisión de las solicitudes."
     ]
   ],
   "notoriamente": [
@@ -46445,6 +46517,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Afectación de los bienes de dominio público"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "noches": [
@@ -48709,6 +48805,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-61",
+      "Artículo 61. Requisito de la convocatoria."
     ]
   ],
   "notoria": [
@@ -49161,6 +49263,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejercicio profesional ilegal o clandestino"
     ]
   ],
   "nombrarse": [
@@ -50005,6 +50113,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-17",
       "Artículo 17. Del Comité Asesor."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "noticias": [
@@ -50415,6 +50529,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los Académicos Correspondi"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-14",
+      "Artículo 14. Difusión de canales de operadores independ"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis. Sistemas de información para apoyo a l"
     ]
   ],
   "nombro": [
@@ -52247,6 +52379,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-38",
       "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-18",
+      "Artículo 18. Notificación de la solicitud."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificaciones de la autorización por razo"
     ]
   ],
   "nomenclator": [
@@ -52471,6 +52621,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-33",
       "Artículo 33. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis. Sistemas de información para apoyo a l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93",
+      "Artículo 93. Sistema de precios de referencia."
     ]
   ],
   "notificando": [
@@ -52845,6 +53013,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-45",
       "Artículo 45. Resolución."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones administrativas."
     ]
   ],
   "notificarla": [
@@ -54645,6 +54819,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento de bonificaciones."
     ]
   ],
   "notoriedad": [
@@ -54827,6 +55007,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-61",
       "Artículo 61. Reducción de plazos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "nobiliarios": [
@@ -54961,6 +55147,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-72",
       "Artículo 72. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2006-18869",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "novaciones": [
@@ -55773,6 +55965,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-5",
+      "Artículo 5. Constancia registral de los protocolos."
     ]
   ],
   "notificase": [
@@ -57447,6 +57645,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
     ]
   ],
   "nomenclaturas": [
@@ -57467,6 +57671,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Planificación Estadíst"
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Pleno."
     ]
   ],
   "nodo": [
@@ -58713,6 +58923,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-50",
       "Artículo 50. Medicamentos homeopáticos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
     ]
   ],
   "notificandola": [
@@ -58813,6 +59029,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-12",
       "Artículo 12. Subsecretaría de la Presidencia, Justicia "
+    ],
+    [
+      "BOE-A-2006-18869",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "notificarseles": [
@@ -60007,6 +60229,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "nominatividad": [

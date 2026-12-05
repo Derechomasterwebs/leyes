@@ -32119,6 +32119,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-52",
       "Artículo 52. Medidas para prevenir o reducir las reperc"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividades comerciales en la vía pública."
     ]
   ],
   "audiovisual": [
@@ -36443,6 +36449,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-10",
+      "Artículo 10. Derecho a residir con carácter permanente."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
     ]
   ],
   "ausentarse": [
@@ -40617,6 +40635,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-20",
+      "Artículo 20. Memorias y cuentas anuales de los Fondos."
     ]
   ],
   "autoricen": [
@@ -45701,6 +45725,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-8",
+      "Artículo 8. Inscripción registral de las Sociedades Pro"
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-5",
+      "Artículo 5. Constancia registral de los protocolos."
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title1",
+      "art-2",
+      "Artículo 2. Obtención de la reserva de denominación."
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
     ]
   ],
   "auditados": [
@@ -49421,6 +49469,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-79",
       "Artículo 79. Prueba de sobrecostes y de su repercusión."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-17",
+      "Artículo 17. Normas especiales para las sociedades de c"
     ]
   ],
   "auditores": [
@@ -54673,6 +54727,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "autorizarla": [
@@ -55727,6 +55787,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Articulo 12. Distribución del Fondo."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
     ]
   ],
   "autorizo": [
@@ -56817,6 +56889,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Posesión y duración de los cargos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-65",
+      "Artículo 65. Escrutinio."
     ]
   ],
   "auditiva": [
@@ -57371,6 +57449,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-4",
+      "Artículo 4. Espacios situados a nivel."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "aumentandose": [
@@ -58981,6 +59071,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "auditada": [
@@ -61217,6 +61319,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-46",
+      "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-48",
+      "Artículo 48. El Presidente."
     ]
   ],
   "autocartera": [
@@ -63083,6 +63197,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "autoliquidadas": [
@@ -65765,6 +65885,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-20",
       "Artículo 20. Remisión de documentos."
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-5",
+      "Artículo 5. Fichero automatizado."
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
     ]
   ],
   "autocontratacion": [
@@ -66725,6 +66857,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-35",
       "Artículo 35. Reparto de muestras."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autolesion": [
@@ -67591,6 +67729,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Certificados de cobertura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "autocamiones": [
@@ -68651,6 +68795,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones básicas de accesibilidad de la"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de menores y otras medidas de a"
     ]
   ],
   "audiodescritos": [
@@ -68817,6 +68967,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-aprobacion-del-procedimiento-de-resolucion-de",
       "Artículo único. Aprobación del procedimiento de resoluc"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "auricular": [
@@ -69269,6 +69425,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-53",
       "Artículo 53. Sistema de información sanitaria del Siste"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
     ]
   ],
   "autoocupacion": [
@@ -69759,6 +69921,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "aumentativas": [
@@ -70153,6 +70321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
     ]
   ],
   "autologas": [
@@ -70179,6 +70353,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-47",
       "Artículo 47. Exenciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "autoprohibicion": [
@@ -72557,6 +72743,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-60",
       "Artículo 60. Tasa por análisis y estudio de las operaci"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title7",
+      "art-18",
+      "Artículo 18. Forma de liquidación de la tasa por expedi"
     ]
   ],
   "auge": [
@@ -72735,6 +72927,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ]
+  ],
+  "autochequeo": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ]
+  ],
+  "autotimonel": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ]
 };

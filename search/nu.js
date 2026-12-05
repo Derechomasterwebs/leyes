@@ -7857,6 +7857,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-21",
+      "Artículo 21. La extinción del contrato de trabajo."
     ]
   ],
   "nula": [
@@ -9085,6 +9091,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "nulos": [
@@ -13639,6 +13651,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de solicitudes y objetivos de "
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-14",
+      "Artículo 14. Gestión indirecta por personas físicas o j"
     ]
   ],
   "numerados": [
@@ -14079,6 +14115,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura del registro."
     ]
   ],
   "numismatico": [
@@ -15499,6 +15541,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-21",
       "Artículo 21. La zona de conservación y custodia de cadá"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "numericas": [
@@ -16333,6 +16381,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-ter",
+      "Artículo 85 ter. Exclusión de la prestación farmacéutic"
     ]
   ],
   "nucleares": [
@@ -17423,6 +17477,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Cambios en la estructura de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
     ]
   ],
   "num": [
@@ -18731,6 +18803,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-1-2005-de-9-de-marzo-",
       "Artículo quinto. Modificación de la Ley 1/2005, de 9 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "numerales": [
@@ -20111,6 +20189,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
     ]
   ],
   "numerarse": [
@@ -20933,6 +21017,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Corte de hojas y numeración de cartografía "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
     ]
   ],
   "nucleoelectrica": [
@@ -21353,6 +21443,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenido de la descripción."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "nucal": [

@@ -352,5 +352,13 @@ window.BOE_SEARCH_SHARDS["lr"] = {
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
     ]
+  ],
+  "lru": [
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ]
   ]
 };

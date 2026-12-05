@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["24"] = {
       "art-85",
       "Artículo 85. Tipo Impositivo."
     ]
+  ],
+  "24v": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ]
   ]
 };

@@ -7937,6 +7937,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-29",
       "Artículo 29. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-41",
+      "Artículo 41. Exenciones."
     ]
   ],
   "irion": [

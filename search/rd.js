@@ -843,6 +843,12 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "rdl": [

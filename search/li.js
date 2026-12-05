@@ -20523,6 +20523,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Criterios fundamentales de inclusión e"
     ]
   ],
   "liderazgo": [
@@ -21481,6 +21487,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "licito": [
@@ -28167,6 +28185,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-11",
+      "Artículo 11. Designación y acreditación de los árbitros"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-20",
+      "Artículo 20. Designación del colegio arbitral."
     ]
   ],
   "limiten": [
@@ -29027,6 +29057,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-14",
+      "Artículo 14. Difusión de canales de operadores independ"
     ]
   ],
   "liquidador": [
@@ -30763,6 +30811,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. De los derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
     ]
   ],
   "limitara": [
@@ -35853,6 +35919,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-13",
       "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
     ]
   ],
   "litoral": [
@@ -36461,6 +36533,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las embarcaciones de pesca"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-55",
+      "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-67",
+      "Artículo 67. Otros equipos."
     ]
   ],
   "literarias": [
@@ -37341,6 +37449,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-52",
+      "Artículo 52. Gases medicinales."
     ]
   ],
   "liquidarlos": [
@@ -40069,6 +40189,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-33",
       "Artículo 33. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantías de abastecimiento y dispensación."
     ]
   ],
   "licitacion": [
@@ -41591,6 +41717,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-38",
       "Artículo 38. Reglas de distribución y prorrateo."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-88",
+      "Artículo 88. Principio de igualdad territorial y proced"
     ]
   ],
   "liquidativo": [
@@ -42933,6 +43065,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 11/2007, de 22 de ju"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-15",
+      "Artículo 15. Normas aplicables a la solución del litigi"
     ]
   ],
   "ligada": [
@@ -45091,6 +45229,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-33",
+      "Artículo 33. Ejercicio de la potestad jurisdiccional."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades procesales."
     ]
   ],
   "licitadoras": [
@@ -45325,6 +45475,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-14",
+      "Artículo 14. Exclusión de socios profesionales."
     ]
   ],
   "listados": [
@@ -46153,6 +46309,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-114",
       "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "libradas": [
@@ -48553,6 +48715,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-25",
       "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "lingotes": [
@@ -50217,6 +50385,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-54",
       "Artículo 54. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "lienzos": [
@@ -57161,6 +57335,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "limpio": [
@@ -58585,6 +58771,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación de capacitación profesional."
     ]
   ],
   "liquidan": [
@@ -59557,6 +59749,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-67",
       "Artículo 67. Escalas general y complementaria del Impue"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-bis",
+      "Artículo 94 bis. Aportación de los usuarios y sus benef"
     ]
   ],
   "liquidaran": [
@@ -60015,6 +60213,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-30",
       "Artículo 30. Liquidación de tarifas reguladas, primas y"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "litigiosos": [
@@ -61853,6 +62057,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Procedimiento de asignación de derechos de "
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "limito": [
@@ -61867,6 +62077,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Acreditación de la situación legal de cese"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title3",
+      "art-16",
+      "Artículo 16. Situación legal de desempleo por finalizac"
     ]
   ],
   "liquida": [
@@ -63897,6 +64113,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "linealmente": [
@@ -63947,6 +64169,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "liberen": [
@@ -65605,6 +65833,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-64",
       "Artículo 64. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "liberaliza": [
@@ -67575,6 +67809,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-53",
       "Artículo 53. Nivel de protección."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97-ter",
+      "Artículo 97 ter. Fomento de la competencia y la competi"
     ]
   ],
   "li2i": [
@@ -69171,6 +69411,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "liberalidad": [
@@ -69249,6 +69495,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-162",
       "Artículo 162."
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes de calidad de servicio."
     ]
   ],
   "libertada": [
@@ -69625,6 +69883,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "linares": [
@@ -69731,6 +70001,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "limpien": [
@@ -69989,6 +70265,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "limpiarse": [
@@ -70471,6 +70753,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "liberaciones": [
@@ -70689,6 +70977,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
     ]
   ],
   "lidia": [
@@ -72607,6 +72901,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
     ]
   ],
   "limitables": [

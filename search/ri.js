@@ -1573,6 +1573,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito geográfico de competencias de las Ca"
+    ],
+    [
+      "BOE-A-2007-5674",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas divisorias."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "riesgo": [
@@ -8901,6 +8919,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-8",
       "Artículo 8. Composición de la Junta Electoral."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title3",
+      "art-9",
+      "Artículo 9. El contrato en prácticas."
     ]
   ],
   "rigurosa": [
@@ -9071,6 +9095,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-19",
       "Artículo 19. Información a los consumidores."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-17",
+      "Artículo 17. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-76",
+      "Artículo 76. Objetividad y calidad de la información y "
     ]
   ],
   "riqueza": [
@@ -9439,6 +9481,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-12",
       "Artículo 12. Misión, principios y valores de las biblio"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "riadas": [
@@ -10499,6 +10553,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-18",
       "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "riberenos": [
@@ -12837,6 +12903,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Alcance y condiciones de la cesión. Atribuc"
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
     ]
   ],
   "rico": [
@@ -13039,6 +13111,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-17",
+      "Artículo 17. Obras e intervenciones en la vía pública."
     ]
   ],
   "rifa": [

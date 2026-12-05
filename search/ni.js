@@ -6483,6 +6483,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "nif": [
@@ -9693,6 +9699,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado."
     ]
   ],
   "nica": [
@@ -10323,6 +10335,54 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de la contaminación."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-sobre-almacenamient",
+      "Artículo único. Aprobación del Reglamento sobre almacen"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-4",
+      "Artículo 4. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-52",
+      "Artículo 52. Gases medicinales."
     ]
   ],
   "niif": [
@@ -10489,6 +10549,48 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
       "Artículo duodécimo. Modificación del Real Decreto 888/2"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-sobre-almacenamient",
+      "Artículo único. Aprobación del Reglamento sobre almacen"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-4",
+      "Artículo 4. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "nivel3": [
@@ -10545,6 +10647,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "nitrico": [
@@ -10713,6 +10821,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "nitrogenados": [
@@ -11385,6 +11499,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ]
+  ],
+  "nive": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
+    ]
+  ],
+  "nivelle": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
+    ]
+  ],
+  "nitidamente": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación requerida."
     ]
   ]
 };

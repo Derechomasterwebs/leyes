@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["21"] = {
       "art-11-9",
       "Artículo 11. Protección activa contra incendios."
     ]
+  ],
+  "210x297": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
+    ]
   ]
 };

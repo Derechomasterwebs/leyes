@@ -21059,6 +21059,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "puro": [
@@ -28175,6 +28181,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones y sanciones en el ámbito del "
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-105",
+      "Artículo 105. Solicitud previa al ejercicio de la acció"
     ]
   ],
   "pura": [
@@ -29205,6 +29223,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-11",
+      "Artículo 11. Accesibilidad en los itinerarios peatonale"
     ]
   ],
   "puestas": [
@@ -33815,6 +33839,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "pueblo": [
@@ -35743,6 +35773,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-27",
       "Artículo 27. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de protocolo familiar y su publi"
     ]
   ],
   "publicitado": [
@@ -37467,6 +37503,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión operativa de las empresas objeto d"
     ]
   ],
   "puentes": [
@@ -38275,6 +38317,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Descuentos de oficinas de farmacia en medic"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividades comerciales en la vía pública."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "publicitario": [
@@ -38625,6 +38679,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-ter",
+      "Artículo 85 ter. Exclusión de la prestación farmacéutic"
     ]
   ],
   "puros": [
@@ -39453,6 +39519,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Autocertificación anual."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-2",
+      "Artículo 2. Accesos a los edificios."
     ]
   ],
   "puntuales": [
@@ -42621,6 +42693,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-5",
+      "Artículo 5. Espacios situados en diferentes niveles."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "publicitadas": [
@@ -42887,6 +42977,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-50",
       "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades del Instituto Nacional de Estad"
     ]
   ],
   "purificado": [
@@ -43321,6 +43417,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-26",
       "Artículo 26. Discriminación horaria."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "publiciten": [
@@ -44973,6 +45081,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "pusieren": [
@@ -46627,6 +46789,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "pulsacion": [
@@ -47181,6 +47355,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "punzon": [
@@ -47477,6 +47657,38 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "puntazo": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ]
+  ],
+  "puntualizando": [
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-62",
+      "Artículo 62. Convocatoria de Juntas extraordinarias."
+    ]
+  ],
+  "punteo": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ]
+  ],
+  "punteador": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ]
 };

@@ -5631,6 +5631,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-78",
       "Artículo 78. Funciones."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los abogados."
     ]
   ],
   "etnologico": [
@@ -6433,6 +6439,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-42",
       "Artículo 42. El Banco Nacional de Líneas Celulares."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "etiquetas": [
@@ -7167,6 +7197,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-45",
+      "Artículo 45. Mesa Electoral y campaña electoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "etico": [
@@ -7781,6 +7823,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-69",
       "Artículo 69. Obtención y cesión de muestras."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-61",
+      "Artículo 61. Garantías de asunción de responsabilidades"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-62",
+      "Artículo 62. Garantías de transparencia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "etnicas": [
@@ -10795,6 +10867,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "etiologico": [
@@ -11077,6 +11155,56 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "etb": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ]
 };

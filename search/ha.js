@@ -27885,6 +27885,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito y obligatoriedad del Plan."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-94",
+      "Artículo 94. Ejecución."
     ]
   ],
   "hardware": [
@@ -30571,6 +30577,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Ayudas financieras del Plan."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
     ]
   ],
   "habilita": [
@@ -31849,6 +31861,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-27",
       "Artículo 27. Notificación y aceptación de las concesion"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "habil": [
@@ -40987,6 +41005,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-9190",
+      "title1",
+      "art-4",
+      "Artículo 4. Registros de los datos."
     ]
   ],
   "habitaciones": [
@@ -43979,6 +44003,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Instalaciones eléctricas."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "habilitara": [
@@ -45677,6 +45707,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-11",
       "Artículo 11. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "habersela": [
@@ -46491,6 +46527,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-41",
       "Artículo 41. Falta de subsanación de las deficiencias, "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "haberlos": [
@@ -48227,6 +48269,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-59",
+      "Artículo 59. Orden del día."
     ]
   ],
   "hayanse": [
@@ -48405,6 +48453,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-72",
       "Artículo 72. Usos prohibidos de estacionamiento, circul"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-67",
+      "Artículo 67. Otros equipos."
     ]
   ],
   "harinas": [
@@ -53877,6 +53943,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-69",
       "Artículo 69. Excepciones a la exigencia del informe."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-95",
+      "Artículo 95. Valoración de la prescripción."
     ]
   ],
   "hablantes": [
@@ -56697,6 +56769,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "habitarlas": [

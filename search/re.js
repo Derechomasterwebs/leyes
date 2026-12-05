@@ -25023,6 +25023,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de especímenes CITES intervenidos."
     ]
   ],
   "resto": [
@@ -32699,6 +32705,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de acceso y gestión de usuarios."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "requisitos": [
@@ -71039,6 +71051,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-85",
       "Artículo 85. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "reservadas": [
@@ -81289,6 +81307,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "recabar": [
@@ -83841,6 +83865,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para otorgar las autorizacion"
     ]
   ],
   "renovable": [
@@ -85525,6 +85567,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "representen": [
@@ -97095,6 +97149,48 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación requerida."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "renunciar": [
@@ -112937,6 +113033,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-20",
       "Artículo 20. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de los colegiados."
     ]
   ],
   "respecta": [
@@ -137609,6 +137711,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-16",
+      "Artículo 16. Formación permanente."
     ]
   ],
   "recaiga": [
@@ -144573,6 +144687,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-67",
       "Artículo 67. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-50",
+      "Artículo 50. El Secretario."
     ]
   ],
   "reflotado": [
@@ -145155,6 +145281,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Ofertas voluntarias."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-segundo-competencias-en-materia-de-deuda-externa",
+      "Artículo segundo. Competencias en materia de deuda exte"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
     ]
   ],
   "reclamaciones": [
@@ -152325,6 +152463,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-48",
       "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "restringir": [
@@ -157725,6 +157875,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. Contratos con las empresas de red."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas comunes a la remisión de datos y a s"
     ]
   ],
   "requerimiento": [
@@ -173117,6 +173273,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "reciban": [
@@ -175595,6 +175763,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "revelen": [
@@ -190505,6 +190685,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del acuerdo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
     ]
   ],
   "recibiran": [
@@ -197161,6 +197365,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-22",
       "Artículo 22. Aprobación y seguimiento de los planes eco"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title9",
+      "art-109",
+      "Artículo 109. Relaciones con las Administraciones Públi"
     ]
   ],
   "referido": [
@@ -201577,6 +201787,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-34",
       "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
     ]
   ],
   "requerir": [
@@ -203443,6 +203665,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-46",
       "Artículo 46. Inspecciones a fabricantes y distribuidore"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
     ]
   ],
   "recintos": [
@@ -206879,6 +207107,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-34",
       "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-22",
+      "Artículo 22. La extinción del contrato por voluntad del"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85",
+      "Artículo 85. Prescripción de medicamentos y productos s"
     ]
   ],
   "reunan": [
@@ -210301,6 +210541,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. De los derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-28",
+      "Artículo 28. Identificación de los representantes nacio"
     ]
   ],
   "reinstaure": [
@@ -210665,6 +210911,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Controles a efectuar por los servicios de "
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de inscripción."
     ]
   ],
   "remitiran": [
@@ -223877,6 +224129,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-18",
       "Artículo 18. Comunicación de modificaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
     ]
   ],
   "remitidas": [
@@ -233491,6 +233749,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Funcionamiento de las Subcomisiones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-55",
+      "Artículo 55. Funcionamiento de la Junta de Gobierno."
     ]
   ],
   "reconstruir": [
@@ -233699,6 +233963,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-19",
       "Artículo 19. De las deliberaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
     ]
   ],
   "reproducibles": [
@@ -233743,6 +234013,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantías de calidad."
     ]
   ],
   "retorno": [
@@ -250199,6 +250481,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-47",
       "Artículo 47. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "recoja": [
@@ -251561,6 +251849,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Medidas extraordinarias."
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de protocolo familiar y su publi"
     ]
   ],
   "recoger": [
@@ -259609,6 +259903,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-46",
       "Artículo 46. Prejudicialidad del proceso penal."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "renueve": [
@@ -260273,6 +260573,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificación del Reglamento para el desarr"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
     ]
   ],
   "renovado": [
@@ -260749,6 +261055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-18",
+      "Artículo 18. Aprobación y asignación del número de regi"
     ]
   ],
   "renovada": [
@@ -261647,6 +261959,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-52",
       "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la designación de los ce"
     ]
   ],
   "renovaran": [
@@ -263619,6 +263943,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
     ]
   ],
   "reune": [
@@ -266177,6 +266507,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "retribuidos": [
@@ -266851,6 +267187,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-23",
       "Artículo 23. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-16",
+      "Artículo 16. Formación permanente."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de los representantes de los tr"
     ]
   ],
   "resolveran": [
@@ -270071,6 +270437,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-6",
+      "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 30/2005, de 29 de d"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
     ]
   ],
   "resultase": [
@@ -273067,6 +273451,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. Ordenación de las actuaciones de inspecció"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión del Registro de Contratos de Seguro"
     ]
   ],
   "retribuido": [
@@ -273675,6 +274065,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-28",
       "Artículo 28. Complemento por Eficiencia."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "retributivo": [
@@ -278813,6 +279209,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "resumenes": [
@@ -279103,6 +279505,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-62",
       "Artículo 62. Registro de los programas y planes más det"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
     ]
   ],
   "rechazar": [
@@ -279825,6 +280239,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-36",
       "Artículo 36. Pruebas y actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
     ]
   ],
   "retribuiran": [
@@ -286905,6 +287325,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-51",
       "Artículo 51. Deber de confidencialidad y derecho a la p"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
     ]
   ],
   "retrasare": [
@@ -292107,6 +292539,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-31",
       "Artículo 31. Incidencias posteriores a la concesión."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-44",
+      "Artículo 44. Convocatoria de elecciones y proclamación "
     ]
   ],
   "realizasen": [
@@ -292339,6 +292777,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-11",
+      "Artículo 11. Accesibilidad en los itinerarios peatonale"
     ]
   ],
   "recurra": [
@@ -293333,6 +293777,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-83-ter",
       "Artículo 83 ter. Notificación de los planes hidrológico"
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title4",
+      "art-14",
+      "Artículo 14. Definición de empresas públicas manufactur"
     ]
   ],
   "resultara": [
@@ -297719,6 +298169,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de los representantes de los tr"
     ]
   ],
   "reposo": [
@@ -297883,6 +298339,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "reordenacion": [
@@ -303275,6 +303737,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación y calificación."
+    ],
+    [
+      "BOE-A-2006-15575",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Pleno de la Comisión."
     ]
   ],
   "repuesto": [
@@ -303577,6 +304045,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "refleje": [
@@ -304389,6 +304869,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
     ]
   ],
   "reunirse": [
@@ -305165,6 +305657,60 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de creación o supresión de la"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Entrada y residencia de otros familiare"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-7",
+      "Artículo 7. Residencia superior a tres meses de ciudada"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-16",
+      "Artículo 16. Funcionamiento de los dos Comités Ejecutiv"
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title3",
+      "art-10",
+      "Artículo 10. Funcionamiento de la Comisión Técnica."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del órgano de representación "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de funcionamiento del órgano de re"
     ]
   ],
   "respondera": [
@@ -309187,6 +309733,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-21407",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-20",
+      "Artículo 20. La suspensión del contrato de trabajo."
     ]
   ],
   "reincorporacion": [
@@ -315515,6 +316079,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-44",
       "Artículo 44. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "resultaria": [
@@ -316389,6 +316959,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Investigaciones durante el embarazo y lact"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
     ]
   ],
   "retrasos": [
@@ -319989,6 +320565,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-25",
       "Artículo 25. De la ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-21",
+      "Artículo 21. La extinción del contrato de trabajo."
     ]
   ],
   "reintegrarle": [
@@ -320847,6 +321429,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Acceso a la documentación de los Archivos J"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-39",
+      "Artículo 39. Garantías de disponibilidad de medicamento"
     ]
   ],
   "retributiva": [
@@ -322047,6 +322641,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
     ]
   ],
   "repercusion": [
@@ -323335,6 +323953,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-23",
       "Artículo 23. Evaluación del estado de salud."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "remitiendo": [
@@ -324033,6 +324657,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Propuesta de Consejeros."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-6",
+      "Artículo 6. Remisión de datos por las entidades asegura"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-7",
+      "Artículo 7. Comprobaciones e inspecciones de la Comisió"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-112",
+      "Artículo 112. Servicio de atención a los consumidores o"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-14",
+      "Artículo 14. Accidentes."
     ]
   ],
   "revocaciones": [
@@ -324317,6 +324971,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de autorización y sus modifi"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de autorización y sus modifi"
     ]
   ],
   "replantearse": [
@@ -325729,6 +326395,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-102",
+      "Artículo 102. Sanciones."
     ]
   ],
   "relevados": [
@@ -326113,6 +326785,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Mediciones de las concentraciones de amoni"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-24",
+      "Artículo 24. Pruebas."
     ]
   ],
   "resultaren": [
@@ -327173,6 +327851,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-18",
       "Artículo 18. Contenido del folleto."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de instalaciones."
     ]
   ],
   "resolvera": [
@@ -333589,6 +334279,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-21",
       "Artículo 21. Autorización de la oferta."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de colegiación."
     ]
   ],
   "renunciado": [
@@ -334197,6 +334893,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-33",
       "Artículo 33. Desistimiento y cese de efectos de la ofer"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
     ]
   ],
   "receptora": [
@@ -334817,6 +335519,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-1",
+      "Artículo 1. Operaciones del Fondo para Inversiones en e"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "revisar": [
@@ -336049,6 +336769,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación social."
     ]
   ],
   "recusacion": [
@@ -338633,6 +339359,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-83-quater",
       "Artículo 83 quater. Elaboración y aprobación de los pla"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "rectificaciones": [
@@ -342871,6 +343603,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-14",
+      "Artículo 14. Honores y recompensas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "remitirlas": [
@@ -342975,6 +343719,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. De la secretaría permanente."
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Científico."
     ]
   ],
   "responsabilizarse": [
@@ -343145,6 +343895,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-27",
       "Artículo 27. Obligaciones del Jefe de Servicio."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-53",
+      "Artículo 53. Personal de radiocomunicaciones."
     ]
   ],
   "reconversion": [
@@ -344657,6 +345413,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Valores de referencia para la producción po"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93",
+      "Artículo 93. Sistema de precios de referencia."
     ]
   ],
   "resulta": [
@@ -348165,6 +348927,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93",
+      "Artículo 93. Sistema de precios de referencia."
     ]
   ],
   "retributivos": [
@@ -351343,6 +352111,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-25",
       "Artículo 25. Preparación de las propuestas de concesión"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
     ]
   ],
   "repite": [
@@ -356739,6 +357519,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-41",
       "Artículo 41. Solicitud de ingreso."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title3",
+      "art-9",
+      "Artículo 9. Distintivo de adhesión al sistema arbitral."
     ]
   ],
   "resistencia": [
@@ -359609,6 +360395,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Del funcionamiento del Pleno y las Comisio"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-4",
+      "Artículo 4. Materiales, equipos y aparatos de gas."
     ]
   ],
   "residenciales": [
@@ -362553,6 +363345,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "recabados": [
@@ -362909,6 +363707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de control."
     ]
   ],
   "refrendo": [
@@ -364565,6 +365369,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "revocara": [
@@ -364969,6 +365779,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-20",
       "Artículo 20. Control y revocación."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-6",
+      "Artículo 6. Revisión de la designación de los centros, "
     ]
   ],
   "recopilaciones": [
@@ -366255,6 +367071,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-6",
+      "Artículo 6. Devolución a origen de especímenes CITES vi"
     ]
   ],
   "reunira": [
@@ -367553,6 +368375,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-53",
       "Artículo 53. Régimen jurídico de los actos de los órgan"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "rechazado": [
@@ -369439,6 +370267,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-65",
       "Artículo 65. Exención del pago de la multa."
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición de empresa obligada a llevar cue"
     ]
   ],
   "regiones": [
@@ -370883,6 +371717,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-23",
       "Artículo 23. El acuerdo de mediación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
     ]
   ],
   "recargos": [
@@ -373085,6 +373925,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Instalaciones eléctricas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "recaudados": [
@@ -376305,6 +377157,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-6",
+      "Artículo 6. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
     ]
   ],
   "reduzca": [
@@ -377009,6 +377891,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-19",
       "Artículo 19. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "reproductiva": [
@@ -377843,6 +378731,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-42",
       "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "recibirlas": [
@@ -378735,6 +379629,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-11",
+      "Artículo 11. Oferta de canales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-73",
+      "Artículo 73. Exportaciones."
     ]
   ],
   "religioso": [
@@ -380345,6 +381257,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
     ]
   ],
   "res": [
@@ -385675,6 +386593,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "recogiera": [
@@ -391653,6 +392577,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-40",
       "Artículo 40. Remisiones inicial y posteriores de la inf"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-27",
+      "Artículo 27. Ámbito de aplicación de las disposiciones "
     ]
   ],
   "referencias": [
@@ -397081,6 +398011,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-33",
       "Artículo 33. Desistimiento y cese de efectos de la ofer"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
     ]
   ],
   "reciprocamente": [
@@ -397515,6 +398451,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-52",
+      "Artículo 52. El Interventor-Contador."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "revelada": [
@@ -400957,6 +401905,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "reequilibrio": [
@@ -401761,6 +402727,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-34",
       "Artículo 34. Cumplimiento de las condiciones finales."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-15",
+      "Artículo 15. Tolerancia de los resultados."
     ]
   ],
   "retirado": [
@@ -402549,6 +403521,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-45",
       "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
     ]
   ],
   "reaseguros": [
@@ -403633,6 +404617,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Plazo de validez."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
     ]
   ],
   "retenciones": [
@@ -408091,6 +409081,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Incumplimiento de las obligaciones de prev"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-14",
+      "Artículo 14. Exclusión de socios profesionales."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona Periférica de Protección."
     ]
   ],
   "reiterada": [
@@ -411839,6 +412841,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title15",
       "art-529-duodecies",
       "Artículo 529 duodecies. Categorías de consejeros."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-39",
+      "Artículo 39. Elección de cargos de la Junta de Gobierno"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del Comité Ejecutivo del Fondo p"
     ]
   ],
   "reproduccion": [
@@ -414871,6 +415885,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-21",
       "Artículo 21. Normas generales."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-20",
+      "Artículo 20. Memorias y cuentas anuales de los Fondos."
     ]
   ],
   "reintegrable": [
@@ -415405,6 +416425,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-28",
       "Artículo 28. Educación."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación de capacitación profesional."
     ]
   ],
   "replicado": [
@@ -417551,6 +418577,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-58",
       "Artículo 58. Prueba."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-29",
+      "Artículo 29. Garantías de eficacia."
     ]
   ],
   "reproduzca": [
@@ -420407,6 +421439,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "reflejando": [
@@ -420571,6 +421609,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de acompañamiento."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "rehabilitados": [
@@ -422237,6 +423281,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción de la industria editorial y del c"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-66-bis",
+      "Artículo 66 bis. Registro de fabricantes, importadores "
     ]
   ],
   "repetitivas": [
@@ -422305,6 +423355,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "revisten": [
@@ -423563,6 +424619,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-510",
       "Artículo 510. Aprobación de la liquidación y recurso."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
     ]
   ],
   "reorganizacion": [
@@ -424431,6 +425493,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Préstamos convenidos: Características."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-76",
+      "Artículo 76. Convocatoria y finalidad."
     ]
   ],
   "referiran": [
@@ -425183,6 +426257,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Sistemas de explotación."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "reponer": [
@@ -426797,6 +427877,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-62",
+      "Artículo 62. Garantías de transparencia."
     ]
   ],
   "recupere": [
@@ -427319,6 +428405,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-41",
       "Artículo 41. Desarrollo de las actuaciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-104",
+      "Artículo 104. Suspensión del acto impugnado."
     ]
   ],
   "restituirse": [
@@ -428935,6 +430027,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-47",
       "Artículo 47. Personal empleado y dependiente."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-11",
+      "Artículo 11. Designación y acreditación de los árbitros"
     ]
   ],
   "revocabilidad": [
@@ -430093,6 +431191,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Actos y resoluciones del Director."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-102",
+      "Artículo 102. Recurso ordinario."
     ]
   ],
   "resolverlo": [
@@ -430741,6 +431851,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-103",
+      "Artículo 103. Recurso de alzada."
     ]
   ],
   "retroaccion": [
@@ -433331,6 +434447,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-91",
+      "Artículo 91. Revisión del precio."
     ]
   ],
   "requerirle": [
@@ -433505,6 +434627,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2007, de 15 de mar"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-9",
+      "Artículo 9. Desarrollo de la actividad profesional y re"
     ]
   ],
   "recaudadas": [
@@ -434757,6 +435885,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-86",
       "Artículo 86. Movilidad del personal investigador."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "reajustarse": [
@@ -438921,6 +440055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-78",
       "Artículo 78. Sobrecostes y derecho al pleno resarcimien"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "recogerse": [
@@ -442023,6 +443163,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Participación de control."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-32",
+      "Artículo 32. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
     ]
   ],
   "resumida": [
@@ -442909,6 +444061,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "revelaran": [
@@ -443345,6 +444503,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-75",
       "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "revelara": [
@@ -444327,6 +445491,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "reiterados": [
@@ -444467,6 +445637,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-88",
+      "Artículo 88. Faltas graves."
     ]
   ],
   "representaria": [
@@ -445941,6 +447117,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "refuerzo": [
@@ -448925,6 +450113,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Plazo de mantenimiento de las tarifas y pr"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías de independencia."
     ]
   ],
   "revertira": [
@@ -448981,6 +450199,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-119",
       "Artículo 119. Recuperación de la competencia para la su"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "reparable": [
@@ -451937,6 +453161,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-14",
       "Artículo 14. Relaciones con la Administración General d"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de especímenes CITES intervenidos."
     ]
   ],
   "reclame": [
@@ -455355,6 +456585,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Definición de concentración económica."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
     ]
   ],
   "regularizaciones": [
@@ -458595,6 +459837,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-16",
       "Artículo 16. Disposiciones especiales para las regatas "
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-4",
+      "Artículo 4. Espacios situados a nivel."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-17",
+      "Artículo 17. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-87",
+      "Artículo 87. Garantías de trazabilidad."
     ]
   ],
   "repercutira": [
@@ -459371,6 +460637,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "reportarles": [
@@ -460313,6 +461585,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
     ]
   ],
   "repostar": [
@@ -460661,6 +461939,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "recorrida": [
@@ -462483,6 +463773,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-67",
       "Artículo 67. Vista del expediente y alegaciones."
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
     ]
   ],
   "remitente": [
@@ -464289,6 +465585,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
     ]
   ],
   "referenciadas": [
@@ -464641,6 +465949,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-20",
+      "Artículo 20. Repuestos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "reyes": [
@@ -471405,6 +472737,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición de certificado por el Registro."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title5",
+      "art-16",
+      "Artículo 16. Derechos de rectificación y cancelación."
     ]
   ],
   "redondeara": [
@@ -474295,6 +475639,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-65",
+      "Artículo 65. Modificación, suspensión y revocación de l"
     ]
   ],
   "reunia": [
@@ -475251,6 +476601,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-46",
       "Artículo 46. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-62",
+      "Artículo 62. Garantías de transparencia."
     ]
   ],
   "remota": [
@@ -476409,6 +477765,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de evaluación del estado quím"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "redondeada": [
@@ -480379,6 +481741,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "revestira": [
@@ -480513,6 +481881,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-62",
       "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "recuperara": [
@@ -481369,6 +482743,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Tope máximo."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-3",
+      "Artículo 3. Controles oficiales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "revisandose": [
@@ -481825,6 +483217,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-4",
+      "Artículo 4. Espacios situados a nivel."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
     ]
   ],
   "retornar": [
@@ -482181,6 +483591,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-10",
+      "Artículo 10. Enajenación de especímenes CITES."
     ]
   ],
   "refugiadas": [
@@ -482697,6 +484113,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mantenimiento a título personal del derecho"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-10",
+      "Artículo 10. Derecho a residir con carácter permanente."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "rechazable": [
@@ -483361,6 +484795,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-32",
       "Artículo 32. Aplazamiento de pruebas físicas."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
     ]
   ],
   "reuniendo": [
@@ -483951,6 +485391,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "reentrada": [
@@ -484149,6 +485595,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-1",
+      "Artículo 1. Delegaciones de Defensa."
     ]
   ],
   "reagrupado": [
@@ -485757,6 +487209,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Propuesta de Consejeros."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-21",
+      "Artículo 21. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-36",
+      "Artículo 36. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de conformidad."
     ]
   ],
   "retrotraera": [
@@ -486455,6 +487931,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "regrese": [
@@ -487243,6 +488731,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-40",
       "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "resenado": [
@@ -490289,6 +491783,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de la inscripción."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitud de arbitraje."
     ]
   ],
   "requisitoria": [
@@ -490763,6 +492263,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de reparación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "rebelion": [
@@ -491539,6 +493045,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Colaboración de la Comisión Nacional de lo"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-105",
+      "Artículo 105. Solicitud previa al ejercicio de la acció"
     ]
   ],
   "reina": [
@@ -492811,6 +494323,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Vocalías."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-10",
+      "Artículo 10. Derecho a residir con carácter permanente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-39",
+      "Artículo 39. Elección de cargos de la Junta de Gobierno"
     ]
   ],
   "recaben": [
@@ -493785,6 +495309,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-8",
+      "Artículo 8. Inscripción registral de las Sociedades Pro"
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-5",
+      "Artículo 5. Constancia registral de los protocolos."
     ]
   ],
   "reforzado": [
@@ -494121,6 +495657,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-493",
       "Artículo 493. Nombramiento de comisario-liquidador."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
     ]
   ],
   "recusante": [
@@ -494761,6 +496303,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-15",
+      "Artículo 15. Normas aplicables a la solución del litigi"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-22",
+      "Artículo 22. Actuaciones arbitrales."
     ]
   ],
   "repondran": [
@@ -494897,6 +496457,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitud y documentación."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración, transmisión y cancelación de la a"
     ]
   ],
   "reconociera": [
@@ -495981,6 +497547,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "renunciante": [
@@ -496717,6 +498289,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "reintegre": [
@@ -498735,6 +500313,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "reserven": [
@@ -499727,6 +501317,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-3",
+      "Artículo 3. Costes con destinos específicos."
     ]
   ],
   "reemplazar": [
@@ -500323,6 +501919,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones de la Junta de Gobierno territor"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "recopilacion": [
@@ -501975,6 +503577,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-60",
       "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del acuerdo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas supletorias sobre vigencia, prórrog"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
     ]
   ],
   "reversible": [
@@ -502405,6 +504025,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-47",
       "Artículo 47. Tramitación de las solicitudes de exención"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-18",
+      "Artículo 18. Notificación de la solicitud."
     ]
   ],
   "reservistas": [
@@ -503501,6 +505127,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "reivindicar": [
@@ -504413,6 +506045,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "resolutiva": [
@@ -506293,6 +507931,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-16",
       "Artículo 16. Alcance y límites de las medidas."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
     ]
   ],
   "reintegros": [
@@ -507507,6 +509151,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-96",
+      "Artículo 96. Plazos de prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-104",
+      "Artículo 104. Prescripción."
     ]
   ],
   "reembolsara": [
@@ -507937,6 +509593,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-15",
       "Artículo 15. Valoración y aprobación de las propuestas."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-11",
+      "Artículo 11. Resolución."
     ]
   ],
   "renunciase": [
@@ -512267,6 +513929,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-11",
+      "Artículo 11. Oferta de canales."
     ]
   ],
   "reaccion": [
@@ -512803,6 +514471,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-21",
       "Artículo 21. Emisión de ruido de las aeronaves subsónic"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
     ]
   ],
   "respecte": [
@@ -513357,6 +515031,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-55",
       "Artículo 55. Reglamentación especial."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de autorización y sus modifi"
     ]
   ],
   "redundar": [
@@ -513437,6 +515117,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-81",
+      "Artículo 81. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-82",
+      "Artículo 82. Estructuras de soporte para el uso raciona"
     ]
   ],
   "repartir": [
@@ -514071,6 +515763,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Destino y ocupación de las viviendas. Limit"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
     ]
   ],
   "recientes": [
@@ -514289,6 +515987,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de cesión al Fondo de Tituliz"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-11",
+      "Artículo 11. Tarjeta de residencia permanente para miem"
     ]
   ],
   "reeleccion": [
@@ -514549,6 +516259,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. De las comisiones técnicas de cooperación."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "respiracion": [
@@ -515297,6 +517013,60 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas informativas y de coordinación pol"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-40",
+      "Artículo 40. Ensayos clínicos con medicamentos de uso v"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-41",
+      "Artículo 41. Sistema Español de Farmacovigilancia de me"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-53",
+      "Artículo 53. Farmacovigilancia y obligación de declarar"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-54",
+      "Artículo 54. Sistema Español de Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "residuo": [
@@ -517667,6 +519437,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-41",
+      "Artículo 41. Aplicación de las disposiciones subsidiari"
     ]
   ],
   "resumidas": [
@@ -518775,6 +520563,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-10",
+      "Artículo 10. Derecho a residir con carácter permanente."
     ]
   ],
   "recomiende": [
@@ -519585,6 +521379,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-42",
       "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
     ]
   ],
   "recomendarle": [
@@ -519907,6 +521707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. No interferencia con intervenciones clínic"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
     ]
   ],
   "reformulaciones": [
@@ -521183,6 +522989,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-22",
+      "Artículo 22. La extinción del contrato por voluntad del"
     ]
   ],
   "resolutorias": [
@@ -523341,6 +525153,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-15",
       "Artículo 15. Solicitud de aplazamiento extraordinario d"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "recarga": [
@@ -528681,6 +530499,78 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-77",
+      "Artículo 77. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-ter",
+      "Artículo 85 ter. Exclusión de la prestación farmacéutic"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-86",
+      "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-88",
+      "Artículo 88. Principio de igualdad territorial y proced"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Criterios fundamentales de inclusión e"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-90",
+      "Artículo 90. Fijación de precios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-bis",
+      "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-95",
+      "Artículo 95. Valoración de la prescripción."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "retiro": [
@@ -530583,6 +532473,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-51",
       "Artículo 51. Compromiso de mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-9",
+      "Artículo 9. Reintegro de los beneficios."
     ]
   ],
   "rehabilitandose": [
@@ -532459,6 +534355,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "revoque": [
@@ -532701,6 +534603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Revisión y revocación de las concesiones d"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-16",
+      "Artículo 16. Informe de la Abogacía del Estado."
     ]
   ],
   "reconsiderara": [
@@ -535493,6 +537401,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25-bis",
       "Artículo 25 bis. Obligaciones de información periódica "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-103",
+      "Artículo 103. Recurso de alzada."
     ]
   ],
   "reglamenta": [
@@ -537401,6 +539315,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-43",
       "Artículo 43. Protocolo de gestión de la participación f"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los representantes de los t"
     ]
   ],
   "redencion": [
@@ -538629,6 +540549,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Procedimiento de instrumentación del princi"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
     ]
   ],
   "recepciones": [
@@ -538945,6 +540871,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
     ]
   ],
   "recuperadas": [
@@ -539617,6 +541549,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "recipiente": [
@@ -540483,6 +542421,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "recargar": [
@@ -541993,6 +543937,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2007, de 15 de mar"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "regulariza": [
@@ -544339,6 +546289,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-367",
       "Artículo 367. Responsabilidad solidaria por las deudas "
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-18",
+      "Artículo 18. Notificación de la solicitud."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-22",
+      "Artículo 22. Actuaciones arbitrales."
     ]
   ],
   "reproduzcan": [
@@ -551111,6 +553079,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-29",
       "Artículo 29. Régimen de energía reactiva."
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-2",
+      "Artículo 2. Revisión de tarifas y precios regulados."
     ]
   ],
   "revisando": [
@@ -551245,6 +553219,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-80",
       "Artículo 80. Registro de usos del dominio público marít"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "refuerzos": [
@@ -552565,6 +554551,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "respetada": [
@@ -553869,6 +555861,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
     ]
   ],
   "rectorado": [
@@ -555999,6 +557997,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "relajacion": [
@@ -556585,6 +558595,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "rehusan": [
@@ -557365,6 +559381,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "realizarian": [
@@ -559875,6 +561897,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Estructura e indicación del ISBN."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "regasificacion": [
@@ -560575,6 +562603,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "referenciada": [
@@ -561339,6 +563379,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones subsidiarias en materia de p"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
     ]
   ],
   "retornadas": [
@@ -561655,6 +563713,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-166",
       "Artículo 166. Expedición y registro de títulos y certif"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
     ]
   ],
   "repertorios": [
@@ -561839,6 +563903,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-18",
+      "Artículo 18. Ingresos de los Fondos."
     ]
   ],
   "reconduccion": [
@@ -562067,6 +564137,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
     ]
   ],
   "relacional": [
@@ -562259,6 +564335,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-25",
+      "Artículo 25. Espíritu de cooperación."
     ]
   ],
   "reubicacion": [
@@ -562967,6 +565049,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "reeas": [
@@ -564359,6 +566447,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-bis",
+      "Artículo 94 bis. Aportación de los usuarios y sus benef"
     ]
   ],
   "retirara": [
@@ -564757,6 +566851,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de evaluación de laboratorios"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-51",
+      "Artículo 51. El Tesorero."
     ]
   ],
   "reingresado": [
@@ -566277,6 +568377,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-142",
       "Artículo 142. Intereses económicos generales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97-ter",
+      "Artículo 97 ter. Fomento de la competencia y la competi"
     ]
   ],
   "recaudadora": [
@@ -566439,6 +568545,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas para el cumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la designación de los ce"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-21",
+      "Artículo 21. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-36",
+      "Artículo 36. Validez de la autorización."
     ]
   ],
   "reevaluar": [
@@ -566713,6 +568837,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "resalten": [
@@ -567951,6 +570081,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-70",
+      "Artículo 70. Exigencias de funcionamiento."
     ]
   ],
   "reproducible": [
@@ -568259,6 +570395,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-39",
       "Artículo 39. Continuidad de la cobertura de la garantía"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
     ]
   ],
   "redondearse": [
@@ -569033,6 +571175,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-4",
+      "Artículo 4. Regularización administrativa."
     ]
   ],
   "resenando": [
@@ -569451,6 +571605,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-31",
       "Artículo 31. Declaración de la persona investigada con "
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento de bonificaciones."
     ]
   ],
   "restado": [
@@ -571173,6 +573333,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-90",
       "Artículo 90. Definiciones relativas al régimen de compr"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas supletorias sobre vigencia, prórrog"
     ]
   ],
   "reembolsa": [
@@ -571371,6 +573537,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "reincidente": [
@@ -573617,6 +575789,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-48",
       "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-25",
+      "Artículo 25. Pérdida."
     ]
   ],
   "redimible": [
@@ -574213,6 +576391,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "recopilados": [
@@ -575461,6 +577645,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Cambios en la estructura de la CNAE-2009."
     ]
   ],
   "repliquen": [
@@ -577005,6 +579201,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
     ]
   ],
   "recomiendan": [
@@ -578785,6 +580987,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "remolcados": [
@@ -580459,6 +582667,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "reintegrarlo": [
@@ -581553,6 +583767,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-12",
       "Artículo 12. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
     ]
   ],
   "reasegurador": [
@@ -581781,6 +584007,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title38",
       "art-10-10",
       "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "removida": [
@@ -582313,6 +584545,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
     ]
   ],
   "rejos": [
@@ -583047,6 +585285,48 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Articulo 2. Márgenes y deducciones correspondientes a l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-77",
+      "Artículo 77. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-ter",
+      "Artículo 94 ter. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97",
+      "Artículo 97. Gestión de información sobre recetas."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97-bis",
+      "Artículo 97 bis. Fundamentos de los sistemas de informa"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-102",
+      "Artículo 102. Sanciones."
     ]
   ],
   "reorganizar": [
@@ -583591,6 +585871,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los destinatarios de las a"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "replantacion": [
@@ -584623,6 +586909,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-15",
+      "Artículo 15. Tolerancia de los resultados."
     ]
   ],
   "recibiesen": [
@@ -586415,6 +588707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificación de la Ley 24/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reexp": [
@@ -586857,6 +589155,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-20",
       "Artículo 20. Personas responsables."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-61",
+      "Artículo 61. Embarcaciones dedicadas a regatas náuticas"
     ]
   ],
   "reexporten": [
@@ -587321,6 +589631,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
     ]
   ],
   "resumiendo": [
@@ -590375,6 +592703,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "refundidos": [
@@ -590547,6 +592881,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-14",
+      "Artículo 14. Difusión de canales de operadores independ"
     ]
   ],
   "recesion": [
@@ -590789,6 +593129,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Personas voluntarias contra la violencia y"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
     ]
   ],
   "redireccion": [
@@ -591631,6 +593983,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis. Sistemas de información para apoyo a l"
     ]
   ],
   "revocos": [
@@ -592007,6 +594371,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-52",
+      "Artículo 52. Gases medicinales."
     ]
   ],
   "respiratorias": [
@@ -593083,6 +595453,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "rehalas": [
@@ -594397,6 +596773,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-16",
       "Artículo 16. Convenios de colaboración con Comunidades "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "redistributivas": [
@@ -595171,6 +597553,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Prórroga de las medidas de protección por d"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "responsiva": [
@@ -598687,6 +601075,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "reenvase": [
@@ -599555,6 +601949,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "reutilizan": [
@@ -600111,6 +602511,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-46",
       "Artículo 46. Comité Sancionador Antidopaje."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-41",
+      "Artículo 41. Provisión de cargos vacantes."
     ]
   ],
   "reelegida": [
@@ -600453,6 +602859,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-30",
       "Artículo 30. Competencias de otros mandos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-90",
+      "Artículo 90. Sanciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-99",
+      "Artículo 99. Supuestos de cancelación."
     ]
   ],
   "reprobacion": [
@@ -600557,6 +602975,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "realojamiento": [
@@ -600915,6 +603339,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-64",
       "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "reformado": [
@@ -601527,6 +603957,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-16",
       "Artículo 16. Comunicación a la AMCESFI."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "reelija": [
@@ -601901,6 +604337,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-7",
+      "Artículo 7. Medicamentos legalmente reconocidos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "resumira": [
@@ -601933,6 +604381,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-42",
       "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantías de información."
     ]
   ],
   "responsabiliza": [
@@ -602151,6 +604605,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-61",
+      "Artículo 61. Garantías de asunción de responsabilidades"
     ]
   ],
   "recetar": [
@@ -602159,6 +604619,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-79",
       "Artículo 79. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-77",
+      "Artículo 77. La receta médica y la prescripción hospita"
     ]
   ],
   "redundando": [
@@ -602173,6 +604639,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97-ter",
+      "Artículo 97 ter. Fomento de la competencia y la competi"
     ]
   ],
   "reivindicaciones": [
@@ -602553,6 +605025,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-96",
       "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "reexamen": [
@@ -602691,6 +605175,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-38",
       "Artículo 38. Posiciones de las partes."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title2",
+      "art-6",
+      "Artículo 6. Prácticas externas."
     ]
   ],
   "reclamarlo": [
@@ -603569,6 +606059,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. Primera remisión de datos y su actualizaci"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas comunes a la remisión de datos y a s"
     ]
   ],
   "recocido": [
@@ -603789,6 +606285,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Publicidad de la información legalmente re"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
     ]
   ],
   "resolutor": [
@@ -607995,6 +610509,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-34",
       "Artículo 34. Convocatoria electoral."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
     ]
   ],
   "revisasen": [
@@ -608245,6 +610765,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-19",
+      "Artículo 19. Remuneración de la Gestora."
     ]
   ],
   "retribuya": [
@@ -608325,6 +610851,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-58",
       "Artículo 58. Efectos de la expulsión y devolución."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "respon": [
@@ -609611,6 +612143,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
     ]
   ],
   "rejilla": [
@@ -610047,6 +612585,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Sistemas colectivos de responsabilidad ampl"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "reos": [
@@ -612063,6 +614607,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-149",
       "Artículo 149. Competencias de la autoridad de emisión e"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-13",
+      "Artículo 13. Certificado de seguridad radioeléctrica."
     ]
   ],
   "replicarle": [
@@ -612773,6 +615323,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "recortar": [
@@ -612951,6 +615507,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparto competencial."
     ]
   ],
   "redactan": [
@@ -613923,6 +616485,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto."
     ]
   ],
   "resellado": [
@@ -614161,6 +616729,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Requisitos para obtener fecha de presentac"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "renunciadas": [
@@ -615627,6 +618201,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "respetarlas": [
@@ -616337,6 +618923,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 23/1992, de 30 de j"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rellenables": [
@@ -616397,6 +618989,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos de la autorización de residencia te"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-10",
+      "Artículo 10. Derecho a residir con carácter permanente."
     ]
   ],
   "reincorporaciones": [
@@ -617195,6 +619793,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
     ]
   ],
   "reflujo": [
@@ -617901,6 +620517,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-27",
       "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
     ]
   ],
   "retribuyendose": [
@@ -618299,6 +620921,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-68",
       "Artículo 68. Ejercicio de la recuperación de la posesió"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
     ]
   ],
   "reversorio": [
@@ -618505,6 +621133,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-17",
       "Artículo 17. Regatas internacionales."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-61",
+      "Artículo 61. Embarcaciones dedicadas a regatas náuticas"
     ]
   ],
   "remontarse": [
@@ -618665,6 +621305,244 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Apoyo organizativo."
+    ]
+  ],
+  "reformaran": [
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "resbalamiento": [
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-4",
+      "Artículo 4. Espacios situados a nivel."
+    ]
+  ],
+  "reurbanizaran": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto."
+    ]
+  ],
+  "resbalamientos": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ]
+  ],
+  "resaltes": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-14",
+      "Artículo 14. Urbanización de frentes de parcela."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-17",
+      "Artículo 17. Obras e intervenciones en la vía pública."
+    ]
+  ],
+  "relegando": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
+    ]
+  ],
+  "redbios": [
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
+    ]
+  ],
+  "redondeos": [
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ]
+  ],
+  "reproduciendo": [
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
+    ]
+  ],
+  "repartimiento": [
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
+    ]
+  ],
+  "retrotrayendolas": [
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
+    ]
+  ],
+  "renegociaciones": [
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
+    ]
+  ],
+  "retransmite": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "retransmiten": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "rectificadores": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ]
+  ],
+  "respondedor": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-56",
+      "Artículo 56. Zona de navegación 1."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ]
+  ],
+  "regletas": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ]
+  ],
+  "realinear": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "residencie": [
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Pleno."
+    ]
+  ],
+  "recubriran": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ]
 };

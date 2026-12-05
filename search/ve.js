@@ -15535,6 +15535,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "verificado": [
@@ -24721,6 +24727,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "venian": [
@@ -28561,6 +28573,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Límite presupuestario de endeudamiento del "
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "veintidos": [
@@ -34805,6 +34829,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-14",
       "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "veintisiete": [
@@ -35551,6 +35587,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "veintiseis": [
@@ -37981,6 +38023,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de menores y otras medidas de a"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "vela": [
@@ -38631,6 +38685,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Del Presidente."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "version": [
@@ -40159,6 +40219,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-26",
       "Artículo 26. Contaminación transfronteriza."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "vegueria": [
@@ -41331,6 +41397,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-19",
       "Artículo 19. Empresas de servicios energéticos."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ],
   "vendedor": [
@@ -43069,6 +43141,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-31",
       "Artículo 31. Participación en el mercado."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
     ]
   ],
   "verdadera": [
@@ -43841,6 +43925,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "veran": [
@@ -44155,6 +44245,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Cumplimiento de los compromisos asumidos po"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-5",
+      "Artículo 5. Inicio del procedimiento."
     ]
   ],
   "venido": [
@@ -45239,6 +45335,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-33",
+      "Artículo 33. Ejercicio de la potestad jurisdiccional."
     ]
   ],
   "vendedores": [
@@ -48447,6 +48549,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-4",
+      "Artículo 4. Espacios situados a nivel."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-11",
+      "Artículo 11. Accesibilidad en los itinerarios peatonale"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-7",
+      "Artículo 7. Polarización de las emisiones."
     ]
   ],
   "verbalmente": [
@@ -50001,6 +50145,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistemas individuales de responsabilidad am"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-40",
+      "Artículo 40. Ejercicio de los cargos."
     ]
   ],
   "verificables": [
@@ -51027,6 +51177,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "velarse": [
@@ -58729,6 +58891,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-2-2",
       "Artículo 2. Mercados de referencia."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "vertederos": [
@@ -59945,6 +60113,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "veintiocho": [
@@ -60757,6 +60931,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "verosimilitud": [
@@ -62339,6 +62519,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-26",
       "Artículo 26. Concesión de incentivos regionales."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-2",
+      "Artículo 2. Aplicación a miembros de la familia del ciu"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
     ]
   ],
   "venza": [
@@ -63639,6 +63837,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-110",
+      "Artículo 110. Ventanilla única."
     ]
   ],
   "vertebracion": [
@@ -64663,6 +64867,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-7",
+      "Artículo 7. Subdelegado de Defensa."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
     ]
   ],
   "verdadero": [
@@ -65257,6 +65473,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "vendida": [
@@ -65885,6 +66107,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-25",
       "Artículo 25. Precios máximos de venta."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
     ]
   ],
   "vegetacion": [
@@ -66265,6 +66505,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes de calidad de servicio."
     ]
   ],
   "verter": [
@@ -67581,6 +67839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación de los sistemas de refrigerac"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "ven": [
@@ -68695,6 +68959,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "ventanas": [
@@ -71307,6 +71583,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-23",
       "Artículo 23. Normas para la valoración de puertos comer"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "venideras": [
@@ -71937,6 +72225,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-87",
+      "Artículo 87. Garantías de trazabilidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "venteada": [
@@ -73423,6 +73729,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-175",
       "Artículo 175. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-41",
+      "Artículo 41. Exenciones."
     ]
   ],
   "verificase": [
@@ -75353,6 +75665,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "veterinarias": [
@@ -76383,6 +76701,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-5-3",
       "Artículo 5. Situación del almacenamiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "ventilarlos": [
@@ -76499,6 +76823,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-72",
       "Artículo 72. Sistema de Información Contable."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
     ]
   ],
   "verificadora": [
@@ -78039,6 +78375,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-83",
       "Artículo 83. Fomento de la actividad investigadora del "
+    ]
+  ],
+  "ventajosos": [
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ]
 };

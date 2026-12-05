@@ -2681,6 +2681,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-30",
       "Artículo 30. Ayudas para la conservación del patrimonio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-46",
+      "Artículo 46. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "duplicidad": [
@@ -4617,6 +4647,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-17",
       "Artículo 17. Disposiciones generales sobre la campaña e"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
     ]
   ],
   "duradero": [
@@ -5839,6 +5875,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-23",
       "Artículo 23. Procedimiento para solicitar el canje de l"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "duda": [
@@ -6423,6 +6483,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-10",
       "Artículo 10. Subsanación y mejora."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-7",
+      "Artículo 7. Medicamentos legalmente reconocidos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "duren": [
@@ -8483,6 +8561,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Restitución material."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripciones funcionales."
     ]
   ],
   "duodecimo": [
@@ -8659,6 +8767,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "duraran": [
@@ -9797,6 +9911,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Logro de los objetivos ambientales."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "dudar": [
@@ -11827,6 +11947,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "dunares": [
@@ -11941,6 +12073,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-11",
       "Artículo 11. Planes y programas de producción cartográf"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "duros": [
@@ -12556,6 +12700,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
     ],
     [
       "BOE-A-2010-6044",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-4",
+      "Artículo 4. Trámites que pueden ser realizados con el D"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2006-20846",
       "title2",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"

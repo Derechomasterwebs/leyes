@@ -14187,6 +14187,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "ecv": [
@@ -14511,6 +14517,72 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas para fomentar un uso eficiente y s"
+    ]
+  ],
+  "ecos": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ]
+  ],
+  "ecosonda": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-39",
+      "Artículo 39. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-48",
+      "Artículo 48. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-63",
+      "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-67",
+      "Artículo 67. Otros equipos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ]
+  ],
+  "ecosondas": [
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ]
 };

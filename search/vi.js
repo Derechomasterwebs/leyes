@@ -23323,6 +23323,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "virtual": [
@@ -24775,6 +24781,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-26",
       "Artículo 26. Infraestructura Nacional de Información Ge"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "viabilidad": [
@@ -26797,6 +26809,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-2",
+      "Artículo 2. Aplicación a miembros de la familia del ciu"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Entrada y residencia de otros familiare"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos."
     ]
   ],
   "viceversa": [
@@ -27333,6 +27363,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Discriminación horaria."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-18",
+      "Artículo 18. Exclusividad de datos."
     ]
   ],
   "vinculos": [
@@ -32759,6 +32807,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-87",
       "Artículo 87. Adscripción temporal de especialistas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-25",
+      "Artículo 25. Pérdida."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejercicio profesional ilegal o clandestino"
     ]
   ],
   "vigesimoquinta": [
@@ -37647,6 +37707,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Presidente del Patronato."
     ]
   ],
   "vinculo": [
@@ -40125,6 +40191,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-34",
       "Artículo 34. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
     ]
   ],
   "vigilara": [
@@ -40951,6 +41023,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-43",
       "Artículo 43. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de menores y otras medidas de a"
     ]
   ],
   "videoconferencia": [
@@ -46373,6 +46457,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "vicepresidencia": [
@@ -52009,6 +52099,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-4",
+      "Artículo 4. Entrada."
     ]
   ],
   "viniese": [
@@ -53081,6 +53177,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "viarias": [
@@ -54485,6 +54593,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-46",
       "Artículo 46. Régimen de sustitución de los cargos direc"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-53",
+      "Artículo 53. Sustituciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "visado": [
@@ -55745,6 +55865,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "viaductos": [
@@ -59239,6 +59371,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores asociados y visitantes."
     ]
   ],
   "visuales": [
@@ -59613,6 +59757,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-7",
+      "Artículo 7. Información y señalización."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "vistos": [
@@ -62037,6 +62193,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-84",
+      "Artículo 84. Oficinas de farmacia."
     ]
   ],
   "viajen": [
@@ -64517,6 +64685,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-36",
       "Artículo 36. Tarifas y primas para instalaciones de la "
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-2",
+      "Artículo 2. Participación en el Fondo para Inversiones "
     ]
   ],
   "vinculaciones": [
@@ -65363,6 +65543,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Servicios de transporte especial."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
     ]
   ],
   "violentos": [
@@ -66815,6 +67001,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "viario": [
@@ -67691,6 +67883,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-87",
       "Artículo 87. Seguimiento de los planes hidrológicos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantías de información."
     ]
   ],
   "vicesecretaria": [
@@ -68089,6 +68311,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de la Presidencia del Go"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
     ]
   ],
   "vitales": [
@@ -69005,6 +69233,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "viera": [
@@ -69463,6 +69697,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición de la Comisión Técnica."
+    ],
+    [
+      "BOE-A-2006-15575",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Pleno de la Comisión."
     ]
   ],
   "vicerrectoras": [
@@ -69477,6 +69729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-50",
       "Artículo 50. El Rector o la Rectora y su Equipo de Gobi"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "vicerrectores": [
@@ -69497,6 +69755,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "vicerrectorias": [
@@ -69543,6 +69807,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "vierte": [
@@ -69837,6 +70113,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "vitalicio": [
@@ -70533,6 +70815,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-22",
       "Artículo 22. De las actas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "viernes": [
@@ -71829,6 +72117,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-108",
       "Artículo 108. Homologación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
     ]
   ],
   "vispera": [
@@ -72025,6 +72325,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-30",
       "Artículo 30. Instrumentos de medida."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "vientos": [
@@ -76789,6 +77107,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-34",
       "Artículo 34. Concierto con profesional de la Abogacía e"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "viceconsejeria": [
@@ -80599,6 +80923,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-18",
       "Artículo 18. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
     ]
   ],
   "viib": [
@@ -81747,6 +82077,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "vistiendo": [
@@ -81977,6 +82313,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "viola": [
@@ -82003,6 +82345,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
     ]
   ],
   "viceconsejero": [
@@ -82875,6 +83223,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
     ]
   ],
   "vicedecanos": [
@@ -83131,6 +83485,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-42",
       "Artículo 42. La Comisión de Asuntos Deontológicos y Dis"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
     ]
   ],
   "vigesimosexta": [
@@ -83795,6 +84155,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-29",
       "Artículo 29. Vicetesorería."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
     ]
   ],
   "vison": [
@@ -84015,6 +84381,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-46",
       "Artículo 46. Régimen de sustitución de los cargos direc"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "vitral": [
@@ -84415,6 +84787,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "villarreal": [
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ]
+  ],
+  "vitreus": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "vitrificados": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

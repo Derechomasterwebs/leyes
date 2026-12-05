@@ -34851,6 +34851,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-quinto-la-conversion-de-deuda",
+      "Artículo quinto. La conversión de deuda."
     ]
   ],
   "tendones": [
@@ -40037,6 +40043,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividades comerciales en la vía pública."
     ]
   ],
   "telematico": [
@@ -40825,6 +40837,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Comunicación de movimientos de ganado por l"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento telemático de remisión de la "
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento registral."
     ]
   ],
   "temporalidad": [
@@ -51503,6 +51527,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-99",
+      "Artículo 99. Supuestos de cancelación."
     ]
   ],
   "temas": [
@@ -53549,6 +53579,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los beneficiarios."
     ]
   ],
   "testigo": [
@@ -54319,6 +54355,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-44",
       "Artículo 44. Procedimiento Sancionador."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "tenerla": [
@@ -58651,6 +58693,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-73",
+      "Artículo 73. Exportaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "termales": [
@@ -63443,6 +63515,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "tenerse": [
@@ -64769,6 +64847,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio de la actividad del agente de seg"
+    ],
+    [
+      "BOE-A-2007-8351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento telemático de remisión de la "
     ]
   ],
   "telematicamente": [
@@ -65299,6 +65389,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. El Registro Central de Cartografía."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro."
     ]
   ],
   "tendencia": [
@@ -68133,6 +68235,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-48",
       "Artículo 48. Resolución de conflictos entre operadores "
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "telefono": [
@@ -71343,6 +71451,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-87",
       "Artículo 87. Transporte en el interior del depósito."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen general de los debates."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
     ]
   ],
   "tenedores": [
@@ -73889,6 +74009,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-54",
       "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-18",
+      "Artículo 18. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "telex": [
@@ -74151,6 +74337,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-3",
+      "Artículo 3. Controles oficiales."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-5",
+      "Artículo 5. Potestad sancionadora."
     ]
   ],
   "tema": [
@@ -76607,6 +76811,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones del Tesorero."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-39",
+      "Artículo 39. Elección de cargos de la Junta de Gobierno"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-48",
+      "Artículo 48. El Presidente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-51",
+      "Artículo 51. El Tesorero."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-52",
+      "Artículo 52. El Interventor-Contador."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "terdecies": [
@@ -76711,6 +76945,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-529-ter-2",
       "Artículo 529 terdecies. Comisiones del consejo de admin"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación del capítulo."
     ]
   ],
   "telefonos": [
@@ -76977,6 +77217,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "teleasistencia": [
@@ -77663,6 +77909,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "temperatura": [
@@ -79301,6 +79553,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-11",
+      "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "teu": [
@@ -79905,6 +80175,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-12",
+      "Artículo 12. Solicitud de certificado."
     ]
   ],
   "templo": [
@@ -81303,6 +81579,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación del Centro Documental de la Memori"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "temporero": [
@@ -81787,6 +82069,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Derechos del niño."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "testamentaria": [
@@ -82759,6 +83047,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Convocatoria, selección y nombramiento."
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Científico."
     ]
   ],
   "teniente": [
@@ -85115,6 +85409,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tendencial": [
@@ -86281,6 +86581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
     ]
   ],
   "tensiones": [
@@ -86547,6 +86853,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-29",
       "Artículo 29. Régimen de energía reactiva."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "tenedora": [
@@ -88327,6 +88639,66 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-4",
+      "Artículo 4. Comité de designación de centros, servicios"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de los centros, servicios o un"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85",
+      "Artículo 85. Prescripción de medicamentos y productos s"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Criterios fundamentales de inclusión e"
     ]
   ],
   "telefonico": [
@@ -88779,6 +89151,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "temeraria": [
@@ -89497,6 +89875,96 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-20",
+      "Artículo 20. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-40",
+      "Artículo 40. Ensayos clínicos con medicamentos de uso v"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-75",
+      "Artículo 75. Garantías de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis. Sistemas de información para apoyo a l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-91",
+      "Artículo 91. Revisión del precio."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94",
+      "Artículo 94. Obligaciones de los pacientes."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "terrazas": [
@@ -89619,6 +90087,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividades comerciales en la vía pública."
     ]
   ],
   "terraplenes": [
@@ -89821,6 +90295,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "tendria": [
@@ -90723,6 +91209,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "termotratamientos": [
@@ -92199,6 +92691,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-105",
+      "Artículo 105. Solicitud previa al ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-106",
+      "Artículo 106. Acción de cesación."
     ]
   ],
   "testimoniarlos": [
@@ -94183,6 +94687,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligación de conservar datos."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "telegestion": [
@@ -95865,6 +96375,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-30",
       "Artículo 30. Limitaciones a la investigación con los em"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-35",
+      "Artículo 35. Causas de denegación, suspensión o revocac"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-75",
+      "Artículo 75. Garantías de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-81",
+      "Artículo 81. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-84",
+      "Artículo 84. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-86",
+      "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89-bis",
+      "Artículo 89 bis. Criterios fundamentales de inclusión e"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "teorias": [
@@ -97515,6 +98091,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de menores y otras medidas de a"
     ]
   ],
   "terapias": [
@@ -97685,6 +98273,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-18",
+      "Artículo 18. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-95",
+      "Artículo 95. Valoración de la prescripción."
     ]
   ],
   "tecnologos": [
@@ -98879,6 +99479,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tejados": [
@@ -99671,6 +100277,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "tenazas": [
@@ -100411,6 +101029,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-39",
       "Artículo 39. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-52",
+      "Artículo 52. Gases medicinales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-109",
+      "Artículo 109. Exenciones."
     ]
   ],
   "terremoto": [
@@ -101727,6 +102369,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "termoluminiscencia": [
@@ -102709,6 +103357,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "terapeuticamente": [
@@ -102735,6 +103395,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-67",
       "Artículo 67. Suspensión y revocación de la calificación"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
     ]
   ],
   "terrario": [
@@ -102761,6 +103427,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Procedimiento de registro simplificado."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
     ]
   ],
   "terneros": [
@@ -103211,6 +103889,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title26",
       "art-7-9",
       "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "testada": [
@@ -104837,6 +105521,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-38",
+      "Artículo 38. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "tempestivamente": [
@@ -105177,6 +105879,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ]
+  ],
+  "terrena": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ]
+  ],
+  "teflon": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ]
 };

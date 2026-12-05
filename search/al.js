@@ -17049,6 +17049,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-3",
+      "Artículo 3. Edificios accesibles."
     ]
   ],
   "alimenticias": [
@@ -17395,6 +17401,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "almacen": [
@@ -23235,6 +23247,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mantenimiento a título personal del derecho"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-103",
+      "Artículo 103. Recurso de alzada."
     ]
   ],
   "alegado": [
@@ -27067,6 +27091,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-87",
       "Artículo 87. Seguimiento de los planes hidrológicos."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-105",
+      "Artículo 105. Solicitud previa al ejercicio de la acció"
     ]
   ],
   "alegada": [
@@ -28791,6 +28827,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-59",
       "Artículo 59. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "alertas": [
@@ -29231,6 +29273,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripciones funcionales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-70",
+      "Artículo 70. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis. Sistemas de información para apoyo a l"
     ]
   ],
   "alteren": [
@@ -30043,6 +30127,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Realización de obras o modificaciones marít"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Resolución."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "alcanzados": [
@@ -30765,6 +30861,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-6",
+      "Artículo 6. El ejercicio del poder de dirección de los "
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-17",
+      "Artículo 17. Promoción profesional y económica."
     ]
   ],
   "alcanzarse": [
@@ -31379,6 +31493,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-36",
       "Artículo 36. Plazos para alcanzar los objetivos medioam"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "alterara": [
@@ -31771,6 +31891,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos."
     ]
   ],
   "alegar": [
@@ -32927,6 +33053,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Defensa de la libre competencia."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "alzada": [
@@ -34551,6 +34683,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-44",
       "Artículo 44. Objeto."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "almacenaran": [
@@ -34805,6 +34949,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "almacenados": [
@@ -42267,6 +42417,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
     ]
   ],
   "alcaldesa": [
@@ -47891,6 +48053,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "alzado": [
@@ -48661,6 +48829,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "alterando": [
@@ -50613,6 +50787,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-26",
       "Artículo 26. Viviendas protegidas para arrendamiento co"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-2",
+      "Artículo 2. Revisión de tarifas y precios regulados."
     ]
   ],
   "alcanzasen": [
@@ -52479,6 +52659,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-26",
       "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "alojamiento": [
@@ -56981,6 +57167,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "alambron": [
@@ -58541,6 +58733,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ingredientes y criterios de pureza."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "alhajas": [
@@ -60331,6 +60529,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-55",
+      "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "alumno": [
@@ -64437,6 +64653,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Declaración de modificación y baja de inst"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "alcaldias": [
@@ -65419,6 +65653,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "alcantarillado": [
@@ -68147,6 +68399,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "almacenada": [
@@ -69529,6 +69793,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "almagro": [
@@ -70821,6 +71091,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios adicionales para las partículas P"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "almacenarse": [
@@ -72139,6 +72415,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-54",
       "Artículo 54. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-29",
+      "Artículo 29. Comunicación de incompatibilidades y recur"
     ]
   ],
   "alegaren": [
@@ -72569,6 +72851,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-11-3",
       "Artículo 11. Protección contra la corrupción."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "alienables": [
@@ -72745,6 +73033,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-108",
       "Artículo 108. Información sobre la calidad de servicio."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "almacenando": [
@@ -74661,6 +74955,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "alteradores": [
@@ -76731,6 +77037,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "alfabetizacion": [
@@ -77069,6 +77381,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "alfabetico": [
@@ -77275,6 +77605,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Estructura de la sección segunda."
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura de la CNAE-2009."
     ]
   ],
   "albacea": [
@@ -78917,6 +79253,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "alimentada": [
@@ -80275,6 +80617,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "alergenos": [
@@ -80331,6 +80679,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-31-quater",
       "Artículo 31 quater. Procedimiento de registro simplific"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-45",
+      "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "albaran": [
@@ -81395,6 +81761,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-25",
+      "Artículo 25. Pérdida."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "alternar": [
@@ -81553,6 +81931,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title3",
+      "art-4-2",
+      "Artículo 4. Emplazamientos."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-7-2",
+      "Artículo 7. Instalaciones de seguridad."
     ]
   ],
   "alba": [
@@ -82721,6 +83111,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Delimitación de zonas de servidumbre acústi"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "ala": [
@@ -83051,6 +83447,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las embarcaciones de pesca"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alinado": [
@@ -85391,6 +85793,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Marco estratégico de seguridad de las redes"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "alentar": [
@@ -85529,6 +85943,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-84",
       "Artículo 84. Señalización."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
     ]
   ],
   "alojaran": [
@@ -87353,6 +87773,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "almeriense": [
@@ -87837,6 +88263,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-45",
       "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
     ]
   ],
   "alelado": [
@@ -87999,6 +88443,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
     ]
   ],
   "altruistas": [
@@ -88025,12 +88475,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-23",
       "Artículo 23. Importación y exportación de células y tej"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
     ]
   ],
   "alogenicas": [
     [
       "BOE-A-2015-8343",
       "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
     ]
@@ -88215,6 +88677,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Renovación de la prórroga sobre excepcione"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "almanaque": [
@@ -88237,6 +88705,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "alcoholimetros": [
@@ -89143,6 +89617,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-21",
       "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-55",
+      "Artículo 55. Funcionamiento de la Junta de Gobierno."
     ]
   ],
   "alholva": [
@@ -89479,6 +89959,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "alopatica": [
@@ -90479,6 +90965,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "alcalis": [
@@ -90487,6 +90979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "alogenica": [
@@ -90697,6 +91195,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "alternandose": [
@@ -90991,6 +91495,44 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "alcorque": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ]
+  ],
+  "alcornoques": [
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ]
+  ],
+  "alcanar": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
+    ]
+  ],
+  "alerones": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ]
 };

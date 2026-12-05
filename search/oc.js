@@ -6961,6 +6961,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
     ]
   ],
   "ocasione": [
@@ -7773,6 +7779,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-62",
       "Artículo 62. Fondo de Garantía del Pago de Alimentos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-89",
+      "Artículo 89. Faltas leves."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-14",
+      "Artículo 14. Accidentes."
     ]
   ],
   "ocupabilidad": [
@@ -15191,6 +15209,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-44",
       "Artículo 44. Actualización y revisión de tarifas, prima"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "octavo": [
@@ -18795,6 +18819,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
     ]
   ],
   "ocurridas": [
@@ -18911,6 +18941,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "ocasiono": [
@@ -23357,6 +23393,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
     ]
   ],
   "octiesdecies": [
@@ -25043,6 +25085,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
     ]
   ],
   "ocasionadas": [
@@ -25881,6 +25929,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución del órgano de representación "
     ]
   ],
   "ocurridos": [
@@ -27395,6 +27449,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-52",
       "Artículo 52. Deber de cooperación de los solicitantes d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "ocasionara": [
@@ -28233,6 +28293,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "oceanica": [
@@ -29067,6 +29139,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Órganos de apoyo."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "ocupo": [
@@ -29365,6 +29449,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-30",
       "Artículo 30. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "ocasionaran": [
@@ -29843,6 +29933,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-15",
       "Artículo 15. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "oculto": [

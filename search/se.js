@@ -32733,6 +32733,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. El Sistema Nacional de Empleo."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación social."
     ]
   ],
   "sexies": [
@@ -47167,6 +47173,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2007-8351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "servidores": [
@@ -51847,6 +51859,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-22",
       "Artículo 22. Junta de Participación de los Consejos Esc"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "serie": [
@@ -55937,6 +55955,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-5",
+      "Artículo 5. Personal en régimen de dedicación a tiempo "
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores asociados y visitantes."
     ]
   ],
   "semestral": [
@@ -56815,6 +56845,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-7",
+      "Artículo 7. Comprobaciones e inspecciones de la Comisió"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-bis",
+      "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "seria": [
@@ -57273,6 +57327,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-50",
       "Artículo 50. Penalización por incumplimiento del rendim"
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros, servicios y unidades de referencia"
     ]
   ],
   "sesgos": [
@@ -60055,6 +60115,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter de la Orden de las Artes y las Let"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-10",
+      "Articulo 10. Tratamiento de los Presidentes de los Cole"
     ]
   ],
   "seriamente": [
@@ -60165,6 +60231,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title15",
       "art-540",
       "Artículo 540. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-11",
+      "Artículo 11. Oferta de canales."
     ]
   ],
   "senalen": [
@@ -61879,6 +61951,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-21",
       "Artículo 21. Inspecciones periódicas de las líneas."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-2",
+      "Artículo 2. Puesta en fuera de servicio."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "secreto": [
@@ -63949,6 +64033,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-42",
       "Artículo 42. Tratamiento de la información confidencial"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-7",
+      "Artículo 7. Medicamentos legalmente reconocidos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "setecientos": [
@@ -64029,6 +64131,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Prolongación de efectos de la incapacidad t"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "serlo": [
@@ -65575,6 +65683,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-44",
       "Artículo 44. Información, pruebas y comparecencias."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-43",
+      "Artículo 43. Votaciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-91",
+      "Artículo 91. Competencia."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-99",
+      "Artículo 99. Supuestos de cancelación."
     ]
   ],
   "senale": [
@@ -77279,6 +77405,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93-bis",
+      "Artículo 93 bis. Sistema de precios seleccionados."
     ]
   ],
   "serle": [
@@ -78109,6 +78241,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-14",
+      "Artículo 14. Exclusión de socios profesionales."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
     ]
   ],
   "seleccionan": [
@@ -79441,6 +79585,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-13",
+      "Artículo 13. Separación de socios profesionales."
     ]
   ],
   "separase": [
@@ -80821,6 +80971,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18",
       "Artículo 18. Ayudas visuales y sistemas eléctricos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-16",
+      "Artículo 16. Aparcamiento y elementos de control y prot"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "senalizada": [
@@ -84737,6 +84899,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "selectivos": [
@@ -88551,6 +88719,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios marco para garantizar tiempos máx"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94",
+      "Artículo 94. Obligaciones de los pacientes."
     ]
   ],
   "sensorial": [
@@ -89105,6 +89285,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Preparadores laborales."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-7",
+      "Artículo 7. Información y señalización."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación e incentivos a la cont"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "sensibilidad": [
@@ -89727,6 +89925,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-37",
       "Artículo 37. Objetivos medioambientales menos rigurosos"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "serian": [
@@ -92679,6 +92883,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-63",
       "Artículo 63. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title3",
+      "art-10",
+      "Artículo 10. Funcionamiento de la Comisión Técnica."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
     ]
   ],
   "sensibles": [
@@ -98551,6 +98767,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-76",
+      "Artículo 76. Convocatoria y finalidad."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-15",
+      "Artículo 15. Normas aplicables a la solución del litigi"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-sexto-mecanismos-para-la-aplicacion-efectiva-de-los",
+      "Artículo sexto. Mecanismos para la aplicación efectiva "
     ]
   ],
   "secuencia": [
@@ -99599,6 +99833,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-31",
       "Artículo 31. Ayudas para la participación en festivales"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-quinto-la-conversion-de-deuda",
+      "Artículo quinto. La conversión de deuda."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-93-bis",
+      "Artículo 93 bis. Sistema de precios seleccionados."
     ]
   ],
   "segundas": [
@@ -103705,6 +103951,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-6",
+      "Artículo 6. Utilización accesible."
     ]
   ],
   "semovientes": [
@@ -104441,6 +104693,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al público."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "separador": [
@@ -104697,6 +104955,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-12",
       "Artículo 12. Clasificación anual y estado de la calidad"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "selladas": [
@@ -106275,6 +106557,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Efectos de la solicitud y de la proposició"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de colegiación."
     ]
   ],
   "seminaristas": [
@@ -106553,6 +106841,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-6",
+      "Artículo 6. Remisión de datos por las entidades asegura"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title6",
+      "art-17",
+      "Artículo 17. Comunicación de incidencias a la Dirección"
     ]
   ],
   "sentaran": [
@@ -107935,6 +108235,54 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-23",
       "Artículo 23. Infraestructuras, equipamientos y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-5",
+      "Artículo 5. Identidades del Sistema Mundial de Socorro "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-57",
+      "Artículo 57. Zona de navegación 2."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-58",
+      "Artículo 58. Zona de navegación 3."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-62",
+      "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "senalandose": [
@@ -108459,6 +108807,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-59",
       "Artículo 59. Requisitos generales."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-7",
+      "Artículo 7. Información y señalización."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "sendos": [
@@ -112575,6 +112941,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-6",
+      "Artículo 6. Incremento anual de la dotación del Fondo p"
     ]
   ],
   "securities": [
@@ -117357,6 +117729,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Vehículos con dispositivo de limitación de "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
     ]
   ],
   "semiurbanas": [
@@ -117703,6 +118081,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas de promoción de la competencia."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "severos": [
@@ -118477,6 +118861,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-16",
       "Artículo 16. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura del registro."
     ]
   ],
   "sectorizado": [
@@ -118617,6 +119007,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-23",
       "Artículo 23. Actuaciones generales ante incidencias."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
     ]
   ],
   "septicas": [
@@ -121409,6 +121805,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-11",
       "Artículo 11. Inventarios y proyecciones nacionales de e"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "sentida": [
@@ -124165,6 +124567,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "sentarse": [
@@ -124377,6 +124785,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
     ]
   ],
   "senaladamente": [
@@ -125245,6 +125665,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "semi": [
@@ -125389,6 +125815,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "semiautomatico": [
@@ -127405,6 +127837,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
     ]
   ],
   "secuenciacio": [
@@ -128591,6 +129029,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title3",
+      "art-7",
+      "Artículo 7. Evaluación."
     ]
   ],
   "senalarle": [
@@ -129963,6 +130407,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title20",
       "art-435",
       "Artículo 435."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-91",
+      "Artículo 91. Competencia."
     ]
   ],
   "semidirecto": [
@@ -131587,6 +132037,60 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ]
+  ],
+  "sequilla": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
+    ]
+  ],
+  "setsi": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-14",
+      "Artículo 14. Normativa reguladora."
+    ]
+  ],
+  "seccionados": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "seccionaran": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "secrafonia": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "secaran": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ]
 };

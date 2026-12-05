@@ -9037,6 +9037,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-24",
       "Artículo 24. Primera remisión de datos y su actualizaci"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas comunes a la remisión de datos y a s"
     ]
   ],
   "fraccionarse": [
@@ -9825,6 +9831,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-16",
       "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "franceses": [
@@ -10695,6 +10707,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-35",
       "Artículo 35. Tarifas, y primas para instalaciones de la"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-70",
+      "Artículo 70. Exigencias de funcionamiento."
     ]
   ],
   "fronteriza": [
@@ -14463,6 +14481,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-22",
       "Artículo 22. Procedimiento de inscripción de las Delimi"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Entrada y residencia de otros familiare"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-4",
+      "Artículo 4. Entrada."
     ]
   ],
   "fronterizo": [
@@ -14669,6 +14699,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Transmisión electrónica de datos."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-4",
+      "Artículo 4. Entrada."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-5",
+      "Artículo 5. Salida."
     ]
   ],
   "fraudulentamente": [
@@ -15587,6 +15629,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title3",
+      "art-9",
+      "Artículo 9. Distintivo de adhesión al sistema arbitral."
     ]
   ],
   "fraccionados": [
@@ -16309,6 +16357,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-12",
+      "Artículo 12. Cotizaciones de las empresas al fondo temp"
     ]
   ],
   "frustrado": [
@@ -19639,6 +19693,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-64",
       "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "fruto": [
@@ -21673,6 +21733,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3-10",
       "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
     ]
   ],
   "fraccionandose": [
@@ -21767,6 +21833,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-32",
       "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "fringilidas": [
@@ -21989,6 +22061,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title26",
       "art-7-9",
       "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "frescura": [
@@ -22569,6 +22647,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title22",
       "art-39-3",
       "Artículo 39. Limitaciones para aprovechamientos mineros"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-14",
+      "Artículo 14. Urbanización de frentes de parcela."
     ]
   ],
   "freatica": [
@@ -23981,6 +24065,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ]
+  ],
+  "frene": [
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-tercero-principios-rectores-de-la-politica-espanola",
+      "Artículo tercero. Principios rectores de la política es"
     ]
   ]
 };

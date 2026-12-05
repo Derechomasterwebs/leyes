@@ -294,5 +294,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-6",
       "Artículo 6. Corte de hojas y numeración de cartografía "
     ]
+  ],
+  "mtp": [
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
+    ]
   ]
 };

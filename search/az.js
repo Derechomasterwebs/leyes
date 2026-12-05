@@ -255,6 +255,42 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-48",
       "Artículo 48. Objeto, requisitos y dotación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-12",
+      "Artículo 12. Cotizaciones de las empresas al fondo temp"
     ]
   ],
   "azar": [
@@ -1839,6 +1875,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "azulejos": [
@@ -1871,6 +1913,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "azud": [
@@ -2093,6 +2141,30 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-107",
       "Artículo 107. Periodos de pago y anticipos."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayuda a la diversificación."
     ]
   ],
   "azarbe": [
@@ -2247,6 +2319,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-55",
       "Artículo 55. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de control."
     ]
   ],
   "azucarada": [
@@ -2275,6 +2353,14 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ]
+  ],
+  "azimut": [
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ]
 };

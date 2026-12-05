@@ -15203,6 +15203,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificaciones de crédito por reprogramaci"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de funcionamiento de la comisión ne"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-41",
+      "Artículo 41. Aplicación de las disposiciones subsidiari"
     ]
   ],
   "afiliado": [
@@ -16981,6 +16999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-112",
       "Artículo 112. Convocatoria."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "afronta": [
@@ -17563,6 +17587,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-50",
+      "Artículo 50. El Secretario."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas relativas a la"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito de actuación de los dos Fondos."
     ]
   ],
   "afectaran": [
@@ -18183,6 +18225,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-44",
       "Artículo 44. Actualización y revisión de tarifas, prima"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-11",
+      "Artículo 11. Tarjeta de residencia permanente para miem"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del órgano de representación "
     ]
   ],
   "afectiva": [
@@ -21425,6 +21485,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "aficion": [
@@ -22407,6 +22473,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-70",
       "Artículo 70. Modificaciones materiales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94",
+      "Artículo 94. Obligaciones de los pacientes."
     ]
   ],
   "afectarla": [
@@ -22713,6 +22791,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-25",
       "Artículo 25. Autorización de operaciones de endeudamien"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
     ]
   ],
   "afirmativas": [
@@ -22837,6 +22921,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Habilitación a CESCE para que pueda instrum"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión operativa de las empresas objeto d"
     ]
   ],
   "afirma": [
@@ -23357,6 +23447,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-105",
+      "Artículo 105. Solicitud previa al ejercicio de la acció"
     ]
   ],
   "afianzar": [
@@ -25331,6 +25427,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "afd612": [
@@ -25739,6 +25841,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
     ]
   ],
   "afilarse": [
@@ -25901,6 +26009,20 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ]
+  ],
+  "af1": [
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-sobre-almacenamient",
+      "Artículo único. Aprobación del Reglamento sobre almacen"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

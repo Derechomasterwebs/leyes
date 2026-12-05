@@ -2236,5 +2236,13 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-73",
       "Artículo 73. Disposiciones especiales de las IIC de inv"
     ]
+  ],
+  "iienables": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
+    ]
   ]
 };

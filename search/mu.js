@@ -9235,6 +9235,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas complementarias de protección."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "muestreo": [
@@ -11047,6 +11053,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantías de abastecimiento y dispensación."
     ]
   ],
   "multilingues": [
@@ -11509,6 +11521,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2007, de 15 de mar"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-3",
+      "Artículo 3. Sociedades multidisciplinares."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "mundial": [
@@ -27097,6 +27121,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de autorización y sus modifi"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de autorización y sus modifi"
     ]
   ],
   "multiplex": [
@@ -33619,6 +33655,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación del Centro Documental de la Memori"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "mueble": [
@@ -34825,6 +34867,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-123",
       "Artículo 123. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97",
+      "Artículo 97. Gestión de información sobre recetas."
     ]
   ],
   "mutilaciones": [
@@ -35429,6 +35477,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-123",
       "Artículo 123. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97",
+      "Artículo 97. Gestión de información sobre recetas."
     ]
   ],
   "multiplicara": [
@@ -43251,6 +43305,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujetos de la relación laboral especial."
     ]
   ],
   "mutagenos": [
@@ -43563,6 +43623,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "multidisciplinario": [
@@ -43597,6 +43669,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "mutagenico": [
@@ -44123,6 +44201,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "mueve": [
@@ -44517,6 +44601,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ],
   "musulmanes": [

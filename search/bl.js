@@ -727,6 +727,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-5",
       "Artículo 5. Matrícula de los buques y embarcaciones."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-11",
+      "Artículo 11. Tarjeta de residencia permanente para miem"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "blanqueo": [
@@ -2239,6 +2263,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-9",
       "Artículo 9. De la dispensación farmacéutica en la recet"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "blanca": [
@@ -3035,6 +3065,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-9",
       "Artículo 9. De la dispensación farmacéutica en la recet"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-99",
+      "Artículo 99. Medidas cautelares."
     ]
   ],
   "bloque": [
@@ -4053,6 +4095,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-47",
       "Artículo 47. Operaciones de pago en las cuales el impor"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de menores y otras medidas de a"
     ]
   ],
   "blending": [
@@ -4111,6 +4159,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-11",
       "Artículo 11. Ejecución de las medidas de bloqueo."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
     ]
   ],
   "bloquee": [
@@ -4269,6 +4323,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "blandas": [

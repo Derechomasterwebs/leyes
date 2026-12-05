@@ -1071,6 +1071,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
     ]
   ],
   "stanag": [
@@ -1165,6 +1177,14 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-9",
       "Artículo 9. Servicios de transporte especial."
+    ]
+  ],
+  "stays": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ]
 };

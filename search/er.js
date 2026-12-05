@@ -4661,6 +4661,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title15",
       "art-540",
       "Artículo 540. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-20",
+      "Artículo 20. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
     ]
   ],
   "erupcion": [

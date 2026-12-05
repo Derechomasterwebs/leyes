@@ -4151,6 +4151,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-26",
       "Artículo 26. Discriminación horaria."
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-2",
+      "Artículo 2. Revisión de tarifas y precios regulados."
     ]
   ],
   "tasa": [
@@ -6317,6 +6323,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title4",
+      "art-34",
+      "Artículo 34. Competencia."
     ]
   ],
   "tareas": [
@@ -8623,6 +8635,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-42",
+      "Artículo 42. Electores y elegibles."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones administrativas."
     ]
   ],
   "tacita": [
@@ -9941,6 +9965,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-44",
       "Artículo 44. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
     ]
   ],
   "tablones": [
@@ -10117,6 +10147,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones del coordinador de seguridad "
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
     ]
   ],
   "tasacion": [
@@ -13041,6 +13077,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Contrato de los peajes de acceso."
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-7",
+      "Artículo 7. Comprobaciones e inspecciones de la Comisió"
     ]
   ],
   "tardar": [
@@ -14975,6 +15017,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de especímenes CITES intervenidos."
     ]
   ],
   "tasadora": [
@@ -17287,6 +17335,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+      "Artículo único. Aprobación de la Instrucción Técnica Co"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-2",
+      "Artículo 2. Puesta en fuera de servicio."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-4",
+      "Artículo 4. Regularización administrativa."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones y responsabilidades."
     ]
   ],
   "tarjetas": [
@@ -18117,6 +18201,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-3",
+      "Artículo 3. Inclusión en el Registro de Contratos de Se"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-12",
+      "Artículo 12. Tramitación y resolución de las solicitude"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-13",
+      "Artículo 13. Renovación de las tarjetas de residencia."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title5",
+      "art-14",
+      "Artículo 14. Expedición y vigencia del certificado de r"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
     ]
   ],
   "talones": [
@@ -19285,6 +19405,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "tampones": [
@@ -23551,6 +23677,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Destino y ocupación de las viviendas. Limit"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
     ]
   ],
   "tangible": [
@@ -23879,6 +24011,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibiciones generales en relación con el"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "tarragona": [
@@ -25691,6 +25829,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "talud": [
@@ -25921,6 +26065,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-7",
+      "Artículo 7. Aparatos y material."
     ]
   ],
   "tardiamente": [
@@ -26095,6 +26245,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Inclusión en la Seguridad Social."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación supletoria."
     ]
   ],
   "tallo": [
@@ -26399,6 +26555,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "taibilla": [
@@ -26953,6 +27121,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "talon": [
@@ -28615,6 +28789,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-2",
+      "Artículo 2. Puesta en fuera de servicio."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones y responsabilidades."
     ]
   ],
   "tachadura": [
@@ -29761,6 +29953,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
       "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguridad en caso de incendio."
     ]
   ],
   "tactica": [
@@ -30047,6 +30245,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-101",
       "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "taxonomicamente": [
@@ -30299,6 +30503,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Señalética informativa de los parques nacio"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-7",
+      "Artículo 7. Información y señalización."
     ]
   ],
   "tanatopraxis": [
@@ -31601,6 +31811,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Construcción, integridad de estanqueidad y "
+    ]
+  ],
+  "tacones": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
     ]
   ]
 };

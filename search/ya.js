@@ -979,6 +979,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-7",
       "Artículo 7. Personal de gobierno y marinería del buque."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-53",
+      "Artículo 53. Personal de radiocomunicaciones."
     ]
   ],
   "yan": [

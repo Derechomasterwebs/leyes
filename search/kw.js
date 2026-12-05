@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title4",
       "art-42",
       "Artículo 42. Tarifas y primas para instalaciones de la "
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-9",
+      "Artículo 9. Precio de la primera verificación y de la t"
     ]
   ],
   "kwe": [

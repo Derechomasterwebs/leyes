@@ -3801,6 +3801,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-17",
       "Artículo 17. Emisión y reembolso."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
     ]
   ],
   "anchura": [
@@ -8223,6 +8229,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-22",
       "Artículo 22. Junta de Participación de los Consejos Esc"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
     ]
   ],
   "anuales": [
@@ -22317,6 +22335,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "anuncios": [
@@ -24411,6 +24453,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-134",
       "Artículo 134. Registros."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-36",
+      "Artículo 36. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-45",
+      "Artículo 45. Personal de radiocomunicaciones."
     ]
   ],
   "anotadas": [
@@ -26635,6 +26689,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-13",
       "Artículo 13. La Comisión de Reclamaciones de Verificaci"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
     ]
   ],
   "and": [
@@ -30661,6 +30721,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13. Imputaciones de crédito."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-26",
+      "Artículo 26. Baja en la colegiación."
     ]
   ],
   "anticipos": [
@@ -33193,6 +33259,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-18",
+      "Artículo 18. Aprobación y asignación del número de regi"
     ]
   ],
   "anulabilidad": [
@@ -33381,6 +33459,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-106",
+      "Artículo 106. Nulidad."
     ]
   ],
   "aneja": [
@@ -33551,6 +33635,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de la inscripción."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesiones de dominio público radioeléctri"
     ]
   ],
   "analogica": [
@@ -33625,6 +33715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "anormal": [
@@ -44417,6 +44513,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento especial de elecciones."
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-10",
+      "Artículo 10. Gestor de área funcional."
     ]
   ],
   "analogo": [
@@ -49047,6 +49149,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Cancelación y revocación de la inscripción"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-86",
+      "Artículo 86. Sustitución por el farmacéutico."
     ]
   ],
   "anejas": [
@@ -51111,6 +51225,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title14",
       "art-491",
       "Artículo 491. Impugnación de acuerdos de los órganos de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-106",
+      "Artículo 106. Nulidad."
     ]
   ],
   "anormalmente": [
@@ -52999,6 +53119,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-33",
       "Artículo 33. Desistimiento y cese de efectos de la ofer"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-3",
+      "Artículo 3. Maestros de Taller y asimilados, en régimen"
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas."
     ]
   ],
   "anormales": [
@@ -53307,6 +53445,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Compatibilidad con otras instalaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
     ]
   ],
   "anadirse": [
@@ -55003,6 +55147,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-79",
       "Artículo 79. Esquema de temas importantes en materia de"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del órgano de representación "
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "antiguedades": [
@@ -55843,6 +55999,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-12",
       "Artículo 12. Comités de Ética de la Investigación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "anticipadas": [
@@ -57217,6 +57379,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-15",
       "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
     ]
   ],
   "anatomia": [
@@ -57309,6 +57477,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "anadira": [
@@ -58599,6 +58773,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
     ]
   ],
   "angulo": [
@@ -58757,6 +58937,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones básicas de accesibilidad de la"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "andorra": [
@@ -59821,6 +60013,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-70",
       "Artículo 70. Anotación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-43",
+      "Artículo 43. Registros radioeléctricos."
     ]
   ],
   "anotada": [
@@ -60371,6 +60575,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-41",
+      "Artículo 41. Provisión de cargos vacantes."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "andalucia": [
@@ -63007,6 +63223,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-38",
       "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición de certificado por el Registro."
     ]
   ],
   "anular": [
@@ -63429,6 +63651,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-23",
+      "Artículo 23. Radioteléfonos bidireccionales portátiles "
     ]
   ],
   "ancianidad": [
@@ -65225,6 +65453,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición de la Subcomisión contra el Do"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "anillos": [
@@ -65595,6 +65829,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido del Registro."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "antecesor": [
@@ -66917,6 +67157,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "anclados": [
@@ -68373,6 +68619,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "analcoholica": [
@@ -69051,6 +69303,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "anclajes": [
@@ -69535,6 +69793,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-7-2",
+      "Artículo 7. Instalaciones de seguridad."
     ]
   ],
   "anulando": [
@@ -69591,6 +69855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración, transmisión y cancelación de la a"
     ]
   ],
   "anunciante": [
@@ -69799,6 +70069,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-46",
       "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title3",
+      "art-7",
+      "Artículo 7. Evaluación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-49",
+      "Artículo 49. Medicamentos con sustancias psicoactivas c"
     ]
   ],
   "antivertido": [
@@ -69923,6 +70205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de realización del método instrum"
     ]
   ],
   "anhidro": [
@@ -71081,6 +71369,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-2",
+      "Artículo 2. Muestra reducida y muestra de análisis."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-67",
+      "Artículo 67. Fabricación por terceros."
     ]
   ],
   "antropologico": [
@@ -71181,6 +71481,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "anilla": [
@@ -73773,6 +74109,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza del sistema de registros de apoy"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-46",
+      "Artículo 46. Ejercicio del voto y escrutinio."
     ]
   ],
   "anverso": [
@@ -73947,6 +74289,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-180",
       "Artículo 180."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-2",
+      "Artículo 2. Accesos a los edificios."
     ]
   ],
   "anulandose": [
@@ -76301,6 +76649,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-115",
       "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
     ]
   ],
   "antimicrobiano": [
@@ -77185,6 +77539,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión indirecta por las Corporaciones Lo"
     ]
   ],
   "antefirma": [
@@ -78621,6 +78987,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ],
   "anpaq": [
@@ -79203,6 +79575,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Control de la calidad de las aguas de baño."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-7",
+      "Artículo 7. Aparatos y material."
     ]
   ],
   "antideportivo": [
@@ -79235,6 +79613,20 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "antiaparcamiento": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-16",
+      "Artículo 16. Aparcamiento y elementos de control y prot"
     ]
   ]
 };

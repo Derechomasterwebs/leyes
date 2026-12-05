@@ -1769,6 +1769,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-30",
       "Artículo 30. Instrumentos de medida."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "isla": [
@@ -3499,6 +3511,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-123",
       "Artículo 123. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97",
+      "Artículo 97. Gestión de información sobre recetas."
     ]
   ],
   "isciii": [
@@ -3781,6 +3799,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "israel": [
@@ -4093,6 +4117,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-14",
       "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "isag": [
@@ -4109,6 +4139,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-89",
       "Artículo 89. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-12",
+      "Artículo 12. Cotizaciones de las empresas al fondo temp"
     ]
   ],
   "isomerizacion": [
@@ -4711,6 +4765,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "isleta": [
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
     ]
   ]
 };

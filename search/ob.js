@@ -17089,6 +17089,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones y sanciones en el ámbito del "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "obstaculizacion": [
@@ -17313,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-10",
       "Artículo 10. Criterios de valoración sustantiva."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "obstaculizar": [
@@ -17747,6 +17759,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-57",
       "Artículo 57. Instrucción y resolución en la primera fas"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
     ]
   ],
   "obligacion": [
@@ -19691,6 +19709,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "obtendra": [
@@ -27467,6 +27503,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-19",
       "Artículo 19. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
     ]
   ],
   "obran": [
@@ -30327,6 +30369,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-32",
       "Artículo 32. Limitación de la actuación del oferente."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-12",
+      "Artículo 12. Eficacia jurídica del acuerdo."
     ]
   ],
   "observados": [
@@ -30749,6 +30803,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-7",
+      "Artículo 7. Comprobaciones e inspecciones de la Comisió"
     ]
   ],
   "obrantes": [
@@ -34075,6 +34135,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-112",
       "Artículo 112. Convocatoria."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías exigibles para la autorización d"
     ]
   ],
   "obedezca": [
@@ -42553,6 +42619,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-32",
+      "Artículo 32. Eficacia jurídica en España de las disposi"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-46",
+      "Artículo 46. Eficacia jurídica en España de las disposi"
     ]
   ],
   "observado": [
@@ -47691,6 +47769,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-18",
       "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title4",
+      "art-14",
+      "Artículo 14. Definición de empresas públicas manufactur"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-18",
+      "Artículo 18. Exclusividad de datos."
     ]
   ],
   "observara": [
@@ -49205,6 +49295,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-16",
       "Artículo 16. Anuncio de la oferta."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "observen": [
@@ -49585,6 +49681,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "obre": [
@@ -50199,6 +50301,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2006-22169",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración y tramitación de los partes de "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
     ]
   ],
   "obstara": [
@@ -52021,6 +52141,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
     ]
   ],
   "obrase": [
@@ -52213,6 +52339,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-39",
+      "Artículo 39. Elección de cargos de la Junta de Gobierno"
     ]
   ],
   "obligara": [
@@ -53381,6 +53513,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-27",
       "Artículo 27. Participación de socios externos."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
     ]
   ],
   "obsolescencia": [
@@ -54159,6 +54297,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "obtuvo": [
@@ -54781,6 +54925,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-33",
       "Artículo 33. Participación en los servicios de ajuste d"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "obedecieren": [
@@ -54971,6 +55121,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento general."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-44",
+      "Artículo 44. Convocatoria de elecciones y proclamación "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-47",
+      "Artículo 47. Constitución de la Junta de Gobierno elect"
     ]
   ],
   "obtuviere": [
@@ -55673,6 +55835,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "obesidad": [
@@ -59613,6 +59781,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-90",
+      "Artículo 90. Fijación de precios."
     ]
   ],
   "observacionales": [
@@ -59735,6 +59909,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-48",
       "Artículo 48. Procedimiento para la publicación de un es"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
     ]
   ],
   "observadoras": [
@@ -61529,6 +61709,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
     ]
   ],
   "obstruya": [
@@ -61555,6 +61741,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-16",
+      "Artículo 16. Aparcamiento y elementos de control y prot"
     ]
   ],
   "obstaculizan": [
@@ -62309,6 +62507,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-106-quater",
       "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "obvia": [

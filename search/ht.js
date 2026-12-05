@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
     ]
   ],
   "http": [

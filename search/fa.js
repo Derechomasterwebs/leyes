@@ -8691,6 +8691,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-78",
       "Artículo 78. Sobrecostes y derecho al pleno resarcimien"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "facultada": [
@@ -9245,6 +9251,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-14",
+      "Artículo 14. Honores y recompensas."
     ]
   ],
   "facturar": [
@@ -9505,6 +9517,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-18",
+      "Artículo 18. Retribuciones."
     ]
   ],
   "facultativo": [
@@ -28505,6 +28523,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación subjetivo."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "facilitado": [
@@ -32217,6 +32241,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Conceptos de inversión incentivables."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de la subcontratación."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación de la subcontratación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
     ]
   ],
   "facultadas": [
@@ -33999,6 +34053,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "falsa": [
@@ -34721,6 +34781,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "falseados": [
@@ -35673,6 +35745,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-54",
       "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "favorecida": [
@@ -43437,6 +43521,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de la solicitud."
     ]
   ],
   "favoritismo": [
@@ -43645,6 +43741,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Falseamiento de la libre competencia por ac"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "falsee": [
@@ -47215,6 +47317,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Derecho de defensa."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-6",
+      "Artículo 6. Constitución de la comisión negociadora."
     ]
   ],
   "favorecera": [
@@ -47831,6 +47939,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-30",
       "Artículo 30. Inspección."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "fabricado": [
@@ -48289,6 +48427,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-48",
       "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facturacion": [
@@ -50709,6 +50853,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
     ]
   ],
   "facial": [
@@ -53277,6 +53427,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "favorezca": [
@@ -53651,6 +53813,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo segundo. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "falsificacion": [
@@ -55017,6 +55185,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "falsas": [
@@ -56107,6 +56281,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "faltando": [
@@ -56279,6 +56477,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Agenda Electrónica Notarial."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen general de los debates."
     ]
   ],
   "fallos": [
@@ -56833,6 +57037,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-17",
+      "Artículo 17. Verificación."
     ]
   ],
   "facilitados": [
@@ -60593,6 +60803,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-80",
       "Artículo 80. Dirección técnica."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "farmacologicos": [
@@ -60727,6 +60943,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-28",
       "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "falseen": [
@@ -61411,6 +61651,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-24",
       "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-70",
+      "Artículo 70. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-83",
+      "Artículo 83. Farmacia hospitalaria."
     ]
   ],
   "fallecimientos": [
@@ -61715,6 +61967,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Obtención y utilización de muestras biológ"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-12",
+      "Artículo 12. Solicitud de certificado."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición de certificado por el Registro."
     ]
   ],
   "fallecido": [
@@ -63073,6 +63337,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-ter",
+      "Artículo 101 ter. Infracciones de productos cosméticos "
     ]
   ],
   "fabricarse": [
@@ -63171,6 +63459,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-52",
+      "Artículo 52. Gases medicinales."
     ]
   ],
   "fabricados": [
@@ -64231,6 +64525,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "fallido": [
@@ -65309,6 +65609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-7",
+      "Artículo 7. Comprobaciones e inspecciones de la Comisió"
     ]
   ],
   "facturados": [
@@ -66225,6 +66531,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Responsabilidades de los operadores de expl"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
     ]
   ],
   "farmacopea": [
@@ -66383,6 +66695,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Presunción de conformidad con los requisito"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "factible": [
@@ -66703,6 +67039,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-10",
+      "Artículo 10. Excepciones."
     ]
   ],
   "fabrique": [
@@ -66933,6 +67275,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
     ]
   ],
   "farmaceutico": [
@@ -67903,6 +68251,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-82",
+      "Artículo 82. Estructuras de soporte para el uso raciona"
     ]
   ],
   "fachhochschulen": [
@@ -67993,6 +68353,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
     ]
   ],
   "facturarse": [
@@ -68101,6 +68467,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     [
       "BOE-A-2015-8343",
       "title4",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
       "art-57",
       "Artículo 57. Farmacovigilancia veterinaria."
     ]
@@ -68675,6 +69047,90 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14. Actuaciones de la Agencia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-21",
+      "Artículo 21. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización y registro."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-36",
+      "Artículo 36. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-41",
+      "Artículo 41. Sistema Español de Farmacovigilancia de me"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-53",
+      "Artículo 53. Farmacovigilancia y obligación de declarar"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-54",
+      "Artículo 54. Sistema Español de Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-56",
+      "Artículo 56. Objetividad en la evaluación de la segurid"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-65",
+      "Artículo 65. Modificación, suspensión y revocación de l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-82",
+      "Artículo 82. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "farmacoepidemiologia": [
@@ -68725,6 +69181,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-55",
+      "Artículo 55. Farmacoepidemiología y gestión de los ries"
     ]
   ],
   "farmacologicamente": [
@@ -68801,6 +69263,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-32",
       "Artículo 32. Autorización de comercialización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "farmacoepizootiologicos": [
@@ -69411,6 +69879,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Límites de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "favorecedora": [
@@ -70415,6 +70889,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "faenar": [
@@ -70885,6 +71365,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-4",
+      "Artículo 4. Entrada."
     ]
   ],
   "facto": [
@@ -71117,6 +71603,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Inspecciones técnicas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
     ]
   ],
   "falaz": [
@@ -71431,6 +71923,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-64",
+      "Artículo 64. Pesca local."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-65",
+      "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-66",
+      "Artículo 66. Pesca de altura y gran altura."
     ]
   ],
   "facsimiles": [
@@ -71507,6 +72017,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-12",
       "Artículo 12. Funciones del Patronato."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "favorecedoras": [
@@ -71781,6 +72297,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "farmacologicas": [
@@ -71897,6 +72419,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1345/2007, de"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-75",
+      "Artículo 75. Garantías de las Administraciones públicas"
     ]
   ],
   "fasciculo": [
@@ -72707,6 +73235,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-50",
       "Artículo 50. Derechos de defensa."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title5",
+      "art-15",
+      "Artículo 15. Derecho de acceso del asegurado a sus prop"
     ]
   ],
   "favorecieran": [
@@ -72755,6 +73289,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-40",
+      "Artículo 40. Ensayos clínicos con medicamentos de uso v"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
     ]
   ],
   "farmacocineticos": [
@@ -72769,6 +73315,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-40",
+      "Artículo 40. Ensayos clínicos con medicamentos de uso v"
     ]
   ],
   "fabrican": [
@@ -72795,12 +73347,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-57",
       "Artículo 57. Condiciones para la importación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-53",
+      "Artículo 53. Farmacovigilancia y obligación de declarar"
     ]
   ],
   "farmacologos": [
     [
       "BOE-A-2015-8343",
       "title5",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
     ]
@@ -72817,6 +73381,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-83",
       "Artículo 83. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-75",
+      "Artículo 75. Garantías de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-81",
+      "Artículo 81. Estructuras de soporte para el uso raciona"
     ]
   ],
   "farmacoterapia": [
@@ -72825,6 +73401,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-83",
       "Artículo 83. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-81",
+      "Artículo 81. Estructuras de soporte para el uso raciona"
     ]
   ],
   "farmacoterapeutica": [
@@ -72833,6 +73415,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-83",
       "Artículo 83. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-81",
+      "Artículo 81. Estructuras de soporte para el uso raciona"
     ]
   ],
   "farmacocinetica": [
@@ -72847,6 +73435,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-98",
       "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-82",
+      "Artículo 82. Estructuras de soporte para el uso raciona"
     ]
   ],
   "farmacoeconomica": [
@@ -72861,6 +73455,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-90-bis",
+      "Artículo 90 bis. Del Comité Asesor para la Financiación"
     ]
   ],
   "falsificar": [
@@ -72881,6 +73481,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-52",
       "Artículo 52. Deber de cooperación de los solicitantes d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
     ]
   ],
   "facturae": [
@@ -74501,6 +75107,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ]
+  ],
+  "fad": [
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-primero-objeto-de-la-ley-concepto-de-deuda-externa",
+      "Artículo primero. Objeto de la ley. Concepto de deuda e"
     ]
   ]
 };

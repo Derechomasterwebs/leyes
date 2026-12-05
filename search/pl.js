@@ -12201,6 +12201,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-11",
+      "Artículo 11. Accesibilidad en los itinerarios peatonale"
     ]
   ],
   "pleno": [
@@ -19305,6 +19311,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-12",
+      "Artículo 12. Plantillas y relaciones de puestos de trab"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-21",
+      "Artículo 21. Forma de cálculo del número de trabajadore"
     ]
   ],
   "plantee": [
@@ -19565,6 +19583,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10. Subsanación y mejora."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-103",
+      "Artículo 103. Recurso de alzada."
     ]
   ],
   "planteara": [
@@ -20543,6 +20567,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-43",
       "Artículo 43. Competencias y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias del órgano de representación "
     ]
   ],
   "planteamiento": [
@@ -21663,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilidad interna negociada."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
     ]
   ],
   "pluralidad": [
@@ -23819,6 +23855,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-49-ter",
       "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto."
     ]
   ],
   "plenitud": [
@@ -25001,6 +25043,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-23",
+      "Artículo 23. Extinción del contrato por voluntad del ti"
     ]
   ],
   "pluralismo": [
@@ -25315,6 +25363,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Libertad de expresión y de información."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "plen": [
@@ -29617,6 +29671,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "platino": [
@@ -30005,6 +30065,78 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de conformidad."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio del método de análisis."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-7",
+      "Artículo 7. Aparatos y material."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de realización del método instrum"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de ensayo."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculos."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-14",
+      "Artículo 14. Cesiones máximas admisibles."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-15",
+      "Artículo 15. Tolerancia de los resultados."
     ]
   ],
   "plasticos": [
@@ -30399,6 +30531,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
     ]
   ],
   "plasmaticas": [
@@ -31027,6 +31165,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "plastico": [
@@ -31629,6 +31779,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plaguicidas": [
@@ -35829,6 +35985,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Producción cartográfica oficial no planifi"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-9",
+      "Artículo 9. Formación del personal."
     ]
   ],
   "pluripatologias": [
@@ -41611,6 +41773,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al público."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plastica": [
@@ -42925,6 +43105,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Delimitación de los servicios de asistenci"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
     ]
   ],
   "pleamar": [
@@ -43889,6 +44075,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "plumas": [
@@ -44277,6 +44469,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-19",
       "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "planifique": [
@@ -44813,6 +45011,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Art. 20."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
     ]
   ],
   "plasmarse": [
@@ -44871,12 +45075,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-24",
       "Artículo 24. No interferencia con intervenciones clínic"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "plasmaferesis": [
     [
       "BOE-A-2015-8343",
       "title4",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
       "art-46",
       "Artículo 46. Medicamentos de origen humano."
     ]
@@ -45223,6 +45439,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-93",
       "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "plurifuncionalidad": [

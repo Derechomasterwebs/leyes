@@ -1455,6 +1455,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-47",
+      "Artículo 47. Equipamiento radioeléctrico prescrito para"
     ]
   ],
   "transporte": [
@@ -7875,6 +7899,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de incumplimiento."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-102",
+      "Artículo 102. Recurso ordinario."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-104",
+      "Artículo 104. Suspensión del acto impugnado."
     ]
   ],
   "tramos": [
@@ -11195,6 +11231,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-48",
       "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición de la Comisión Técnica."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-98",
+      "Artículo 98. Inspección."
     ]
   ],
   "traslado": [
@@ -17931,6 +17985,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-59",
       "Artículo 59. Información previa a la utilización de la "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "tripulacion": [
@@ -21913,6 +21973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "transitoria": [
@@ -30401,6 +30467,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-73",
       "Artículo 73. Canje de los permisos de conducción y de l"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "traspasar": [
@@ -30571,6 +30643,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-2",
+      "Artículo 2. Revisión de tarifas y precios regulados."
     ]
   ],
   "transcurrido": [
@@ -36267,6 +36345,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Preparación de los órganos humanos."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title2",
+      "art-5",
+      "Artículo 5. Salida."
     ]
   ],
   "transferidas": [
@@ -38745,6 +38829,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-11",
+      "Artículo 11. Accesibilidad en los itinerarios peatonale"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
     ]
   ],
   "trayectoria": [
@@ -39587,6 +39683,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-90-bis",
+      "Artículo 90 bis. Del Comité Asesor para la Financiación"
     ]
   ],
   "trabajado": [
@@ -40003,6 +40117,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-85",
       "Artículo 85. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la ayuda a la reestructuración."
     ]
   ],
   "tripartito": [
@@ -44265,6 +44385,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para la inclusión de una instala"
+    ],
+    [
+      "BOE-A-2007-8351",
+      "title1",
+      "art-3",
+      "Artículo 3. Suministro de información de las instalacio"
     ]
   ],
   "tratamiento": [
@@ -49459,6 +49585,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los costes y tarifas a partir d"
     ]
   ],
   "trimestralmente": [
@@ -53587,6 +53719,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración, transmisión y cancelación de la a"
     ]
   ],
   "transmisibles": [
@@ -60245,6 +60383,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-41",
       "Artículo 41. Incidencias de la titularidad posteriores "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "transmitir": [
@@ -62825,6 +62981,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Estabilidad y francobordo."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-6",
+      "Artículo 6. El ejercicio del poder de dirección de los "
     ]
   ],
   "tramitadora": [
@@ -66475,6 +66637,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Estatuto de los Trabajado"
     ]
   ],
   "trabajasen": [
@@ -70269,6 +70437,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-62",
       "Artículo 62. Procedimiento en la primera fase."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-97",
+      "Artículo 97. Gestión de información sobre recetas."
     ]
   ],
   "tramitado": [
@@ -72037,6 +72211,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
     ]
   ],
   "transgresion": [
@@ -72521,6 +72701,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-27",
       "Artículo 27. La zona de obtención de datos «ante mortem"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-2",
+      "Artículo 2. Fuentes de la relación laboral especial."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title2",
+      "art-6",
+      "Artículo 6. El ejercicio del poder de dirección de los "
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title6",
+      "art-19",
+      "Artículo 19. Derechos colectivos."
     ]
   ],
   "tracto": [
@@ -72835,6 +73033,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "tramitaran": [
@@ -74881,6 +75085,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-45",
       "Artículo 45. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-97",
+      "Artículo 97. Plazos de prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-104",
+      "Artículo 104. Prescripción."
     ]
   ],
   "tratan": [
@@ -76807,6 +77023,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-15",
+      "Artículo 15. Transmisiones forzosas y mortis causa."
     ]
   ],
   "transmitidos": [
@@ -80573,6 +80795,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento de bonificaciones."
     ]
   ],
   "transformarse": [
@@ -80743,6 +80971,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de las disposiciones subsidiari"
     ]
   ],
   "transformaciones": [
@@ -81243,6 +81483,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-4",
       "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-42",
+      "Artículo 42. Aplicación transitoria de las normas de pa"
     ]
   ],
   "transformada": [
@@ -81607,6 +81859,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "transfronteriza": [
@@ -84077,6 +84335,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tratados": [
@@ -86269,6 +86533,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-33",
       "Artículo 33. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "traten": [
@@ -87889,6 +88165,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-4",
       "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "tributo": [
@@ -91003,6 +91285,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "traslada": [
@@ -98307,6 +98601,48 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-41",
+      "Artículo 41. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-42",
+      "Artículo 42. Aplicación transitoria de las normas de pa"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-43",
+      "Artículo 43. Extensión a las sociedades resultantes de "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación del capítulo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-46",
+      "Artículo 46. Eficacia jurídica en España de las disposi"
     ]
   ],
   "transposicion": [
@@ -99375,6 +99711,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-94",
+      "Artículo 94. Ejecución."
     ]
   ],
   "traspasando": [
@@ -101579,6 +101921,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-22",
       "Artículo 22. Aprobación y seguimiento de los planes eco"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-53",
+      "Artículo 53. Farmacovigilancia y obligación de declarar"
     ]
   ],
   "trayectorias": [
@@ -104681,6 +105035,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificación del Reglamento para el desarr"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "trazado": [
@@ -105367,6 +105727,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-13",
+      "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-6",
+      "Artículo 6. Información a los usuarios."
     ]
   ],
   "transigir": [
@@ -105555,6 +105933,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-238",
       "Artículo 238. Acción social de responsabilidad."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-3",
+      "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title2",
+      "art-11",
+      "Artículo 11. Administración del Fondo para Operaciones "
     ]
   ],
   "traspasa": [
@@ -106465,6 +106855,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-27",
       "Artículo 27. Suspensión de derechos políticos."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-7",
+      "Artículo 7. Tanteo y retracto."
     ]
   ],
   "transmitirse": [
@@ -108705,6 +109101,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación del Sistema Especial para Trabajad"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "transportaron": [
@@ -110167,6 +110569,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tratantes": [
@@ -113247,6 +113655,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-68",
+      "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
   ],
   "transmitiesen": [
@@ -113877,6 +114291,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Daños transfronterizos."
+    ],
+    [
+      "BOE-A-2007-8351",
+      "title1",
+      "art-3",
+      "Artículo 3. Suministro de información de las instalacio"
     ]
   ],
   "transfronterizo": [
@@ -117817,6 +118237,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-34",
       "Artículo 34. Cálculo y liquidación del coste de los des"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-9",
+      "Artículo 9. Precio de la primera verificación y de la t"
     ]
   ],
   "transitado": [
@@ -118273,6 +118699,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. Ley aplicable a la constitución de la adop"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de instalaciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "tramitador": [
@@ -119127,6 +119571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Cumplimiento de las normas de correcta fab"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
     ]
   ],
   "trae": [
@@ -119297,6 +119747,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido del informe de participación vol"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitud de arbitraje."
     ]
   ],
   "trabajada": [
@@ -120225,6 +120681,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de los productores en régimen"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "transcribirse": [
@@ -122437,6 +122899,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-40",
       "Artículo 40. Suspensión del procedimiento de pago."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title5",
+      "art-16",
+      "Artículo 16. Derechos de rectificación y cancelación."
     ]
   ],
   "trienio": [
@@ -123685,6 +124153,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
+      "Artículo séptimo. La gestión de la deuda externa y la c"
     ]
   ],
   "traigan": [
@@ -124101,6 +124575,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-110",
       "Artículo 110. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
+      "Artículo cuarto. Instrumentos de gestión de la deuda ex"
     ]
   ],
   "tranquilidad": [
@@ -126491,6 +126971,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Transformación de juzgados y modificación d"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-41",
+      "Artículo 41. Aplicación de las disposiciones subsidiari"
     ]
   ],
   "transmitirlos": [
@@ -127685,6 +128171,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "traspongan": [
@@ -131979,6 +132471,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
     ]
   ],
   "tranquilo": [
@@ -132523,6 +133021,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-475",
       "Artículo 475. Certificación de los expertos."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del acuerdo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-39",
+      "Artículo 39. Ámbito de aplicación del capítulo."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento de negociación de los derech"
     ]
   ],
   "tranvias": [
@@ -133437,6 +133953,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "trabajase": [
@@ -134069,6 +134591,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración, transmisión y cancelación de la a"
     ]
   ],
   "transferira": [
@@ -134833,6 +135361,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Reconocimiento de las organizaciones in"
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de ayuda a la reestructuración."
     ]
   ],
   "transpone": [
@@ -136013,6 +136547,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "transbordando": [
@@ -136211,6 +136751,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Objetivos de calidad acústica para ruido a"
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso al Registro nacional de instruccione"
     ]
   ],
   "traduzca": [
@@ -136611,6 +137157,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
     ]
   ],
   "transmitirlas": [
@@ -137309,6 +137861,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-27",
       "Artículo 27. Solución de conflictos."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title5",
+      "art-44",
+      "Artículo 44. Protección en caso de modificaciones estru"
     ]
   ],
   "trasversales": [
@@ -138713,6 +139271,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Subrogación del Estado en las acciones de "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
     ]
   ],
   "traductor": [
@@ -139259,6 +139829,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-29",
       "Artículo 29. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-6",
+      "Artículo 6. Muestras oficiales."
     ]
   ],
   "transmitiera": [
@@ -140719,6 +141295,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Imaginaria."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-67",
+      "Artículo 67. Otros equipos."
     ]
   ],
   "trampa": [
@@ -141385,6 +141967,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-17",
       "Artículo 17. Confidencialidad de la información."
+    ],
+    [
+      "BOE-A-2006-19626",
+      "title1",
+      "art-4",
+      "Artículo 4. Comité de designación de centros, servicios"
     ]
   ],
   "transfusional": [
@@ -141541,6 +142129,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de las disposiciones subsidiari"
     ]
   ],
   "transbordar": [
@@ -141897,6 +142491,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-39",
       "Artículo 39. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-8",
+      "Artículo 8. Infracciones y sanciones."
     ]
   ],
   "tra": [
@@ -142721,6 +143321,60 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-4",
+      "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title3",
+      "art-35",
+      "Artículo 35. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-44",
+      "Artículo 44. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-52",
+      "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Sistema de modulación."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de los transmiso"
     ]
   ],
   "trashumancia": [
@@ -142965,6 +143619,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Envío de la documentación electoral."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos exigibles a los contratistas y s"
     ]
   ],
   "transmisoras": [
@@ -143075,6 +143741,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-8",
+      "Artículo 8. Emplazamiento de las estaciones transmisora"
     ]
   ],
   "tref": [
@@ -143345,6 +144029,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-19",
       "Artículo 19. La Secretaría del Patronato, de la Comisió"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-22",
+      "Artículo 22. Confidencialidad y reserva."
     ]
   ],
   "transferibles": [
@@ -143583,6 +144273,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-11",
       "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title3",
+      "art-9",
+      "Artículo 9. El contrato en prácticas."
     ]
   ],
   "tremolita": [
@@ -144995,6 +145691,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "traumatismos": [
@@ -145497,6 +146199,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-14",
       "Artículo 14. Normas específicas de seguridad."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tractor": [
@@ -146227,6 +146935,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-54",
       "Artículo 54. Uniforme e insignias."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "trazas": [
@@ -146395,6 +147109,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-132",
       "Art. 132. Recursos básicos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-28",
+      "Artículo 28. Personal de radiocomunicaciones y servicio"
     ]
   ],
   "transgreda": [
@@ -146447,6 +147167,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-102",
+      "Artículo 102. Sanciones."
     ]
   ],
   "trla": [
@@ -147625,6 +148351,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
     ]
   ],
   "transfusiones": [
@@ -147727,6 +148459,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-24",
+      "Artículo 24. Respondedores de radar de 9 GHz."
     ]
   ],
   "traducirlas": [
@@ -147939,6 +148677,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "traseras": [
@@ -148469,6 +149213,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "trasmitan": [
@@ -149113,6 +149863,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-90",
       "Artículo 90. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-101",
+      "Artículo 101. Actas."
     ]
   ],
   "tranjeros": [
@@ -151623,6 +152379,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title16",
       "art-2-12",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-30",
+      "Artículo 30. Equipos de seguridad de la navegación."
     ]
   ],
   "transductores": [
@@ -152171,6 +152933,62 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "transeunte": [
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-1",
+      "Artículo 1. Delegaciones de Defensa."
+    ]
+  ],
+  "transmitirles": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "transoceanicas": [
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-61",
+      "Artículo 61. Embarcaciones dedicadas a regatas náuticas"
+    ]
+  ],
+  "transvasar": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
+    ]
+  ],
+  "transvases": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
+    ]
+  ],
+  "transvasan": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
+    ]
+  ],
+  "trazando": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-13",
+      "Artículo 13. Expresión de resultados."
     ]
   ]
 };

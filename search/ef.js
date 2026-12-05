@@ -12201,6 +12201,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-118",
       "Artículo 118. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-7",
+      "Artículo 7. Comprobaciones e inspecciones de la Comisió"
     ]
   ],
   "efectuara": [
@@ -23073,6 +23079,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-18",
       "Artículo 18. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-75",
+      "Artículo 75. Convocatoria y organización."
     ]
   ],
   "eficazmente": [
@@ -23561,6 +23573,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-18",
       "Artículo 18. Colaboración de la Comisión Nacional de lo"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "eficientes": [
@@ -24675,6 +24693,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Proyecto de la instalación de almacenamient"
     ]
   ],
   "efectuarlas": [
@@ -26201,6 +26225,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "efqm": [

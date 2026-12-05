@@ -20609,6 +20609,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-43",
       "Artículo 43. Competencias y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-10",
+      "Artículo 10. Duración de las negociaciones."
+    ],
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión directa por las comunidades autónom"
     ]
   ],
   "cuadro": [
@@ -25271,6 +25283,60 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2007-7107",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios de asignación e imputación de lo"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-20",
+      "Artículo 20. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-35",
+      "Artículo 35. Causas de denegación, suspensión o revocac"
     ]
   ],
   "cualitativa": [
@@ -25867,6 +25933,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-20",
+      "Artículo 20. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-35",
+      "Artículo 35. Causas de denegación, suspensión o revocac"
     ]
   ],
   "cultura": [
@@ -32469,6 +32583,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Autocertificación anual."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia superior a tres meses con tarjet"
     ]
   ],
   "cumpliendo": [
@@ -44367,6 +44487,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos exigibles a los contratistas y s"
     ]
   ],
   "cursadas": [
@@ -44909,6 +45041,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-13",
       "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2007-5445",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones orgánicas y funcionales."
     ]
   ],
   "cursados": [
@@ -45265,6 +45403,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "curricular": [
@@ -51625,6 +51769,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-56",
       "Artículo 56. Forma y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "cuantificables": [
@@ -53149,6 +53311,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-79",
       "Artículo 79. Composición y designación de sus miembros."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-29",
+      "Artículo 29. Garantías de eficacia."
     ]
   ],
   "cumpliran": [
@@ -57889,6 +58057,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-21407",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "cubrira": [
@@ -64145,6 +64319,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
     ]
   ],
   "cuantias": [
@@ -66047,6 +66227,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Órgano de apoyo."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-82",
+      "Artículo 82. Estructuras de soporte para el uso raciona"
     ]
   ],
   "cuadros": [
@@ -66565,6 +66751,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-8824",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "cuantitativos": [
@@ -70147,6 +70345,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-25",
       "Artículo 25. Remisión."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "cualitativos": [
@@ -70827,6 +71031,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-10",
+      "Artículo 10. Participación en beneficios y pérdidas."
     ]
   ],
   "culmina": [
@@ -70883,6 +71093,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title3",
+      "art-7",
+      "Artículo 7. Evaluación."
     ]
   ],
   "cuencas": [
@@ -71665,6 +71881,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-92",
       "Artículo 92. Declaración de situación excepcional por s"
+    ],
+    [
+      "BOE-A-2007-8351",
+      "title1",
+      "art-4",
+      "Artículo 4. Remisión de información a la Dirección Gene"
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "cumple": [
@@ -73627,6 +73891,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2006-20846",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
     ]
   ],
   "custodien": [
@@ -77635,6 +77905,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-8",
       "Artículo 8. Delimitación de zonas de servidumbre acústi"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-12",
+      "Artículo 12. Cálculos."
     ]
   ],
   "cursara": [
@@ -79043,6 +79319,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-15",
       "Artículo 15. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "cumpliria": [
@@ -79347,6 +79635,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-31",
       "Artículo 31. Naturaleza y órganos directivos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "cuidara": [
@@ -79811,6 +80105,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-21",
       "Artículo 21. Inspecciones periódicas de las líneas."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-14",
+      "Artículo 14. Urbanización de frentes de parcela."
     ]
   ],
   "cumpliendose": [
@@ -80651,6 +80951,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-13",
       "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-83",
+      "Artículo 83. Farmacia hospitalaria."
     ]
   ],
   "cuidar": [
@@ -81085,6 +81391,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
     ]
   ],
   "cumpliera": [
@@ -82731,6 +83049,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-33",
       "Artículo 33. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-72",
+      "Artículo 72. Importaciones."
     ]
   ],
   "cuerdas": [
@@ -83291,6 +83615,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura del registro."
     ]
   ],
   "cultivadas": [
@@ -85825,6 +86155,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
     ]
   ],
   "cuidador": [
@@ -85959,6 +86295,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación de enfermedades y de sospechas"
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-2",
+      "Artículo 2. Encuadramiento en la Seguridad Social."
     ]
   ],
   "culto": [
@@ -87553,6 +87895,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Transporte en taxi adaptado."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-7",
+      "Artículo 7. Residencia superior a tres meses de ciudada"
     ]
   ],
   "custodiaran": [
@@ -88025,6 +88373,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-78",
+      "Artículo 78. Garantías en la publicidad de medicamentos"
     ]
   ],
   "cultiven": [
@@ -89703,6 +90057,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-17",
       "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "curvas": [
@@ -89861,6 +90221,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-8",
       "Artículo 8. Delimitación de zonas de servidumbre acústi"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "culturas": [
@@ -90001,6 +90373,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de esta ley."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "cuidando": [
@@ -90237,6 +90615,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "cuantificado": [
@@ -90751,6 +91135,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-24",
       "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "cubico": [
@@ -91423,6 +91813,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
     ]
   ],
   "cumplio": [
@@ -92019,6 +92415,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "cuadriciclos": [
@@ -92285,6 +92687,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
     ]
   ],
   "culposas": [
@@ -92337,6 +92745,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-11",
+      "Artículo 11. Métodos de ensayo."
     ]
   ],
   "cumplimentarlo": [
@@ -94877,6 +95291,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-67",
       "Artículo 67. Forma de realizar las pruebas."
+    ],
+    [
+      "BOE-A-2007-8351",
+      "title1",
+      "art-7",
+      "Artículo 7. Envío de información a la Comisión Europea."
     ]
   ],
   "cunicultura": [
@@ -95073,6 +95493,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
       "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-61",
+      "Artículo 61. Requisito de la convocatoria."
     ]
   ],
   "cualificar": [
@@ -95803,6 +96229,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cumulativamente": [
@@ -96209,6 +96641,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-15575",
+      "title3",
+      "art-11",
+      "Artículo 11. Elaboración, contenido y aprobación del Pl"
     ]
   ],
   "cuadrilateros": [
@@ -96805,6 +97243,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-462",
       "Artículo 462. Protección de los acreedores."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-1",
+      "Artículo 1. Cuidadores no profesionales."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-2",
+      "Artículo 2. Encuadramiento en la Seguridad Social."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
     ]
   ],
   "cundo": [
@@ -97535,6 +97991,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición de las sociedades profesionales."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de la solicitud."
     ]
   ],
   "cumpliesen": [
@@ -98355,6 +98823,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-99",
+      "Artículo 99. Medidas cautelares."
     ]
   ],
   "cultivando": [
@@ -99183,6 +99657,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-35",
       "Artículo 35. Investigación, Desarrollo e Innovación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-72",
+      "Artículo 72. Importaciones."
     ]
   ],
   "cuatrocientos": [
@@ -100481,6 +100961,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-110",
       "Artículo 110. Perjuicio moral por pérdida de calidad de"
+    ],
+    [
+      "BOE-A-2006-22961",
+      "title1",
+      "art-2",
+      "Artículo 2. Revisión de tarifas y precios regulados."
     ]
   ],
   "cuna": [
@@ -101515,6 +102001,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-15",
+      "Artículo 15. Mobiliario urbano."
     ]
   ],
   "cuajadas": [

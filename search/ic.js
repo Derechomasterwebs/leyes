@@ -1137,6 +1137,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-29",
       "Artículo 29. Contratación."
+    ],
+    [
+      "BOE-A-2006-19827",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura del Comité Ejecutivo del Fondo p"
     ]
   ],
   "icts": [
@@ -2265,6 +2271,36 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-8",
+      "Artículo 8. Habilitación para operar en instalaciones y"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas."
     ]
   ],
   "ich": [
@@ -2273,6 +2309,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title9",
       "art-38",
       "Artículo 38. Normas de buena práctica clínica."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "icnofosiles": [

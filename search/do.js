@@ -14397,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-118",
       "Artículo 118. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis. Sistemas de información para apoyo a l"
     ]
   ],
   "doctorado": [
@@ -15197,6 +15203,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "dominar": [
@@ -16227,6 +16239,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. De la Secretaría General."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores asociados y visitantes."
     ]
   ],
   "doctora": [
@@ -22175,6 +22199,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-43",
       "Artículo 43. Cómputo de los plazos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-108",
+      "Artículo 108. Notificaciones de acuerdos y resoluciones"
     ]
   ],
   "domingo": [
@@ -24019,6 +24049,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-29",
+      "Artículo 29. Prescripciones relativas al mantenimiento."
     ]
   ],
   "dota": [
@@ -24893,6 +24935,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "dolor": [
@@ -25707,6 +25755,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-34",
       "Artículo 34. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "doctrina": [
@@ -28629,6 +28683,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title15",
       "art-496",
       "Artículo 496. Representación de las acciones de socieda"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title4",
+      "art-69",
+      "Artículo 69. Control administrativo de la distribución "
     ]
   ],
   "domiciliados": [
@@ -30469,6 +30529,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-32",
       "Artículo 32. Producción."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de control."
     ]
   ],
   "doloso": [
@@ -32457,6 +32523,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Simplificación de las obligaciones de docu"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "dotar": [
@@ -33859,6 +33931,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Control de Calidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-85-ter",
+      "Artículo 85 ter. Exclusión de la prestación farmacéutic"
     ]
   ],
   "documentada": [
@@ -34317,6 +34395,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Información a los sujetos participantes en"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
     ]
   ],
   "dolosa": [
@@ -35299,6 +35383,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-32",
       "Artículo 32. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-78",
+      "Artículo 78. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-81",
+      "Artículo 81. Recursos económicos."
     ]
   ],
   "documenten": [
@@ -36985,6 +37081,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "domestica": [
@@ -39909,6 +40011,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-17",
       "Artículo 17. Del Comité Asesor."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "dominical": [
@@ -40031,6 +40139,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de especímenes CITES."
     ]
   ],
   "dominada": [
@@ -40355,6 +40469,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-15",
       "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "doctoras": [
@@ -40593,6 +40713,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-87",
+      "Artículo 87. Faltas muy graves."
     ]
   ],
   "domesticos": [
@@ -42333,6 +42459,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "dominicales": [
@@ -43983,6 +44115,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-7",
       "Artículo 7. Coordinación en el Sistema Nacional de Salu"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización y registro."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización y registro."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-84",
+      "Artículo 84. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-86",
+      "Artículo 86. Sustitución por el farmacéutico."
     ]
   ],
   "domesticas": [
@@ -44533,6 +44695,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
     ]
   ],
   "dote": [
@@ -45479,6 +45647,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-24",
       "Artículo 24. Condiciones de distribución y entrega de l"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
     ]
   ],
   "docup": [
@@ -48209,6 +48389,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
     ]
   ],
   "dolores": [
@@ -48739,6 +48925,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "dotes": [
@@ -49799,6 +49991,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
     ]
   ],
   "domi": [

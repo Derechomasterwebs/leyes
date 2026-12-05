@@ -2845,6 +2845,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotación de personal."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "ayudar": [
@@ -4549,6 +4555,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-8",
+      "Artículo 8. Ayudantes de Universidad."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title6",
+      "art-84",
+      "Artículo 84. Oficinas de farmacia."
     ]
   ],
   "ayudarse": [

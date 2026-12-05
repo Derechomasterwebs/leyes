@@ -9195,6 +9195,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-14",
+      "Artículo 14. Principios."
     ]
   ],
   "gratuita": [
@@ -10417,6 +10423,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ],
   "gradual": [
@@ -17479,6 +17491,276 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-generales-de-los-",
+      "Artículo único. Aprobación de los Estatutos Generales d"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y ámbito."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-2",
+      "Artículo 2. Miembros."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización territorial."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-4",
+      "Artículo 4. Comunidades Autónomas con lengua propia."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatutos de los Colegios."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-8",
+      "Artículo 8. Advocación general."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-9",
+      "Artículo 9. Tratamiento de los Colegios."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-10",
+      "Articulo 10. Tratamiento de los Presidentes de los Cole"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-11",
+      "Artículo 11. Indumentaria."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-15",
+      "Artículo 15. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-17",
+      "Artículo 17. Incorporación a los Colegios."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos de ejercicio profesional."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-19",
+      "Artículo 19. Causas que impiden el ejercicio profesiona"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-20",
+      "Artículo 20. Solicitud de colegiación."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación de juramento o promesa."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbito territorial del ejercicio profesion"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejercicio profesional ilegal o clandestino"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-30",
+      "Artículo 30. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-33",
+      "Artículo 33. Ejercicio conjunto de la profesión."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-34",
+      "Artículo 34. Registro de despachos colectivos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-58",
+      "Artículo 58. Definición."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-68",
+      "Artículo 68. Naturaleza y ámbito."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-70",
+      "Artículo 70. Fines."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-75",
+      "Artículo 75. Convocatoria y organización."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-81",
+      "Artículo 81. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-83",
+      "Artículo 83. Delitos y faltas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-84",
+      "Artículo 84. Responsabilidad civil."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-85",
+      "Artículo 85. Correcciones disciplinarias."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-86",
+      "Artículo 86. Graduación de las faltas."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-94",
+      "Artículo 94. Ejecución."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title9",
+      "art-109",
+      "Artículo 109. Relaciones con las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-110",
+      "Artículo 110. Ventanilla única."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-111",
+      "Artículo 111. Memoria anual."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title10",
+      "art-112",
+      "Artículo 112. Servicio de atención a los consumidores o"
     ]
   ],
   "grabarse": [
@@ -21677,6 +21959,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "gracia": [
@@ -22637,6 +22955,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
     ]
   ],
   "graficos": [
@@ -23711,6 +24035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-744",
+      "title1",
+      "art-6",
+      "Artículo 6. Muestras oficiales."
     ]
   ],
   "gratuitamente": [
@@ -25891,6 +26221,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title3",
+      "art-4-2",
+      "Artículo 4. Emplazamientos."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "grano": [
@@ -28197,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-50",
       "Artículo 50. Presentación y tramitación de las solicitu"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-22",
+      "Artículo 22. Radiobalizas de localización de siniestros"
     ]
   ],
   "graduara": [
@@ -29339,6 +29687,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-72",
       "Artículo 72. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2006-18869",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "gravaran": [
@@ -30723,6 +31077,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-45",
+      "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "grafico": [
@@ -32497,6 +32863,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "gramofonos": [
@@ -34313,6 +34685,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "gravisimos": [
@@ -34337,6 +34715,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3-9",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "grasientos": [

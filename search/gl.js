@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-91",
+      "Artículo 91. Revisión del precio."
     ]
   ],
   "globales": [
@@ -2577,6 +2583,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-35",
       "Artículo 35. Tarifas, y primas para instalaciones de la"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento de instalaciones y aparatos. "
     ]
   ],
   "globos": [
@@ -2937,6 +2961,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title11",
       "art-111",
       "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "glicoproteina": [
@@ -3069,6 +3105,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-6",
+      "Artículo 6. Reactivos."
     ]
   ],
   "glycine": [

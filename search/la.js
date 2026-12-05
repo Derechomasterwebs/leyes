@@ -7381,6 +7381,54 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title3",
+      "art-7",
+      "Artículo 7. Sometimiento al sistema arbitral."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-23",
+      "Artículo 23. Laudo conciliatorio."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-25",
+      "Artículo 25. Falta de comparecencia de las partes."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-26",
+      "Artículo 26. Adopción de decisiones."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-27",
+      "Artículo 27. Plazo para dictar el laudo."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-28",
+      "Artículo 28. Forma, contenido y notificación del laudo."
     ]
   ],
   "laudos": [
@@ -7755,6 +7803,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de las juntas arbitrales de igual"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title3",
+      "art-9",
+      "Artículo 9. Distintivo de adhesión al sistema arbitral."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-28",
+      "Artículo 28. Forma, contenido y notificación del laudo."
     ]
   ],
   "lactancia": [
@@ -14765,6 +14831,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title2",
+      "art-2",
+      "Artículo 2. Accesos a los edificios."
     ]
   ],
   "lapso": [
@@ -18061,6 +18133,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "lavarse": [
@@ -18155,6 +18245,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "lan": [
@@ -18291,6 +18387,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-31",
       "Artículo 31. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones de medicamentos."
     ]
   ],
   "lanos": [
@@ -19797,6 +19911,28 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Índices acústicos."
+    ]
+  ],
+  "latigo": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "lavaran": [
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-8-2",
+      "Artículo 8. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-9",
+      "Artículo 9. Preparación de la muestra."
     ]
   ]
 };

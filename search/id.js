@@ -2681,6 +2681,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-38",
       "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo Científico."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-8",
+      "Artículo 8. Inscripción registral de las Sociedades Pro"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "identicas": [
@@ -3511,6 +3535,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-45",
+      "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-72",
+      "Artículo 72. Importaciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "identificara": [
@@ -10583,6 +10625,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de cesión de datos."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen económico y de colaboración."
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title5",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
     ]
   ],
   "idioma": [
@@ -13831,6 +13891,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-60-bis",
       "Artículo 60 bis. Actuaciones específicas."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición de certificado por el Registro."
     ]
   ],
   "ideas": [
@@ -14061,6 +14127,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-15",
       "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "identificarse": [
@@ -14909,6 +14981,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
     ]
   ],
   "idoneos": [
@@ -15535,6 +15613,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-20",
       "Artículo 20. Convocatoria."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-99",
+      "Artículo 99. Medidas cautelares."
     ]
   ],
   "identica": [
@@ -17063,6 +17147,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los notarios."
     ]
   ],
   "identificativa": [
@@ -17563,6 +17653,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-60-bis",
       "Artículo 60 bis. Actuaciones específicas."
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-8",
+      "Artículo 8. Inscripción registral de las Sociedades Pro"
+    ],
+    [
+      "BOE-A-2007-5587",
+      "title1",
+      "art-5",
+      "Artículo 5. Constancia registral de los protocolos."
     ]
   ],
   "idoneo": [
@@ -20569,6 +20671,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado."
     ]
   ],
   "idiomas": [
@@ -21661,6 +21769,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-39",
       "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-5",
+      "Artículo 5. Identidades del Sistema Mundial de Socorro "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentos de servicio."
     ]
   ],
   "identificadores": [
@@ -22861,6 +22987,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-67",
       "Artículo 67. Registro Nacional de Biobancos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
     ]
   ],
   "ida": [
@@ -25381,6 +25513,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title1",
+      "art-3",
+      "Artículo 3. Inclusión en el Registro de Contratos de Se"
     ]
   ],
   "identification": [

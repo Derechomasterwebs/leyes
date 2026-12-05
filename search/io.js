@@ -975,6 +975,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "iocales": [

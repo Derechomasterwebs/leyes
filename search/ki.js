@@ -3042,5 +3042,13 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "kilohercios": [
+    [
+      "BOE-A-2006-16285",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias y canalización."
+    ]
   ]
 };

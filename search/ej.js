@@ -4571,6 +4571,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-70-bis",
       "Artículo 70 bis. Facultades de suspensión tras la apert"
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "ejecucion": [
@@ -12767,6 +12773,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-38",
       "Artículo 38.Efectos del silencio administrativo."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title8",
+      "art-100",
+      "Artículo 100. Ejecutividad."
     ]
   ],
   "ejes": [
@@ -13051,6 +13063,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayuda a la diversificación."
     ]
   ],
   "eje": [
@@ -13473,6 +13491,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-5674",
+      "title1",
+      "art-4",
+      "Artículo 4. Líneas divisorias."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayuda a la diversificación."
     ]
   ],
   "ejecutiva": [
@@ -23275,6 +23317,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligación de notificación y suspensión de "
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "ejecutivos": [
@@ -25759,6 +25807,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title5",
+      "art-15",
+      "Artículo 15. Derecho de acceso del asegurado a sus prop"
+    ],
+    [
+      "BOE-A-2006-20113",
+      "title7",
+      "art-22",
+      "Artículo 22. La extinción del contrato por voluntad del"
     ]
   ],
   "ejemplo": [
@@ -29059,6 +29119,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title9",
+      "art-106",
+      "Artículo 106. Acción de cesación."
     ]
   ],
   "ejecuten": [
@@ -32433,6 +32499,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-44",
       "Artículo 44. Procedimiento Sancionador."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-11",
+      "Artículo 11. Accesibilidad en los itinerarios peatonale"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "ejecutarla": [
@@ -33383,6 +33461,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-94",
+      "Artículo 94. Ejecución."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-8",
+      "Artículo 8. Habilitación para operar en instalaciones y"
     ]
   ],
   "ejecutarlas": [
@@ -35173,6 +35263,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-83",
       "Artículo 83. Fomento de la actividad investigadora del "
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición de las sociedades profesionales."
     ]
   ],
   "ejercitadas": [
@@ -36537,6 +36633,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/1998, de 13 de abr"
     ]
   ],
   "ejercerlo": [
@@ -37107,6 +37215,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Definición de concentración económica."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title4",
+      "art-10",
+      "Artículo 10. Derecho a residir con carácter permanente."
     ]
   ],
   "ejemplaridad": [
@@ -37651,6 +37765,72 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-21",
       "Artículo 21. Elección y duración de los miembros del Co"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-15",
+      "Artículo 15. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-21",
+      "Artículo 21. Registro."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-38",
+      "Artículo 38. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-42",
+      "Artículo 42. Electores y elegibles."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-46",
+      "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-60",
+      "Artículo 60. Admisión de proposiciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title2",
+      "art-4",
+      "Artículo 4. Formación universitaria."
     ]
   ],
   "ejerciente": [
@@ -37935,6 +38115,66 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Situaciones colegiales."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-15",
+      "Artículo 15. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos de ejercicio profesional."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación de juramento o promesa."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-38",
+      "Artículo 38. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-42",
+      "Artículo 42. Electores y elegibles."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-52",
+      "Artículo 52. El Interventor-Contador."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-54",
+      "Artículo 54. El Bibliotecario."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-64",
+      "Artículo 64. Votaciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-69",
+      "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "ejercitando": [
@@ -38075,6 +38315,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-35",
       "Artículo 35. Ejercicio de la potestad expropiatoria sob"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "ejercitasen": [
@@ -38461,6 +38707,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-142",
       "Artículo 142. Intereses económicos generales."
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title5",
+      "art-16",
+      "Artículo 16. Derechos de rectificación y cancelación."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejercicio profesional ilegal o clandestino"
     ]
   ],
   "ejecutoriados": [
@@ -39535,6 +39793,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-26",
       "Artículo 26. Viviendas protegidas para arrendamiento co"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-29",
+      "Artículo 29. Comunicación de incompatibilidades y recur"
     ]
   ],
   "ejercitados": [
@@ -40195,6 +40459,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-29",
       "Artículo 29. Órganos."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-48",
+      "Artículo 48. El Presidente."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "ejecutores": [
@@ -40355,6 +40631,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
     ]
   ],
   "ejercitables": [

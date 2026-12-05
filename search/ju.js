@@ -24601,6 +24601,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-39",
       "Artículo 39. De las garantías."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
     ]
   ],
   "justifican": [
@@ -29017,6 +29023,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-61",
       "Artículo 61. Conservación y destrucción de las muestras"
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "justificado": [
@@ -33845,6 +33857,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-31",
+      "Artículo 31. Derechos de los colegiados."
     ]
   ],
   "justificando": [
@@ -34567,6 +34585,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para la inclusión de una instala"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio de instalaciones."
     ]
   ],
   "justificados": [
@@ -35849,6 +35873,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-22",
       "Artículo 22. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title3",
+      "art-7",
+      "Artículo 7. Sometimiento al sistema arbitral."
     ]
   ],
   "jueces": [
@@ -38315,6 +38345,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-5",
       "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas relativas a la"
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación al Estado de la propiedad de l"
     ]
   ],
   "juvenil": [
@@ -40355,6 +40403,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestación de juramento o promesa."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-44",
+      "Artículo 44. Convocatoria de elecciones y proclamación "
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-47",
+      "Artículo 47. Constitución de la Junta de Gobierno elect"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-59",
+      "Artículo 59. Orden del día."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title5",
+      "art-72",
+      "Artículo 72. Competencias y obligaciones de sus miembro"
     ]
   ],
   "juventud": [
@@ -43533,6 +43611,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title6",
+      "art-81",
+      "Artículo 81. Recursos económicos."
     ]
   ],
   "jurada": [
@@ -47685,6 +47769,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-39-ter",
       "Artículo 39 ter. Justificación de las exenciones al log"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "justificase": [
@@ -48387,6 +48477,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de derechos exclusivos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-99",
+      "Artículo 99. Medidas cautelares."
     ]
   ],
   "juezas": [
@@ -50227,6 +50323,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-15",
+      "Artículo 15. Clases de colegiados."
     ]
   ],
   "jurista": [
@@ -51399,6 +51513,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Declaraciones de alto riesgo de los aconte"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
   ],
   "jurados": [
@@ -52855,6 +52975,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. El complemento de productividad."
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-2",
+      "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
     ]
   ],
   "juegan": [
@@ -53147,6 +53273,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-2297",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ],
   "judicatura": [

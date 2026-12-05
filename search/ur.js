@@ -5515,6 +5515,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-46",
+      "Artículo 46. Ejercicio del voto y escrutinio."
     ]
   ],
   "urbano": [
@@ -9731,6 +9737,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-10",
       "Artículo 10. Renovación de la prórroga sobre excepcione"
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "urbanisticos": [
@@ -11405,6 +11417,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title1",
+      "articulo-unico-aprobacion-de-las-condiciones-basicas-de-acce",
+      "Artículo único. Aprobación de las condiciones básicas d"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-11",
+      "Artículo 11. Accesibilidad en los itinerarios peatonale"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "url": [
@@ -12811,6 +12847,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-46",
+      "Artículo 46. Ejercicio del voto y escrutinio."
     ]
   ],
   "urgencias": [

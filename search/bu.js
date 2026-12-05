@@ -9569,6 +9569,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-37",
       "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Mantenimiento del derecho de residencia"
     ]
   ],
   "buscaran": [
@@ -10799,6 +10805,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "bucodentales": [

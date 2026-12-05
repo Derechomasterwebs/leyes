@@ -114,5 +114,13 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-10",
       "Artículo 10. Derecho de uso de las grabaciones."
     ]
+  ],
+  "sva": [
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-5",
+      "Artículo 5. Depósito de especímenes CITES en caso de ap"
+    ]
   ]
 };

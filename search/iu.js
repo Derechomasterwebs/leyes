@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "art-12",
       "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
     ]
+  ],
+  "iustitia": [
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignia y logotipo."
+    ]
   ]
 };

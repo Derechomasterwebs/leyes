@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-44",
       "Artículo 44. Actualización y revisión de tarifas, prima"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-94-bis",
+      "Artículo 94 bis. Aportación de los usuarios y sus benef"
     ]
   ],
   "iprem": [
@@ -1367,6 +1373,14 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ipx7": [
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-60",
+      "Artículo 60. Zona de navegación 5."
     ]
   ]
 };

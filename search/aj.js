@@ -3899,6 +3899,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-91",
       "Artículo 91. Prescripciones obligatorias."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-45",
+      "Artículo 45. Mesa Electoral y campaña electoral."
     ]
   ],
   "ajena": [
@@ -7483,6 +7495,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud."
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-15",
+      "Artículo 15. Tolerancia de los resultados."
     ]
   ],
   "ajustes": [
@@ -14009,6 +14033,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-16",
       "Artículo 16. Acciones frente a terceros."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ajeno": [

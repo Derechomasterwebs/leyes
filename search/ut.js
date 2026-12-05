@@ -8505,6 +8505,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-8180",
+      "title7",
+      "art-18",
+      "Artículo 18. Forma de liquidación de la tasa por expedi"
     ]
   ],
   "utilizan": [
@@ -12327,6 +12333,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución."
     ]
   ],
   "utilizadas": [
@@ -15341,6 +15353,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-23",
       "Artículo 23. Información en el momento de la venta."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-45",
+      "Artículo 45. Vacunas y demás medicamentos biológicos."
     ]
   ],
   "utensilios": [
@@ -15547,6 +15565,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-46",
       "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
     ]
   ],
   "utilizo": [
@@ -15893,6 +15917,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-8",
       "Artículo 8. Puesta en común de los datos geográficos y "
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos exigibles a los contratistas y s"
     ]
   ],
   "utiliza": [
@@ -16777,6 +16807,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de la subcontratación."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación de la subcontratación."
     ]
   ],
   "utilizandolas": [
@@ -18209,6 +18257,14 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "utc": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ]
 };

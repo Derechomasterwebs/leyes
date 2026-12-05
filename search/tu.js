@@ -811,6 +811,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-10",
       "Artículo 10. Instalaciones de máquinas."
+    ],
+    [
+      "BOE-A-2006-22585",
+      "title1",
+      "art-2",
+      "Artículo 2. Puesta en fuera de servicio."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "turismo": [
@@ -6469,6 +6487,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-15",
       "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-5",
+      "Artículo 5. Personal en régimen de dedicación a tiempo "
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title2",
+      "art-6",
+      "Artículo 6. Prácticas externas."
     ]
   ],
   "tutora": [
@@ -10241,6 +10277,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-63",
+      "Artículo 63. Régimen general de los debates."
     ]
   ],
   "tuviese": [
@@ -14511,6 +14553,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
       "Artículo único. Establecimiento de una modalidad de pag"
+    ],
+    [
+      "BOE-A-2006-22949",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-89",
+      "Artículo 89. Faltas leves."
     ]
   ],
   "tutelado": [
@@ -18321,6 +18375,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-2",
+      "Artículo 2. Campo de aplicación."
     ]
   ],
   "tutorias": [
@@ -18527,6 +18587,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-1989-21967",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores asociados y visitantes."
+    ],
+    [
+      "BOE-A-2006-18870",
+      "title2",
+      "art-6",
+      "Artículo 6. Prácticas externas."
     ]
   ],
   "turbinado": [
@@ -20909,6 +20981,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-6-2",
+      "Artículo 6. Condiciones de almacenamiento."
     ]
   ],
   "tupidos": [
@@ -21703,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2006-15345",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimiento mutuo."
     ]
   ],
   "tunelillos": [

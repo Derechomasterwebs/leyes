@@ -1813,6 +1813,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title10",
+      "art-111",
+      "Artículo 111. Cuantía."
     ]
   ],
   "epigrafe": [
@@ -3147,6 +3159,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-50",
       "Artículo 50. Acceso a los datos genéticos por personal "
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title3",
+      "art-58",
+      "Artículo 58. Ensayos clínicos."
     ]
   ],
   "epizootias": [
@@ -3419,6 +3437,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Uso de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-39",
+      "Artículo 39. Garantías de disponibilidad de medicamento"
     ]
   ],
   "episiotomia": [
@@ -4429,6 +4453,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "eppo": [
@@ -4489,6 +4519,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "epa": [
@@ -4563,6 +4599,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-9",
       "Artículo 9. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2007-4184",
+      "title6",
+      "art-15",
+      "Artículo 15. Medidas por razones de orden público, segu"
     ]
   ],
   "epizootiologicamente": [

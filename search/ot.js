@@ -6673,6 +6673,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-18",
       "Artículo 18. Cálculo de los requerimientos de recursos "
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución del órgano de representación "
     ]
   ],
   "otorgue": [
@@ -9863,6 +9869,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-13",
       "Artículo 13. Justificación del cumplimiento y controles"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración, transmisión y cancelación de la a"
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-14",
+      "Artículo 14. Difusión de canales de operadores independ"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones de productos sanitarios."
     ]
   ],
   "otorgaron": [
@@ -10263,6 +10287,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-40-quinquies",
       "Artículo 40 quinquies. Excepciones."
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso al Registro nacional de instruccione"
     ]
   ],
   "otorgandole": [
@@ -10771,6 +10807,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-11",
       "Artículo 11. Modificación de la Ley Hipotecaria de 8 de"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-7",
+      "Artículo 7. Formalización del contrato."
+    ],
+    [
+      "BOE-A-2007-3160",
+      "title1",
+      "art-4",
+      "Artículo 4. Acceso al Registro nacional de instruccione"
     ]
   ],
   "otorgaran": [
@@ -13279,6 +13327,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-47",
       "Artículo 47. Instalaciones que estuvieran sometidas al "
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title4",
+      "art-41",
+      "Artículo 41. Exenciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para otorgar las autorizacion"
     ]
   ],
   "otorgaren": [

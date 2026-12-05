@@ -1964,5 +1964,13 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "art-2",
       "Artículo 2. Emblema."
     ]
+  ],
+  "iberomab": [
+    [
+      "BOE-A-2007-6241",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
+    ]
   ]
 };

@@ -2985,6 +2985,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-7",
       "Artículo 7. Del Vicepresidente."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ],
+    [
+      "BOE-A-2006-19411",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "rotulacion": [
@@ -3441,6 +3453,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
     ]
   ],
   "rodaje": [
@@ -3725,6 +3743,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-21",
+      "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
     ]
   ],
   "rodillas": [
@@ -4027,6 +4051,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-81",
       "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-7-2",
+      "Artículo 7. Instalaciones de seguridad."
     ]
   ],
   "rodadura": [
@@ -4687,6 +4717,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-24",
       "Artículo 24. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-16",
+      "Artículo 16. Aparcamiento y elementos de control y prot"
     ]
   ],
   "rotulo": [
@@ -4917,6 +4953,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas generales para Salas «X»."
+    ],
+    [
+      "BOE-A-2007-9607",
+      "title3",
+      "art-19",
+      "Artículo 19. Señalización e información accesibles."
     ]
   ],
   "rotaciones": [
@@ -5057,6 +5099,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2006-18871",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición de la Comisión Técnica."
     ]
   ],
   "romper": [
@@ -6459,6 +6513,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-30",
       "Artículo 30. Procedimiento de registro simplificado."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title2",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
     ]
   ],
   "rodenticida": [
@@ -6591,6 +6657,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-4461",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "romfea": [
@@ -6751,6 +6823,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de protección preventiva."
+    ],
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación de la parte española de las De"
     ]
   ],
   "rojizo": [
@@ -7011,6 +7089,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rodajes": [

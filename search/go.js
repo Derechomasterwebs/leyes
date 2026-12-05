@@ -2839,6 +2839,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-26",
       "Artículo 26. Presidencia de actos militares."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-42",
+      "Artículo 42. Electores y elegibles."
     ]
   ],
   "gozar": [
@@ -3237,6 +3243,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
     ]
   ],
   "gobiernos": [
@@ -4423,6 +4435,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-40",
+      "Artículo 40. Ejercicio de los cargos."
     ]
   ],
   "gozara": [
@@ -5711,6 +5729,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-5584",
+      "title1",
+      "art-17",
+      "Artículo 17. Normas especiales para las sociedades de c"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-23",
+      "Artículo 23. Protección de los representantes de los tr"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title2",
+      "art-24",
+      "Artículo 24. Capacidad de la comisión negociadora y del"
+    ],
+    [
+      "BOE-A-2006-18204",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de los representantes de los tr"
     ]
   ],
   "goza": [
@@ -6699,6 +6741,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento para la financiación pública"
     ]
   ],
   "gob": [
@@ -7511,6 +7559,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-8179",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
     ]
   ],
   "goya": [
@@ -8207,6 +8261,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación del Comité Científico de la Agen"
+    ],
+    [
+      "BOE-A-2006-15237",
+      "title5",
+      "art-8-2",
+      "Artículo 8. Equipos de protección individual."
     ]
   ],
   "gomera": [
@@ -9877,6 +9937,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-87",
+      "Artículo 87. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gonadal": [
@@ -9973,6 +10045,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "gola": [
+    [
+      "BOE-A-2007-2296",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito territorial de las "
     ]
   ]
 };

@@ -5913,6 +5913,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas en relación a su incorporación y p"
+    ],
+    [
+      "BOE-A-2007-7786",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
+      "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13554",
+      "title8",
+      "art-102",
+      "Artículo 102. Sanciones."
     ]
   ],
   "ostentando": [
@@ -6329,6 +6341,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-13",
       "Artículo 13. Ofertas voluntarias."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-50",
+      "Artículo 50. El Secretario."
     ]
   ],
   "ostentaria": [
@@ -6627,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas en relación a su incorporación y p"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title2",
+      "art-13",
+      "Artículo 13. Distinciones."
     ]
   ],
   "oscilara": [
@@ -7309,6 +7333,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title32",
       "art-448",
       "Artículo 448."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de ensayo."
     ]
   ],
   "osuna": [
@@ -7359,6 +7389,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title27",
       "art-1288",
       "Artículo 1288."
+    ],
+    [
+      "BOE-A-2006-22950",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/1998, de 13 de abr"
     ]
   ],
   "ostomia": [
@@ -7395,6 +7431,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-54",
       "Artículo 54. Tiempo de la comunicación."
+    ],
+    [
+      "BOE-A-2006-15301",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento para otorgar las autorizacion"
     ]
   ],
   "ostentaron": [

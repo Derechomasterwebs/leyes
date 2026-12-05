@@ -36,5 +36,19 @@ window.BOE_SEARCH_SHARDS["dm"] = {
       "art-48",
       "Artículo 48. Vaporizadores."
     ]
+  ],
+  "dm2": [
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-13",
+      "Artículo 13. Expresión de resultados."
+    ],
+    [
+      "BOE-A-2006-13274",
+      "title1",
+      "art-14",
+      "Artículo 14. Cesiones máximas admisibles."
+    ]
   ]
 };

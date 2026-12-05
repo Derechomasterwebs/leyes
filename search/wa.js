@@ -116,5 +116,13 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
+  ],
+  "watts": [
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-27",
+      "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
   ]
 };

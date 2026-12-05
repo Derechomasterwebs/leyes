@@ -4595,6 +4595,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9690",
+      "title1",
+      "art-4",
+      "Artículo 4. Cotización."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-9",
+      "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-18205",
+      "title2",
+      "art-10",
+      "Artículo 10. Acreditación de la formación preventiva de"
     ]
   ],
   "datos": [
@@ -10967,6 +10985,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Trámites posteriores a la admisión del cole"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title2",
+      "art-3",
+      "Artículo 3. Constitución de las juntas arbitrales de ig"
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title4",
+      "art-13",
+      "Artículo 13. Abstención y recusación de los árbitros."
     ]
   ],
   "dada": [
@@ -12909,6 +12939,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2006-20847",
+      "title1",
+      "art-10",
+      "Artículo 10. Enajenación de especímenes CITES."
     ]
   ],
   "daria": [
@@ -13129,6 +13165,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-21408",
+      "title1",
+      "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
+      "Artículo séptimo. La gestión de la deuda externa y la c"
     ]
   ],
   "dandosele": [
@@ -14079,6 +14121,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title4",
+      "art-57",
+      "Artículo 57. Delegados provinciales, territoriales o in"
     ]
   ],
   "dacion": [
@@ -15771,6 +15819,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-59",
       "Artículo 59. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2006-21819",
+      "title5",
+      "art-18",
+      "Artículo 18. Notificación de la solicitud."
+    ],
+    [
+      "BOE-A-2006-13273",
+      "title1",
+      "art-8",
+      "Artículo 8. Pagos de las ayudas a la reestructuración."
     ]
   ],
   "danen": [
@@ -15821,6 +15881,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-102",
       "Artículo 102. Responsabilidad civil."
+    ],
+    [
+      "BOE-A-2006-22081",
+      "title7",
+      "art-84",
+      "Artículo 84. Responsabilidad civil."
     ]
   ],
   "danada": [
@@ -15883,6 +15949,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros radioeléctricos."
     ]
   ],
   "danado": [
@@ -17121,6 +17193,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-41",
       "Artículo 41. Registro de proyectos."
+    ],
+    [
+      "BOE-A-2006-18968",
+      "title2",
+      "art-8",
+      "Artículo 8. Notificación y registro de radiobalizas."
     ]
   ],
   "dadiva": [
