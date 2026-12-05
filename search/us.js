@@ -4409,6 +4409,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-20",
       "Artículo 20. Indicación del contenido en azúcar en los "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-ter",
+      "Artículo 30 ter. Peaje de carga de GNL a buque."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones de secreto."
+    ],
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "usadas": [
@@ -4519,6 +4543,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
     ]
   ],
   "usados": [
@@ -5031,6 +5061,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-7",
+      "Artículo 7. Notificación de especificaciones relativas "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-8",
+      "Artículo 8. Libre circulación de equipos radioeléctrico"
     ]
   ],
   "usuario": [
@@ -6755,6 +6797,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-16-sexies",
       "Artículo 16 sexies. Cesión de inmuebles para el uso de "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-36",
+      "Artículo 36. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-92",
+      "Artículo 92. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-95",
+      "Artículo 95. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-98",
+      "Artículo 98. Concesión directa de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "usualmente": [
@@ -7063,6 +7147,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención personalizada."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación centralizada de consultas, que"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
     ]
   ],
   "usen": [
@@ -7625,6 +7739,42 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-363",
       "Artículo 363. Nombramiento de auditores para determinar"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
     ]
   ],
   "usufructos": [
@@ -7883,6 +8033,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-4",
       "Artículo 4. Exportación de bienes y/o servicios."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "usual": [
@@ -8449,6 +8611,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-10",
       "Artículo 10. Extinción del Organismo «Obra Asistencial "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-41",
+      "Artículo 41. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-42",
+      "Artículo 42. Requisitos de las viviendas objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
     ]
   ],
   "usufructuarias": [
@@ -8469,6 +8673,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-3",
       "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
     ]
   ],
   "usufructuaria": [
@@ -8501,6 +8717,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-36",
       "Artículo 36. Requisitos que han de acreditar los damnif"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
     ]
   ],
   "usarlo": [
@@ -8711,6 +8957,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Modos de adquisición."
+    ]
+  ],
+  "usables": [
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-8",
+      "Artículo 8. De los voluntarios."
     ]
   ]
 };

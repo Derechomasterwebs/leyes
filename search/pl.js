@@ -9567,6 +9567,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-17",
       "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-17",
+      "Artículo 17. De las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-59",
+      "Artículo 59. Funciones de coordinación general."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-22",
+      "Artículo 22. Carácter y composición del claustro de pro"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias del jefe de estudios."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-5",
+      "Artículo 5. Director General."
     ]
   ],
   "planeamiento": [
@@ -15717,6 +15747,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-41",
       "Artículo 41. Coordinación, deber de información y publi"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
     ]
   ],
   "planteadas": [
@@ -16855,6 +16891,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
     ]
   ],
   "plantillas": [
@@ -17247,6 +17289,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetivo e instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-45",
+      "Artículo 45. Catálogo de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-48",
+      "Artículo 48. Reglas y garantías para la provisión de pu"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectivos."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-14",
+      "Artículo 14. Cambio de especialidad."
     ]
   ],
   "plantee": [
@@ -17429,6 +17501,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los representantes autoriz"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de los distribuidores."
     ]
   ],
   "planteara": [
@@ -18427,6 +18523,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de ejercicio colectivo."
     ]
   ],
   "planteada": [
@@ -19295,6 +19397,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-14",
+      "Artículo 14. Disponibilidad del servicio de atención a "
     ]
   ],
   "plantear": [
@@ -19885,6 +19999,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
     ]
   ],
   "pluriprovinciales": [
@@ -20081,6 +20201,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto del programa."
     ]
   ],
   "plenitud": [
@@ -23375,6 +23501,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones del tutor."
     ]
   ],
   "plurales": [
@@ -23667,6 +23799,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-36",
+      "Artículo 36. Equipos de telecomunicación conformes que "
     ]
   ],
   "planos": [
@@ -24455,6 +24599,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-39",
+      "Artículo 39. Planos de instalaciones y llaves maestras."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "plata": [
@@ -25411,6 +25591,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-31",
       "Artículo 31. Publicidad y difusión de las subvenciones "
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "plastico": [
@@ -25737,6 +25923,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
     ]
   ],
   "plaguicidas": [
@@ -28475,6 +28667,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-67",
       "Artículo 67. Medidas en materia de enseñanzas artística"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-40",
+      "Artículo 40. Órganos de coordinación."
     ]
   ],
   "platicas": [
@@ -28611,6 +28809,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "pluripatologias": [
@@ -28983,6 +29187,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title6",
+      "art-23",
+      "Artículo 23. Uniformidad y distintivos."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-87",
+      "Artículo 87. Funcionarios jubilados."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-19",
+      "Artículo 19. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "pleito": [
@@ -29953,6 +30181,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases y tipos de billetes de entrada."
     ]
   ],
   "planificara": [
@@ -30057,6 +30297,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-17",
       "Artículo 17. Competencias específicas, criterios de eva"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "plenario": [
@@ -30235,6 +30481,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-105",
       "Artículo 105. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
     ]
   ],
   "plenarias": [
@@ -30339,6 +30591,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
     ]
   ],
   "plenarios": [
@@ -31161,6 +31425,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
     ]
   ],
   "planificaciones": [
@@ -31965,6 +32241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Unidades docentes multiprofesionales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-51",
+      "Artículo 51. Emergencias y simulacros."
     ]
   ],
   "plurinacionales": [
@@ -33645,6 +33927,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
     ]
   ],
   "planderecuperacion": [
@@ -33667,6 +33955,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. Concepto."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "placards": [
@@ -34113,6 +34407,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-40",
+      "Artículo 40. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-53",
+      "Artículo 53. Cuantía de las ayudas."
     ]
   ],
   "plurilinguismo": [

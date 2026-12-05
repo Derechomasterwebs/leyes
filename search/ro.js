@@ -229,6 +229,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4-septies",
       "Artículo 4 septies. Gestión de posibilidades de pesca n"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-40",
+      "Artículo 40. Reuniones previas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "rol": [
@@ -1787,6 +1799,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "roca": [
@@ -2353,6 +2371,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "rodadura": [
@@ -2701,6 +2725,60 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-4",
+      "Artículo 4. Prescripciones específicas de estabilidad a"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-5",
+      "Artículo 5. Prescripciones específicas de estabilidad a"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificado."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios de temporada y otros servicios de"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-9",
+      "Artículo 9. Zonas marítimas."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-10",
+      "Artículo 10. Determinación de la altura significativa d"
     ]
   ],
   "rotulo": [
@@ -2873,6 +2951,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-21",
       "Artículo 21. Rotaciones externas, su autorización y eva"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-37",
+      "Artículo 37. Fase del módulo de formación práctica en p"
     ]
   ],
   "romper": [
@@ -4411,6 +4495,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-24",
       "Artículo 24. Menciones relativas al envejecimiento del "
+    ]
+  ],
+  "rodeen": [
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-31",
+      "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
+    ]
+  ],
+  "rociadores": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ]
 };

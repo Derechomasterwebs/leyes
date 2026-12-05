@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "turismo": [
@@ -3273,6 +3279,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title2",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de funcionario de c"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
     ]
   ],
   "turisticos": [
@@ -5101,6 +5119,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan formativo individual, tutorización y "
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencias del claustro."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-55",
+      "Artículo 55. Tutoría y designación de tutores."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-63",
+      "Artículo 63. Programación de actividades de la residenc"
     ]
   ],
   "tutora": [
@@ -6251,6 +6287,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-63",
       "Artículo 63. Estancia formativa en empresa y módulo de "
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-55",
+      "Artículo 55. Tutoría y designación de tutores."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones del tutor."
     ]
   ],
   "tutores": [
@@ -6943,6 +6991,78 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-41",
       "Artículo 41. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-8",
+      "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias del jefe de estudios."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-40",
+      "Artículo 40. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-55",
+      "Artículo 55. Tutoría y designación de tutores."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de la junta de profesores."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen de funcionamiento de las residenci"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-76",
+      "Artículo 76. Delegados de grupo."
     ]
   ],
   "tuviera": [
@@ -9549,6 +9669,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-37",
+      "Artículo 37. Régimen de los alumnos de los centros doce"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-46",
+      "Artículo 46. Régimen del alumnado de los centros docent"
     ]
   ],
   "tuvieren": [
@@ -10863,6 +10995,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-10",
       "Artículo 10. Ordenación e instrucción y actividades de "
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-56",
+      "Artículo 56. Servicio en otras administraciones pública"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-11",
+      "Artículo 11. Ampliaciones de compromiso."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramiento."
     ]
   ],
   "tutelado": [
@@ -11187,6 +11337,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Asistencia sanitaria derivada de usos t"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
     ]
   ],
   "turistico": [
@@ -12301,6 +12463,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "tuteladas": [
@@ -12915,6 +13083,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "tutorias": [
@@ -13801,6 +13975,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-12",
       "Artículo 12. Evaluación, incentivación y mejora de comp"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias del jefe de estudios."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-54",
+      "Artículo 54. Competencias de la comisión de coordinació"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-55",
+      "Artículo 55. Tutoría y designación de tutores."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones del tutor."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-67",
+      "Artículo 67. Proyecto curricular de etapa."
     ]
   ],
   "tutoras": [
@@ -14043,6 +14253,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "tur": [
@@ -14975,6 +15191,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "turquia": [
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
     ]
   ]
 };

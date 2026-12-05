@@ -8,5 +8,25 @@ window.BOE_SEARCH_SHARDS["nr"] = {
       "art-36",
       "Artículo 36. Retribución por otros costes operativos."
     ]
+  ],
+  "nren": [
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
+    ]
   ]
 };

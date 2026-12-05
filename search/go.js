@@ -2603,6 +2603,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-19",
       "Artículo 19. Observatorio de Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "gozando": [
@@ -2895,6 +2901,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "gobiernos": [
@@ -3257,6 +3269,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios."
     ]
   ],
   "goce": [
@@ -4125,6 +4143,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "gozan": [
@@ -4595,6 +4625,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-53",
+      "Artículo 53. Servicio activo."
     ]
   ],
   "goza": [

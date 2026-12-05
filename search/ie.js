@@ -127,6 +127,48 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-13",
       "Artículo 13. Presunción de conformidad en virtud de nor"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "iet": [

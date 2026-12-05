@@ -7553,6 +7553,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-11",
+      "Artículo 11. Ampliaciones de compromiso."
     ]
   ],
   "ambientales": [
@@ -9821,6 +9827,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-17436",
+      "title1",
+      "articulo-unico-objeto-y-ambito-de-aplicacion",
+      "Artículo único. Objeto y ámbito de aplicación."
     ]
   ],
   "ampliar": [
@@ -11101,6 +11113,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-76",
       "Artículo 76. Otras operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "ampliables": [
@@ -12415,6 +12433,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-11",
+      "Artículo 11. Ampliaciones de compromiso."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "ampliaran": [
@@ -14715,6 +14757,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-15",
       "Artículo 15. Ampliación del plazo de ejecución de la in"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-19",
+      "Artículo 19. Ámbito de la gestión de activos."
     ]
   ],
   "amortizar": [
@@ -15721,6 +15769,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-30",
       "Artículo 30. Inspección y control."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "amplio": [
@@ -16477,6 +16531,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-5",
       "Artículo 5. Ampliación de plazos para el cumplimiento d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-34",
+      "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías por designación."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "amplie": [
@@ -16569,6 +16641,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-42",
+      "Artículo 42. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "amortizada": [
@@ -16811,6 +16889,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-62-bis",
       "Artículo 62 bis. Derechos de los extranjeros internados"
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de registro."
     ]
   ],
   "amparado": [
@@ -17939,6 +18029,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "amojonamiento": [
@@ -18187,6 +18295,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
     ]
   ],
   "amplian": [
@@ -18219,6 +18333,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-5",
       "Artículo 5. Ampliación de plazos para el cumplimiento d"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "amparen": [
@@ -19525,6 +19645,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Asistencia sanitaria a pacientes residentes"
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de registro."
     ]
   ],
   "amistosos": [
@@ -20287,6 +20413,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de los edificios objeto de reha"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
     ]
   ],
   "amenazadas": [
@@ -20641,6 +20797,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Evaluación de la significatividad de los mó"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "amortice": [
@@ -21583,6 +21745,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de distribución a las comunidades"
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "amarras": [
@@ -22071,6 +22239,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "ambientacion": [
@@ -22869,6 +23043,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ]
+  ],
+  "amenazado": [
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ]
 };

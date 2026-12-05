@@ -9761,6 +9761,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
     ]
   ],
   "soliciten": [
@@ -11169,6 +11175,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-14",
       "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
     ]
   ],
   "solicitudes": [
@@ -20711,6 +20729,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes de los voluntarios."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-17",
+      "Artículo 17. De las Administraciones públicas."
     ]
   ],
   "sociales": [
@@ -23099,6 +23141,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-26",
       "Artículo 26. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-48",
+      "Artículo 48. Reglas y garantías para la provisión de pu"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-90",
+      "Artículo 90. Retirada del distintivo."
     ]
   ],
   "solicitantes": [
@@ -30115,6 +30169,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-4",
+      "Artículo 4. Conformidad de las combinaciones de equipos"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
     ]
   ],
   "soporta": [
@@ -31371,6 +31443,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Régimen de aplicación de las obligaciones "
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de las tar"
     ]
   ],
   "solvencia": [
@@ -33519,6 +33597,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Creación e implantación de las enseñanzas "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "solidarias": [
@@ -35569,6 +35653,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-52",
+      "Artículo 52. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-12",
+      "Artículo 12. Constancia de la consulta, queja, reclamac"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-39",
+      "Artículo 39. Utilización provisional de los bienes."
     ]
   ],
   "solos": [
@@ -39485,6 +39587,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección de los representantes de los alum"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-16",
+      "Artículo 16. Escrutinio de votos y elaboración de actas"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-14",
+      "Artículo 14. El Consejo Científico Técnico."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-10",
+      "Artículo 10. Orden de actuación."
     ]
   ],
   "sobrantes": [
@@ -39685,6 +39823,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-95",
+      "Artículo 95. Elecciones y mandato."
     ]
   ],
   "sola": [
@@ -40913,6 +41057,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "solucionado": [
@@ -41133,6 +41283,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Obtención del título."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
     ]
   ],
   "sometan": [
@@ -41549,6 +41711,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-15",
+      "Artículo 15. Funciones del Consejo Científico Técnico."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "soportar": [
@@ -44471,6 +44645,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sobreseimiento": [
@@ -45843,6 +46023,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-11",
+      "Artículo 11. Ampliaciones de compromiso."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación internacional."
     ]
   ],
   "sostenidos": [
@@ -46031,6 +46223,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title19",
       "art-512",
       "Artículo 512."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
     ]
   ],
   "socioeconomico": [
@@ -46375,6 +46573,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-67",
+      "Artículo 67. Proyecto curricular de etapa."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title7",
+      "art-73",
+      "Artículo 73. Evaluación externa de los institutos."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos para la inscripción en el regist"
     ]
   ],
   "sordera": [
@@ -51721,6 +51937,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-22",
       "Artículo 22. Adquisiciones y enajenaciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
     ]
   ],
   "sobrepasara": [
@@ -53227,6 +53449,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-29",
       "Artículo 29. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title5",
+      "art-16",
+      "Artículo 16. Derechos y deberes de las personas destina"
     ]
   ],
   "solicitarlos": [
@@ -53453,6 +53681,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-106",
       "Artículo 106. Obligaciones relativas a las disposicione"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para cubrir los puestos de d"
     ]
   ],
   "solitario": [
@@ -53763,6 +53997,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-37",
+      "Artículo 37. Subasta simplificada."
     ]
   ],
   "solicito": [
@@ -54435,6 +54681,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-16",
       "Artículo 16. Sesiones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
     ]
   ],
   "solicitarla": [
@@ -54745,6 +54997,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "sobrante": [
@@ -55483,6 +55741,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sobrevuelen": [
@@ -55737,6 +56007,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
     ]
   ],
   "solidarios": [
@@ -56999,6 +57281,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-94",
       "Artículo 94. Pase a retiro."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-87",
+      "Artículo 87. Funcionarios jubilados."
     ]
   ],
   "sometiendo": [
@@ -57323,6 +57611,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
     ]
   ],
   "sordas": [
@@ -57615,6 +57909,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-261",
       "Artículo 261. Revisión de las autorizaciones de vertido"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "socializacion": [
@@ -58231,6 +58537,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-63",
       "Artículo 63. Entidades o sistemas de previsión social d"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-4",
+      "Artículo 4. Prescripciones específicas de estabilidad a"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-5",
+      "Artículo 5. Prescripciones específicas de estabilidad a"
     ]
   ],
   "sod": [
@@ -58941,6 +59265,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-27",
       "Artículo 27. Cambios en la notificación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-12",
+      "Artículo 12. Incorporación o permanencia en los cursos."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-22",
+      "Artículo 22. Incorporación al curso de formación profes"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title5",
+      "art-26",
+      "Artículo 26. Destinos."
     ]
   ],
   "sobrepasarse": [
@@ -59375,6 +59717,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "socioeconomicos": [
@@ -59521,6 +59869,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-82",
+      "Artículo 82. Requisitos de los alojamientos y las vivie"
     ]
   ],
   "sobreexplotados": [
@@ -60213,6 +60567,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
     ]
   ],
   "solemnidades": [
@@ -61077,6 +61437,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "sobrepasen": [
@@ -61513,6 +61879,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title8",
+      "art-28",
+      "Artículo 28. Régimen de personal."
     ]
   ],
   "sospechas": [
@@ -62397,6 +62769,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-116",
       "Artículo 116. Descalificación de cooperativas."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-9",
+      "Artículo 9. Compatibilidad de la acción voluntaria."
     ]
   ],
   "sobrerrepresentacion": [
@@ -63045,6 +63423,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-62",
       "Artículo 62. Cuantía y naturaleza."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectivos."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title2",
+      "art-4",
+      "Artículo 4. Adquisición de la condición de militar de t"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-7",
+      "Artículo 7. Compromiso inicial."
     ]
   ],
   "soltero": [
@@ -63457,6 +63853,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "soportarlos": [
@@ -63669,6 +64077,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-12",
+      "Artículo 12. Bases para la utilización de cementos."
     ]
   ],
   "socimi": [
@@ -64615,6 +65029,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-97",
       "Artículo 97. Embargo de créditos y derechos realizables"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "societariamente": [
@@ -65775,6 +66195,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "sobriedad": [
@@ -66269,6 +66695,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del derecho de propiedad de la v"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación del límite de ingresos de la "
     ]
   ],
   "sobreocupada": [
@@ -67939,6 +68371,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "solia": [
@@ -68497,6 +68935,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "socorridas": [
@@ -68551,6 +68995,76 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "soluble": [
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ]
+  ],
+  "so42": [
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
+    ]
+  ],
+  "solfeo": [
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ]
+  ],
+  "sombreamiento": [
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ]
+  ],
+  "sorprendidas": [
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ]
+  ],
+  "sorolla2": [
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
+    ]
+  ],
+  "sobretensiones": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "solenoides": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ]
 };

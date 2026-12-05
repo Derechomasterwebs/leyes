@@ -2125,6 +2125,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-34",
       "Artículo 34. Habilitaciones anejas."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-ter",
+      "Artículo 30 ter. Peaje de carga de GNL a buque."
     ]
   ],
   "atribuido": [
@@ -11967,6 +11973,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y finalidad."
     ]
   ],
   "atenuar": [
@@ -12713,6 +12731,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-95",
+      "Artículo 95. Elecciones y mandato."
     ]
   ],
   "atribuira": [
@@ -13003,6 +13027,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-95",
+      "Artículo 95. Elecciones y mandato."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-34",
+      "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-41",
+      "Artículo 41. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-50",
+      "Artículo 50. Beneficiarios."
     ]
   ],
   "atribuyen": [
@@ -14117,6 +14177,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias: titularidad y ejercicio."
     ]
   ],
   "atendera": [
@@ -16289,6 +16361,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-37",
       "Artículo 37. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-34",
+      "Artículo 34. Régimen presupuestario."
     ]
   ],
   "atribuirle": [
@@ -16333,6 +16417,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-5",
+      "Artículo 5. Director General."
     ]
   ],
   "atendidas": [
@@ -17121,6 +17211,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención personalizada."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
     ]
   ],
   "atente": [
@@ -17779,6 +17887,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
     ]
   ],
   "atendido": [
@@ -18369,6 +18483,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-234",
       "Artículo 234."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-2",
+      "Artículo 2. Educación Infantil."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-18",
+      "Artículo 18. Implantación de un sistema de valoración d"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistemas de evaluación."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-14",
+      "Artículo 14. El Consejo Científico Técnico."
     ]
   ],
   "atengan": [
@@ -20523,6 +20661,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-20",
       "Artículo 20. Animales de especies amenazadas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
     ]
   ],
   "atribuyese": [
@@ -22173,6 +22323,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-58",
+      "Artículo 58. Diseño del dispositivo de seguridad."
     ]
   ],
   "atentar": [
@@ -22271,6 +22427,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-8",
+      "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "atane": [
@@ -23505,6 +23679,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-196",
       "Artículo 196. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title4",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-7",
+      "Artículo 7. Equipos multiprofesionales de calificación "
     ]
   ],
   "atenderlas": [
@@ -23909,6 +24095,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-34",
       "Artículo 34. Estrategia Estatal para la Igualdad de Tra"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title4",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
     ]
   ],
   "aterrizaje": [
@@ -25551,6 +25749,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
     ]
   ],
   "atravesado": [
@@ -25743,6 +25947,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Nacimiento, duración, suspensión y extinció"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención personalizada."
     ]
   ],
   "atanen": [
@@ -26625,6 +26835,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Pesca deportiva y recreativa."
+    ]
+  ],
+  "atrapada": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ]
+  ],
+  "at2": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
+    ]
+  ],
+  "at1": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
     ]
   ]
 };

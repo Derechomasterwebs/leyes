@@ -6229,6 +6229,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la tramitación de la lic"
     ]
   ],
   "ajustes": [
@@ -9015,6 +9021,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-18",
+      "Artículo 18. Desarrollo de las pruebas en caso de embar"
     ]
   ],
   "ajustandose": [
@@ -9389,6 +9413,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-44",
+      "Artículo 44. Plantilla del personal de la Policía Nacio"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ajusten": [
@@ -11603,6 +11639,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de la discapacidad."
     ]
   ],
   "ajeno": [
@@ -11991,6 +12033,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title28",
       "art-1357",
       "Artículo 1357."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ajustaren": [
@@ -12187,6 +12235,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-142",
       "Artículo 142. Tramitación de una novación."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-8",
+      "Artículo 8. Renovaciones de compromiso."
     ]
   ],
   "ajustarla": [

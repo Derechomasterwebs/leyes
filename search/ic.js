@@ -1173,6 +1173,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ]
 };

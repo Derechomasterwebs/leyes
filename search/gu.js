@@ -1299,6 +1299,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-213",
       "Artículo 213."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-24",
+      "Artículo 24. Alto riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-74",
+      "Artículo 74. Propuestas sancionadoras."
     ]
   ],
   "guias": [
@@ -4295,6 +4319,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-237",
       "Artículo 237."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "guardador": [
@@ -4655,6 +4685,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias: titularidad y ejercicio."
     ]
   ],
   "guardar": [
@@ -6147,6 +6183,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-26",
+      "Artículo 26. Requisitos."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-28",
+      "Artículo 28. Requisitos."
     ]
   ],
   "gubernativas": [
@@ -6251,6 +6317,72 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-29",
+      "Artículo 29. Prohibición de acceso o expulsión del reci"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-38",
+      "Artículo 38. Red preventiva de control."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-41",
+      "Artículo 41. Coordinación con otros servicios."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-53",
+      "Artículo 53. Actividades de capacitación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-55",
+      "Artículo 55. Competencia."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-57",
+      "Artículo 57. Determinación de objetivos."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-58",
+      "Artículo 58. Diseño del dispositivo de seguridad."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-84",
+      "Artículo 84. Funciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
     ]
   ],
   "guarde": [
@@ -6499,6 +6631,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-200",
       "Artículo 200."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-29",
+      "Artículo 29. Fases del proceso selectivo."
     ]
   ],
   "guie": [
@@ -6995,6 +7133,96 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-34",
       "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y complementariedad del Bon"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-24",
+      "Artículo 24. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-29",
+      "Artículo 29. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-55",
+      "Artículo 55. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-63",
+      "Artículo 63. Personas o entidades beneficiarias de las "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-73",
+      "Artículo 73. Personas beneficiarias de las ayudas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-83",
+      "Artículo 83. Personas beneficiarias de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-13",
+      "Artículo 13. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-26",
+      "Artículo 26. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-67",
+      "Artículo 67. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios."
     ]
   ],
   "guerra": [
@@ -9209,6 +9437,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-106",
       "Artículo 106. Recursos."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title6",
+      "art-20",
+      "Artículo 20. Acceso a las Administraciones públicas."
     ]
   ],
   "guardaran": [
@@ -9373,6 +9607,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-18",
       "Artículo 18. Fase de oposición."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "guiara": [
@@ -9925,6 +10165,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-87",
       "Artículo 87. Uso privativo de aguas subterráneas por di"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-41",
+      "Artículo 41. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "guardadas": [
@@ -10883,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-25",
       "Artículo 25. Estructura de los ciclos inicial de grado "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
     ]
   ],
   "guardiamarina": [
@@ -11583,6 +11841,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ]
+  ],
+  "gusanos": [
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ]
 };

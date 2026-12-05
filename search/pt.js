@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-88",
       "Artículo 88. Tarifa del Impuesto sobre la Renta de las "
     ]
+  ],
+  "ptd": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-31",
+      "Artículo 31. Determinación del peaje de transporte y di"
+    ]
   ]
 };

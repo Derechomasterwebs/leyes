@@ -34,5 +34,19 @@ window.BOE_SEARCH_SHARDS["fg"] = {
       "art-87",
       "Artículo 87. Importe."
     ]
+  ],
+  "fgee": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité Técnico. Composición."
+    ]
   ]
 };

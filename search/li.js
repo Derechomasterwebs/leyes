@@ -5201,6 +5201,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-30",
       "Artículo 30. Régimen de contratación y actuaciones como"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-37",
+      "Artículo 37. Subasta simplificada."
     ]
   ],
   "ligado": [
@@ -11469,6 +11481,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
     ]
   ],
   "limitacion": [
@@ -18853,6 +18883,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-39",
+      "Artículo 39. Documentación justificativa de las actuaci"
     ]
   ],
   "lineales": [
@@ -19035,6 +19077,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "liderazgo": [
@@ -19537,6 +19585,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "licito": [
@@ -19677,6 +19737,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-178",
       "Artículo 178. Objeto social."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-40",
+      "Artículo 40. Destrucción de bienes."
     ]
   ],
   "limitada": [
@@ -24605,6 +24671,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "litigiosa": [
@@ -25767,6 +25839,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-36",
+      "Artículo 36. Ingresos y costes liquidables."
     ]
   ],
   "liquidado": [
@@ -26401,6 +26479,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-37",
       "Artículo 37. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-34",
+      "Artículo 34. Régimen presupuestario."
     ]
   ],
   "limitara": [
@@ -28261,6 +28345,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento y plazos de liquidación de l"
     ]
   ],
   "lienzo": [
@@ -29697,6 +29787,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-79",
+      "Artículo 79. Régimen de enseñanzas."
     ]
   ],
   "linguisticos": [
@@ -29819,6 +29915,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen de admisión a efectos de estudios,"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios materiales y humanos."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-79",
+      "Artículo 79. Régimen de enseñanzas."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a militar profesional de tropa y mar"
     ]
   ],
   "libres": [
@@ -30873,6 +30987,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-79",
+      "Artículo 79. Régimen de enseñanzas."
     ]
   ],
   "litoral": [
@@ -31235,6 +31355,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "literarias": [
@@ -31815,6 +31941,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "liquidarlos": [
@@ -33877,6 +34009,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-12",
+      "Artículo 12. Plazo de concesión del Bono Alquiler Joven"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-57",
+      "Artículo 57. Plazos y abono de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-62",
+      "Artículo 62. Plazos y abono de la ayuda."
     ]
   ],
   "licitacion": [
@@ -35961,6 +36111,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-19",
       "Artículo 19. Garantías de información a través de la ve"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ligada": [
@@ -36301,6 +36457,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-30",
       "Artículo 30. Régimen de contratación y actuaciones como"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
     ]
   ],
   "licitadores": [
@@ -37621,6 +37819,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-59",
       "Artículo 59. Cumplimiento de obligaciones en materia de"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-4",
+      "Artículo 4. Pago de las indemnizaciones."
     ]
   ],
   "listados": [
@@ -37997,6 +38201,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-98",
       "Artículo 98. Catálogos electrónicos."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-31",
+      "Artículo 31. Requisitos para licitar."
     ]
   ],
   "liberada": [
@@ -39559,6 +39769,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2006-17436",
+      "title1",
+      "articulo-unico-objeto-y-ambito-de-aplicacion",
+      "Artículo único. Objeto y ámbito de aplicación."
     ]
   ],
   "lingotes": [
@@ -40491,6 +40707,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-54",
+      "Artículo 54. Disposiciones generales."
     ]
   ],
   "lienzos": [
@@ -40831,6 +41065,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-20",
+      "Artículo 20. Características de los contratos bilateral"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Liquidación a realizar por el Operador"
     ]
   ],
   "liquidadas": [
@@ -41171,6 +41417,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-40",
+      "Artículo 40. Órganos de coordinación."
     ]
   ],
   "licitos": [
@@ -43331,6 +43583,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-34",
+      "Artículo 34. Certificación de la adjudicación."
     ]
   ],
   "liquidas": [
@@ -44839,6 +45097,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-21",
       "Artículo 21. Principios de gestión de la CELAD."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-81",
+      "Artículo 81. Del Plan de prevención de la violencia, el"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-82",
+      "Artículo 82. De las convocatorias de ayudas dirigidas a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-87",
+      "Artículo 87. Creación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-89",
+      "Artículo 89. Uso del distintivo"
     ]
   ],
   "ligas": [
@@ -45087,6 +45375,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de justificación y de comprobación"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-8",
+      "Artículo 8. Control informatizado de acceso al recinto "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-24",
+      "Artículo 24. Alto riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-36",
+      "Artículo 36. Calificación del riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-60",
+      "Artículo 60. Relaciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-81",
+      "Artículo 81. Del Plan de prevención de la violencia, el"
     ]
   ],
   "liga": [
@@ -45365,6 +45683,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11. Reintegro de las subvenciones a la Liga Na"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
     ]
   ],
   "licenciatura": [
@@ -45433,6 +45769,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Prestación excepcional de servicios del per"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
     ]
   ],
   "liquidan": [
@@ -46009,6 +46351,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los agentes del mercado diari"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-8",
+      "Artículo 8. Presentación de ofertas de venta de energía"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de ofertas de adquisición de e"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-17",
+      "Artículo 17. Programación horaria final."
     ]
   ],
   "liquidaran": [
@@ -46623,6 +46989,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-9",
+      "Artículo 9. Transporte del cemento."
     ]
   ],
   "lisboa": [
@@ -48999,6 +49371,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-28",
+      "Artículo 28. Precios de cesión de gas natural a otros t"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30",
+      "Artículo 30. Peaje de regasificación."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-34",
+      "Artículo 34. Actividades sujetas a liquidación."
     ]
   ],
   "linealmente": [
@@ -49639,6 +50029,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
     ]
   ],
   "litigado": [
@@ -49737,6 +50133,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "liquidarlas": [
@@ -50519,6 +50921,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-25",
       "Artículo 25. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "lituania": [
@@ -50713,6 +51121,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. Recargos."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
     ]
   ],
   "licenciatario": [
@@ -50899,6 +51313,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. Sensibilización y formación."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-2",
+      "Artículo 2. Educación Infantil."
     ]
   ],
   "limitantes": [
@@ -52007,6 +52427,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Legitimación para el cobro."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-32",
+      "Artículo 32. Desarrollo de la subasta."
     ]
   ],
   "librado": [
@@ -53541,6 +53967,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-121",
       "Artículo 121. Derecho de tanteo a favor de la Tesorería"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
     ]
   ],
   "lima": [
@@ -53723,6 +54155,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-20",
       "Artículo 20. Indicación del contenido en azúcar en los "
+    ]
+  ],
+  "lim": [
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
+    ]
+  ],
+  "liuc": [
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
+    ]
+  ],
+  "libreros": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ]
 };

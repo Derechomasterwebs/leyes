@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
     ]
   ],
   "cts": [

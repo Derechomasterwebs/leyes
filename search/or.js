@@ -14871,6 +14871,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de los edificios objeto de reha"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "organizativos": [
@@ -15485,6 +15509,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-39",
       "Artículo 39. Cambios organizativos y continuidad en el "
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios materiales y humanos."
     ]
   ],
   "ordinarios": [
@@ -19015,6 +19045,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Consejo de Gobernanza."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-58",
+      "Artículo 58. Diseño del dispositivo de seguridad."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-67",
+      "Artículo 67. Proyecto curricular de etapa."
     ]
   ],
   "orientadas": [
@@ -19803,6 +19845,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de incorporación laboral."
     ]
   ],
   "orientacion": [
@@ -21061,6 +21121,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Integración de las Direcciones Provinciales"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a la autoridad notifi"
     ]
   ],
   "orientara": [
@@ -21249,6 +21315,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-66",
+      "Artículo 66. Proyecto educativo."
     ]
   ],
   "ordenadora": [
@@ -21649,6 +21721,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title5",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "orientada": [
@@ -21999,6 +22077,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de formación."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-34",
+      "Artículo 34. La especialización."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-14",
+      "Artículo 14. Cambio de especialidad."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-42",
+      "Artículo 42. Especialización."
     ]
   ],
   "organolepticas": [
@@ -22665,6 +22761,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Censo específico de la flota autorizada par"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
     ]
   ],
   "orientadores": [
@@ -23925,6 +24027,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-11",
       "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-4",
+      "Artículo 4. Personas responsables en materia de prevenc"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
     ]
   ],
   "organizativas": [
@@ -25561,6 +25681,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-11",
+      "Artículo 11. Instalación de mecanismos para la detecció"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "organice": [
@@ -25931,6 +26069,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Modalidades de impartición."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
     ]
   ],
   "organizan": [
@@ -26191,6 +26335,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-68",
+      "Artículo 68. Programaciones didácticas."
     ]
   ],
   "ordenando": [
@@ -27341,6 +27491,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title9",
+      "art-40",
+      "Artículo 40. Carrera profesional."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "originales": [
@@ -27991,6 +28153,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
     ]
   ],
   "ordinario": [
@@ -31025,6 +31193,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "orientados": [
@@ -31459,6 +31633,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-31",
       "Artículo 31. Enseñanza de altos estudios profesionales."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Gestión Científica y Tecnológ"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "ordinariamente": [
@@ -31611,6 +31803,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-14",
+      "Artículo 14. El Consejo Científico Técnico."
     ]
   ],
   "ordenarle": [
@@ -32369,6 +32567,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los agentes del mercado diari"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-17",
+      "Artículo 17. Programación horaria final."
     ]
   ],
   "organicas": [
@@ -32923,6 +33133,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-69",
+      "Artículo 69. Pase a segunda actividad por petición prop"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-14",
+      "Artículo 14. Cambio de especialidad."
     ]
   ],
   "organicamente": [
@@ -33387,6 +33609,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de Consumo y Juego."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-76",
+      "Artículo 76. Objeto y adscripción."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-83",
+      "Artículo 83. Naturaleza, objeto y adscripción."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Adjudicación de bienes producto"
     ]
   ],
   "ordenan": [
@@ -33907,6 +34147,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Dependencias provinciales de las áreas de T"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title5",
+      "art-19",
+      "Artículo 19. Asignación de funciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-33",
+      "Artículo 33. Formación profesional. Simulacros y emerge"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-53",
+      "Artículo 53. Actividades de capacitación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-79",
+      "Artículo 79. Régimen de enseñanzas."
     ]
   ],
   "originaria": [
@@ -36045,6 +36309,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-17",
+      "Artículo 17. De las Administraciones públicas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones del tutor."
     ]
   ],
   "originarios": [
@@ -36221,6 +36497,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-25",
       "Artículo 25. Autorizaciones Generales de Exportación de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
     ]
   ],
   "oro": [
@@ -36475,6 +36757,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "originen": [
@@ -38115,6 +38403,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-4",
       "Artículo 4. Mandato y cese."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title2",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de funcionario de c"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "organizadas": [
@@ -38411,6 +38711,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-102",
       "Artículo 102. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-76",
+      "Artículo 76. Delegados de grupo."
     ]
   ],
   "organizativo": [
@@ -38863,6 +39175,66 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-12",
+      "Artículo 12. Unidad de control Organizativo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-62",
+      "Artículo 62. Definición."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-63",
+      "Artículo 63. Situación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-65",
+      "Artículo 65. Dotación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-67",
+      "Artículo 67. Megafonía."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-68",
+      "Artículo 68. Enlaces de radio y telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-69",
+      "Artículo 69. Personal técnico."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-70",
+      "Artículo 70. Financiación."
     ]
   ],
   "ordenadores": [
@@ -39149,6 +39521,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-30",
+      "Artículo 30. Separación de aficiones de equipos contend"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
     ]
   ],
   "organizado": [
@@ -39631,6 +40015,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-54",
+      "Artículo 54. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-29",
+      "Artículo 29. Definición de los peajes y cánones de los "
     ]
   ],
   "orfandad": [
@@ -41023,6 +41425,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-37",
       "Artículo 37. Consecuencias de la superación de los plan"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-73",
+      "Artículo 73. Retribuciones en la situación de segunda a"
     ]
   ],
   "originariamente": [
@@ -41399,6 +41807,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-13",
       "Artículo 13. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title5",
+      "art-21",
+      "Artículo 21. Escalafón."
     ]
   ],
   "ornamentacion": [
@@ -41877,6 +42291,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-33",
+      "Artículo 33. Resolución de la subasta."
     ]
   ],
   "originan": [
@@ -42851,6 +43271,162 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-165",
       "Artículo 165. Requisitos y organización de los cursos d"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-4",
+      "Artículo 4. Personas responsables en materia de prevenc"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes Individuales de Riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-8",
+      "Artículo 8. Control informatizado de acceso al recinto "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-9",
+      "Artículo 9. Asientos en las gradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-11",
+      "Artículo 11. Instalación de mecanismos para la detecció"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-16",
+      "Artículo 16. Formato y características."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-26",
+      "Artículo 26. Previsiones contractuales y responsabilida"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-29",
+      "Artículo 29. Prohibición de acceso o expulsión del reci"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-30",
+      "Artículo 30. Separación de aficiones de equipos contend"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-36",
+      "Artículo 36. Calificación del riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-39",
+      "Artículo 39. Planos de instalaciones y llaves maestras."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-40",
+      "Artículo 40. Reuniones previas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-46",
+      "Artículo 46. Supervisión de actuaciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-53",
+      "Artículo 53. Actividades de capacitación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-66",
+      "Artículo 66. Circuito cerrado de televisión."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-69",
+      "Artículo 69. Personal técnico."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-71",
+      "Artículo 71. Acta del espectáculo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-74",
+      "Artículo 74. Propuestas sancionadoras."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías de cumplimiento de las sanciones"
     ]
   ],
   "origina": [
@@ -43027,6 +43603,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-41",
       "Artículo 41. Aplicación de medidas de salvaguarda."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
     ]
   ],
   "originarian": [
@@ -43733,6 +44315,72 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades de formación continuada."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión de instalaciones del recinto."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases y tipos de billetes de entrada."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-31",
+      "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-41",
+      "Artículo 41. Coordinación con otros servicios."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-71",
+      "Artículo 71. Acta del espectáculo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-78",
+      "Artículo 78. Inscripción y cancelación de las sanciones"
     ]
   ],
   "ordenante": [
@@ -44001,6 +44649,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "articulo-decimoctavo-modificacion-del-real-decreto-1118-2024",
       "Artículo decimoctavo. Modificación del Real Decreto 111"
+    ],
+    [
+      "BOE-A-2022-14580",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ordinal": [
@@ -44225,6 +44879,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2022-14580",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "originarias": [
@@ -44513,6 +45173,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre grupos de seguidores."
     ]
   ],
   "organizadora": [
@@ -44641,6 +45313,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-36",
       "Artículo 36. Comisión organizadora de la prueba de acce"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-30",
+      "Artículo 30. Separación de aficiones de equipos contend"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-60",
+      "Artículo 60. Relaciones."
     ]
   ],
   "organizada": [
@@ -45021,6 +45711,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-5",
+      "Artículo 5. Director General."
     ]
   ],
   "orense": [
@@ -46771,6 +47473,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "ornamentales": [
@@ -47497,6 +48211,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-13",
       "Artículo 13. Evaluación de diagnóstico."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
     ]
   ],
   "orientadora": [
@@ -48029,6 +48749,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias del jefe de estudios."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-61",
+      "Artículo 61. Competencias del jefe de residencia."
     ]
   ],
   "ordenamientos": [
@@ -48119,6 +48851,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-27",
       "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "orografia": [
@@ -48971,6 +49709,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-9",
+      "Artículo 9. Cumplimiento de los requisitos y méritos du"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "orofaringea": [
@@ -49839,6 +50595,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-11",
       "Artículo 11. Valoración de las solicitudes."
+    ]
+  ],
+  "ordenarla": [
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ]
 };

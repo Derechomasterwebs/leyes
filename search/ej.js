@@ -3379,6 +3379,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-15",
       "Artículo 15. Documentación específica del grupo al que "
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los sujetos con"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones del gestor técnico"
     ]
   ],
   "ejercera": [
@@ -14341,6 +14359,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-13",
       "Artículo 13. Conservación, mejora y defensa."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
     ]
   ],
   "ejecutivo": [
@@ -18371,6 +18407,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Inventario general de bienes y derechos de "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-12",
+      "Artículo 12. De las relaciones entre los voluntarios y "
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-69",
+      "Artículo 69. Programación general anual."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title9",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "ejerciendo": [
@@ -19207,6 +19267,66 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4-septies",
       "Artículo 4 septies. Gestión de posibilidades de pesca n"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
     ]
   ],
   "ejercitado": [
@@ -20411,6 +20531,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-102",
       "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-76",
+      "Artículo 76. Objeto y adscripción."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
     ]
   ],
   "ejercita": [
@@ -21861,6 +21993,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-208",
       "Artículo 208."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias sometidas a informe preceptivo de"
     ]
   ],
   "ejercicios": [
@@ -23841,6 +23979,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
     ]
   ],
   "ejemplares": [
@@ -25639,6 +25795,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
     ]
   ],
   "ejecuten": [
@@ -26223,6 +26385,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-47",
       "Artículo 47. Presentación de la documentación justifica"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-13",
+      "Artículo 13. De las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title5",
+      "art-16",
+      "Artículo 16. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico."
     ]
   ],
   "ejecutado": [
@@ -27679,6 +27859,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-29",
+      "Artículo 29. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-39",
+      "Artículo 39. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-49",
+      "Artículo 49. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-58",
+      "Artículo 58. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-70",
+      "Artículo 70. Documentación justificativa."
     ]
   ],
   "ejecutara": [
@@ -32623,6 +32845,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Instrumentos económicos."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "ejercerian": [
@@ -33307,6 +33541,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Exención de autorización."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-12",
+      "Artículo 12. Condición de permanente."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-14",
+      "Artículo 14. Cambio de especialidad."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title5",
+      "art-18",
+      "Artículo 18. Activación e incorporación."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title5",
+      "art-19",
+      "Artículo 19. Derechos y obligaciones."
     ]
   ],
   "ejercieren": [
@@ -34055,6 +34313,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title2",
+      "art-4",
+      "Artículo 4. Adquisición de la condición de militar de t"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Encuadramiento."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-13",
+      "Artículo 13. Ascensos."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-15",
+      "Artículo 15. Promoción interna."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos específicos de edad."
     ]
   ],
   "ejido": [
@@ -34195,6 +34489,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de la legislación aplicable e"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ejecutarlos": [
@@ -34283,6 +34583,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-226-bis",
       "Artículo 226 bis. Constitución mediante fusión de una s"
+    ]
+  ],
+  "ejemplarizante": [
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ]
 };

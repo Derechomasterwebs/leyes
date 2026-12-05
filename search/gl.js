@@ -759,6 +759,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-37",
       "Artículo 37. Justificación."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-73",
+      "Artículo 73. Informe general."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title9",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "global": [

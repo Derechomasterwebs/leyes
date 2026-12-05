@@ -1829,6 +1829,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la homologación."
     ]
   ],
   "razones": [
@@ -2937,6 +2943,156 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del reglamento."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Posibilidad de que los consumidores y o"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-4",
+      "Artículo 4. Conformidad de las combinaciones de equipos"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-5",
+      "Artículo 5. Registro de la Comisión Europea de tipos de"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-7",
+      "Artículo 7. Notificación de especificaciones relativas "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-8",
+      "Artículo 8. Libre circulación de equipos radioeléctrico"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación de los agentes económicos."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-15",
+      "Artículo 15. Presunción de conformidad de los equipos r"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-16",
+      "Artículo 16. Procedimientos de evaluación de la conform"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-19",
+      "Artículo 19. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-27",
+      "Artículo 27. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-37",
+      "Artículo 37. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-40",
+      "Artículo 40. Aplicación de procedimientos de emergencia"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-41",
+      "Artículo 41. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-42",
+      "Artículo 42. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-43",
+      "Artículo 43. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-44",
+      "Artículo 44. Priorización de las actividades de vigilan"
     ]
   ],
   "radioelectronico": [
@@ -4663,6 +4819,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos individuales."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title5",
+      "art-15",
+      "Artículo 15. De las personas destinatarias de la acción"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del registro."
     ]
   ],
   "radial": [
@@ -5503,6 +5701,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
     ]
   ],
   "raciales": [
@@ -9773,6 +9977,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-83",
       "Artículo 83. Cese en los destinos."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-52",
+      "Artículo 52. Cese de los jefes de departamento."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-62",
+      "Artículo 62. Jefaturas de residencia adjuntas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-76",
+      "Artículo 76. Delegados de grupo."
     ]
   ],
   "racionalizacion": [
@@ -11199,6 +11433,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-32",
+      "Artículo 32. Designación y nombramiento del jefe de est"
     ]
   ],
   "radicadas": [
@@ -12025,6 +12277,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-15",
       "Artículo 15. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-4",
+      "Artículo 4. Personas responsables en materia de prevenc"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación internacional."
     ]
   ],
   "razonablemente": [
@@ -12897,6 +13161,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-16",
+      "Artículo 16. Procedimientos de evaluación de la conform"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-34",
+      "Artículo 34. Vigilancia del mercado y control de equipo"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades de las sociedades de tas"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title3",
+      "art-10",
+      "Artículo 10. Incompatibilidades de los servicios de tas"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-13",
+      "Artículo 13. Incompatibilidades de los profesionales."
     ]
   ],
   "ratificacion": [
@@ -15713,6 +16007,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Enajenación. Requisitos y formas."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-45",
+      "Artículo 45. Catálogo de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-6",
+      "Artículo 6. Subdirecciones Generales."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-38",
+      "Artículo 38. Bienes no adjudicados."
     ]
   ],
   "racismo": [
@@ -15817,6 +16129,192 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Destino del importe a percibir por la Liga "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-4",
+      "Artículo 4. Personas responsables en materia de prevenc"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes Individuales de Riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-11",
+      "Artículo 11. Instalación de mecanismos para la detecció"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-12",
+      "Artículo 12. Unidad de control Organizativo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-24",
+      "Artículo 24. Alto riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-33",
+      "Artículo 33. Formación profesional. Simulacros y emerge"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-34",
+      "Artículo 34. Agrupaciones de voluntarios."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-36",
+      "Artículo 36. Calificación del riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-53",
+      "Artículo 53. Actividades de capacitación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-58",
+      "Artículo 58. Diseño del dispositivo de seguridad."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-71",
+      "Artículo 71. Acta del espectáculo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-73",
+      "Artículo 73. Informe general."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-74",
+      "Artículo 74. Propuestas sancionadoras."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-76",
+      "Artículo 76. Objeto y adscripción."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-77",
+      "Artículo 77. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-81",
+      "Artículo 81. Del Plan de prevención de la violencia, el"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-82",
+      "Artículo 82. De las convocatorias de ayudas dirigidas a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-83",
+      "Artículo 83. Naturaleza, objeto y adscripción."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-84",
+      "Artículo 84. Funciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-86",
+      "Artículo 86. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-87",
+      "Artículo 87. Creación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-90",
+      "Artículo 90. Retirada del distintivo."
     ]
   ],
   "racional": [
@@ -17319,6 +17817,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
     ]
   ],
   "ratificadas": [
@@ -18651,6 +19155,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de tráfico no permitido."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-26",
+      "Artículo 26. Elementos generales de cálculo para las ta"
     ]
   ],
   "raiz": [
@@ -18875,6 +19385,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "racionalizar": [
@@ -19519,6 +20035,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los Entornos Residenciales d"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de los edificios objeto de reha"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-42",
+      "Artículo 42. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-48",
+      "Artículo 48. Requisitos de las áreas de regeneración y "
     ]
   ],
   "razonamiento": [
@@ -19685,6 +20261,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "radiactivas": [
@@ -20103,6 +20685,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-67",
       "Artículo 67. Coordinación de los órganos de la Administ"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre grupos de seguidores."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-41",
+      "Artículo 41. Coordinación con otros servicios."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-71",
+      "Artículo 71. Acta del espectáculo."
     ]
   ],
   "rapido": [
@@ -20471,6 +21089,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
     ]
   ],
   "racionales": [
@@ -21349,6 +21973,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-7",
+      "Artículo 7. Carácter y composición del consejo escolar."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para cubrir los puestos de d"
     ]
   ],
   "radicara": [
@@ -21417,6 +22053,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-37",
       "Artículo 37. Secciones registrales en Ceuta y Melilla."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
     ]
   ],
   "radioelectrico": [
@@ -22989,6 +23631,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-22",
       "Artículo 22. Obligaciones de información de los prestad"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios de temporada y otros servicios de"
     ]
   ],
   "racionalmente": [
@@ -23775,6 +24423,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "raices": [
@@ -23861,6 +24515,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "radiactivos": [
@@ -25175,6 +25835,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-56",
       "Artículo 56. Establecimiento de embarcaderos, rampas, c"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "radios": [
@@ -25279,6 +25951,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
       "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
     ]
   ],
   "radicar": [
@@ -26251,6 +26929,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-7",
+      "Artículo 7. Notificación de especificaciones relativas "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
     ]
   ],
   "rasantes": [
@@ -26877,6 +27573,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-7",
+      "Artículo 7. Notificación de especificaciones relativas "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
     ]
   ],
   "radiocomunicaciones": [
@@ -27313,6 +28033,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-103",
       "Artículo 103. Tratamiento de las interferencias peligro"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radioaficionado": [
@@ -27341,6 +28067,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiolocalizacion": [
@@ -27433,6 +28165,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radioenlaces": [
@@ -27963,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-104",
       "Artículo 104. Vigilancia de las dosis."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "rapidos": [
@@ -28039,6 +28783,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-94",
       "Artículo 94. Obras radiofónicas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
     ]
   ],
   "raciones": [
@@ -28315,6 +29065,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Orden de actuación de los aspirantes."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "raid": [
@@ -28401,6 +29157,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "radionucleidos": [
@@ -28603,6 +29365,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "radiologico": [
@@ -29383,6 +30151,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Laboratorios asociados y depositarios de pa"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
     ]
   ],
   "rastrojo": [
@@ -29593,6 +30367,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radioelec": [
@@ -29663,6 +30443,38 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ]
+  ],
+  "ratificaran": [
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-19",
+      "Artículo 19. Nombramiento del alumnado."
+    ]
+  ],
+  "radiantes": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "radiales": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "racores": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ]
 };

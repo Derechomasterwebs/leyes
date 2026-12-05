@@ -4919,6 +4919,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-19",
       "Artículo 19. Zonas restringidas para la protección medi"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-9",
+      "Artículo 9. Transporte del cemento."
     ]
   ],
   "necesario": [
@@ -14931,6 +14937,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
     ]
   ],
   "negociar": [
@@ -16979,6 +16991,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-34",
       "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-24",
+      "Artículo 24. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
     ]
   ],
   "negociarse": [
@@ -20727,6 +20763,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-26",
       "Artículo 26. Adquisición, conservación y disposición de"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
     ]
   ],
   "netos": [
@@ -21335,6 +21377,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de distribución de la compensació"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
     ]
   ],
   "negativos": [
@@ -22069,6 +22117,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "necesitadas": [
@@ -22131,6 +22197,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "negase": [
@@ -22287,6 +22359,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-29",
       "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la percepción de las indemn"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento."
     ]
   ],
   "negativas": [
@@ -24161,6 +24245,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-112",
       "Artículo 112. Presentación de títulos por vía telemátic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "nervio": [
@@ -24909,6 +24999,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-415",
       "Artículo 415."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la homologación."
     ]
   ],
   "nevado": [
@@ -25079,6 +25175,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "necesitare": [
@@ -25389,6 +25491,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-15",
       "Art. 15."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-45",
+      "Artículo 45. Control de alcoholemia y drogas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-48",
+      "Artículo 48. Áreas neutralizadas."
     ]
   ],
   "necesitando": [
@@ -25549,6 +25663,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "negociabilidad": [
@@ -25673,6 +25793,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-12",
       "Artículo 12. Adscripción de bienes inmuebles a las enti"
+    ]
+  ],
+  "nextgenerationeu": [
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ]
+  ],
+  "nebulizada": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
+    ]
+  ],
+  "neoplasias": [
+    [
+      "BOE-A-2015-1235",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del registro."
     ]
   ]
 };

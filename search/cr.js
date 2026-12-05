@@ -1629,6 +1629,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas de concienciación y su financiació"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-39",
+      "Artículo 39. Centro Universitario de Formación del Cuer"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-37",
+      "Artículo 37. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de la discapacidad."
     ]
   ],
   "criterios": [
@@ -3175,6 +3193,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-cuarto-modificacion-de-las-normas-de-adaptacion-del",
       "Artículo cuarto. Modificación de las Normas de adaptaci"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-39",
+      "Artículo 39. Centro Universitario de Formación del Cuer"
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los Servicios Públicos de E"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-14",
+      "Artículo 14. Registros especiales."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación y supresión de institutos."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-17",
+      "Artículo 17. Proclamación de candidatos electos y recla"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-80",
+      "Artículo 80. Secciones de educación secundaria obligato"
     ]
   ],
   "creacion": [
@@ -6827,6 +6881,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. La Dirección General de Derechos de las Per"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-40",
+      "Artículo 40. Reuniones previas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "crean": [
@@ -11627,6 +11699,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-37",
+      "Artículo 37. Control de la gestión económico-financiera"
     ]
   ],
   "crearse": [
@@ -12061,6 +12145,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-15",
       "Artículo 15. Órganos de apoyo y asesoramiento."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-62",
+      "Artículo 62. Jefaturas de residencia adjuntas."
     ]
   ],
   "creen": [
@@ -12423,6 +12513,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-23",
       "Artículo 23. Personal directivo de la entidad."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación y supresión de institutos."
     ]
   ],
   "cree": [
@@ -13261,6 +13357,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-34",
       "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación y supresión de institutos."
     ]
   ],
   "criminal": [
@@ -13905,6 +14007,66 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-64",
+      "Artículo 64. Suspensión firme."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación del expediente."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-19",
+      "Artículo 19. Ámbito de la gestión de activos."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-39",
+      "Artículo 39. Utilización provisional de los bienes."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-44",
+      "Artículo 44. Realización de los pagos."
     ]
   ],
   "crueles": [
@@ -14535,6 +14697,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-13",
       "Artículo 13. Sistema de ayudas extraordinarias al arte "
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "crimen": [
@@ -17151,6 +17325,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
     ]
   ],
   "crmf": [
@@ -17567,6 +17747,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "credenciales": [
@@ -17991,6 +18177,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-39",
       "Artículo 39. Documentación del Registro."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-32",
+      "Artículo 32. Desarrollo de la subasta."
     ]
   ],
   "creciente": [
@@ -18431,6 +18623,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "crecidas": [
@@ -19835,6 +20045,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "crianza": [
@@ -21571,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Motivos de persecución."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del registro."
     ]
   ],
   "criador": [
@@ -22857,6 +23079,28 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ]
+  ],
+  "cromo": [
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ]
+  ],
+  "cruza": [
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-9",
+      "Artículo 9. Zonas marítimas."
     ]
   ]
 };

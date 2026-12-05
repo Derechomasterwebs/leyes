@@ -18865,6 +18865,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-61",
+      "Artículo 61. Competencias del jefe de residencia."
     ]
   ],
   "elaborada": [
@@ -19365,6 +19371,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title6",
+      "art-11",
+      "Artículo 11. Plan nacional de control de la legalidad d"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-68",
+      "Artículo 68. Programaciones didácticas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-69",
+      "Artículo 69. Programación general anual."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title8",
+      "art-29",
+      "Artículo 29. Ordenación de los puestos de trabajo."
     ]
   ],
   "electronicas": [
@@ -21951,6 +21987,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-79",
+      "Artículo 79. Régimen de enseñanzas."
     ]
   ],
   "elegido": [
@@ -25593,6 +25635,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-8",
+      "Artículo 8. Elección y renovación del consejo escolar."
     ]
   ],
   "electorales": [
@@ -28421,6 +28469,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-95",
+      "Artículo 95. Elecciones y mandato."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-8",
+      "Artículo 8. Elección y renovación del consejo escolar."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección de los representantes de los alum"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección del representante del personal de"
     ]
   ],
   "elecciones": [
@@ -30111,6 +30201,72 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-27",
       "Artículo 27. Pago de impuestos en intervenciones de coo"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-95",
+      "Artículo 95. Elecciones y mandato."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-24",
+      "Artículo 24. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-53",
+      "Artículo 53. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
     ]
   ],
   "elector": [
@@ -30437,6 +30593,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20",
       "Artículo 20. Votación y escrutinio de la Vicepresidenci"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección del representante del personal de"
     ]
   ],
   "elige": [
@@ -30933,6 +31101,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-17",
+      "Artículo 17. Proclamación de candidatos electos y recla"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución del consejo escolar."
     ]
   ],
   "electronicamente": [
@@ -31973,6 +32159,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "elevadores": [
@@ -32005,6 +32197,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "elabora": [
@@ -32217,6 +32415,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "elevada": [
@@ -32747,6 +32957,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Convocatoria para la selección de las vocal"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-69",
+      "Artículo 69. Programación general anual."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title5",
+      "art-18",
+      "Artículo 18. Memoria anual y estadística."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-37",
+      "Artículo 37. Subasta simplificada."
     ]
   ],
   "elegira": [
@@ -33187,6 +33427,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-76",
+      "Artículo 76. Delegados de grupo."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-14",
+      "Artículo 14. El Consejo Científico Técnico."
     ]
   ],
   "els": [
@@ -34965,6 +35217,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección del representante del personal de"
     ]
   ],
   "elevaran": [
@@ -36163,6 +36421,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención personalizada."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-4",
+      "Artículo 4. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-62",
+      "Artículo 62. Jefaturas de residencia adjuntas."
     ]
   ],
   "elegirse": [
@@ -36745,6 +37027,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-96",
       "Artículo 96. Colocación."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-55",
+      "Artículo 55. Servicios especiales."
     ]
   ],
   "elaborarlo": [
@@ -36797,6 +37085,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-87",
       "Artículo 87. Asociación para la innovación."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos de selección."
     ]
   ],
   "elementales": [
@@ -38537,6 +38831,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-33",
+      "Artículo 33. Obligaciones de los propietarios de instal"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
     ]
   ],
   "electromagneticos": [
@@ -38615,6 +38933,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
     [
       "BOE-A-2016-4443",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -39369,6 +39693,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
     ]
   ],
   "elevando": [
@@ -39681,6 +40011,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
     ]
   ],
   "eliminatorias": [
@@ -39835,6 +40171,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Sellos de liderazgo de la transición energ"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "electrico": [
@@ -41627,6 +41969,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eliminaran": [
@@ -42639,6 +42993,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Determinación del valor de mercado de las "
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-40",
+      "Artículo 40. Destrucción de bienes."
     ]
   ],
   "elevandose": [
@@ -42927,6 +43287,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "electrodependencia": [
@@ -43077,6 +43443,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Presidencia."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
     ]
   ],
   "elevarlas": [
@@ -43115,6 +43487,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-13",
       "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-12",
+      "Artículo 12. La Dirección."
     ]
   ],
   "electrificado": [
@@ -43235,6 +43619,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos de selección."
     ]
   ],
   "eliminado": [
@@ -43419,6 +43809,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-20",
       "Artículo 20. Implantación de las enseñanzas elementales"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
     ]
   ],
   "electromecanicos": [
@@ -43501,6 +43897,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-36",
       "Artículo 36. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-37",
+      "Artículo 37. Incumplimiento formal."
     ]
   ],
   "elevarle": [
@@ -43629,6 +44055,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "electrodomesticos": [
@@ -43771,6 +44203,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
     ]
   ],
   "electromagneticas": [
@@ -43851,6 +44289,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Libre circulación de los equipos."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-8",
+      "Artículo 8. Libre circulación de equipos radioeléctrico"
     ]
   ],
   "elaboradores": [
@@ -44231,6 +44687,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "electrointensivos": [
@@ -45089,6 +45551,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-48",
       "Artículo 48. Normas especiales en materia de desempleo."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución del consejo escolar."
     ]
   ],
   "electrostaticas": [
@@ -45239,6 +45707,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-17",
       "Artículo 17. Servicios Provinciales y Servicios de Ceut"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
     ]
   ],
   "elevador": [
@@ -45539,6 +46013,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-113",
       "Artículo 113. Cese."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-76",
+      "Artículo 76. Delegados de grupo."
     ]
   ],
   "eluido": [
@@ -45563,6 +46043,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "electora": [
@@ -45599,6 +46085,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ]
+  ],
+  "electiva": [
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-88",
+      "Artículo 88. Constitución de organizaciones sindicales."
+    ]
+  ],
+  "electrovalvulas": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "electrotecnia": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ]
 };

@@ -2439,6 +2439,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-34",
+      "Artículo 34. Competencias del secretario."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-38",
+      "Artículo 38. Competencias del administrador."
     ]
   ],
   "legales": [
@@ -8423,6 +8441,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-101",
       "Artículo 101. Insuficiencia temporal de condiciones psi"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-78",
+      "Artículo 78. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la percepción de las indemn"
     ]
   ],
   "legislativo": [
@@ -10733,6 +10763,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Posibilidad de que los consumidores y o"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-18",
+      "Artículo 18. Principios generales del marcado CE."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-19",
+      "Artículo 19. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos de forma e información resaltad"
     ]
   ],
   "legitimo": [
@@ -12383,6 +12461,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ],
   "lectivos": [
@@ -12621,6 +12705,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-35",
       "Artículo 35. Distribución de la carga lectiva."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-32",
+      "Artículo 32. La formación de ingreso y la capacitación "
     ]
   ],
   "legitimada": [
@@ -15663,6 +15753,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-71",
+      "Artículo 71. Acta del espectáculo."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
     ]
   ],
   "legitimidad": [
@@ -17193,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-219",
       "Artículo 219."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-89",
+      "Artículo 89. Organizaciones sindicales representativas."
     ]
   ],
   "legitima": [
@@ -17873,6 +17987,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-27",
+      "Artículo 27. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "lealtad": [
@@ -18319,6 +18445,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "legislativas": [
@@ -20187,6 +20319,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-79",
+      "Artículo 79. Lesiones, patologías y daños materiales en"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-94",
+      "Artículo 94. Organización y competencias."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la percepción de las indemn"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title3",
+      "art-13",
+      "Artículo 13. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title3",
+      "art-14",
+      "Artículo 14. Concepto y gradación de lesiones incapacit"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "lesividad": [
@@ -21019,6 +21199,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Modos de adquisición."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-32",
+      "Artículo 32. Financiación."
     ]
   ],
   "lesivas": [
@@ -23961,6 +24147,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de la legislación aplicable e"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridad notificante."
     ]
   ],
   "leve": [
@@ -25519,6 +25711,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-38",
+      "Artículo 38. Actividades de vigilancia del mercado."
     ]
   ],
   "legalizados": [
@@ -25753,6 +25951,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-292",
       "Artículo 292."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-74",
+      "Artículo 74. Propuestas sancionadoras."
     ]
   ],
   "levantarse": [
@@ -25925,6 +26129,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-204",
       "Artículo 204. Recepción de los trabajos y servicios."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
     ]
   ],
   "lenas": [
@@ -26387,6 +26597,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
     ]
   ],
   "legumbres": [
@@ -31137,6 +31353,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen de las adquisiciones."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "lectivo": [
@@ -32065,6 +32287,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
     ]
   ],
   "lechos": [
@@ -32793,6 +33021,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "lesivos": [
@@ -33513,6 +33747,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
     ]
   ],
   "leyenda": [
@@ -34189,6 +34429,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "legitimara": [
@@ -36633,6 +36879,22 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-186",
       "Artículo 186."
+    ]
+  ],
+  "lesionada": [
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la percepción de las indemn"
+    ]
+  ],
+  "led": [
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ]
 };

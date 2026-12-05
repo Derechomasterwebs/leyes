@@ -1203,6 +1203,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-13",
       "Artículo 13. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
     ]
   ],
   "lograr": [
@@ -2367,6 +2373,54 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-26",
       "Artículo 26. Ayuda extraordinaria para renovación de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-51",
+      "Artículo 51. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-52",
+      "Artículo 52. Opciones de ayudas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-55",
+      "Artículo 55. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-55",
+      "Artículo 55. Objeto del programa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-56",
+      "Artículo 56. Ayudas a los jóvenes."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-59",
+      "Artículo 59. Compatibilidad de la ayuda."
     ]
   ],
   "localizacion": [
@@ -4903,6 +4957,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Identificación del contenido de los recipi"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-28",
+      "Artículo 28. La realización por medio de persona o enti"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-29",
+      "Artículo 29. La subasta pública."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-30",
+      "Artículo 30. Convocatoria de la subasta."
     ]
   ],
   "longitudinalmente": [
@@ -5535,6 +5631,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-29",
+      "Artículo 29. La subasta pública."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-30",
+      "Artículo 30. Convocatoria de la subasta."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
     ]
   ],
   "lonchas": [
@@ -6919,6 +7045,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-32",
       "Artículo 32. Control de eficacia y de supervisión conti"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-38",
+      "Artículo 38. Control de eficacia y supervisión continua"
     ]
   ],
   "logro": [
@@ -7575,6 +7707,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-51",
+      "Artículo 51. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias del director."
     ]
   ],
   "logistico": [
@@ -7817,6 +7967,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-18",
       "Artículo 18. HazLab."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-44",
+      "Artículo 44. Priorización de las actividades de vigilan"
     ]
   ],
   "localizarse": [
@@ -8491,6 +8647,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-18",
       "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-12",
+      "Artículo 12. Condición de permanente."
     ]
   ],
   "logren": [
@@ -8529,6 +8691,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-23",
       "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "loterias": [
@@ -9397,6 +9565,60 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-8",
+      "Artículo 8. Control informatizado de acceso al recinto "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-9",
+      "Artículo 9. Asientos en las gradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases y tipos de billetes de entrada."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre grupos de seguidores."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-80",
+      "Artículo 80. Secciones de educación secundaria obligato"
     ]
   ],
   "localicen": [
@@ -9607,6 +9829,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-288",
       "Artículo 288. Ponderación del voto."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-38",
+      "Artículo 38. Bienes no adjudicados."
     ]
   ],
   "longitudinal": [
@@ -11133,6 +11361,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-102",
       "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
     ]
   ],
   "logo": [
@@ -11937,6 +12177,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-50",
       "Artículo 50. Numeración de abonado."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "lobos": [
@@ -12143,6 +12389,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ],
   "lorenzo": [
@@ -12763,6 +13015,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-46",
       "Artículo 46. Convocatoria."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto del programa."
     ]
   ],
   "login": [
@@ -12779,6 +13043,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ]
+  ],
+  "logopedicas": [
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ]
 };

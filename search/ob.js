@@ -12069,6 +12069,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Supuestos de obligatoriedad en el uso de có"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "obtenidos": [
@@ -16135,6 +16147,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-38",
+      "Artículo 38. Actividades de vigilancia del mercado."
     ]
   ],
   "obstaculizacion": [
@@ -19135,6 +19153,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-4",
+      "Artículo 4. Conformidad de las combinaciones de equipos"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "observatorio": [
@@ -19755,6 +19785,72 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-19",
       "Artículo 19. Observatorio de Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-83",
+      "Artículo 83. Naturaleza, objeto y adscripción."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-84",
+      "Artículo 84. Funciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-86",
+      "Artículo 86. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y adscripción del Observ"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-5",
+      "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité Técnico. Funciones."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de trabajo."
     ]
   ],
   "obtencion": [
@@ -21289,6 +21385,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "obtenida": [
@@ -25205,6 +25307,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-diez",
       "Artículo diez."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-56",
+      "Artículo 56. Servicio en otras administraciones pública"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-34",
+      "Artículo 34. Procesos selectivos de ingreso, promoción "
     ]
   ],
   "obran": [
@@ -27501,6 +27621,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "observados": [
@@ -28995,6 +29127,54 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes de los voluntarios."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title5",
+      "art-16",
+      "Artículo 16. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "observaran": [
@@ -30091,6 +30271,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
     ]
   ],
   "obedezca": [
@@ -30225,6 +30411,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "objetividad": [
@@ -35409,6 +35607,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-29",
+      "Artículo 29. Criterios y estructura."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistemas de selección."
     ]
   ],
   "observando": [
@@ -35609,6 +35825,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title4",
+      "art-8",
+      "Artículo 8. Controles sobre los agentes y comerciantes."
     ]
   ],
   "obsta": [
@@ -38687,6 +38915,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas de seguridad en el tratamiento de l"
     ]
   ],
   "objecion": [
@@ -38977,6 +39211,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-33",
       "Artículo 33. Procedimiento que debe seguirse cuando un "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-28",
+      "Artículo 28. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
     ]
   ],
   "obligarse": [
@@ -39551,6 +39797,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
     ]
   ],
   "observaciones": [
@@ -40805,6 +41057,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-12",
+      "Artículo 12. De las relaciones entre los voluntarios y "
     ]
   ],
   "obtuviese": [
@@ -41813,6 +42071,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de adquisición en el ámbito "
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title1",
+      "art-3",
+      "Artículo 3. Legislación aplicable."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "observan": [
@@ -42149,6 +42419,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-162",
       "Artículo 162."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-14",
+      "Artículo 14. Disponibilidad del servicio de atención a "
     ]
   ],
   "observen": [
@@ -42385,6 +42661,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-14",
       "Artículo 14. Personal encargado del aparato."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "obre": [
@@ -42803,6 +43085,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title2",
+      "art-8",
+      "Artículo 8. Transmisión de datos por medios telemáticos"
     ]
   ],
   "observadas": [
@@ -43063,6 +43351,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto del programa."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la homologación."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
     ]
   ],
   "objetivamente": [
@@ -43599,6 +43911,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-88",
       "Artículo 88. Movilidad por razones de salud o de rehabi"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-48",
+      "Artículo 48. Reglas y garantías para la provisión de pu"
     ]
   ],
   "obtenerlos": [
@@ -43685,6 +44003,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
     ]
   ],
   "obstaculice": [
@@ -44707,6 +45031,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-3",
       "Artículo 3. Procedimiento de análisis de mercado."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-40",
+      "Artículo 40. Destrucción de bienes."
     ]
   ],
   "obliterados": [
@@ -45007,6 +45337,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "obstaculicen": [
@@ -45781,6 +46117,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "obstaculizarles": [
@@ -45965,6 +46307,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto del programa."
     ]
   ],
   "obesidad": [
@@ -46131,6 +46479,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Riesgo grave e inminente."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "observa": [
@@ -47481,6 +47835,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-23",
       "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
     ]
   ],
   "obstar": [
@@ -47977,6 +48337,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Sede, estructura territorial y marco de pre"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y adscripción del Observ"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "obteniendose": [
@@ -48367,6 +48739,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title13",
       "art-149",
       "Artículo 149. Nulidad."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
     ]
   ],
   "obligacionista": [
@@ -48489,6 +48879,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-176",
       "Artículo 176. Requisitos de organización interna."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-34",
+      "Artículo 34. Vigilancia del mercado y control de equipo"
     ]
   ],
   "observo": [
@@ -48723,6 +49119,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-1995-4152",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "obligandolas": [
@@ -48805,6 +49207,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión, tramitación y resolución de conces"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión de las ayudas del Plan. Convenios "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas del Plan. Convenios d"
     ]
   ],
   "observador": [
@@ -48819,6 +49239,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-142",
       "Artículo 142. Atribución de las funciones de supervisió"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
     ]
   ],
   "obligatario": [
@@ -49013,6 +49445,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "obstruyan": [
@@ -49171,6 +49609,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-59",
       "Artículo 59. Intersecciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obstaculizan": [
@@ -49279,6 +49723,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "obleas": [

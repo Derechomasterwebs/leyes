@@ -565,6 +565,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-9",
+      "Artículo 9. Cumplimiento de los requisitos y méritos du"
     ]
   ],
   "vulnera": [
@@ -1145,6 +1151,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "vulneraciones": [
@@ -4403,6 +4415,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-116",
       "Artículo 116. Descalificación de cooperativas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
     ]
   ],
   "vuelvan": [
@@ -4865,6 +4883,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación del Real Decreto 897/2017, de"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-36",
+      "Artículo 36. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "vui": [
@@ -4937,6 +4979,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-29",
       "Artículo 29. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-91",
+      "Artículo 91. Límites del derecho de sindicación y acció"
     ]
   ],
   "vulnerabilidades": [

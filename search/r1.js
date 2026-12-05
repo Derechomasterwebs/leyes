@@ -30,5 +30,19 @@ window.BOE_SEARCH_SHARDS["r1"] = {
       "art-31",
       "Artículo 31. Cálculo de pensiones."
     ]
+  ],
+  "r18": [
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-25",
+      "Artículo 25. Presunción de conformidad de los organismo"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-27",
+      "Artículo 27. Solicitud de notificación."
+    ]
   ]
 };

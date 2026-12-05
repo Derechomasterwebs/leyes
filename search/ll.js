@@ -727,6 +727,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-14",
+      "Artículo 14. Disponibilidad del servicio de atención a "
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title1",
+      "articulo-unico-creacion-de-la-agencia-estatal-de-investigaci",
+      "Artículo único. Creación de la Agencia Estatal de Inves"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-12",
+      "Artículo 12. Incorporación o permanencia en los cursos."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-22",
+      "Artículo 22. Incorporación al curso de formación profes"
     ]
   ],
   "llevara": [
@@ -3409,6 +3445,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de control."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la tramitación de la lic"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-18",
+      "Artículo 18. Desarrollo de las pruebas en caso de embar"
     ]
   ],
   "llevaran": [
@@ -4769,6 +4829,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-46",
       "Artículo 46. Colaboración con instituciones y centros e"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-4",
+      "Artículo 4. Conformidad de las combinaciones de equipos"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
     ]
   ],
   "llevarse": [
@@ -7049,6 +7121,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-29",
+      "Artículo 29. Fases del proceso selectivo."
     ]
   ],
   "llevando": [
@@ -7345,6 +7435,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
     ]
   ],
   "llevan": [
@@ -7743,6 +7839,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a la autoridad notifi"
     ]
   ],
   "llamamiento": [
@@ -9309,6 +9411,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-13",
+      "Artículo 13. Defensa y seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-70",
+      "Artículo 70. Autonomía de gestión económica."
     ]
   ],
   "llevado": [
@@ -11357,6 +11471,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
     ]
   ],
   "llega": [
@@ -11907,6 +12027,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Arrendamientos para uso distinto del de viv"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "llevaron": [
@@ -12343,6 +12469,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
     ]
   ],
   "llegaren": [
@@ -12479,6 +12611,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-114",
       "Artículo 114. Anualidades y compensación."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
     ]
   ],
   "llengua": [
@@ -12573,6 +12711,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-144",
       "Artículo 144."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los programas de voluntariado."
     ]
   ],
   "llamada": [
@@ -12971,6 +13115,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-12",
+      "Artículo 12. Constancia de la consulta, queja, reclamac"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
     ]
   ],
   "llamamientos": [
@@ -13045,6 +13219,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de las comunicaciones."
     ]
   ],
   "llevados": [
@@ -13371,6 +13551,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-22",
       "Artículo 22. Documentación justificativa de los gastos "
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-12",
+      "Artículo 12. Responsabilidad patrimonial de la administ"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
     ]
   ],
   "llamados": [
@@ -14803,6 +15001,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-8",
+      "Artículo 8. Agentes y gestores de la rehabilitación."
     ]
   ],
   "llaves": [
@@ -14943,6 +15147,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-39",
+      "Artículo 39. Planos de instalaciones y llaves maestras."
     ]
   ],
   "llevo": [
@@ -15355,6 +15565,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. No integración en la base imponible del Imp"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
     ]
   ],
   "llego": [

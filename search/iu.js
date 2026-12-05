@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "art-24",
       "Artículo 24. Requisitos de la solicitud."
     ]
+  ],
+  "iuc": [
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
+    ]
   ]
 };

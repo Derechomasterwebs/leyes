@@ -3849,6 +3849,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "hundimiento": [
@@ -8661,6 +8673,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-12",
+      "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "huida": [
@@ -8779,6 +8809,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-242",
       "Artículo 242. Oficina de Transferencia del Conocimiento"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "huelga": [
@@ -9015,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de ejercicio colectivo."
     ]
   ],
   "huespedes": [
@@ -9121,6 +9163,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "humos": [
@@ -9195,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-22",
       "Artículo 22. Conservación, reparaciones y gastos reperc"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "humanitaria": [
@@ -9569,6 +9629,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación de urgencia."
     ]
   ],
   "huelgas": [
@@ -9631,6 +9703,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "articulo-veintitres",
       "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-78",
+      "Artículo 78. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-88",
+      "Artículo 88. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-115",
+      "Artículo 115. Plazo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-31",
+      "Artículo 31. Plazo de ejecución de las actuaciones o ad"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-38",
+      "Artículo 38. Plazo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-45",
+      "Artículo 45. Plazo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-72",
+      "Artículo 72. Plazo de ejecución de las actuaciones."
     ]
   ],
   "humanitarias": [
@@ -9855,6 +9969,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-30",
       "Artículo 30. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-42",
+      "Artículo 42. Concesión directa de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-49",
+      "Artículo 49. Concesión directa de las ayudas."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias: titularidad y ejercicio."
     ]
   ],
   "huevos": [
@@ -11497,6 +11629,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-61",
       "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "huerfanas": [
@@ -11771,6 +11909,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Edificios o construcciones en los que se in"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "hungria": [
@@ -12073,6 +12217,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-61",
       "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "hurtados": [
@@ -12439,6 +12589,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "huyen": [
@@ -12807,6 +12963,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-30",
       "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "hungara": [

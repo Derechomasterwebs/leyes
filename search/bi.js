@@ -2803,6 +2803,180 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-16",
       "Artículo 16. La Subdirección General de Programas Europ"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-114",
+      "Artículo 114. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-12",
+      "Artículo 12. Acuerdo para la gestión de los Entornos Re"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-27",
+      "Artículo 27. Abono de las subvenciones por la comunidad"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-66",
+      "Artículo 66. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-67",
+      "Artículo 67. Pago de la ayuda al destinatario último."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-68",
+      "Artículo 68. Arrendatarios."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-71",
+      "Artículo 71. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-72",
+      "Artículo 72. Seguimiento y control de los programas de "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas del Plan. Convenios d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación del límite de ingresos de la "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-27",
+      "Artículo 27. Gestión."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-49",
+      "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-54",
+      "Artículo 54. Plazo para la ejecución de las Áreas de re"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-58",
+      "Artículo 58. Modificación de la renta máxima mensual."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-68",
+      "Artículo 68. Gestión."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-8",
+      "Artículo 8. Presentación de ofertas de venta de energía"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de ofertas de adquisición de e"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-15",
+      "Artículo 15. Mercado intradiario."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-20",
+      "Artículo 20. Características de los contratos bilateral"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación y supresión de institutos."
     ]
   ],
   "biodiversidad": [
@@ -4061,6 +4235,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "biologica": [
@@ -4381,6 +4561,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-63",
       "Artículo 63. Conceptos generales."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-36",
+      "Artículo 36. Fase del curso académico."
     ]
   ],
   "bilaterales": [
@@ -4857,6 +5043,78 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-33",
       "Artículo 33. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-12",
+      "Artículo 12. Acuerdo para la gestión de los Entornos Re"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-27",
+      "Artículo 27. Gestión."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-49",
+      "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-68",
+      "Artículo 68. Gestión."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-54",
+      "Artículo 54. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de ofertas de adquisición de e"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Elaboración del programa diario base d"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-19",
+      "Artículo 19. Contratos bilaterales de energía eléctrica"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-20",
+      "Artículo 20. Características de los contratos bilateral"
     ]
   ],
   "biologicas": [
@@ -5353,6 +5611,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
     ]
   ],
   "billetes": [
@@ -5721,6 +5985,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-16",
+      "Artículo 16. Formato y características."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-18",
+      "Artículo 18. Numeración y control de los billetes de en"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases y tipos de billetes de entrada."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "bienal": [
@@ -5957,6 +6263,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-81",
+      "Artículo 81. Del Plan de prevención de la violencia, el"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistemas de evaluación."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title3",
+      "art-22",
+      "Artículo 22. Auditoría relativa al sistema de evaluació"
     ]
   ],
   "biblioteca": [
@@ -6559,6 +6883,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-47",
+      "Artículo 47. Funciones del jefe del departamento de act"
     ]
   ],
   "bibliotecas": [
@@ -7233,6 +7569,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-12",
       "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y adscripción del Observ"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-5",
+      "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité Técnico. Composición."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité Técnico. Funciones."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de trabajo."
     ]
   ],
   "biotica": [
@@ -9157,6 +9535,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-36",
       "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
     ]
   ],
   "biotecnologia": [
@@ -9251,6 +9635,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-61",
       "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "biomecanica": [
@@ -9847,6 +10243,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ],
   "bibliotecarias": [
@@ -11749,6 +12151,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-201",
       "Artículo 201."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
     ]
   ],
   "bilingues": [
@@ -12659,6 +13067,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "biosfera": [
@@ -13683,6 +14097,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-24",
       "Artículo 24. Reglas específicas de las actuaciones sobr"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "bici": [
@@ -13921,6 +14341,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-84",
+      "Artículo 84. Funciones."
     ]
   ],
   "bisabuelo": [
@@ -14061,6 +14487,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ],
   "binomial": [
@@ -14085,6 +14517,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ]
+  ],
+  "bioclimaticas": [
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ]
+  ],
+  "bies": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ]
 };

@@ -2027,6 +2027,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los sujetos con"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-14",
+      "Artículo 14. Emergencias y plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-27",
+      "Artículo 27. Estructura de la tarifa de último recurso."
     ]
   ],
   "ganancias": [
@@ -6015,6 +6033,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "garantizan": [
@@ -10353,6 +10383,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "garantizando": [
@@ -17229,6 +17265,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-17",
       "Artículo 17. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-19",
+      "Artículo 19. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de comunicación a disposición de la "
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
     ]
   ],
   "garantizado": [
@@ -22623,6 +22677,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-15",
       "Artículo 15. La Secretaría General."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-9",
+      "Artículo 9. Información a sucesores mortis causa."
     ]
   ],
   "garantes": [
@@ -22733,6 +22799,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Cobertura del riesgo de crédito."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos para la inscripción en el regist"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos de forma e información resaltad"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "gaciones": [
@@ -23423,6 +23513,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "galvanicos": [
@@ -24433,6 +24529,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-52",
       "Artículo 52. Procedimientos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-8",
+      "Artículo 8. Renta arrendaticia o precio de cesión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-38",
+      "Artículo 38. Renta arrendaticia o precio de la cesión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-66",
+      "Artículo 66. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
     ]
   ],
   "gaseosas": [
@@ -24925,6 +25051,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "gallego": [
@@ -26055,6 +26187,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-48",
       "Artículo 48. Responsabilidad patrimonial del contribuye"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "gastronomia": [
@@ -27335,6 +27473,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de las tar"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-26",
+      "Artículo 26. Elementos generales de cálculo para las ta"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-38",
+      "Artículo 38. Actuaciones de inspección y comprobación."
     ]
   ],
   "gasista": [
@@ -27889,6 +28045,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los sujetos con"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones del gestor técnico"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas de Gestión Técnica del Sistema."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-14",
+      "Artículo 14. Emergencias y plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-25",
+      "Artículo 25. Criterios para la determinación de las tar"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-34",
+      "Artículo 34. Actividades sujetas a liquidación."
     ]
   ],
   "galvanica": [
@@ -28019,6 +28223,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-31",
+      "Artículo 31. Determinación del peaje de transporte y di"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-34",
+      "Artículo 34. Actividades sujetas a liquidación."
     ]
   ],
   "gane": [
@@ -29775,6 +29997,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "galardonadas": [
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ]
 };

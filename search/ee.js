@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos sobre la tramitación."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
     ]
   ],
   "eets": [

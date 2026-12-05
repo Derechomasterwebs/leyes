@@ -2461,6 +2461,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "aeronaves": [
@@ -6395,6 +6401,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "aereos": [
@@ -6781,6 +6793,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-12926",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas urgentes de coordinación instrument"
     ]
   ],
   "aeronautica": [
@@ -7727,6 +7751,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "aeepp": [
@@ -7749,6 +7779,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-78",
       "Art. 78. Emergencias. Clase 6.2."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "aesf": [
@@ -9067,6 +9103,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-24",
       "Artículo 24. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
     ]
   ],
   "aeronauticos": [
@@ -9609,6 +9651,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2013-12323",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas de aplicación."
     ]
   ],
   "aei": [
@@ -10165,6 +10213,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
     ]
   ],
   "aerodeslizadores": [
@@ -10455,6 +10509,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "articulo-diecisiete",
       "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "aerobica": [
@@ -10545,6 +10605,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-836-2003-de-2",
+      "Artículo segundo. Modificación del Real Decreto 836/200"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo cuarto. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "aeeu": [

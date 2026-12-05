@@ -12745,6 +12745,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-43",
+      "Artículo 43. Gastos de gestión."
     ]
   ],
   "abonaran": [
@@ -13233,6 +13239,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title3",
+      "art-15",
+      "Artículo 15. Importe de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-57",
+      "Artículo 57. Plazos y abono de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-62",
+      "Artículo 62. Plazos y abono de la ayuda."
     ]
   ],
   "abonara": [
@@ -15597,6 +15621,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-15",
+      "Artículo 15. Mercado intradiario."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
     ]
   ],
   "abonando": [
@@ -15833,6 +15869,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-87",
       "Artículo 87. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
     ]
   ],
   "abandonar": [
@@ -16309,6 +16351,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-49",
+      "Artículo 49. Movilidad."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-38",
+      "Artículo 38. Cursos de actualización, especialización y"
     ]
   ],
   "abuso": [
@@ -17287,6 +17347,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-13",
       "Artículo 13. Excepciones a la libre prestación de servi"
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "abstenerse": [
@@ -17841,6 +17907,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-183",
       "Artículo 183."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades de las sociedades de tas"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title3",
+      "art-10",
+      "Artículo 10. Incompatibilidades de los servicios de tas"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-13",
+      "Artículo 13. Incompatibilidades de los profesionales."
     ]
   ],
   "abstencion": [
@@ -18539,6 +18623,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-185",
       "Artículo 185."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title2",
+      "art-4",
+      "Artículo 4. Tribunales calificadores."
     ]
   ],
   "abstengan": [
@@ -18741,6 +18831,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales."
     ]
   ],
   "abonada": [
@@ -19139,6 +19235,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-16",
       "Artículo 16. Permuta de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title3",
+      "art-17",
+      "Artículo 17. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-57",
+      "Artículo 57. Plazos y abono de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-62",
+      "Artículo 62. Plazos y abono de la ayuda."
     ]
   ],
   "abogacia": [
@@ -23609,6 +23729,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-85",
       "Artículo 85. Baja obligatoria por causas económicas, té"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-12",
+      "Artículo 12. De las relaciones entre los voluntarios y "
     ]
   ],
   "absoluto": [
@@ -23953,6 +24079,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Código de conducta."
+    ],
+    [
+      "BOE-A-2019-16862",
+      "title1",
+      "articulo-unico-valor-de-la-rentabilidad-razonable-de-aplicac",
+      "Artículo único. Valor de la rentabilidad razonable de a"
     ]
   ],
   "absorbidas": [
@@ -24659,6 +24791,78 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-15",
+      "Artículo 15. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-77",
+      "Artículo 77. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-87",
+      "Artículo 87. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-134",
+      "Artículo 134. Control e información del Bono Alquiler J"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-18",
+      "Artículo 18. Abono de las subvenciones por la comunidad"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-67",
+      "Artículo 67. Pago de la ayuda al destinatario último."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-72",
+      "Artículo 72. Seguimiento y control de los programas de "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-30",
+      "Artículo 30. Pago de la ayuda al beneficiario."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-71",
+      "Artículo 71. Pago de la ayuda al beneficiario."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-75",
+      "Artículo 75. Control del Plan."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-18",
+      "Artículo 18. Numeración y control de los billetes de en"
     ]
   ],
   "abarcando": [
@@ -26019,6 +26223,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-62",
       "Artículo 62. Sujetos obligados a retener o a efectuar u"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title5",
+      "art-19",
+      "Artículo 19. Derechos y obligaciones."
     ]
   ],
   "abonables": [
@@ -26839,6 +27049,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
     ]
   ],
   "abusivo": [
@@ -28243,6 +28459,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-56",
       "Artículo 56. Requisitos generales."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "abastos": [
@@ -28653,6 +28875,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-22",
       "Artículo 22. Unidades geográficas mayores que la zona a"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los programas de voluntariado."
     ]
   ],
   "abreviados": [
@@ -30203,6 +30431,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Situaciones de riesgo de incumplimiento de"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto del programa."
     ]
   ],
   "abusividad": [
@@ -31417,6 +31651,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-94",
       "Artículo 94. Requerimiento sobre recursos propios adici"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
     ]
   ],
   "aborden": [
@@ -31587,6 +31833,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones relativas a la disciplina del"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión de instalaciones del recinto."
     ]
   ],
   "abonarle": [
@@ -32327,6 +32579,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-104",
       "Artículo 104. Provisiones técnicas del coaseguro comuni"
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligación de inscripción y contenido del r"
     ]
   ],
   "abordan": [
@@ -33409,6 +33667,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-299",
       "Artículo 299."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-6",
+      "Artículo 6. Suministros directos de setas por parte del"
     ]
   ],
   "abiotico": [
@@ -33547,6 +33817,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-83",
+      "Artículo 83. Recompensas."
     ]
   ],
   "abonare": [

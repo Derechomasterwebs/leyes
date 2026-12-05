@@ -67,6 +67,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-8",
+      "Artículo 8. Presentación de ofertas de venta de energía"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicación del resultado de la casación "
     ]
   ],
   "eolicidad": [

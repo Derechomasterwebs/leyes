@@ -14783,6 +14783,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-14",
+      "Artículo 14. Retirada de instrumentos peligrosos."
     ]
   ],
   "hacerlo": [
@@ -16233,6 +16239,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-2",
+      "Artículo 2. Educación Infantil."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Educación Primaria."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-65",
+      "Artículo 65. Concesión directa de las ayudas."
     ]
   ],
   "halla": [
@@ -18105,6 +18147,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen transitorio aplicable en relación c"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
     ]
   ],
   "habilitante": [
@@ -21811,6 +21859,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificación de la Ley 26/1994, de 29 de s"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "haciendose": [
@@ -22967,6 +23021,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-duodecimo-modificacion-de-la-instruccion-tecnica-co",
       "Artículo duodécimo. Modificación de la instrucción técn"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-36",
+      "Artículo 36. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "habiles": [
@@ -24237,6 +24303,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "habitadas": [
@@ -24275,6 +24347,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-47",
       "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-62",
+      "Artículo 62. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-82",
+      "Artículo 82. Requisitos de los alojamientos y las vivie"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-92",
+      "Artículo 92. Requisitos de las viviendas."
     ]
   ],
   "habilitantes": [
@@ -28653,6 +28743,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-8",
       "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title5",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "habiendolo": [
@@ -28715,6 +28811,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de participación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-50",
+      "Artículo 50. Designación de los jefes de los departamen"
     ]
   ],
   "haberla": [
@@ -28891,6 +28993,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Escritura de constitución."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "habil": [
@@ -30239,6 +30347,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-19",
       "Artículo 19. Observatorio de Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "hacersele": [
@@ -30953,6 +31067,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-50",
       "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Bono Alquiler Joven y régimen ju"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y complementariedad del Bon"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la homologación."
     ]
   ],
   "habiendo": [
@@ -32589,6 +32727,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "haciendolo": [
@@ -35041,6 +35185,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-46",
       "Artículo 46. Envío postal."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
     ]
   ],
   "habilitada": [
@@ -35829,6 +35991,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la homologación."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "habitacion": [
@@ -36149,6 +36371,108 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-62-quinquies",
       "Artículo 62 quinquies. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Bono Alquiler Joven y régimen ju"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-7",
+      "Artículo 7. Condición de vivienda habitual y permanente"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-8",
+      "Artículo 8. Renta arrendaticia o precio de cesión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y complementariedad del Bon"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-26",
+      "Artículo 26. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación del límite de ingresos de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-29",
+      "Artículo 29. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-30",
+      "Artículo 30. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-51",
+      "Artículo 51. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-52",
+      "Artículo 52. Opciones de ayudas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-54",
+      "Artículo 54. Modificación de la renta máxima mensual."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-55",
+      "Artículo 55. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-56",
+      "Artículo 56. Cuantía de la ayuda."
     ]
   ],
   "habilitarse": [
@@ -36315,6 +36639,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-34",
+      "Artículo 34. Gestión de la ayuda mediante entidades arr"
     ]
   ],
   "haciendas": [
@@ -38855,6 +39185,60 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-62",
+      "Artículo 62. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-67",
+      "Artículo 67. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-92",
+      "Artículo 92. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-95",
+      "Artículo 95. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-97",
+      "Artículo 97. Pago de la ayuda a la persona beneficiaria"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-106",
+      "Artículo 106. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto del programa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "habilitara": [
@@ -39337,6 +39721,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-8",
       "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
     ]
   ],
   "habido": [
@@ -39651,6 +40083,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
     ]
   ],
   "hacerlas": [
@@ -40173,6 +40611,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
     ]
   ],
   "haberlos": [
@@ -40977,6 +41421,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-42",
+      "Artículo 42. Concesión directa de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-49",
+      "Artículo 49. Concesión directa de las ayudas."
     ]
   ],
   "hallan": [
@@ -41289,6 +41745,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto del programa."
     ]
   ],
   "harinas": [
@@ -42073,6 +42535,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-12",
+      "Artículo 12. Incorporación o permanencia en los cursos."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-22",
+      "Artículo 22. Incorporación al curso de formación profes"
     ]
   ],
   "habitante": [
@@ -42665,6 +43139,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-52",
+      "Artículo 52. Clases."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-53",
+      "Artículo 53. Servicio activo."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-56",
+      "Artículo 56. Servicio en otras administraciones pública"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-12",
+      "Artículo 12. Cooperación internacional."
     ]
   ],
   "habitan": [
@@ -42715,6 +43213,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title41",
       "art-1903",
       "Artículo 1903."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "habilitando": [
@@ -43343,6 +43853,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "habeas": [
@@ -44017,6 +44533,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-105",
       "Artículo 105. Sistema retributivo."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-7",
+      "Artículo 7. Compromiso inicial."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-9",
+      "Artículo 9. Compromiso de larga duración."
     ]
   ],
   "hallar": [
@@ -44591,6 +45119,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-49-ter",
       "Artículo 49 ter. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "hacerles": [
@@ -45095,6 +45641,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-42",
       "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-35",
+      "Artículo 35. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-36",
+      "Artículo 36. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-38",
+      "Artículo 38. Renta arrendaticia o precio de la cesión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-39",
+      "Artículo 39. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-42",
+      "Artículo 42. Concesión directa de la ayuda."
     ]
   ],
   "habilitare": [
@@ -45195,6 +45777,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-ocho",
+      "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
     ]
   ],
   "hallarsele": [
@@ -45537,6 +46137,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-ocho",
+      "Artículo cuarenta y ocho."
     ]
   ],
   "hablen": [
@@ -45787,6 +46399,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-14",
       "Artículo 14. Situaciones de especial vulnerabilidad."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-100",
+      "Artículo 100. Destino prioritario de las viviendas cedi"
     ]
   ],
   "hacerlos": [
@@ -46381,6 +47005,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title23",
       "art-611",
       "Artículo 611."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
     ]
   ],
   "habitasen": [
@@ -46517,6 +47159,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones generales de transporte."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación del límite de ingresos de la "
     ]
   ],
   "hablado": [
@@ -46547,6 +47195,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-141",
       "Artículo 141. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "harina": [
@@ -47027,6 +47687,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ]
+  ],
+  "harm": [
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
     ]
   ]
 };

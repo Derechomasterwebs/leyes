@@ -9815,6 +9815,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "anteproyecto": [
@@ -16535,6 +16541,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-120",
+      "Artículo 120. Acuerdo para la gestión de zonas degradad"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-12",
+      "Artículo 12. Acuerdo para la gestión de los Entornos Re"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-49",
+      "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
     ]
   ],
   "anticipar": [
@@ -19293,6 +19323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "anuncios": [
@@ -21395,6 +21431,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-56",
       "Artículo 56. Acceso a los cursos de especialización."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "anuncio": [
@@ -22383,6 +22425,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-14",
+      "Artículo 14. Principio general."
     ]
   ],
   "anulados": [
@@ -28541,6 +28589,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-22",
       "Artículo 22. El plan de acción anual."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión de las ayudas del Plan. Convenios "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas del Plan. Convenios d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2019-1782",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratación de personal laboral de los org"
     ]
   ],
   "anadir": [
@@ -28915,6 +28999,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-5-2011-de-29-de-marz",
       "Artículo tercero. Modificación de la Ley 5/2011, de 29 "
+    ],
+    [
+      "BOE-A-2024-15936",
+      "title6",
+      "articulo-undecimo-modificacion-de-la-ley-2-1974-de-13-de-feb",
+      "Artículo undécimo. Modificación de la Ley 2/1974, de 13"
     ]
   ],
   "anulabilidad": [
@@ -29349,6 +29439,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-24",
       "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "anualidades": [
@@ -29903,6 +29999,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-120",
+      "Artículo 120. Acuerdo para la gestión de zonas degradad"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-12",
+      "Artículo 12. Acuerdo para la gestión de los Entornos Re"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-49",
+      "Artículo 49. Acuerdo para la gestión de las áreas de re"
     ]
   ],
   "antecedentes": [
@@ -30915,6 +31047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-37",
       "Artículo 37. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-34",
+      "Artículo 34. Régimen presupuestario."
     ]
   ],
   "analogas": [
@@ -33965,6 +34103,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2022-14580",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "andenes": [
@@ -35545,6 +35689,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-8",
+      "Artículo 8. Renta arrendaticia o precio de cesión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-38",
+      "Artículo 38. Renta arrendaticia o precio de la cesión."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-55",
+      "Artículo 55. Objeto del programa."
     ]
   ],
   "antiguo": [
@@ -38887,6 +39061,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-53",
+      "Artículo 53. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-61",
+      "Artículo 61. Destinatarios últimos de las ayudas."
     ]
   ],
   "anticiparse": [
@@ -43663,6 +43855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-27",
+      "Artículo 27. Entrega a entidades sin ánimo de lucro o a"
     ]
   ],
   "anulables": [
@@ -44107,6 +44305,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-30",
+      "Artículo 30. Convocatoria de la subasta."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-37",
+      "Artículo 37. Subasta simplificada."
     ]
   ],
   "anadido": [
@@ -46423,6 +46639,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-72",
+      "Artículo 72. Evaluación de medios, actuaciones y result"
     ]
   ],
   "antiguedades": [
@@ -46897,6 +47119,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-15",
+      "Artículo 15. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-77",
+      "Artículo 77. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-87",
+      "Artículo 87. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-67",
+      "Artículo 67. Pago de la ayuda al destinatario último."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-30",
+      "Artículo 30. Pago de la ayuda al beneficiario."
     ]
   ],
   "anticipadas": [
@@ -48153,6 +48405,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-38",
       "Artículo 38. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
     ]
   ],
   "angulo": [
@@ -48925,6 +49183,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-5",
+      "Artículo 5. Prescripciones específicas de estabilidad a"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-10",
+      "Artículo 10. Inventario de bienes y registro."
     ]
   ],
   "anotada": [
@@ -49223,6 +49493,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
     ]
   ],
   "andalucia": [
@@ -50181,6 +50457,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-85",
       "Artículo 85. Funcionamiento del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-14",
+      "Artículo 14. Sistema de información."
     ]
   ],
   "anularse": [
@@ -50641,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
     ]
   ],
   "antiguas": [
@@ -51429,6 +51717,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-215",
       "Artículo 215."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-67",
+      "Artículo 67. Megafonía."
     ]
   ],
   "ancianidad": [
@@ -51771,6 +52065,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "anticipen": [
@@ -52899,6 +53199,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-101",
       "Artículo 101. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "anatomica": [
@@ -53297,6 +53603,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de tráfico no permitido."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-66",
+      "Artículo 66. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
     ]
   ],
   "anclados": [
@@ -54807,6 +55131,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos generales para acogerse a una mo"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "anadida": [
@@ -57107,6 +57437,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "anchoa": [
@@ -57401,6 +57737,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-50",
       "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
     ]
   ],
   "anotandolo": [
@@ -57741,6 +58083,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-28",
+      "Artículo 28. Tribunales."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
     ]
   ],
   "analogias": [
@@ -59039,6 +59393,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-6",
+      "Artículo 6. Subdirecciones Generales."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-23",
+      "Artículo 23. Análisis económico."
     ]
   ],
   "anclara": [
@@ -59215,6 +59587,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "antefirma": [
@@ -59673,6 +60051,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-197",
       "Artículo 197."
+    ]
+  ],
+  "antipanico": [
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión de instalaciones del recinto."
+    ]
+  ],
+  "anele": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ]
 };

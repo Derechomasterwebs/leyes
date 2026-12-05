@@ -4545,6 +4545,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-cuarto-modificacion-de-las-normas-de-adaptacion-del",
       "Artículo cuarto. Modificación de las Normas de adaptaci"
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
     ]
   ],
   "luchar": [
@@ -5015,6 +5021,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "lubrificantes": [
@@ -5483,6 +5495,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-4",
       "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-37",
+      "Artículo 37. Fase del módulo de formación práctica en p"
     ]
   ],
   "lucrativas": [
@@ -6209,6 +6233,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-123",
       "Artículo 123. Visibilidad del peatón."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "ludicos": [
@@ -6329,6 +6359,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-145",
       "Artículo 145. Señales de reglamentación. Objeto, clases"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "luna": [
@@ -6351,6 +6393,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "luchas": [
@@ -6605,6 +6653,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ]
+  ],
+  "luminotecnicos": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "luminiscente": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ]
 };

@@ -2857,6 +2857,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-94",
+      "Artículo 94. Organización y competencias."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión de instalaciones del recinto."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "evacuaciones": [
@@ -5287,6 +5323,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-75",
+      "Artículo 75. Excesos del aforo del recinto."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-6",
+      "Artículo 6. Subdirecciones Generales."
     ]
   ],
   "eventos": [
@@ -6395,6 +6443,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-147",
       "Artículo 147."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-22",
+      "Artículo 22. Tasación de los bienes."
     ]
   ],
   "evaluara": [
@@ -8073,6 +8133,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-31",
+      "Artículo 31. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-17",
+      "Artículo 17. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-26",
+      "Artículo 26. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-36",
+      "Artículo 36. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-46",
+      "Artículo 46. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-55",
+      "Artículo 55. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-63",
+      "Artículo 63. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-44",
+      "Artículo 44. Control de acceso al recinto."
     ]
   ],
   "eventuales": [
@@ -9249,6 +9363,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-54",
+      "Artículo 54. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "evaluado": [
@@ -9689,6 +9821,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-4",
+      "Artículo 4. Conformidad de las combinaciones de equipos"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-66",
+      "Artículo 66. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-8",
+      "Artículo 8. Renovaciones de compromiso."
     ]
   ],
   "evaluativo": [
@@ -10745,6 +10895,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen de personal y política de recursos"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "evidencia": [
@@ -11583,6 +11739,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-69",
+      "Artículo 69. Programación general anual."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title7",
+      "art-72",
+      "Artículo 72. Evaluación interna de los institutos."
     ]
   ],
   "evaluaciones": [
@@ -13047,6 +13215,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Libre circulación."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-68",
+      "Artículo 68. Pase a segunda actividad por insuficiencia"
     ]
   ],
   "evita": [
@@ -13791,6 +13965,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title7",
+      "art-37",
+      "Artículo 37. Capacidad de las interconexiones."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de la discapacidad."
     ]
   ],
   "evaluables": [
@@ -13967,6 +14153,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-17",
       "Artículo 17. Informes personales."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "evacuados": [
@@ -14387,6 +14579,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-42",
+      "Artículo 42. Concesión directa de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-49",
+      "Artículo 49. Concesión directa de las ayudas."
     ]
   ],
   "evaporada": [
@@ -14877,6 +15087,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-91",
       "Artículo 91. Situación de suspensión de empleo."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-28",
+      "Artículo 28. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-9",
+      "Artículo 9. Compromiso de larga duración."
     ]
   ],
   "evitarla": [
@@ -15329,6 +15581,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-44",
+      "Artículo 44. Control de acceso al recinto."
     ]
   ],
   "evitarse": [
@@ -15999,6 +16257,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Asistencia sanitaria derivada de usos t"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title3",
+      "art-14",
+      "Artículo 14. Concepto y gradación de lesiones incapacit"
     ]
   ],
   "evitable": [
@@ -17249,6 +17513,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencias del claustro."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-51",
+      "Artículo 51. Competencias de los jefes de los departame"
     ]
   ],
   "evacuarlo": [
@@ -17761,6 +18037,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias de los departamentos didáctic"
     ]
   ],
   "evaluadoras": [
@@ -17875,6 +18163,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-53",
       "Artículo 53. Fin del procedimiento."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-134",
+      "Artículo 134. Control e información del Bono Alquiler J"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-72",
+      "Artículo 72. Seguimiento y control de los programas de "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-75",
+      "Artículo 75. Control del Plan."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-9",
+      "Artículo 9. Cumplimiento de los requisitos y méritos du"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "evitaran": [
@@ -18021,6 +18339,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-22",
       "Artículo 22. Acuerdos con otros operadores para la fina"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
     ]
   ],
   "eventualidad": [
@@ -18479,6 +18803,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
     ]
   ],
   "evisceracion": [
@@ -18671,6 +19007,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
     ]
   ],
   "evidenciales": [
@@ -18727,6 +19069,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-205",
       "Artículo 205. Evaluación de la conveniencia."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias del consejo escolar. El conse"
     ]
   ],
   "evacuadas": [

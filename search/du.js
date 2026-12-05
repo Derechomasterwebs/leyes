@@ -1989,6 +1989,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-37",
+      "Artículo 37. Régimen de los alumnos de los centros doce"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-95",
+      "Artículo 95. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "duplicacion": [
@@ -3181,6 +3199,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-21",
       "Artículo 21. Justificación de las subvenciones y ayudas"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-23",
+      "Artículo 23. Actuaciones y costes subvencionables."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
     ]
   ],
   "durara": [
@@ -3923,6 +3959,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-32",
       "Artículo 32. Condiciones generales de los proyectos."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-12",
+      "Artículo 12. Constancia de la consulta, queja, reclamac"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos de forma e información resaltad"
     ]
   ],
   "duplicados": [
@@ -4577,6 +4643,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones del Director general."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-123",
+      "Artículo 123. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-52",
+      "Artículo 52. Cuantía de las ayudas."
     ]
   ],
   "dueno": [
@@ -6173,6 +6251,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-12",
+      "Artículo 12. De las relaciones entre los voluntarios y "
     ]
   ],
   "duodecimo": [
@@ -6253,6 +6337,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo-modificacion-de-la-instruccion-tecnica-co",
       "Artículo duodécimo. Modificación de la instrucción técn"
+    ],
+    [
+      "BOE-A-2024-15936",
+      "title7",
+      "articulo-duodecimo-modificacion-de-la-ley-17-2006-de-5-de-ju",
+      "Artículo duodécimo. Modificación de la Ley 17/2006, de "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-duodecimo-modificacion-del-reglamento-de-seguridad-",
+      "Artículo duodécimo. Modificación del Reglamento de segu"
     ]
   ],
   "duraran": [
@@ -6599,6 +6695,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-27-1999-de-16-de-jul",
       "Artículo primero. Modificación de la Ley 27/1999, de 16"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-26",
+      "Artículo 26. Elementos generales de cálculo para las ta"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title1",
+      "articulo-unico-creacion-de-la-agencia-estatal-de-investigaci",
+      "Artículo único. Creación de la Agencia Estatal de Inves"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico, adscripción y"
     ]
   ],
   "duplicadas": [
@@ -7051,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-170",
       "Artículo 170. Ejercicio de actividad en régimen de dere"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
     ]
   ],
   "dulce": [
@@ -8109,6 +8229,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-12",
+      "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "duraderos": [
@@ -8777,6 +8909,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "dudara": [

@@ -1041,6 +1041,72 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-24",
       "Artículo 24. Planes estatales en materia de vivienda y "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-18",
+      "Artículo 18. Programas del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-119",
+      "Artículo 119. Delimitación de las zonas degradadas y de"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-120",
+      "Artículo 120. Acuerdo para la gestión de zonas degradad"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-122",
+      "Artículo 122. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-47",
+      "Artículo 47. Objeto del programa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-48",
+      "Artículo 48. Requisitos de las áreas de regeneración y "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-52",
+      "Artículo 52. Cuantía de las ayudas."
     ]
   ],
   "chabolas": [
@@ -1049,6 +1115,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-90",
       "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-122",
+      "Artículo 122. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-123",
+      "Artículo 123. Cuantía de las ayudas."
     ]
   ],
   "chimenea": [
@@ -1923,6 +2001,22 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ]
+  ],
+  "chabola": [
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
+    ]
+  ],
+  "choques": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ]
 };

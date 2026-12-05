@@ -1275,6 +1275,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas específicas."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-55",
+      "Artículo 55. Servicios especiales."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "oceanografia": [
@@ -2679,6 +2691,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-43",
+      "Artículo 43. Gastos de gestión."
     ]
   ],
   "octubre": [
@@ -5503,6 +5521,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-12",
       "Artículo 12. Adscripción de bienes inmuebles a las enti"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "ocasione": [
@@ -5997,6 +6033,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
     ]
   ],
   "ocupabilidad": [
@@ -6205,6 +6253,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-83-bis",
       "Artículo 83 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-16",
+      "Artículo 16. Formación y promoción profesional."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de incorporación laboral."
     ]
   ],
   "ocupaciones": [
@@ -7295,6 +7355,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-30",
+      "Artículo 30. Pago de la ayuda al beneficiario."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-71",
+      "Artículo 71. Pago de la ayuda al beneficiario."
     ]
   ],
   "octies": [
@@ -8103,6 +8175,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-77",
+      "Artículo 77. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-87",
+      "Artículo 87. Concesión directa de la ayuda. Pago de la "
     ]
   ],
   "ocasional": [
@@ -10125,6 +10209,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-45",
+      "Artículo 45. Catálogo de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-95",
+      "Artículo 95. Elecciones y mandato."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ocasionales": [
@@ -11481,6 +11589,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-88",
       "Artículo 88. Situación de servicio activo."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistemas de evaluación."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title3",
+      "art-22",
+      "Artículo 22. Auditoría relativa al sistema de evaluació"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-48",
+      "Artículo 48. Carácter y composición de los departamento"
     ]
   ],
   "ocurra": [
@@ -12079,6 +12205,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2024-15936",
+      "title4",
+      "articulo-octavo-modificacion-de-la-ley-40-2015-de-1-de-octub",
+      "Artículo octavo. Modificación de la Ley 40/2015, de 1 d"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
     ]
   ],
   "ocupen": [
@@ -12927,6 +13065,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title5",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title6",
+      "art-23",
+      "Artículo 23. Uniformidad y distintivos."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title6",
+      "art-24",
+      "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la homologación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-48",
+      "Artículo 48. Carácter y composición de los departamento"
     ]
   ],
   "ocupar": [
@@ -14349,6 +14523,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-32",
+      "Artículo 32. Desarrollo de la subasta."
     ]
   ],
   "ocurridas": [
@@ -15679,6 +15859,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-104",
       "Artículo 104. Acción social."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-72",
+      "Artículo 72. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-66",
+      "Artículo 66. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-45",
+      "Artículo 45. Departamento de actividades complementaria"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-63",
+      "Artículo 63. Programación de actividades de la residenc"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen de funcionamiento de las residenci"
     ]
   ],
   "octava": [
@@ -17141,6 +17357,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-33",
+      "Artículo 33. Endeudamiento."
     ]
   ],
   "octiesdecies": [
@@ -17671,6 +17893,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-91",
       "Artículo 91. Situación de suspensión de empleo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ocuparen": [
@@ -18029,6 +18263,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-122",
+      "Artículo 122. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-49",
+      "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
     ]
   ],
   "ocasionadas": [
@@ -18581,6 +18839,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ocean": [
@@ -19151,6 +19421,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-6",
+      "Artículo 6. Características generales de la información"
     ]
   ],
   "ocasionara": [
@@ -19873,6 +20149,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales."
     ]
   ],
   "ocupandose": [
@@ -20431,6 +20713,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title25",
       "art-713",
       "Artículo 713."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ocasionare": [
@@ -20637,6 +20925,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-117",
       "Artículo 117."
+    ]
+  ],
+  "ocultasen": [
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ]
 };

@@ -57,6 +57,18 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title5",
       "art-16",
       "Artículo 16. Sistema de ayudas extraordinarias en el ám"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración administrativa."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Gestión Científica y Tecnológ"
     ]
   ],
   "cdgae": [

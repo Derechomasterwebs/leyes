@@ -148,5 +148,13 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-39",
       "Artículo 39. Composición."
     ]
+  ],
+  "oepli": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ]
   ]
 };

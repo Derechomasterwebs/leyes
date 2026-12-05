@@ -9997,6 +9997,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-16",
       "Artículo 16. Oferta de plazas."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "multilingues": [
@@ -10273,6 +10279,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-25",
       "Artículo 25. Actividades multidisciplinares."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "mundial": [
@@ -13155,6 +13167,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
     ]
   ],
   "multiples": [
@@ -13877,6 +13901,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-18",
+      "Artículo 18. Numeración y control de los billetes de en"
     ]
   ],
   "multiple": [
@@ -14281,6 +14359,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-69",
       "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
     ]
   ],
   "muerte": [
@@ -18329,6 +18413,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-71",
+      "Artículo 71. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
     ]
   ],
   "multimodal": [
@@ -21243,6 +21345,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title3",
+      "art-8",
+      "Artículo 8. Incorporación y acceso a los datos del regi"
     ]
   ],
   "mutuamente": [
@@ -21545,6 +21659,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Edificios o construcciones en los que se in"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "mutua": [
@@ -23115,6 +23235,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Sistema de ayudas extraordinarias a las art"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las áreas de Educación Primar"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-40",
+      "Artículo 40. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
     ]
   ],
   "multilateralidad": [
@@ -23581,6 +23725,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
       "Artículo decimoséptimo. Beneficios fiscales aplicables "
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de incorporación laboral."
     ]
   ],
   "multiplex": [
@@ -23795,6 +23945,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de consumidor vulnerable."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-12",
+      "Artículo 12. Bases específicas."
     ]
   ],
   "mutual": [
@@ -25509,6 +25671,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-52",
+      "Artículo 52. Cuantía de las ayudas."
     ]
   ],
   "mutilacion": [
@@ -25715,6 +25883,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-92",
       "Artículo 92. Situación de suspensión de funciones."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-73",
+      "Artículo 73. Retribuciones en la situación de segunda a"
     ]
   ],
   "mutualismo": [
@@ -26071,6 +26245,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-29",
       "Artículo 29. Recursos y régimen jurisdiccional."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-77",
+      "Artículo 77. Principios generales de la protección soci"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-78",
+      "Artículo 78. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-79",
+      "Artículo 79. Lesiones, patologías y daños materiales en"
     ]
   ],
   "multisectoriales": [
@@ -26591,6 +26783,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "musical": [
@@ -28597,6 +28795,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title3",
+      "art-8",
+      "Artículo 8. Incorporación y acceso a los datos del regi"
     ]
   ],
   "mutilaciones": [
@@ -28919,6 +29123,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-85",
       "Artículo 85. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title3",
+      "art-8",
+      "Artículo 8. Incorporación y acceso a los datos del regi"
     ]
   ],
   "multiplicara": [
@@ -29095,6 +29305,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Amortización según números dígitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
     ]
   ],
   "mueran": [
@@ -29347,6 +29563,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-29",
+      "Artículo 29. Definición de los peajes y cánones de los "
     ]
   ],
   "multigrupo": [
@@ -30775,6 +30997,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "museografia": [
@@ -30975,6 +31203,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-17",
       "Artículo 17. Sistema de ayudas extraordinarias al tejid"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ],
   "museisticos": [
@@ -33111,6 +33345,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Unidades docentes multiprofesionales."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-2",
+      "Artículo 2. Calificación y grado de discapacidad."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-7",
+      "Artículo 7. Equipos multiprofesionales de calificación "
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación y calificación del grado de disc"
     ]
   ],
   "mutagenos": [
@@ -33709,6 +33961,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-31",
       "Artículo 31. Escala de suboficiales."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos específicos de edad."
     ]
   ],
   "multipropiedad": [
@@ -33947,6 +34211,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Unidades docentes multiprofesionales."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación y calificación del grado de disc"
     ]
   ],
   "muestreado": [
@@ -34483,6 +34753,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "musicologia": [
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ]
+  ],
+  "multiplica": [
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
+    ]
+  ],
+  "multimetros": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ]
 };

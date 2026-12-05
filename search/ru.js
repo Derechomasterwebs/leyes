@@ -1511,6 +1511,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-27",
       "Artículo 27. Planes de vuelo."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-9",
+      "Artículo 9. Zonas marítimas."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-10",
+      "Artículo 10. Determinación de la altura significativa d"
     ]
   ],
   "ruct": [
@@ -2021,6 +2033,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2022-14580",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "rurales": [
@@ -2707,6 +2725,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-23",
       "Artículo 23. Ayudas de Estado."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-40",
+      "Artículo 40. Objeto del programa."
     ]
   ],
   "rustico": [
@@ -4187,6 +4217,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "rumores": [
@@ -5165,6 +5207,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-6",
       "Artículo 6. Ordenación de los niveles Intermedio y Avan"
+    ]
+  ],
+  "ruiperez": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ]
 };

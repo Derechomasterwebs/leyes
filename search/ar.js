@@ -975,6 +975,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-26",
       "Artículo 26. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-81",
+      "Artículo 81. Del Plan de prevención de la violencia, el"
     ]
   ],
   "areas": [
@@ -4995,6 +5001,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. La Subdirección General de Seguridad Social"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "arqueo": [
@@ -6431,6 +6449,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title6",
+      "art-24",
+      "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-26",
+      "Artículo 26. Requisitos."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-11",
+      "Artículo 11. Instalación de mecanismos para la detecció"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos de las personas aspirantes."
     ]
   ],
   "arbitrariamente": [
@@ -9887,6 +9959,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-17",
       "Artículo 17. Sistema de ayudas extraordinarias al tejid"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2019-1782",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratación de personal laboral de los org"
     ]
   ],
   "arbitral": [
@@ -10435,6 +10519,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-12",
+      "Artículo 12. De las relaciones entre los voluntarios y "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
     ]
   ],
   "arbitraje": [
@@ -11301,6 +11397,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-12",
+      "Artículo 12. De las relaciones entre los voluntarios y "
     ]
   ],
   "arbitrales": [
@@ -11807,6 +11909,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-43",
+      "Artículo 43. Protección de participantes y público."
     ]
   ],
   "archivados": [
@@ -14969,6 +15077,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-33",
       "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arbitros": [
@@ -15293,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías de cumplimiento de las sanciones"
     ]
   ],
   "aras": [
@@ -15703,6 +15823,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46. Modalidades de justificación de las subven"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-19",
+      "Artículo 19. Colaboración con las asociaciones de consu"
     ]
   ],
   "arancel": [
@@ -17979,6 +18117,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "armonizacion": [
@@ -18683,6 +18845,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-40",
       "Artículo 40. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
     ]
   ],
   "aran": [
@@ -22279,6 +22459,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de marcado."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-15",
+      "Artículo 15. Presunción de conformidad de los equipos r"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-16",
+      "Artículo 16. Procedimientos de evaluación de la conform"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-25",
+      "Artículo 25. Presunción de conformidad de los organismo"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-27",
+      "Artículo 27. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-31",
+      "Artículo 31. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
     ]
   ],
   "arbitrar": [
@@ -22847,6 +23087,72 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento de conformidad de la producci"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title3",
+      "art-5",
+      "Artículo 5. Especificaciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-7",
+      "Artículo 7. Notificación de especificaciones relativas "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
     ]
   ],
   "armadas": [
@@ -23979,6 +24285,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificaciones registrales."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-12",
+      "Artículo 12. Revisión del grado de discapacidad."
     ]
   ],
   "armamento": [
@@ -24209,6 +24521,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title6",
+      "art-24",
+      "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2011-16749",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de las fórmulas para la revisión"
     ]
   ],
   "aritmetico": [
@@ -24803,6 +25127,78 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-12",
+      "Artículo 12. Acuerdo para la gestión de los Entornos Re"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas del Plan. Convenios d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-75",
+      "Artículo 75. Control del Plan."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de bien de interés general."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "art": [
@@ -26651,6 +27047,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "arquitectonicos": [
@@ -26743,6 +27151,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-101",
       "Artículo 101. Ámbito de aplicación del concurso de proy"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
     ]
   ],
   "arruina": [
@@ -27747,6 +28161,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas específicas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-127",
+      "Artículo 127. Personas beneficiarias.."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-66",
+      "Artículo 66. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-70",
+      "Artículo 70. Limitación del precio del alquiler o de la"
     ]
   ],
   "arquitecto": [
@@ -28157,6 +28613,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
     ]
   ],
   "arrendamientos": [
@@ -29377,6 +29839,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "arrendada": [
@@ -29649,6 +30123,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-36",
       "Artículo 36. Requisitos que han de acreditar los damnif"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-7",
+      "Artículo 7. Condición de vivienda habitual y permanente"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-68",
+      "Artículo 68. Arrendatarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "argumento": [
@@ -30073,6 +30595,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-165",
       "Artículo 165. Dedicación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-70",
+      "Artículo 70. Autonomía de gestión económica."
     ]
   ],
   "arroz": [
@@ -30323,6 +30851,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arrendatarios": [
@@ -30643,6 +31177,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-41",
+      "Artículo 41. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-42",
+      "Artículo 42. Requisitos de las viviendas objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-68",
+      "Artículo 68. Arrendatarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-32",
+      "Artículo 32. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-42",
+      "Artículo 42. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
     ]
   ],
   "armarios": [
@@ -30705,6 +31299,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-111",
       "Artículo 111. Almacenamiento de la información."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "arrienden": [
@@ -31649,6 +32249,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
     ]
   ],
   "archivarse": [
@@ -31779,6 +32385,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-194",
       "Artículo 194."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y dependencia de la Policía Naci"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "archivado": [
@@ -31895,6 +32519,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-20",
+      "Artículo 20. Apertura del expediente."
     ]
   ],
   "arbitrariedad": [
@@ -33581,6 +34211,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "aragoneses": [
@@ -34117,6 +34753,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-10",
       "Artículo 10. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-18",
+      "Artículo 18. Situaciones de emergencia."
     ]
   ],
   "armonizado": [
@@ -34253,6 +34895,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33",
       "Artículo 33. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
     ]
   ],
   "armonico": [
@@ -34345,6 +34999,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "arroje": [
@@ -34851,6 +35511,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "arborea": [
@@ -35445,6 +36111,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title2",
+      "art-5",
+      "Artículo 5. Encuadramiento."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos específicos de titulación."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos específicos de edad."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
     ]
   ],
   "arranque": [
@@ -35747,6 +36443,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-19",
       "Artículo 19. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-1995-4152",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "armonizara": [
@@ -36029,6 +36737,108 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas específicas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-7",
+      "Artículo 7. Condición de vivienda habitual y permanente"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-50",
+      "Artículo 50. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-51",
+      "Artículo 51. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-52",
+      "Artículo 52. Opciones de ayudas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-76",
+      "Artículo 76. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-86",
+      "Artículo 86. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-96",
+      "Artículo 96. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-105",
+      "Artículo 105. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-128",
+      "Artículo 128. Requisitos de la persona arrendataria."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-129",
+      "Artículo 129. Importe asegurado."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-130",
+      "Artículo 130. Cuantía de la ayuda."
     ]
   ],
   "arena": [
@@ -36713,6 +37523,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-35",
       "Artículo 35. Destino de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-70",
+      "Artículo 70. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-99",
+      "Artículo 99. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-109",
+      "Artículo 109. Personas arrendatarias."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-68",
+      "Artículo 68. Arrendatarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
     ]
   ],
   "artificiosos": [
@@ -37017,6 +37863,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-20",
+      "Artículo 20. Apertura del expediente."
     ]
   ],
   "argumentar": [
@@ -37141,6 +37999,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-33",
       "Artículo 33. Procedimiento que debe seguirse cuando un "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
     ]
   ],
   "articulo134": [
@@ -37357,6 +38221,126 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Bono Alquiler Joven y régimen ju"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-8",
+      "Artículo 8. Renta arrendaticia o precio de cesión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y complementariedad del Bon"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-11",
+      "Artículo 11. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación por parte de la persona bene"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-18",
+      "Artículo 18. Programas del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación del límite de ingresos de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-38",
+      "Artículo 38. Renta arrendaticia o precio de la cesión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-39",
+      "Artículo 39. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-45",
+      "Artículo 45. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-126",
+      "Artículo 126. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-129",
+      "Artículo 129. Importe asegurado."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-130",
+      "Artículo 130. Cuantía de la ayuda."
     ]
   ],
   "arbol": [
@@ -37577,6 +38561,102 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17-quater",
       "Artículo 17 quater. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-34",
+      "Artículo 34. Gestión de la ayuda mediante entidades arr"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-41",
+      "Artículo 41. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-50",
+      "Artículo 50. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-60",
+      "Artículo 60. Gestión de la ayuda mediante entidades col"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-76",
+      "Artículo 76. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-86",
+      "Artículo 86. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-96",
+      "Artículo 96. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-105",
+      "Artículo 105. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de la ayuda mediante entidades arr"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-64",
+      "Artículo 64. Gestión de la ayuda mediante entidades arr"
     ]
   ],
   "arrojan": [
@@ -38263,6 +39343,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-12",
+      "Artículo 12. Acuerdo para la gestión de los Entornos Re"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "armonica": [
@@ -38295,6 +39393,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-3",
+      "Artículo 3. Coordinación."
     ]
   ],
   "archivandose": [
@@ -39293,6 +40397,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-48",
+      "Artículo 48. Carácter y composición de los departamento"
     ]
   ],
   "arrendar": [
@@ -39391,6 +40501,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-24",
       "Artículo 24. Arrendamientos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-96",
+      "Artículo 96. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "arrendando": [
@@ -40107,6 +41241,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
     ]
   ],
   "argelia": [
@@ -40435,6 +41575,102 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Consecuencias de la aplicación indebida de "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Bono Alquiler Joven y régimen ju"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-18",
+      "Artículo 18. Programas del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-26",
+      "Artículo 26. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-43",
+      "Artículo 43. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-70",
+      "Artículo 70. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-89",
+      "Artículo 89. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-99",
+      "Artículo 99. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-109",
+      "Artículo 109. Personas arrendatarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-127",
+      "Artículo 127. Personas beneficiarias.."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-34",
+      "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-41",
+      "Artículo 41. Beneficiarios."
     ]
   ],
   "archivistas": [
@@ -40677,6 +41913,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-30",
       "Artículo 30. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la percepción de las indemn"
     ]
   ],
   "armazon": [
@@ -41701,6 +42943,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-176",
       "Artículo 176."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-34",
+      "Artículo 34. Gestión de la ayuda mediante entidades arr"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-127",
+      "Artículo 127. Personas beneficiarias.."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de la ayuda mediante entidades arr"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-64",
+      "Artículo 64. Gestión de la ayuda mediante entidades arr"
     ]
   ],
   "arti": [
@@ -41771,6 +43037,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "aracnidos": [
@@ -41827,6 +43099,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title23",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
     ]
   ],
   "arrendarse": [
@@ -41895,6 +43173,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     [
       "BOE-A-2016-4953",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -41997,6 +43281,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ],
   "archivisticos": [
@@ -42065,6 +43355,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-35",
       "Artículo 35. Los Paisajes Protegidos."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "arrancarlas": [
@@ -42159,6 +43455,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
     ]
   ],
   "artificieros": [
@@ -42651,6 +43959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-43",
       "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "arenoso": [
@@ -44393,6 +45707,38 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ]
+  ],
+  "arrojadizos": [
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ]
+  ],
+  "arrojadizo": [
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ]
+  ],
+  "arce": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ]
+  ],
+  "arrancadores": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ]
 };

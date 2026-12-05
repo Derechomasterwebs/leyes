@@ -13379,6 +13379,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-50",
       "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico."
     ]
   ],
   "fijados": [
@@ -21897,6 +21903,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-32",
+      "Artículo 32. Financiación."
     ]
   ],
   "financieros": [
@@ -30539,6 +30551,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-28",
+      "Artículo 28. Plazo para la ejecución y justificación de"
     ]
   ],
   "fijaran": [
@@ -34629,6 +34647,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Actividades objeto de compensación por el F"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-49",
+      "Artículo 49. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-20",
+      "Artículo 20. Características de los contratos bilateral"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
     ]
   ],
   "fileteado": [
@@ -35007,6 +35043,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
     ]
   ],
   "fijan": [
@@ -35645,6 +35687,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-63",
       "Artículo 63. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "finales": [
@@ -37227,6 +37275,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias del director."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-6",
+      "Artículo 6. Subdirecciones Generales."
     ]
   ],
   "firmada": [
@@ -38311,6 +38371,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-66",
       "Artículo 66. Medidas relativas a la enseñanza de perfec"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-12",
+      "Artículo 12. Incorporación o permanencia en los cursos."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
     ]
   ],
   "firmeza": [
@@ -40849,6 +40921,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la tramitación de la lic"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas de Gestión Técnica del Sistema."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de comunicación a disposición de la "
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-14",
+      "Artículo 14. Disponibilidad del servicio de atención a "
     ]
   ],
   "filiales": [
@@ -42841,6 +42943,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Observatorio de la gestión del agua en Esp"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
     ]
   ],
   "fiel": [
@@ -43353,6 +43461,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Justificación de las subvenciones y ayudas"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-6",
+      "Artículo 6. Características generales de la información"
     ]
   ],
   "finalizado": [
@@ -45031,6 +45151,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7-ter",
       "Artículo 7 ter. Planes de ordenación de las granjas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-52",
+      "Artículo 52. Cuantía de las ayudas."
     ]
   ],
   "firmantes": [
@@ -46927,6 +47065,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Unidades geográficas mayores que la zona a"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de los institutos."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-26",
+      "Artículo 26. Elección y nombramiento del director."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectivos."
     ]
   ],
   "figure": [
@@ -48095,6 +48263,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-47",
       "Artículo 47. Condición de alumno y régimen de los alumn"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación y supresión de institutos."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-16",
+      "Artículo 16. Escrutinio de votos y elaboración de actas"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-19",
+      "Artículo 19. Nombramiento del alumnado."
     ]
   ],
   "fijo": [
@@ -50655,6 +50841,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-91",
       "Artículo 91. Situación de suspensión de empleo."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-10",
+      "Artículo 10. Finalización y resolución del compromiso d"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-41",
+      "Artículo 41. Asesoramiento en materia de ejecución de e"
     ]
   ],
   "finalice": [
@@ -51975,6 +52173,96 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Conservación, mejora y defensa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-80",
+      "Artículo 80. Transmisión de la edificación."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-90",
+      "Artículo 90. Transmisión de la edificación."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-18",
+      "Artículo 18. Abono de las subvenciones por la comunidad"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-19",
+      "Artículo 19. Plazo para la ejecución y justificación de"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-38",
+      "Artículo 38. Plazo para la ejecución y justificación de"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-48",
+      "Artículo 48. Plazo para la ejecución y justificación de"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-57",
+      "Artículo 57. Plazo para la ejecución y justificación de"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-67",
+      "Artículo 67. Pago de la ayuda al destinatario último."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-69",
+      "Artículo 69. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-72",
+      "Artículo 72. Seguimiento y control de los programas de "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-30",
+      "Artículo 30. Pago de la ayuda al beneficiario."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-42",
+      "Artículo 42. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-71",
+      "Artículo 71. Pago de la ayuda al beneficiario."
     ]
   ],
   "finiquito": [
@@ -52939,6 +53227,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-33",
+      "Artículo 33. Resolución de la subasta."
     ]
   ],
   "fijando": [
@@ -53601,6 +53895,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-35",
+      "Artículo 35. Procedimiento de liquidación."
     ]
   ],
   "firmen": [
@@ -55709,6 +56009,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-18",
       "Artículo 18. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-10",
+      "Artículo 10. Código de conducta."
     ]
   ],
   "financieramente": [
@@ -57243,6 +57549,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-62",
+      "Artículo 62. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-92",
+      "Artículo 92. Requisitos de las viviendas."
     ]
   ],
   "financie": [
@@ -57347,6 +57665,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-30",
       "Artículo 30. Régimen de contratación y actuaciones como"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-7",
+      "Artículo 7. De los programas de voluntariado."
     ]
   ],
   "firmara": [
@@ -59119,6 +59443,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Derechos de los Animal"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-5",
+      "Artículo 5. Director General."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Adjudicación de bienes producto"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación del expediente."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-39",
+      "Artículo 39. Utilización provisional de los bienes."
     ]
   ],
   "fianzas": [
@@ -59475,6 +59841,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-13",
+      "Artículo 13. Defensa y seguro de responsabilidad civil."
     ]
   ],
   "firman": [
@@ -60257,6 +60629,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-120",
+      "Artículo 120. Acuerdo para la gestión de zonas degradad"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-49",
+      "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
     ]
   ],
   "fichas": [
@@ -60517,6 +60913,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
     ]
   ],
   "finalizados": [
@@ -60735,6 +61143,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones del productor del producto."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-77",
+      "Artículo 77. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-87",
+      "Artículo 87. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-18",
+      "Artículo 18. Abono de las subvenciones por la comunidad"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos."
     ]
   ],
   "fiabilidad": [
@@ -61445,6 +61889,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones del gestor técnico"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title3",
+      "art-22",
+      "Artículo 22. Auditoría relativa al sistema de evaluació"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-12",
+      "Artículo 12. Restricciones por garantía de suministro y"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-13",
+      "Artículo 13. Servicios complementarios."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-31",
+      "Artículo 31. Procedimientos de operación."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title7",
+      "art-37",
+      "Artículo 37. Capacidad de las interconexiones."
     ]
   ],
   "fijadas": [
@@ -62715,6 +63207,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistemas de selección."
     ]
   ],
   "financiado": [
@@ -63077,6 +63575,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Asistencia sanitaria en centros, servicios "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
     ]
   ],
   "figurando": [
@@ -65015,6 +65531,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2019-1782",
+      "title1",
+      "art-4",
+      "Artículo 4. Operaciones de crédito autorizadas."
     ]
   ],
   "figurase": [
@@ -65131,6 +65653,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-87",
       "Artículo 87. Contenido de la hoja."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-7",
+      "Artículo 7. Emisión de certificado por el Registro e in"
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencia territorial."
     ]
   ],
   "filial": [
@@ -65907,6 +66441,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-24",
       "Artículo 24. Filiales y subcontratación de organismos n"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-26",
+      "Artículo 26. Subcontrataciones y filiales de los organi"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title4",
+      "art-9",
+      "Artículo 9. Controles sobre las Entidades de Supervisió"
     ]
   ],
   "figurasen": [
@@ -66957,6 +67503,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento general para la adquisición."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
     ]
   ],
   "financiada": [
@@ -67331,6 +67883,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-130",
       "Artículo 130."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-125",
+      "Artículo 125. Plazo para la ejecución de las actuacione"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-32",
+      "Artículo 32. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-54",
+      "Artículo 54. Plazo para la ejecución de las Áreas de re"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "finca": [
@@ -69603,6 +70179,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-2",
+      "Artículo 2. Educación Infantil."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-40",
+      "Artículo 40. Órganos de coordinación."
     ]
   ],
   "fijandose": [
@@ -70453,6 +71047,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-52",
       "Artículo 52. Vinculación y transferencia final de los b"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-58",
+      "Artículo 58. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-125",
+      "Artículo 125. Plazo para la ejecución de las actuacione"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-54",
+      "Artículo 54. Plazo para la ejecución de las Áreas de re"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-16",
+      "Artículo 16. Escrutinio de votos y elaboración de actas"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-37",
+      "Artículo 37. Fase del módulo de formación práctica en p"
     ]
   ],
   "filiacion": [
@@ -71289,6 +71913,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-5",
+      "Artículo 5. Director General."
     ]
   ],
   "finalizare": [
@@ -71437,6 +72073,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Autorización de la información contenida e"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ficticios": [
@@ -72007,6 +72655,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-9",
+      "Artículo 9. Información a sucesores mortis causa."
     ]
   ],
   "fiscalizar": [
@@ -73043,6 +73697,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Adscripción de bienes inmuebles a las enti"
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-7",
+      "Artículo 7. Emisión de certificado por el Registro e in"
     ]
   ],
   "filas": [
@@ -73651,6 +74311,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title41",
       "art-1899",
       "Artículo 1899."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos de forma e información resaltad"
     ]
   ],
   "filtros": [
@@ -77287,6 +77959,108 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-40",
       "Artículo 40. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-110",
+      "Artículo 110. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-34",
+      "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-37",
+      "Artículo 37. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-38",
+      "Artículo 38. Plazo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-39",
+      "Artículo 39. Acceso a las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-40",
+      "Artículo 40. Objeto del programa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-41",
+      "Artículo 41. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-42",
+      "Artículo 42. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-46",
+      "Artículo 46. Acceso a la ayuda."
     ]
   ],
   "fiiapp": [
@@ -78435,6 +79209,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ]
+  ],
+  "filologia": [
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
     ]
   ]
 };

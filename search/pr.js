@@ -16199,6 +16199,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "procedencia": [
@@ -27343,6 +27349,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-18",
       "Artículo 18. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "previsiones": [
@@ -28469,6 +28481,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-144",
       "Artículo 144."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-50",
+      "Artículo 50. Oficinas móviles de denuncias."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "procedimiento": [
@@ -32523,6 +32547,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-102",
       "Artículo 102. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title4",
+      "art-8",
+      "Artículo 8. Controles sobre los agentes y comerciantes."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-25",
+      "Artículo 25. El equipo directivo."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "privativa": [
@@ -32927,6 +32969,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-76",
+      "Artículo 76. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-85",
+      "Artículo 85. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-86",
+      "Artículo 86. Limitación del precio del alquiler o de la"
     ]
   ],
   "prevea": [
@@ -58053,6 +58113,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencias del jefe del departamento de "
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-51",
+      "Artículo 51. Competencias de los jefes de los departame"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones del tutor."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-8",
+      "Artículo 8. La Presidencia."
     ]
   ],
   "programas": [
@@ -62133,6 +62229,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "promover": [
@@ -74583,6 +74685,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-39",
+      "Artículo 39. Jefaturas de estudios adjuntas."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-44",
+      "Artículo 44. Planes de estudios."
     ]
   ],
   "propiedad": [
@@ -76363,6 +76483,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-48",
+      "Artículo 48. Reglas y garantías para la provisión de pu"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-36",
+      "Artículo 36. Sustitución de los miembros del equipo dir"
     ]
   ],
   "practica": [
@@ -77669,6 +77813,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "privilegiados": [
@@ -82351,6 +82501,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento para la obtención del Sello "
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "profesionalidad": [
@@ -83043,6 +83205,120 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-25",
+      "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-28",
+      "Artículo 28. Tribunales."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-32",
+      "Artículo 32. La formación de ingreso y la capacitación "
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-16",
+      "Artículo 16. Formación y promoción profesional."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-3",
+      "Artículo 3. Principios rectores en la selección para el"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores de los procesos selecti"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-39",
+      "Artículo 39. Sistema educativo policial."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-40",
+      "Artículo 40. Formación de ingreso y capacitación profes"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-duodecimo-modificacion-del-reglamento-de-seguridad-",
+      "Artículo duodécimo. Modificación del Reglamento de segu"
     ]
   ],
   "presididos": [
@@ -83093,6 +83369,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-19",
       "Artículo 19. Composición y funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-3",
+      "Artículo 3. Principios rectores en la selección para el"
     ]
   ],
   "prohibicion": [
@@ -84531,6 +84813,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-22",
       "Artículo 22. Competencias sobre zonas prohibidas y rest"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
     ]
   ],
   "preventivas": [
@@ -85543,6 +85843,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title12",
       "art-295",
       "Artículo 295."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención personalizada."
     ]
   ],
   "presentados": [
@@ -94211,6 +94523,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-7",
+      "Artículo 7. Pruebas."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "practico": [
@@ -94576,6 +94912,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
     ],
     [
       "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
@@ -98365,6 +98725,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-8",
       "Artículo 8. Reglas adicionales sobre composición y func"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title7",
+      "art-22",
+      "Artículo 22. De la promoción del voluntariado desde las"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-59",
+      "Artículo 59. Objeto del programa."
     ]
   ],
   "produjera": [
@@ -98943,6 +99315,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-27",
       "Artículo 27. Pago de impuestos en intervenciones de coo"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-26",
+      "Artículo 26. Elección y nombramiento del director."
+    ],
+    [
+      "BOE-A-2019-16862",
+      "title1",
+      "articulo-unico-valor-de-la-rentabilidad-razonable-de-aplicac",
+      "Artículo único. Valor de la rentabilidad razonable de a"
     ]
   ],
   "probablemente": [
@@ -101719,6 +102103,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "proceso": [
@@ -103121,6 +103511,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-14",
+      "Artículo 14. Retirada de instrumentos peligrosos."
     ]
   ],
   "prevenir": [
@@ -105925,6 +106321,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
     ]
   ],
   "prohibiciones": [
@@ -107021,6 +107435,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-66",
       "Artículo 66. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "practicajes": [
@@ -109489,6 +109909,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los sujetos con"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para cubrir vacantes en el co"
     ]
   ],
   "presuma": [
@@ -110143,6 +110587,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
     ]
   ],
   "promotor": [
@@ -111755,6 +112235,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-71",
+      "Artículo 71. Acta del espectáculo."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para cubrir vacantes en el co"
     ]
   ],
   "precepto": [
@@ -114253,6 +114751,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-36",
       "Artículo 36. Resolución de concesión y aceptación del b"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-12",
+      "Artículo 12. Revisión del grado de discapacidad."
     ]
   ],
   "prototipo": [
@@ -114839,6 +115349,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-33",
+      "Artículo 33. Compromiso de permanencia."
     ]
   ],
   "prohibir": [
@@ -115645,6 +116167,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-24",
       "Artículo 24. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-37",
+      "Artículo 37. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-38",
+      "Artículo 38. Actividades de vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title7",
+      "art-34",
+      "Artículo 34. Intercambios de energía."
     ]
   ],
   "procedente": [
@@ -117269,6 +117821,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-230",
       "Artículo 230."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de la junta de profesores."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
     ]
   ],
   "prestaciones": [
@@ -118869,6 +119433,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title9",
+      "art-40",
+      "Artículo 40. Carrera profesional."
     ]
   ],
   "promoviendo": [
@@ -119711,6 +120281,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-17",
       "Artículo 17. Coordinación con el Grupo Interministerial"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Gestión Científica y Tecnológ"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "prevalecer": [
@@ -120863,6 +121451,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-94",
+      "Artículo 94. Gestión."
     ]
   ],
   "prestados": [
@@ -121869,6 +122463,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
     ]
   ],
   "protectora": [
@@ -122639,6 +123239,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-77",
+      "Artículo 77. Principios generales de la protección soci"
     ]
   ],
   "progresivamente": [
@@ -126937,6 +127543,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-17",
+      "Artículo 17. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-26",
+      "Artículo 26. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-36",
+      "Artículo 36. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-46",
+      "Artículo 46. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-55",
+      "Artículo 55. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-63",
+      "Artículo 63. Compatibilidad de las ayudas."
     ]
   ],
   "prestaran": [
@@ -129253,6 +129901,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-40",
       "Artículo 40. Objeto."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "preceptos": [
@@ -134877,6 +135531,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "proveedores": [
@@ -137663,6 +138323,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "proporcional": [
@@ -140775,6 +141441,78 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-9",
+      "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas de Gestión Técnica del Sistema."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-32",
+      "Artículo 32. Red de transporte bajo la gestión técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-octavo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo octavo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "proyeccion": [
@@ -141437,6 +142175,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "procesen": [
@@ -143145,6 +143889,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-69",
       "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-8",
+      "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
     ]
   ],
   "presentaciones": [
@@ -143345,6 +144101,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Aprovechamiento y explotación de los b"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-12",
+      "Artículo 12. Bases específicas."
     ]
   ],
   "prohibe": [
@@ -144229,6 +144991,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención personalizada."
     ]
   ],
   "promocionales": [
@@ -159931,6 +160711,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-16",
       "Artículo 16. Ubicación de los nombres geográficos en el"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-19",
+      "Artículo 19. Colaboración de las entidades locales."
     ]
   ],
   "prevalencia": [
@@ -160155,6 +160941,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-94",
       "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "prioritarias": [
@@ -161007,6 +161799,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "procesar": [
@@ -161593,6 +162391,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación y calificación del grado de disc"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-30",
+      "Artículo 30. Convocatoria de la subasta."
     ]
   ],
   "provean": [
@@ -162241,6 +163051,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-4",
       "Artículo 4. Mandato y cese."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title2",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de funcionario de c"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-65",
+      "Artículo 65. Suspensión provisional."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pronunciarse": [
@@ -162717,6 +163545,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "probabilidades": [
@@ -162797,6 +163643,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "preliminar": [
@@ -164105,6 +164957,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
     ]
   ],
   "protocolos": [
@@ -168179,6 +169037,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-29",
+      "Artículo 29. Criterios y estructura."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-68",
+      "Artículo 68. Programaciones didácticas."
     ]
   ],
   "profesorado": [
@@ -182921,6 +183791,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-93",
       "Artículo 93. Situación de reserva."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
     ]
   ],
   "preceptivamente": [
@@ -183439,6 +184315,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias sometidas a informe preceptivo de"
     ]
   ],
   "profesor": [
@@ -184281,6 +185163,66 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-51",
       "Artículo 51. Profesorado."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-20",
+      "Artículo 20. Comisiones del consejo escolar."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-27",
+      "Artículo 27. Presentación y requisitos de los candidato"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación del director por la Administra"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-32",
+      "Artículo 32. Designación y nombramiento del jefe de est"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-36",
+      "Artículo 36. Sustitución de los miembros del equipo dir"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-43",
+      "Artículo 43. Designación del jefe del departamento de o"
     ]
   ],
   "profesora": [
@@ -186129,6 +187071,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-36",
+      "Artículo 36. Equipos de telecomunicación conformes que "
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-27",
+      "Artículo 27. Presentación y requisitos de los candidato"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "preceptivos": [
@@ -188861,6 +189839,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-17",
       "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "provincia": [
@@ -193405,6 +194401,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-17-quater",
       "Artículo 17 quater. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-12",
+      "Artículo 12. Incorporación o permanencia en los cursos."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-22",
+      "Artículo 22. Incorporación al curso de formación profes"
     ]
   ],
   "progresion": [
@@ -193755,6 +194763,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title11",
       "art-109",
       "Artículo 109. Relaciones con otras Administraciones Púb"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos individuales."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title9",
+      "art-40",
+      "Artículo 40. Carrera profesional."
     ]
   ],
   "preaviso": [
@@ -194051,6 +195071,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-96",
       "Artículo 96. Renuncia a la condición de guardia civil."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-10",
+      "Artículo 10. Finalización y resolución del compromiso d"
     ]
   ],
   "previsibles": [
@@ -194895,6 +195921,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "preferencia": [
@@ -197681,6 +198713,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-41",
+      "Artículo 41. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-100",
+      "Artículo 100. Destino prioritario de las viviendas cedi"
     ]
   ],
   "preferencias": [
@@ -198331,6 +199381,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales."
     ]
   ],
   "prioritariamente": [
@@ -198579,6 +199647,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-59",
+      "Artículo 59. Objeto del programa."
     ]
   ],
   "probabilidad": [
@@ -199109,6 +200183,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-6",
       "Artículo 6. Exclusión de la aplicación de la medida a a"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-8",
+      "Artículo 8. Alturas significativas de ola."
     ]
   ],
   "previsibilidad": [
@@ -199935,6 +201015,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-10397",
+      "title1",
+      "art-5",
+      "Artículo 5. Suspensión del derecho."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para cubrir vacantes en el co"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-13",
+      "Artículo 13. Ascensos."
     ]
   ],
   "prorrateado": [
@@ -200727,6 +201831,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-10",
       "Artículo 10. Personas trabajadoras incluidas en expedie"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "promedios": [
@@ -203163,6 +204273,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "prescribira": [
@@ -205245,6 +206367,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-13",
+      "Artículo 13. Incompatibilidades de los profesionales."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "prematuro": [
@@ -206475,6 +207621,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-117",
       "Artículo 117. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-5",
+      "Artículo 5. Director General."
     ]
   ],
   "progenitor": [
@@ -206867,6 +208019,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-63",
       "Artículo 63. Conceptos generales."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-36",
+      "Artículo 36. Fase del curso académico."
     ]
   ],
   "prever": [
@@ -210291,6 +211461,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-268",
       "Artículo 268. Agrupaciones europeas de interés económic"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
     ]
   ],
   "probadas": [
@@ -210831,6 +212007,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "provenir": [
@@ -210989,6 +212189,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-84",
       "Artículo 84. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-70",
+      "Artículo 70. Autonomía de gestión económica."
     ]
   ],
   "provincial": [
@@ -213495,6 +214707,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-19",
       "Artículo 19. Reglas especiales de financiación."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-114",
+      "Artículo 114. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-9",
+      "Artículo 9. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los Entornos Residenciales d"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-12",
+      "Artículo 12. Acuerdo para la gestión de los Entornos Re"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-19",
+      "Artículo 19. Plazo para la ejecución y justificación de"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-15",
+      "Artículo 15. Mercado intradiario."
     ]
   ],
   "prorrogar": [
@@ -213893,6 +215147,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-61",
+      "Artículo 61. Excedencia por razón de violencia de géner"
     ]
   ],
   "previsiblemente": [
@@ -215321,6 +216581,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas extraordinarias en materia de cotiz"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-78",
+      "Artículo 78. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-88",
+      "Artículo 88. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-115",
+      "Artículo 115. Plazo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-31",
+      "Artículo 31. Plazo de ejecución de las actuaciones o ad"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-38",
+      "Artículo 38. Plazo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-45",
+      "Artículo 45. Plazo."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-72",
+      "Artículo 72. Plazo de ejecución de las actuaciones."
     ]
   ],
   "propuesto": [
@@ -217397,6 +218699,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales."
     ]
   ],
   "presunta": [
@@ -217807,6 +219115,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la homologación."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para la homologación e inscri"
     ]
   ],
   "probase": [
@@ -220633,6 +221953,54 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title7",
+      "art-21",
+      "Artículo 21. De la promoción del voluntariado desde las"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-82",
+      "Artículo 82. De las convocatorias de ayudas dirigidas a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-84",
+      "Artículo 84. Funciones."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-19",
+      "Artículo 19. Contratos bilaterales de energía eléctrica"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencias del jefe del departamento de "
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-51",
+      "Artículo 51. Competencias de los jefes de los departame"
     ]
   ],
   "prevalecera": [
@@ -222609,6 +223977,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-16",
+      "Artículo 16. Escrutinio de votos y elaboración de actas"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-17",
+      "Artículo 17. Proclamación de candidatos electos y recla"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución del consejo escolar."
     ]
   ],
   "protestas": [
@@ -222997,6 +224395,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "promovio": [
@@ -223673,6 +225077,54 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de adquisición en el ámbito "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión de las ayudas del Plan. Convenios "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-71",
+      "Artículo 71. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión de las ayudas del Plan. Convenios d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-80",
+      "Artículo 80. Secciones de educación secundaria obligato"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Adjudicación de bienes producto"
     ]
   ],
   "prolongarse": [
@@ -223777,6 +225229,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de contratación excepcional de pers"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-65",
+      "Artículo 65. Suspensión provisional."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "provinciales": [
@@ -225127,6 +226591,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación y supresión de institutos."
     ]
   ],
   "proximidad": [
@@ -226199,6 +227669,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title2",
+      "art-3",
+      "Artículo 3. Coordinación."
     ]
   ],
   "presidencias": [
@@ -226881,6 +228357,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
       "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "preguntas": [
@@ -227369,6 +228857,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-12",
+      "Artículo 12. La Dirección."
     ]
   ],
   "presunto": [
@@ -227911,6 +229405,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-44",
       "Artículo 44. Prórroga del acuerdo previo de valoración "
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la homologación."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para la homologación e inscri"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "preconcebido": [
@@ -228487,6 +229999,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-94",
+      "Artículo 94. Organización y competencias."
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de información de los trabajadores"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-12",
+      "Artículo 12. La Dirección."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-6",
+      "Artículo 6. Subdirecciones Generales."
     ]
   ],
   "predominantes": [
@@ -229987,6 +231529,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-36",
+      "Artículo 36. Centros docentes."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-45",
+      "Artículo 45. Centros docentes."
     ]
   ],
   "presidentes": [
@@ -232213,6 +233779,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-16",
+      "Artículo 16. Procedimientos de evaluación de la conform"
     ]
   ],
   "promovera": [
@@ -239329,6 +240901,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-232",
       "Artículo 232."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-34",
+      "Artículo 34. Régimen presupuestario."
     ]
   ],
   "protocolarias": [
@@ -239439,6 +241017,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-37",
       "Artículo 37. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-34",
+      "Artículo 34. Régimen presupuestario."
     ]
   ],
   "precisara": [
@@ -241093,6 +242677,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-15",
+      "Artículo 15. Accesibilidad a los servicios de atención "
     ]
   ],
   "preparatorio": [
@@ -241535,6 +243131,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-17",
       "Artículo 17. Coordinación con el Grupo Interministerial"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
     ]
   ],
   "procurando": [
@@ -241993,6 +243607,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "presida": [
@@ -242633,6 +244259,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento general para la adquisición."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-71",
+      "Artículo 71. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-37",
+      "Artículo 37. Subasta simplificada."
     ]
   ],
   "prohiban": [
@@ -243579,6 +245235,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección de los representantes de los prof"
     ]
   ],
   "pretendida": [
@@ -243785,6 +245447,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "proviene": [
@@ -244669,6 +246337,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-20",
       "Artículo 20. Conservación y disposición."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicación del resultado de la casación "
     ]
   ],
   "prision": [
@@ -245295,6 +246969,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "presentadores": [
@@ -245503,6 +247183,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-35",
       "Artículo 35. Ascensores, o componentes de seguridad par"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-34",
+      "Artículo 34. Vigilancia del mercado y control de equipo"
     ]
   ],
   "prensa": [
@@ -245769,6 +247455,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
     ]
   ],
   "provoca": [
@@ -246349,6 +248041,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title6",
+      "art-24",
+      "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title8",
+      "art-28",
+      "Artículo 28. Régimen de personal."
     ]
   ],
   "primaria": [
@@ -247733,6 +249449,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-22",
       "Artículo 22. Unidades geográficas mayores que la zona a"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-7",
+      "Artículo 7. Pruebas."
     ]
   ],
   "provistas": [
@@ -248833,6 +250561,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-21",
       "Artículo 21. Justificación de las subvenciones y ayudas"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title3",
+      "art-5",
+      "Artículo 5. Especificaciones."
     ]
   ],
   "prevaleceran": [
@@ -248985,6 +250719,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-103",
       "Artículo 103. Sanidad de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2006-17436",
+      "title1",
+      "articulo-unico-objeto-y-ambito-de-aplicacion",
+      "Artículo único. Objeto y ámbito de aplicación."
     ]
   ],
   "promulgarse": [
@@ -250705,6 +252445,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-377",
       "Artículo 377."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-40",
+      "Artículo 40. Reuniones previas."
     ]
   ],
   "precedencia": [
@@ -250797,6 +252543,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-21",
       "Artículo 21. Escalafón, antigüedad y precedencia."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-10",
+      "Artículo 10. Casación de ofertas en el mercado diario d"
     ]
   ],
   "promesa": [
@@ -251195,6 +252947,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "proposiciones": [
@@ -252447,6 +254205,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-15",
       "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-29",
+      "Artículo 29. Fases del proceso selectivo."
     ]
   ],
   "privilegios": [
@@ -253369,6 +255145,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-15",
+      "Artículo 15. Presunción de conformidad de los equipos r"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-25",
+      "Artículo 25. Presunción de conformidad de los organismo"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-43",
+      "Artículo 43. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title4",
+      "art-8",
+      "Artículo 8. Controles sobre los agentes y comerciantes."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "protocolario": [
@@ -253377,6 +255195,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-8",
       "Artículo 8. Símbolos de Cataluña."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "prestarles": [
@@ -254335,6 +256159,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-18",
+      "Artículo 18. Situaciones de emergencia."
     ]
   ],
   "procurar": [
@@ -254811,6 +256641,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de la junta de profesores."
     ]
   ],
   "prioritaria": [
@@ -255185,6 +257027,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-44-bis",
       "Artículo 44 bis. La Comisión de Igualdad."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-16",
+      "Artículo 16. Formación y promoción profesional."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios."
     ]
   ],
   "presidenta": [
@@ -255551,6 +257417,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-106",
       "Artículo 106. Régimen jurídico, procedimiento, contrata"
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "preeminente": [
@@ -255761,6 +257633,78 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-72",
+      "Artículo 72. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-78",
+      "Artículo 78. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-82",
+      "Artículo 82. Requisitos de los alojamientos y las vivie"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-88",
+      "Artículo 88. Plazo de ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-59",
+      "Artículo 59. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-26",
+      "Artículo 26. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-28",
+      "Artículo 28. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-31",
+      "Artículo 31. Plazo de ejecución de las actuaciones o ad"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-66",
+      "Artículo 66. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-72",
+      "Artículo 72. Plazo de ejecución de las actuaciones."
     ]
   ],
   "proyecta": [
@@ -256191,6 +258135,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "proponerla": [
@@ -256889,6 +258839,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "prerregistro": [
@@ -257295,6 +259251,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-120",
       "Artículo 120. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-75",
+      "Artículo 75. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-85",
+      "Artículo 85. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para la homologación e inscri"
     ]
   ],
   "promovidos": [
@@ -257783,6 +259757,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title7",
+      "art-21",
+      "Artículo 21. De la promoción del voluntariado desde las"
     ]
   ],
   "promotora": [
@@ -263849,6 +265829,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y adscripción del Observ"
     ]
   ],
   "prudenciales": [
@@ -265385,6 +267371,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-33",
       "Artículo 33. Funciones en el Pleno, en la Comisión Perm"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-71",
+      "Artículo 71. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-72",
+      "Artículo 72. Evaluación de medios, actuaciones y result"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-84",
+      "Artículo 84. Funciones."
     ]
   ],
   "proveedoras": [
@@ -265549,6 +267571,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "proveedora": [
@@ -268105,6 +270133,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
       "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
     ]
   ],
   "predeterminado": [
@@ -269841,6 +271875,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-12",
+      "Artículo 12. Bases para la utilización de cementos."
     ]
   ],
   "prudentes": [
@@ -272031,6 +274071,54 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-43",
+      "Artículo 43. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "prestataria": [
@@ -274411,6 +276499,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-8",
+      "Artículo 8. Grupos de trabajo."
     ]
   ],
   "proponerle": [
@@ -274919,6 +277013,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-18",
+      "Artículo 18. Funciones de la Administración General del"
     ]
   ],
   "proporciona": [
@@ -275155,6 +277255,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-14",
       "Artículo 14. Agentes de protección."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Posibilidad de que los consumidores y o"
     ]
   ],
   "previabilidad": [
@@ -275843,6 +277949,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12323",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de la clasificación de los produ"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "preceda": [
@@ -275923,6 +278053,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-21",
       "Artículo 21. Escalafón, antigüedad y precedencia."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-42",
+      "Artículo 42. Especialización."
     ]
   ],
   "proveedor": [
@@ -278765,6 +280901,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
     ]
   ],
   "prestasen": [
@@ -279599,6 +281741,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
     ]
   ],
   "practicaran": [
@@ -280471,6 +282619,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-51",
+      "Artículo 51. Emergencias y simulacros."
     ]
   ],
   "presuntivo": [
@@ -280997,6 +283151,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-22",
       "Artículo 22. Competencias sobre zonas prohibidas y rest"
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title3",
+      "art-8",
+      "Artículo 8. Incorporación y acceso a los datos del regi"
     ]
   ],
   "procedimentales": [
@@ -281901,6 +284061,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de registro."
     ]
   ],
   "privilegio": [
@@ -282427,6 +284599,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-7-ter",
       "Artículo 7 ter. Planes de ordenación de las granjas."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
     ]
   ],
   "prescribir": [
@@ -283049,6 +285227,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-92",
+      "Artículo 92. Responsabilidad de las organizaciones sind"
     ]
   ],
   "proporcionaran": [
@@ -283777,6 +285961,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones generales de los sistemas ind"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-69",
+      "Artículo 69. Personal técnico."
     ]
   ],
   "probar": [
@@ -285019,6 +287227,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-62",
       "Artículo 62. Normas generales."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-66",
+      "Artículo 66. Circuito cerrado de televisión."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-17",
+      "Artículo 17. Plazo de resolución de consultas, quejas, "
     ]
   ],
   "proseguira": [
@@ -285675,6 +287901,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-27",
       "Artículo 27. Archivo de la solicitud."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-37",
+      "Artículo 37. Subasta simplificada."
     ]
   ],
   "preparatorias": [
@@ -288199,6 +290431,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías por elección."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "preservando": [
@@ -289467,6 +291711,54 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios de asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos para la inscripción en el regist"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-8",
+      "Artículo 8. Información sobre modificaciones del tipo d"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos de forma e información resaltad"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "procediese": [
@@ -290703,6 +292995,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "presidido": [
@@ -291203,6 +293507,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-47",
+      "Artículo 47. Procedimientos de provisión de puestos de "
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-22",
+      "Artículo 22. Carácter y composición del claustro de pro"
     ]
   ],
   "proyecten": [
@@ -291525,6 +293841,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-17",
+      "Artículo 17. Plazo de resolución de consultas, quejas, "
     ]
   ],
   "profesionalizacion": [
@@ -291581,6 +293915,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "preventivamente": [
@@ -292047,6 +294393,66 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios de asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos para la inscripción en el regist"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-6",
+      "Artículo 6. Características generales de la información"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-7",
+      "Artículo 7. Información periódica."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-8",
+      "Artículo 8. Información sobre modificaciones del tipo d"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-9",
+      "Artículo 9. Información a sucesores mortis causa."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "prorrogarlo": [
@@ -293075,6 +295481,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de la Ley 10/1990, de 15 de o"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-7",
+      "Artículo 7. Información periódica."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "protesis": [
@@ -293755,6 +296179,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-39",
       "Artículo 39. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios de asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos para la inscripción en el regist"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-7",
+      "Artículo 7. Información periódica."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-9",
+      "Artículo 9. Información a sucesores mortis causa."
     ]
   ],
   "provoquen": [
@@ -293901,6 +296355,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "procediesen": [
@@ -294697,6 +297157,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
     ]
   ],
   "proteinas": [
@@ -295795,6 +298267,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas."
     ]
   ],
   "protegeslips": [
@@ -296025,6 +298503,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-15",
+      "Artículo 15. Presunción de conformidad de los equipos r"
     ]
   ],
   "preciosas": [
@@ -297223,6 +299707,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-16",
+      "Artículo 16. Antigüedad selectiva."
     ]
   ],
   "practicando": [
@@ -298647,6 +301137,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-45",
       "Artículo 45. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "promulgados": [
@@ -299359,6 +301855,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
     ]
   ],
   "predomine": [
@@ -302879,6 +305381,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-58",
+      "Artículo 58. Funciones de la junta de profesores."
     ]
   ],
   "pronto": [
@@ -303837,6 +306345,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-183",
       "Artículo 183. Indemnizaciones."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "prorrogara": [
@@ -304441,6 +306955,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-75",
       "Artículo 75. Deber de secreto y reserva profesional."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "presentarlo": [
@@ -304515,6 +307035,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title25",
       "art-712",
       "Artículo 712."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los espectadores respecto "
     ]
   ],
   "profesos": [
@@ -304567,6 +307093,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-120",
       "Artículo 120. Formación."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-14",
+      "Artículo 14. El Consejo Científico Técnico."
     ]
   ],
   "prohiben": [
@@ -305085,6 +307617,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-12",
+      "Artículo 12. La Dirección."
     ]
   ],
   "prostitucion": [
@@ -306197,6 +308735,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-83",
       "Artículo 83. Normas generales sobre provisión de puesto"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-49",
+      "Artículo 49. Movilidad."
     ]
   ],
   "proponerse": [
@@ -306613,6 +309157,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-81",
       "Artículo 81. Del Portal de datos de la Administración d"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "procesados": [
@@ -308371,6 +310921,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-164",
       "Artículo 164."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-9",
+      "Artículo 9. Asientos en las gradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-34",
+      "Artículo 34. Agrupaciones de voluntarios."
     ]
   ],
   "proclamar": [
@@ -308397,6 +310959,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-281",
       "Artículo 281. Funciones de la Comisión Electoral Centra"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
     ]
   ],
   "prevenidos": [
@@ -308759,6 +311327,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8. Reglas comunes a los miembros y funcionario"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "presidiere": [
@@ -310153,6 +312727,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a militar profesional de tropa y mar"
     ]
   ],
   "providencia": [
@@ -311281,6 +313873,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-31",
       "Artículo 31. División de Innovación Tecnológica."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
     ]
   ],
   "prestacional": [
@@ -312613,6 +315217,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-20",
       "Artículo 20. Resolución registral."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "prolongue": [
@@ -312751,6 +315361,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-17",
       "Artículo 17. Incentivos."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "prefiriendose": [
@@ -312977,6 +315593,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-75",
       "Artículo 75. Principios generales."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-47",
+      "Artículo 47. Procedimientos de provisión de puestos de "
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-17",
+      "Artículo 17. De las Administraciones públicas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para cubrir vacantes en el co"
     ]
   ],
   "provinieran": [
@@ -313219,6 +315853,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-60",
+      "Artículo 60. Excedencia por cuidado de familiares."
     ]
   ],
   "proveen": [
@@ -313891,6 +316531,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "provocacion": [
@@ -314571,6 +317217,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-61",
+      "Artículo 61. Excedencia por razón de violencia de géner"
     ]
   ],
   "progresar": [
@@ -314965,6 +317617,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-64",
       "Artículo 64. Base para el cálculo de la obligación de r"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-18",
+      "Artículo 18. Funciones de la Administración General del"
     ]
   ],
   "primacia": [
@@ -315225,6 +317883,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-45",
       "Artículo 45. Excedencia."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-56",
+      "Artículo 56. Servicio en otras administraciones pública"
     ]
   ],
   "predeterminacion": [
@@ -316213,6 +318877,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-74",
       "Artículo 74. Discrepancia en las decisiones y procedimi"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "primario": [
@@ -316955,6 +319625,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-119",
       "Artículo 119. Cómputo del tiempo."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-63",
+      "Artículo 63. Suspensión de funciones."
     ]
   ],
   "preestablecida": [
@@ -317459,6 +320135,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-43",
+      "Artículo 43. Presunción de conformidad basada en normas"
     ]
   ],
   "predominante": [
@@ -317551,6 +320233,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-9",
+      "Artículo 9. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-30",
+      "Artículo 30. Objeto del programa."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-33",
+      "Artículo 33. Actuaciones subvencionables."
     ]
   ],
   "precaucion": [
@@ -318419,6 +321125,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-24",
       "Artículo 24. Justificación en situaciones excepcionales"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
     ]
   ],
   "proyecte": [
@@ -318579,6 +321291,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-18",
       "Artículo 18. Normas de gestión de créditos de inversion"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title8",
+      "art-71",
+      "Artículo 71. Órganos competentes para el seguimiento de"
     ]
   ],
   "prescindir": [
@@ -318785,6 +321503,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-14",
       "Artículo 14. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title5",
+      "art-16",
+      "Artículo 16. Derechos y deberes de las personas destina"
     ]
   ],
   "preevaluacion": [
@@ -318929,6 +321653,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "precontractual": [
@@ -319195,6 +321925,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-176",
       "Artículo 176. Deber general de información previa sobre"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios de asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "prematura": [
@@ -319717,6 +322471,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-11",
       "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-41",
+      "Artículo 41. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-44",
+      "Artículo 44. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "problematicas": [
@@ -319977,6 +322749,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas de concienciación y su financiació"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-68",
+      "Artículo 68. Arrendatarios."
     ]
   ],
   "preventivos": [
@@ -320381,6 +323159,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-170-bis",
       "Artículo 170 bis. Construcción de captaciones de agua s"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a la autoridad notifi"
     ]
   ],
   "practican": [
@@ -320449,6 +323233,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de separación de cuentas."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "programaticas": [
@@ -321679,6 +324469,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
     ]
   ],
   "privilegiada": [
@@ -322331,6 +325127,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "prendas": [
@@ -322519,6 +325321,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos individuales."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
     ]
   ],
   "promesas": [
@@ -322645,6 +325459,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-29",
       "Artículo 29. Consideración de fuerza mayor."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "previenen": [
@@ -323567,6 +326387,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas de Gestión Técnica del Sistema."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-54",
+      "Artículo 54. Competencias de la comisión de coordinació"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-67",
+      "Artículo 67. Proyecto curricular de etapa."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-68",
+      "Artículo 68. Programaciones didácticas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-80",
+      "Artículo 80. Secciones de educación secundaria obligato"
     ]
   ],
   "predoctorales": [
@@ -324019,6 +326869,84 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-114",
+      "Artículo 114. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-13",
+      "Artículo 13. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-34",
+      "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-37",
+      "Artículo 37. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-41",
+      "Artículo 41. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-44",
+      "Artículo 44. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-50",
+      "Artículo 50. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-52",
+      "Artículo 52. Cuantía de las ayudas."
     ]
   ],
   "protegiendo": [
@@ -324179,6 +327107,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de los edificios objeto de reha"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
     ]
   ],
   "predio": [
@@ -325189,6 +328141,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-343",
       "Artículo 343. Cesión de derechos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "prediccion": [
@@ -325751,6 +328715,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-34",
+      "Artículo 34. Certificación de la adjudicación."
     ]
   ],
   "provocando": [
@@ -326651,6 +329621,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos para la inscripción en el regist"
     ]
   ],
   "promoverlo": [
@@ -327155,6 +330137,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-34",
+      "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-41",
+      "Artículo 41. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-50",
+      "Artículo 50. Beneficiarios."
     ]
   ],
   "presunciones": [
@@ -327897,6 +330915,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-38",
+      "Artículo 38. Actividades de vigilancia del mercado."
     ]
   ],
   "precintas": [
@@ -329935,6 +332965,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "predeterminados": [
@@ -330697,6 +333733,72 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-43",
       "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-103",
+      "Artículo 103. Personas beneficiarias de las ayudas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-105",
+      "Artículo 105. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-106",
+      "Artículo 106. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-111",
+      "Artículo 111. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-127",
+      "Artículo 127. Personas beneficiarias.."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-41",
+      "Artículo 41. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-34",
+      "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-41",
+      "Artículo 41. Beneficiarios."
     ]
   ],
   "presuman": [
@@ -331183,6 +334285,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "prepararlo": [
@@ -331667,6 +334775,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-15",
       "Artículo 15. Designación de vocalías en la Comisión Per"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
     ]
   ],
   "propusieran": [
@@ -332351,6 +335465,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-14",
       "Artículo 14. Presunción de conformidad de los ascensore"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title3",
+      "art-5",
+      "Artículo 5. Especificaciones."
     ]
   ],
   "precluira": [
@@ -332613,6 +335733,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "predictivo": [
@@ -333051,6 +336177,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "precitada": [
@@ -333301,6 +336433,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-27",
       "Artículo 27. Planes de vuelo."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
     ]
   ],
   "promocione": [
@@ -333375,6 +336525,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-47",
       "Artículo 47. Zonas o compartimentos libres de enfermeda"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "prestandose": [
@@ -333653,6 +336809,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title4",
+      "art-7",
+      "Artículo 7. Régimen de declaración responsable sobre lo"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de los edificios objeto de reha"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
     ]
   ],
   "preparan": [
@@ -334035,6 +337221,102 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-16",
       "Artículo 16. Comité de Evaluación."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-29",
+      "Artículo 29. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-39",
+      "Artículo 39. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-49",
+      "Artículo 49. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-58",
+      "Artículo 58. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-70",
+      "Artículo 70. Documentación justificativa."
     ]
   ],
   "preformas": [
@@ -334157,6 +337439,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-120",
       "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-15",
+      "Artículo 15. Mercado intradiario."
     ]
   ],
   "proporciono": [
@@ -334369,6 +337657,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-17",
+      "Artículo 17. Plazo de resolución de consultas, quejas, "
     ]
   ],
   "proporcionarles": [
@@ -334585,6 +337879,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-75",
       "Artículo 75. Tutela judicial y protección contra las re"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
     ]
   ],
   "prc": [
@@ -335103,6 +338403,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-82",
       "Artículo 82. Sus funciones."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos para la inscripción en el regist"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-7",
+      "Artículo 7. Información periódica."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos de forma e información resaltad"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "presentarle": [
@@ -335111,6 +338447,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-18-quater",
       "Artículo 18 quáter. Asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios de asesoramiento independiente."
     ]
   ],
   "promociona": [
@@ -335529,6 +338871,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-34",
+      "Artículo 34. La especialización."
     ]
   ],
   "prescriptiva": [
@@ -336145,6 +339493,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-23",
       "Artículo 23. Requisitos relativos a las autoridades not"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a la autoridad notifi"
     ]
   ],
   "preparandoles": [
@@ -336397,6 +339751,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-17",
       "Artículo 17. La evaluación formativa."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-30",
+      "Artículo 30. Régimen de formación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-39",
+      "Artículo 39. Sistema educativo policial."
     ]
   ],
   "profundizaran": [
@@ -336521,6 +339887,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas de concienciación y su financiació"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-33",
+      "Artículo 33. Formación profesional. Simulacros y emerge"
     ]
   ],
   "preexistencia": [
@@ -337351,6 +340723,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación de inicio de los trabajos."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "primitiva": [
@@ -337719,6 +341097,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-5",
+      "Artículo 5. Prescripciones específicas de estabilidad a"
     ]
   ],
   "precipitaciones": [
@@ -338013,6 +341397,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-57",
+      "Artículo 57. Determinación de objetivos."
     ]
   ],
   "primordiales": [
@@ -338439,6 +341829,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
     ]
   ],
   "precintarlos": [
@@ -339491,6 +342887,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title18",
       "art-41-7",
       "Artículo 41. Vertidos a dominio público hidráulico de a"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-12",
+      "Artículo 12. Bases para la utilización de cementos."
     ]
   ],
   "privaran": [
@@ -339593,6 +342995,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-54",
       "Artículo 54. Facultades de control."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title10",
+      "art-79",
+      "Artículo 79. Régimen de enseñanzas."
     ]
   ],
   "prospectivos": [
@@ -340143,6 +343551,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-12",
       "Artículo 12. Creación de condiciones artificiales."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
     ]
   ],
   "propina": [
@@ -340269,6 +343683,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-3",
       "Artículo 3. Enseñanzas mínimas e implantación."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-2",
+      "Artículo 2. Educación Infantil."
     ]
   ],
   "prolongado": [
@@ -340929,6 +344349,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-91",
       "Artículo 91. Orden de prelación que se debe observar en"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "propusiere": [
@@ -342493,6 +345919,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "priorizado": [
@@ -342761,6 +346193,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "prevalido": [
@@ -343687,6 +347125,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "proporcionadamente": [
@@ -343783,6 +347227,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación directa e indirecta en subgr"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "proporcionandose": [
@@ -344267,6 +347717,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-155",
       "Artículo 155. Comisión de seguimiento en los convenios "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-74",
+      "Artículo 74. Órganos competentes para el seguimiento de"
     ]
   ],
   "protagonista": [
@@ -345697,6 +349159,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title18",
       "art-51-5",
       "Artículo 51. Sustitución de recursos en masas de agua s"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
     ]
   ],
   "prolongaciones": [
@@ -346251,6 +349719,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
     ]
   ],
   "promulguen": [
@@ -346267,6 +349741,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title18",
       "art-45-5",
       "Artículo 45. Normas específicas sobre concesiones y aut"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title6",
+      "art-68",
+      "Artículo 68. Programaciones didácticas."
     ]
   ],
   "prejuzgan": [
@@ -347793,6 +351273,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title33",
       "art-1701",
       "Artículo 1701."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "proclamas": [
@@ -347801,6 +351287,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "procurarles": [
@@ -348463,6 +351955,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de dominio público radioeléctrico."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "prevencion10": [
@@ -348657,6 +352155,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios relativos a la calidad de los da"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "pri": [
@@ -348787,6 +352291,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "prodigalidad": [
@@ -349181,6 +352691,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-11",
       "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto del programa."
     ]
   ],
   "profundiza": [
@@ -349293,6 +352809,86 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ]
+  ],
+  "proyectiles": [
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ]
+  ],
+  "presenciarlos": [
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-41",
+      "Artículo 41. Coordinación con otros servicios."
+    ]
+  ],
+  "presuponga": [
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ]
+  ],
+  "precisandose": [
+    [
+      "BOE-A-1997-12854",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "presya2": [
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
+    ]
+  ],
+  "previste": [
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ]
+  ],
+  "profundizarse": [
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-42",
+      "Artículo 42. Especialización."
+    ]
+  ],
+  "propelente": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
+    ]
+  ],
+  "proporcionalidades": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
+    ]
+  ],
+  "presurizacion": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ]
 };

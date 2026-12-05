@@ -1091,6 +1091,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "azucareros": [

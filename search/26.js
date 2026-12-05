@@ -19,6 +19,26 @@ window.BOE_SEARCH_SHARDS["26"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ]
+  ],
+  "260a": [
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ]
 };

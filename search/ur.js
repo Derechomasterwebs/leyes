@@ -11259,6 +11259,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-7",
       "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "urbanas": [
@@ -12247,6 +12253,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-15",
+      "Artículo 15. Elección del representante del personal de"
     ]
   ],
   "urgencias": [
@@ -12345,6 +12357,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-15",
       "Artículo 15. La responsabilidad progresiva del resident"
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "urbanizado": [

@@ -2961,6 +2961,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nauticas": [
@@ -5187,6 +5193,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "naturaleza": [
@@ -6175,6 +6187,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocalías de carácter nato."
     ]
   ],
   "naviero": [
@@ -7321,6 +7345,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-26",
       "Artículo 26. Oficial Radioelectrónico de Segunda Clase "
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-9",
+      "Artículo 9. Zonas marítimas."
     ]
   ],
   "nautica": [
@@ -7667,6 +7697,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-50",
       "Artículo 50. Centros docentes militares de formación."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
     ]
   ],
   "navieros": [
@@ -7815,6 +7863,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title43",
       "art-1956",
       "Artículo 1956."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-11",
+      "Artículo 11. Formación para el ingreso."
     ]
   ],
   "naufragados": [
@@ -12795,6 +12849,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-42",
       "Artículo 42. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-10",
+      "Artículo 10. Código de conducta."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
     ]
   ],
   "navarra": [
@@ -13679,6 +13745,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial de aplicación del Bono A"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "navarros": [
@@ -14289,6 +14373,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-28",
+      "Artículo 28. Tribunales."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales."
     ]
   ],
   "nace": [
@@ -14807,6 +14909,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "nacidos": [
@@ -16269,6 +16377,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "nazantini": [
@@ -16923,6 +17037,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "nativos": [
@@ -16965,6 +17085,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-33",
       "Artículo 33. Cuerpo de Ingenieros de la Armada."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
     ]
   ],
   "navios": [

@@ -103,6 +103,42 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Peaje de descarga de buques."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-ter",
+      "Artículo 30 ter. Peaje de carga de GNL a buque."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-quater",
+      "Artículo 30 quater. Peaje de carga de cisternas."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-33",
+      "Artículo 33. Canon de almacenamiento de GNL."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-33-bis",
+      "Artículo 33 bis. Peaje de salida del Punto Virtual de B"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-34",
+      "Artículo 34. Actividades sujetas a liquidación."
     ]
   ],
   "gnc": [

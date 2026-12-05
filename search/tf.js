@@ -19,6 +19,18 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title3",
       "art-15",
       "Artículo 15. Directrices generales de los planes de est"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-ter",
+      "Artículo 30 ter. Peaje de carga de GNL a buque."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-33",
+      "Artículo 33. Canon de almacenamiento de GNL."
     ]
   ],
   "tfue": [
@@ -73,6 +85,94 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Gobernanza Pública."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Peaje de almacenamiento en el Punto Vi"
+    ]
+  ],
+  "tfr": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30",
+      "Artículo 30. Peaje de regasificación."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-31",
+      "Artículo 31. Determinación del peaje de transporte y di"
+    ]
+  ],
+  "tfd": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Peaje de descarga de buques."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-31",
+      "Artículo 31. Determinación del peaje de transporte y di"
+    ]
+  ],
+  "tfc": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-30-quater",
+      "Artículo 30 quater. Peaje de carga de cisternas."
+    ]
+  ],
+  "tfi": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-31",
+      "Artículo 31. Determinación del peaje de transporte y di"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-32",
+      "Artículo 32. Canon de almacenamiento subterráneo."
+    ]
+  ],
+  "tfij": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-31",
+      "Artículo 31. Determinación del peaje de transporte y di"
+    ]
+  ],
+  "tfe": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-32",
+      "Artículo 32. Canon de almacenamiento subterráneo."
+    ]
+  ],
+  "tfs": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-32",
+      "Artículo 32. Canon de almacenamiento subterráneo."
+    ]
+  ],
+  "tfl": [
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-33-bis",
+      "Artículo 33 bis. Peaje de salida del Punto Virtual de B"
     ]
   ]
 };

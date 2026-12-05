@@ -3051,6 +3051,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-quinto-funciones-y-organismos-del-estado",
       "Artículo quinto. Funciones y Organismos del Estado."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
     ]
   ],
   "ayuntamiento": [
@@ -4161,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ayi": [
@@ -4393,6 +4411,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title11",
       "art-44",
       "Art. 44."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
     ]
   ],
   "ayjn": [

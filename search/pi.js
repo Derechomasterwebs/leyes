@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto del programa."
     ]
   ],
   "pieza": [
@@ -1871,6 +1877,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-18",
       "Artículo 18. Principio general."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-14",
+      "Artículo 14. Principio general."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
     ]
   ],
   "piden": [
@@ -2123,6 +2141,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-195",
       "Artículo 195. Resolución por demora y ampliación del pl"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pignoraticio": [
@@ -3843,6 +3867,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-13",
       "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "pivat": [
@@ -4477,6 +4519,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "pie": [
@@ -5199,6 +5247,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-56",
       "Artículo 56. Accesibilidad de la materia biológica."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pidiera": [
@@ -5855,6 +5909,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-106",
       "Artículo 106. Rótulos o carteles de actividades mercant"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "pictograma": [
@@ -5875,6 +5935,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-16",
       "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Posibilidad de que los consumidores y o"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-37",
+      "Artículo 37. Incumplimiento formal."
     ]
   ],
   "pico": [
@@ -5901,6 +5973,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-26",
+      "Artículo 26. Elementos generales de cálculo para las ta"
     ]
   ],
   "pilar": [
@@ -6703,6 +6781,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
     ]
   ],
   "picadas": [
@@ -6995,6 +7079,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-17",
       "Artículo 17. Autorizaciones sobre armas, explosivos, ar"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-31",
+      "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
     ]
   ],
   "piscicidas": [

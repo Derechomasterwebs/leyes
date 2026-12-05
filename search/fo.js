@@ -13433,6 +13433,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-73",
+      "Artículo 73. Informe general."
     ]
   ],
   "formativas": [
@@ -16345,6 +16351,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Gestión Científica y Tecnológ"
     ]
   ],
   "fondo": [
@@ -24445,6 +24457,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-8",
+      "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "formando": [
@@ -24951,6 +24975,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
     ]
   ],
   "folletos": [
@@ -25351,6 +25381,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-22",
       "Artículo 22. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
     ]
   ],
   "foro": [
@@ -25881,6 +25917,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-19",
       "Artículo 19. Observatorio de Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "fomentaran": [
@@ -27601,6 +27649,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "formato": [
@@ -29225,6 +29285,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la tramitación de la lic"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title5",
+      "art-10",
+      "Artículo 10. Sistema estatal de información del comerci"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title6",
+      "art-11",
+      "Artículo 11. Plan nacional de control de la legalidad d"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocalías de carácter nato."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Permanente."
     ]
   ],
   "formaran": [
@@ -31517,6 +31619,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-81",
+      "Artículo 81. Del Plan de prevención de la violencia, el"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-82",
+      "Artículo 82. De las convocatorias de ayudas dirigidas a"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "for": [
@@ -35633,6 +35777,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-24",
       "Artículo 24. Arrendamientos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-98",
+      "Artículo 98. Concesión directa de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "formalice": [
@@ -36115,6 +36307,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17-quater",
       "Artículo 17 quater. Formas de adjudicación."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "formalizarse": [
@@ -36693,6 +36921,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-12",
+      "Artículo 12. De las relaciones entre los voluntarios y "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-7",
+      "Artículo 7. Condición de vivienda habitual y permanente"
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title1",
+      "art-1",
+      "Artículo 1. Sujetos obligados, plazo y alcance de la ob"
     ]
   ],
   "formalizacion": [
@@ -38425,6 +38671,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los sujetos del mercado de pr"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-19",
+      "Artículo 19. Contratos bilaterales de energía eléctrica"
     ]
   ],
   "forme": [
@@ -39869,6 +40139,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-89",
+      "Artículo 89. Organizaciones sindicales representativas."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
     ]
   ],
   "formulando": [
@@ -40311,6 +40605,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-10",
       "Artículo 10. Oficina de Integridad Científica de España"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de ejercicio colectivo."
     ]
   ],
   "formal": [
@@ -41407,6 +41707,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-31",
+      "Artículo 31. Plazo de ejecución de las actuaciones o ad"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los sujetos del mercado de pr"
     ]
   ],
   "formularan": [
@@ -41985,6 +42297,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación acreditativa."
     ]
   ],
   "formulan": [
@@ -42247,6 +42577,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
     ]
   ],
   "formalizados": [
@@ -43969,6 +44305,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
     ]
   ],
   "forestales": [
@@ -45885,6 +46233,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Comité."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-82",
+      "Artículo 82. De las convocatorias de ayudas dirigidas a"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "fomentara": [
@@ -46769,6 +47129,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-19",
+      "Artículo 19. Colaboración con las asociaciones de consu"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "formulen": [
@@ -48859,6 +49237,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-35",
       "Artículo 35. Consejeros natos."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title4",
+      "art-8",
+      "Artículo 8. Controles sobre los agentes y comerciantes."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-19",
+      "Artículo 19. Contratos bilaterales de energía eléctrica"
     ]
   ],
   "formalizaran": [
@@ -50295,6 +50685,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-211",
       "Artículo 211."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
     ]
   ],
   "fomentan": [
@@ -50573,6 +50969,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "fotograficos": [
@@ -51131,6 +51533,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
     ]
   ],
   "fotograficas": [
@@ -51409,6 +51817,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-108",
       "Artículo 108. Personas facultadas para la elevación a i"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-17",
+      "Artículo 17. Programación horaria final."
     ]
   ],
   "forzoso": [
@@ -51891,6 +52305,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-48",
+      "Artículo 48. Reglas y garantías para la provisión de pu"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-49",
+      "Artículo 49. Movilidad."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
     ]
   ],
   "fotocopias": [
@@ -53287,6 +53725,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios."
     ]
   ],
   "formasen": [
@@ -54113,6 +54563,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "formulo": [
@@ -54375,6 +54831,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
     ]
   ],
   "fortalecimiento": [
@@ -55515,6 +55977,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "fortuita": [
@@ -55657,6 +56125,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Calificación de los actos registrables."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
     ]
   ],
   "forestalmente": [
@@ -56155,6 +56629,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "foso": [
@@ -56465,6 +56945,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-41",
       "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención."
     ]
   ],
   "fosiles": [
@@ -58109,6 +58595,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-9",
       "Artículo 9. Comités de área de capacitación específica."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-35",
+      "Artículo 35. Fases de oposición y de pruebas de aptitud"
     ]
   ],
   "formularlos": [
@@ -58685,6 +59177,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-23",
       "Artículo 23. Competencias sobre volúmenes de espacio aé"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión de las ayudas."
     ]
   ],
   "forros": [
@@ -58841,6 +59351,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
     ]
   ],
   "fonas": [
@@ -59767,6 +60289,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "fotoluminiscentes": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ]
 };

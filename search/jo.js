@@ -2447,6 +2447,24 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento para la obtención del Sello "
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-89",
+      "Artículo 89. Organizaciones sindicales representativas."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-94",
+      "Artículo 94. Organización y competencias."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-82",
+      "Artículo 82. De las convocatorias de ayudas dirigidas a"
     ]
   ],
   "joven": [
@@ -2731,6 +2749,114 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-10",
       "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Bono Alquiler Joven y régimen ju"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial de aplicación del Bono A"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y complementariedad del Bon"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-12",
+      "Artículo 12. Plazo de concesión del Bono Alquiler Joven"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-13",
+      "Artículo 13. Acceso a la ayuda del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento de concesión del Bono Alquil"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-15",
+      "Artículo 15. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación por parte de la persona bene"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-55",
+      "Artículo 55. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-56",
+      "Artículo 56. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-134",
+      "Artículo 134. Control e información del Bono Alquiler J"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-135",
+      "Artículo 135. Evaluación del Bono Alquiler Joven y del "
     ]
   ],
   "joyas": [

@@ -4163,6 +4163,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
     ]
   ],
   "cesion": [
@@ -12355,6 +12361,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title8",
+      "art-51",
+      "Artículo 51. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación centralizada de consultas, que"
+    ],
+    [
+      "BOE-A-2019-1782",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión financiera de los organismos públic"
     ]
   ],
   "cerdas": [
@@ -16651,6 +16681,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
     ]
   ],
   "certificara": [
@@ -17357,6 +17393,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-50",
       "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title11",
+      "art-75",
+      "Artículo 75. Control del Plan."
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title2",
+      "art-9",
+      "Artículo 9. Información."
     ]
   ],
   "celebradas": [
@@ -17823,6 +17877,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-70",
+      "Artículo 70. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-89",
+      "Artículo 89. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-96",
+      "Artículo 96. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-100",
+      "Artículo 100. Destino prioritario de las viviendas cedi"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-32",
+      "Artículo 32. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
     ]
   ],
   "celebrar": [
@@ -21979,6 +22075,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-35",
+      "Artículo 35. Subasta electrónica."
     ]
   ],
   "cedida": [
@@ -22173,6 +22281,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-7",
+      "Artículo 7. Condición de vivienda habitual y permanente"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-24",
+      "Artículo 24. Objeto del programa."
     ]
   ],
   "celeridad": [
@@ -22553,6 +22691,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-47",
+      "Artículo 47. Procedimientos de provisión de puestos de "
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-25",
+      "Artículo 25. Actuaciones previas a la realización de lo"
     ]
   ],
   "cesionaria": [
@@ -22759,6 +22921,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16-quinquies",
       "Artículo 16 quinquies. Extinción y revocación de la ces"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-7",
+      "Artículo 7. Condición de vivienda habitual y permanente"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-51",
+      "Artículo 51. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-52",
+      "Artículo 52. Opciones de ayudas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-76",
+      "Artículo 76. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-77",
+      "Artículo 77. Concesión directa de la ayuda. Pago de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-86",
+      "Artículo 86. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-87",
+      "Artículo 87. Concesión directa de la ayuda. Pago de la "
     ]
   ],
   "cedente": [
@@ -23499,6 +23727,78 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Transmisión de posibilidades."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-34",
+      "Artículo 34. Gestión de la ayuda mediante entidades arr"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-60",
+      "Artículo 60. Gestión de la ayuda mediante entidades col"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-76",
+      "Artículo 76. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-86",
+      "Artículo 86. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-70",
+      "Artículo 70. Limitación del precio del alquiler o de la"
     ]
   ],
   "cederlos": [
@@ -24361,6 +24661,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16-quinquies",
       "Artículo 16 quinquies. Extinción y revocación de la ces"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-70",
+      "Artículo 70. Limitación del precio del alquiler o de la"
     ]
   ],
   "celebrada": [
@@ -24603,6 +24927,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
     ]
   ],
   "cesar": [
@@ -25941,6 +26277,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "cerrado": [
@@ -27493,6 +27835,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Transmisión de posibilidades."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
     ]
   ],
   "cesados": [
@@ -27693,6 +28047,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-48",
+      "Artículo 48. Reglas y garantías para la provisión de pu"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-52",
+      "Artículo 52. Cese de los jefes de departamento."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-14",
+      "Artículo 14. El Consejo Científico Técnico."
     ]
   ],
   "cesado": [
@@ -28875,6 +29247,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Bono Alquiler Joven y régimen ju"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-26",
+      "Artículo 26. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-70",
+      "Artículo 70. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-79",
+      "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-89",
+      "Artículo 89. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-99",
+      "Artículo 99. Personas arrendatarias y cesionarias."
     ]
   ],
   "cerrada": [
@@ -29225,6 +29633,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-15",
+      "Artículo 15. Mercado intradiario."
     ]
   ],
   "celebra": [
@@ -30501,6 +30915,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese del director."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-62",
+      "Artículo 62. Jefaturas de residencia adjuntas."
     ]
   ],
   "cesante": [
@@ -31051,6 +31483,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "cedido": [
@@ -31593,6 +32031,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16-quinquies",
       "Artículo 16 quinquies. Extinción y revocación de la ces"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-92",
+      "Artículo 92. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-97",
+      "Artículo 97. Pago de la ayuda a la persona beneficiaria"
     ]
   ],
   "cede": [
@@ -31919,6 +32369,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificaran": [
@@ -33511,6 +33967,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
     ]
   ],
   "celebrando": [
@@ -34475,6 +34937,108 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Transmisión de posibilidades."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-24",
+      "Artículo 24. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-72",
+      "Artículo 72. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-82",
+      "Artículo 82. Requisitos de los alojamientos y las vivie"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-13",
+      "Artículo 13. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-31",
+      "Artículo 31. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-41",
+      "Artículo 41. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-51",
+      "Artículo 51. Destinatarios últimos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-66",
+      "Artículo 66. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-31",
+      "Artículo 31. Requisitos para licitar."
     ]
   ],
   "cesiones": [
@@ -35417,6 +35981,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "celebro": [
@@ -36663,6 +37233,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-81",
       "Artículo 81. Atención a la familia."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-12",
+      "Artículo 12. Incorporación o permanencia en los cursos."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-22",
+      "Artículo 22. Incorporación al curso de formación profes"
     ]
   ],
   "cerramientos": [
@@ -37113,6 +37701,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-97",
       "Artículo 97. Vinculación honorífica."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-31",
+      "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
     ]
   ],
   "cementerios": [
@@ -37323,6 +37917,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "certificadas": [
@@ -37753,6 +38353,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-32",
+      "Artículo 32. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-73",
+      "Artículo 73. Arrendatarios y cesionarios."
     ]
   ],
   "cedan": [
@@ -37863,6 +38475,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-92",
+      "Artículo 92. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-102",
+      "Artículo 102. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-103",
+      "Artículo 103. Personas beneficiarias de las ayudas."
     ]
   ],
   "cero": [
@@ -38761,6 +39391,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-67",
       "Artículo 67. Medidas en materia de enseñanzas artística"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
     ]
   ],
   "certifiquen": [
@@ -39107,6 +39743,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificado."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación por parte de la persona bene"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-29",
+      "Artículo 29. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-39",
+      "Artículo 39. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-49",
+      "Artículo 49. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-58",
+      "Artículo 58. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-70",
+      "Artículo 70. Documentación justificativa."
     ]
   ],
   "centesima": [
@@ -39507,6 +40191,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-95",
+      "Artículo 95. Elecciones y mandato."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen de funcionamiento del consejo esco"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese del director."
     ]
   ],
   "censal": [
@@ -40269,6 +40971,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-91",
       "Artículo 91. Situación de suspensión de empleo."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías por designación."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-52",
+      "Artículo 52. Cese de los jefes de departamento."
     ]
   ],
   "cervantes": [
@@ -41691,6 +42411,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocalías de carácter nato."
     ]
   ],
   "cercanias": [
@@ -42189,6 +42915,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title6",
+      "art-19",
+      "Artículo 19. Colaboración de las entidades locales."
     ]
   ],
   "centenario": [
@@ -42241,6 +42973,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-30",
       "Artículo 30. Bonificación a los trabajadores por cuenta"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-32",
+      "Artículo 32. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-37",
+      "Artículo 37. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-44",
+      "Artículo 44. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "ceso": [
@@ -42335,6 +43109,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title20",
       "art-572",
       "Artículo 572."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "centimetros": [
@@ -42891,6 +43671,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Presentación de resultados en los juegos."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Posibilidad de que los consumidores y o"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de los distribuidores."
     ]
   ],
   "cercarlo": [
@@ -43113,6 +43917,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-45",
       "Artículo 45. Recomendaciones de uso."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de comunicación a disposición de la "
     ]
   ],
   "celestes": [
@@ -43421,6 +44231,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "cerramiento": [
@@ -43561,6 +44377,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "certificadoras": [
@@ -43755,6 +44577,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas para que los poderes públicos prese"
     ]
   ],
   "certificable": [
@@ -43851,6 +44685,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "centralidad": [
@@ -44255,6 +45095,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-66",
+      "Artículo 66. Requisitos de las viviendas."
     ]
   ],
   "cederlas": [
@@ -46223,6 +47069,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "centesimo": [
@@ -46595,6 +47447,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-9",
+      "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "cebra": [
@@ -47191,6 +48103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Vigilancia de la resistencia a los antimicr"
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los explotadores de la empr"
     ]
   ],
   "cerciore": [
@@ -47291,6 +48209,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-84",
       "Artículo 84. Prevenciones generales en la fabricación d"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
     ]
   ],
   "certificarlos": [
@@ -47685,6 +48609,90 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de la Instrucción para la recepc"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-3",
+      "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title3",
+      "art-4",
+      "Artículo 4. Tipos de cementos."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title3",
+      "art-5",
+      "Artículo 5. Especificaciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title3",
+      "art-6",
+      "Artículo 6. Designación de los cementos."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-9",
+      "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-11",
+      "Artículo 11. Precauciones en la manipulación de los cem"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-12",
+      "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "cebolla": [
@@ -48165,6 +49173,64 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ]
+  ],
+  "certificador": [
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ]
+  ],
+  "cep": [
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
+    ]
+  ],
+  "cegal": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité Técnico. Composición."
+    ]
+  ],
+  "cedro": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
+    ]
+  ],
+  "centralizaciones": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ]
 };

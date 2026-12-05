@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title1",
       "art-29",
       "Artículo 29. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-15",
+      "Artículo 15. Confidencialidad y protección de datos."
     ]
   ],
   "rgfp": [

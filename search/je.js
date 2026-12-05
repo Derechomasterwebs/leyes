@@ -1401,6 +1401,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y dependencia de la Policía Naci"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-45",
+      "Artículo 45. Catálogo de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title1",
+      "art-3",
+      "Artículo 3. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de los edificios objeto de reha"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
     ]
   ],
   "jerarquica": [
@@ -1757,6 +1799,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title8",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
     ]
   ],
   "jerarquicamente": [
@@ -1993,6 +2041,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de formación."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title5",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "jerarquico": [
@@ -4505,6 +4559,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-23",
       "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-18",
+      "Artículo 18. Concurso-oposición."
     ]
   ],
   "jergas": [
@@ -4551,6 +4611,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-18",
       "Artículo 18. Empleos del Cuerpo de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y dependencia de la Policía Naci"
     ]
   ],
   "jeep": [
@@ -4831,6 +4897,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-349",
       "Artículo 349."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-55",
+      "Artículo 55. Competencia."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-4",
+      "Artículo 4. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-39",
+      "Artículo 39. Jefaturas de estudios adjuntas."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title5",
+      "art-62",
+      "Artículo 62. Jefaturas de residencia adjuntas."
     ]
   ],
   "jerez": [

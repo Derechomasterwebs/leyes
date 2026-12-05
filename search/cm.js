@@ -138,5 +138,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-11",
       "Artículo 11. Planes de acción departamentales para la t"
     ]
+  ],
+  "cmbd": [
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
   ]
 };

@@ -901,6 +901,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1995-4152",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "kilogramo": [

@@ -11583,6 +11583,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-8",
+      "Artículo 8. Méritos y reserva de plazas."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title5",
+      "art-24",
+      "Artículo 24. Baremo."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-29",
+      "Artículo 29. Fases del proceso selectivo."
     ]
   ],
   "validados": [
@@ -13209,6 +13239,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-23",
       "Artículo 23. Competencias sobre volúmenes de espacio aé"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes para asegurar la le"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la tramitación de la lic"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "validada": [
@@ -13361,6 +13421,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-22",
       "Artículo 22. Documentación justificativa de los gastos "
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la tramitación de la lic"
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title4",
+      "art-6",
+      "Artículo 6. Ejercicio de la diligencia debida y obligac"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "valorada": [
@@ -13651,6 +13729,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-24",
       "Artículo 24. Garantías financieras."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-50",
+      "Artículo 50. Objeto del programa."
     ]
   ],
   "validaciones": [
@@ -13763,6 +13847,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-12",
+      "Artículo 12. Unidad de control Organizativo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión de instalaciones del recinto."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-31",
+      "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
     ]
   ],
   "valores": [
@@ -16405,6 +16507,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-15",
       "Artículo 15. Permisos de conducción."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-16",
+      "Artículo 16. Antigüedad selectiva."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-19",
+      "Artículo 19. Fases en la modalidad de concurso-oposició"
     ]
   ],
   "valorizarlas": [
@@ -19975,6 +20089,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-17",
       "Artículo 17. Particularidades de los convenios de coope"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos individuales."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-94",
+      "Artículo 94. Organización y competencias."
     ]
   ],
   "vacantes": [
@@ -21209,6 +21335,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-60",
+      "Artículo 60. Excedencia por cuidado de familiares."
     ]
   ],
   "valoraciones": [
@@ -21967,6 +22099,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-36",
+      "Artículo 36. Calificación del riesgo."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-13",
+      "Artículo 13. Incompatibilidades de los profesionales."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-2",
+      "Artículo 2. Calificación y grado de discapacidad."
     ]
   ],
   "variable": [
@@ -23171,6 +23327,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "valorando": [
@@ -23539,6 +23701,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-18",
       "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
     ]
   ],
   "vagones": [
@@ -24827,6 +24995,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial de aplicación del Bono A"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "validar": [
@@ -24937,6 +25123,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-73",
       "Artículo 73. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
     ]
   ],
   "valorado": [
@@ -25257,6 +25455,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
     ]
   ],
   "valoren": [
@@ -25771,6 +25981,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones de los titulares d"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los sujetos con"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones del gestor técnico"
     ]
   ],
   "valorativas": [
@@ -26921,6 +27149,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-52",
       "Artículo 52. Vinculación y transferencia final de los b"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos de selección."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
     ]
   ],
   "variantes": [
@@ -27775,6 +28033,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-34",
       "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-47",
+      "Artículo 47. Procedimientos de provisión de puestos de "
     ]
   ],
   "valorizacion": [
@@ -28161,6 +28425,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "vaciados": [
@@ -29171,6 +29441,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "valenciano": [
@@ -29929,6 +30205,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Asistencia sanitaria a pacientes residentes"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "variabilidad": [
@@ -30259,6 +30541,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-9",
+      "Artículo 9. Transporte del cemento."
     ]
   ],
   "varie": [
@@ -31415,6 +31703,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Variedades excluidas."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-10",
+      "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2006-17436",
+      "title1",
+      "articulo-unico-objeto-y-ambito-de-aplicacion",
+      "Artículo único. Objeto y ámbito de aplicación."
     ]
   ],
   "vapor": [
@@ -32237,6 +32537,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-101",
+      "Artículo 101. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-102",
+      "Artículo 102. Requisitos de las viviendas."
     ]
   ],
   "varian": [
@@ -32373,6 +32685,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "valorizable": [
@@ -32955,6 +33279,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Articulo 14. Procedimiento de control de la veracidad d"
+    ],
+    [
+      "BOE-A-2006-17436",
+      "title1",
+      "articulo-unico-objeto-y-ambito-de-aplicacion",
+      "Artículo único. Objeto y ámbito de aplicación."
     ]
   ],
   "varietales": [
@@ -35111,6 +35441,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-192",
       "Artículo 192. Determinación de la cuantía del proceso."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-8",
+      "Artículo 8. Méritos y reserva de plazas."
     ]
   ],
   "validara": [
@@ -35253,6 +35589,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title14",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
     ]
   ],
   "vaso": [
@@ -35793,6 +36135,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "varar": [
@@ -36577,6 +36925,38 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-50",
       "Artículo 50. Certificación de ejecución de actividades."
+    ]
+  ],
+  "vandalicos": [
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-57",
+      "Artículo 57. Determinación de objetivos."
+    ]
+  ],
+  "valoradoras": [
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-7",
+      "Artículo 7. Equipos multiprofesionales de calificación "
+    ]
+  ],
+  "validandola": [
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
+    ]
+  ],
+  "variadores": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ]
 };

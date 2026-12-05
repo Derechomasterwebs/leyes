@@ -561,6 +561,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-10",
       "Artículo 10. Pleno del Consejo Estatal del Pueblo Gitan"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto del programa."
     ]
   ],
   "gire": [

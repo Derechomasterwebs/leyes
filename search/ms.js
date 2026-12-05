@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "msv": [

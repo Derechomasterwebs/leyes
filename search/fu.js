@@ -2333,6 +2333,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title8",
+      "art-33",
+      "Artículo 33. La formación permanente."
     ]
   ],
   "fuera": [
@@ -12553,6 +12559,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
     ]
   ],
   "fuere": [
@@ -21757,6 +21769,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-57",
       "Artículo 57. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "fundamento": [
@@ -24439,6 +24457,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-54",
+      "Artículo 54. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-3",
+      "Artículo 3. Principios rectores en la selección para el"
     ]
   ],
   "funcionario": [
@@ -27083,6 +27113,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "fusionados": [
@@ -29261,6 +29297,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Funcionalidades del Observatorio de la ges"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "funcionar": [
@@ -29533,6 +29575,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-18",
       "Artículo 18. Cumplimiento de las condiciones de manteni"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "fumando": [
@@ -30343,6 +30403,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura."
+    ],
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "fuesen": [
@@ -31373,6 +31445,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación del acuerdo previo de valorac"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
     ]
   ],
   "funciona": [
@@ -31845,6 +31923,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-88",
+      "Artículo 88. Constitución de organizaciones sindicales."
     ]
   ],
   "fundar": [
@@ -32485,6 +32569,54 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-16",
       "Artículo 16. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-49",
+      "Artículo 49. Movilidad."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-61",
+      "Artículo 61. Excedencia por razón de violencia de géner"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-8",
+      "Artículo 8. Méritos y reserva de plazas."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-10",
+      "Artículo 10. Adquisición de la condición de alumno y al"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-28",
+      "Artículo 28. Requisitos."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-33",
+      "Artículo 33. Compromiso de permanencia."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-34",
+      "Artículo 34. Procesos selectivos de ingreso, promoción "
+    ],
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "funerario": [
@@ -33611,6 +33743,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-137",
       "Artículo 137. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-30",
+      "Artículo 30. Cuestionamiento de la competencia de organ"
     ]
   ],
   "fundacionales": [
@@ -34427,6 +34565,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-57",
       "Artículo 57. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "funcionalidad": [
@@ -34873,6 +35017,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-57",
       "Artículo 57. Sistema de formación continua."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fundamentara": [
@@ -36003,6 +36165,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "funcionaran": [
@@ -36089,6 +36263,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-122",
       "Artículo 122. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-68",
+      "Artículo 68. Enlaces de radio y telecomunicaciones."
     ]
   ],
   "fundamentaran": [
@@ -36267,6 +36447,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
     ]
   ],
   "fundamentadas": [
@@ -36329,6 +36521,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-13",
       "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "fundamentarlo": [
@@ -36701,6 +36899,54 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-61",
+      "Artículo 61. Excedencia por razón de violencia de géner"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title2",
+      "art-4",
+      "Artículo 4. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramiento."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-18",
+      "Artículo 18. Concurso-oposición."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-32",
+      "Artículo 32. Nombramiento."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-34",
+      "Artículo 34. Procesos selectivos de ingreso, promoción "
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-46",
+      "Artículo 46. Régimen del alumnado de los centros docent"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-47",
+      "Artículo 47. Curso de actualización para el reingreso a"
     ]
   ],
   "funcionarial": [
@@ -36859,6 +37105,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-28",
       "Artículo 28. Personal directivo."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "fundarse": [
@@ -37559,6 +37811,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-28",
+      "Artículo 28. Tribunales."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title2",
+      "art-4",
+      "Artículo 4. Tribunales calificadores."
     ]
   ],
   "fundamentaron": [
@@ -37689,6 +37953,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Reintegro de las subvenciones a la Liga Na"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-9",
+      "Artículo 9. Asientos en las gradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-12",
+      "Artículo 12. Unidad de control Organizativo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-27",
+      "Artículo 27. Director de Seguridad."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-66",
+      "Artículo 66. Circuito cerrado de televisión."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
     ]
   ],
   "fungibles": [
@@ -39183,6 +39483,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "fungible": [
@@ -39341,6 +39647,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-33",
       "Artículo 33. Inventario."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title7",
+      "art-27",
+      "Artículo 27. Inventario."
     ]
   ],
   "fumadoras": [
@@ -39851,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "fuerte": [
@@ -40023,6 +40341,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-13",
       "Artículo 13. Régimen de funcionamiento del Consejo Rect"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
     ]
   ],
   "fusiona": [
@@ -40429,6 +40759,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2013-12323",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de la clasificación de los produ"
+    ],
+    [
+      "BOE-A-2013-12323",
+      "title1",
+      "art-2",
+      "Artículo 2. Laboratorios de ensayo."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "furgones": [
@@ -40597,6 +40945,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "fundan": [
@@ -40887,6 +41247,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ]
+  ],
+  "fumiferos": [
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ]
+  ],
+  "futbolistas": [
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ]
+  ],
+  "fundidos": [
+    [
+      "BOE-A-2006-17436",
+      "title1",
+      "articulo-unico-objeto-y-ambito-de-aplicacion",
+      "Artículo único. Objeto y ámbito de aplicación."
     ]
   ]
 };

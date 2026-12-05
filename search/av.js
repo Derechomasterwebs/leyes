@@ -2427,6 +2427,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios materiales y humanos."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-15",
+      "Artículo 15. Accesibilidad a los servicios de atención "
     ]
   ],
   "aviso": [
@@ -3227,6 +3257,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "avalen": [
@@ -3623,6 +3665,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección de los representantes de los alum"
     ]
   ],
   "avanza": [
@@ -4589,6 +4643,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo décimo. Modificación de la instrucción técnica"
     ]
   ],
   "averias": [
@@ -4867,6 +4939,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "aviones": [
@@ -5959,6 +6049,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-60",
       "Artículo 60. Exenciones para operaciones especiales en "
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
     ]
   ],
   "avanzado": [
@@ -6237,6 +6333,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanzas de Música, de Educación Física y"
     ]
   ],
   "avanzar": [
@@ -6631,6 +6733,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-207",
       "Artículo 207."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-78",
+      "Artículo 78. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-79",
+      "Artículo 79. Lesiones, patologías y daños materiales en"
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "avenidas": [
@@ -7561,6 +7681,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-23",
       "Artículo 23. Formación profesional."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
     ]
   ],
   "avisar": [
@@ -8861,6 +8987,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "avanzaran": [
@@ -9935,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-43",
       "Artículo 43. Faltas y averías."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "avisara": [
@@ -9991,6 +10141,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
     ]
   ],
   "averiada": [
@@ -10011,6 +10167,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-311",
       "Artículo 311 (1)."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "averiadas": [
@@ -10629,6 +10791,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-122",
       "Artículo 122."
+    ]
+  ],
+  "avi": [
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
     ]
   ]
 };

@@ -1715,6 +1715,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen de las adquisiciones."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "onerosas": [
@@ -2147,6 +2159,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-16-2",
       "Artículo 16. bis. Cesión de uso de bienes inmuebles. Di"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-40",
+      "Artículo 40. Destrucción de bienes."
     ]
   ],
   "onomastica": [
@@ -2593,6 +2617,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
     ]
   ],
   "ondeara": [

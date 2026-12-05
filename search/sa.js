@@ -6223,6 +6223,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-19",
       "Artículo 19. Zonas restringidas para la protección medi"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "salvo": [
@@ -13419,6 +13437,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-37",
+      "Artículo 37. Solución habitacional."
     ]
   ],
   "sancionadas": [
@@ -15801,6 +15825,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-170",
       "Artículo 170."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-39",
+      "Artículo 39. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-26",
+      "Artículo 26. Previsiones contractuales y responsabilida"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-76",
+      "Artículo 76. Delegados de grupo."
     ]
   ],
   "sancionado": [
@@ -18123,6 +18171,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-74",
+      "Artículo 74. Propuestas sancionadoras."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-77",
+      "Artículo 77. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title4",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title5",
+      "art-17",
+      "Artículo 17. Competencias sancionadoras."
     ]
   ],
   "salazones": [
@@ -19035,6 +19107,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-45",
       "Artículo 45. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-83",
+      "Artículo 83. Recompensas."
     ]
   ],
   "sacrificado": [
@@ -26483,6 +26561,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
     ]
   ],
   "salario": [
@@ -29445,6 +29535,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligación de inscripción y contenido del r"
     ]
   ],
   "satisfechos": [
@@ -30107,6 +30203,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-76",
+      "Artículo 76. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-86",
+      "Artículo 86. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-70",
+      "Artículo 70. Limitación del precio del alquiler o de la"
     ]
   ],
   "sabado": [
@@ -31379,6 +31505,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-16-bis",
       "Artículo 16 bis. Derechos de información y participació"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-44",
+      "Artículo 44. Realización de los pagos."
     ]
   ],
   "sancionarse": [
@@ -32135,6 +32267,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title4",
+      "art-12",
+      "Artículo 12. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title4",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
     ]
   ],
   "sancionada": [
@@ -32605,6 +32749,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-220",
       "Artículo 220. Derechos de la representación del estudia"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de participación."
     ]
   ],
   "sanguesa": [
@@ -34169,6 +34325,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
     ]
   ],
   "salvaguardando": [
@@ -35479,6 +35641,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-42",
+      "Artículo 42. Cuenta de Depósitos y Consignaciones de la"
     ]
   ],
   "salvedades": [
@@ -36321,6 +36489,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title7",
+      "art-43",
+      "Artículo 43. Presunción de conformidad basada en normas"
     ]
   ],
   "satisfagan": [
@@ -36935,6 +37115,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-68",
+      "Artículo 68. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-76",
+      "Artículo 76. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-86",
+      "Artículo 86. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-96",
+      "Artículo 96. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-105",
+      "Artículo 105. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-66",
+      "Artículo 66. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title10",
+      "art-70",
+      "Artículo 70. Limitación del precio del alquiler o de la"
     ]
   ],
   "sanguineo": [
@@ -37119,6 +37353,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-9",
+      "Artículo 9. Cumplimiento de los requisitos y méritos du"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "sanatorios": [
@@ -37973,6 +38225,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
     ]
   ],
   "satisfara": [
@@ -38369,6 +38627,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ],
   "salvoconductos": [
@@ -38757,6 +39021,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ],
   "sancionar": [
@@ -39539,6 +39809,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4-bis",
       "Artículo 4 bis. Gestión conjunta de posibilidades de pe"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-13",
+      "Artículo 13. Elección de los representantes de los padr"
     ]
   ],
   "salientes": [
@@ -39619,6 +39895,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta electoral."
     ]
   ],
   "salvaguardia": [
@@ -40053,6 +40335,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-18",
       "Artículo 18. Zonas prohibidas y restringidas para la De"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
     ]
   ],
   "salubridad": [
@@ -40229,6 +40517,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de calidad en la arquitectura."
     ]
   ],
   "salvaguardarse": [
@@ -40493,6 +40793,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
     ]
   ],
   "saneen": [
@@ -41125,6 +41437,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title4",
+      "art-28",
+      "Artículo 28. Precios de cesión de gas natural a otros t"
     ]
   ],
   "saludables": [
@@ -41805,6 +42123,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-37",
       "Artículo 37. Intercambios masivos."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title7",
+      "art-37",
+      "Artículo 37. Capacidad de las interconexiones."
     ]
   ],
   "saca": [
@@ -42101,6 +42425,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
     ]
   ],
   "sacas": [
@@ -42355,6 +42685,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "sanciona": [
@@ -42887,6 +43223,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-265",
       "Artículo 265."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos esenciales."
     ]
   ],
   "saborizantes": [
@@ -43499,6 +43841,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-7",
+      "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salvadas": [
@@ -43683,6 +44037,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-34",
+      "Artículo 34. Actividades sujetas a liquidación."
     ]
   ],
   "saturadas": [
@@ -43985,6 +44345,78 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General del Tesoro y Financiació"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-18",
+      "Artículo 18. Programas del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-67",
+      "Artículo 67. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-91",
+      "Artículo 91. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-92",
+      "Artículo 92. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-94",
+      "Artículo 94. Gestión."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-95",
+      "Artículo 95. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-96",
+      "Artículo 96. Limitación del precio del alquiler."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-97",
+      "Artículo 97. Pago de la ayuda a la persona beneficiaria"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-100",
+      "Artículo 100. Destino prioritario de las viviendas cedi"
     ]
   ],
   "salutogenico": [
@@ -44563,6 +44995,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-decimoquinto-beneficios-fiscales-aplicables-a-salam",
       "Artículo decimoquinto. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ],
   "satisfaciendose": [
@@ -44879,6 +45317,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title4",
+      "art-8",
+      "Artículo 8. Fases del control en la recepción del cemen"
     ]
   ],
   "saliesen": [
@@ -44963,6 +45407,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "sahara": [
@@ -45079,6 +45529,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
     ]
   ],
   "saldaran": [
@@ -45303,6 +45759,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-107",
       "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-113",
+      "Artículo 113. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-43",
+      "Artículo 43. Actuaciones subvencionables."
     ]
   ],
   "sahel": [
@@ -45319,6 +45787,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-44",
       "Artículo 44. Realización de las pruebas analíticas para"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-9",
+      "Artículo 9. Cumplimiento de los requisitos y méritos du"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "sacerdotes": [
@@ -45427,6 +45913,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "articulo-cuarenta-y-dos",
       "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "saturados": [
@@ -46469,6 +46961,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "saqueo": [
@@ -47479,6 +47977,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ]
+  ],
+  "saludar": [
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
+    ]
+  ],
+  "sanchez": [
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ]
 };

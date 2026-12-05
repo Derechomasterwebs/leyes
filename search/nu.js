@@ -4559,6 +4559,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
     ]
   ],
   "numeracion": [
@@ -6219,6 +6225,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-51",
+      "Artículo 51. Objeto del programa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-55",
+      "Artículo 55. Objeto del programa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-61",
+      "Artículo 61. Incremento de cuantía de la ayuda para jóv"
     ]
   ],
   "numericos": [
@@ -7161,6 +7191,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-46",
       "Artículo 46. Prohibición del despido y otras medidas de"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
     ]
   ],
   "nula": [
@@ -8711,6 +8753,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-68",
+      "Artículo 68. Arrendatarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-32",
+      "Artículo 32. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "nuclear": [
@@ -10341,6 +10425,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2018-10397",
+      "title1",
+      "art-5",
+      "Artículo 5. Suspensión del derecho."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "numerosas": [
@@ -10613,6 +10709,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación del límite de ingresos de la "
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación del límite de ingresos de la "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-32",
+      "Artículo 32. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "nucleo": [
@@ -11077,6 +11221,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-51",
+      "Artículo 51. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-52",
+      "Artículo 52. Opciones de ayudas."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-55",
+      "Artículo 55. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-55",
+      "Artículo 55. Objeto del programa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-56",
+      "Artículo 56. Ayudas a los jóvenes."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-59",
+      "Artículo 59. Compatibilidad de la ayuda."
     ]
   ],
   "numerados": [
@@ -11343,6 +11535,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-39",
       "Artículo 39. Documentación del Registro."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-18",
+      "Artículo 18. Numeración y control de los billetes de en"
     ]
   ],
   "numismatico": [
@@ -12289,6 +12487,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-9",
+      "Artículo 9. Asientos en las gradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
     ]
   ],
   "numericas": [
@@ -12769,6 +12979,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-15",
       "Artículo 15. Permisos de conducción."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-7",
+      "Artículo 7. La Casa de la Arquitectura."
     ]
   ],
   "nucleares": [
@@ -13319,6 +13541,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
     ]
   ],
   "num": [
@@ -14099,6 +14327,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo segundo. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2022-14580",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "numerales": [
@@ -14367,6 +14601,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-33",
+      "Artículo 33. Obligaciones de los propietarios de instal"
     ]
   ],
   "numericamente": [
@@ -14739,6 +14985,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2650-1979-de-",
       "Artículo primero. Modificación del Real Decreto 2650/19"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "nutria": [
@@ -14911,6 +15163,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-decimoctavo-modificacion-del-real-decreto-1118-2024",
       "Artículo decimoctavo. Modificación del Real Decreto 111"
+    ],
+    [
+      "BOE-A-2024-15936",
+      "title2",
+      "articulo-quinto-modificacion-de-la-ley-organica-2-1982-de-12",
+      "Artículo quinto. Modificación de la Ley Orgánica 2/1982"
+    ],
+    [
+      "BOE-A-2022-14580",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "numerarios": [

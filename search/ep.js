@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-27",
       "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
     ]
   ],
   "epoca": [
@@ -629,6 +635,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-11",
       "Artículo 11. Incidencia de los estados de alarma decret"
+    ],
+    [
+      "BOE-A-2015-1235",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y finalidad."
     ]
   ],
   "epigrafes": [
@@ -2013,6 +2025,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-18",
+      "Artículo 18. Desarrollo de las pruebas en caso de embar"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "epocas": [

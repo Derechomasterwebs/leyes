@@ -248,5 +248,13 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "art-28",
       "Artículo 28. Licencia General para Transferencias Intra"
     ]
+  ],
+  "lga": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
   ]
 };

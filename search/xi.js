@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title7",
       "art-30",
       "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
+    ],
+    [
+      "BOE-A-2022-14580",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-co",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "xiv": [

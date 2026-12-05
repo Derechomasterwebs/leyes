@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["gd"] = {
       "art-7",
       "Artículo 7. Criterios de distribución a las comunidades"
     ]
+  ],
+  "gda": [
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de la discapacidad."
+    ]
   ]
 };

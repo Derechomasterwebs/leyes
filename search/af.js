@@ -4865,6 +4865,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias sometidas a informe preceptivo de"
     ]
   ],
   "afectado": [
@@ -12155,6 +12161,66 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-9",
       "Artículo 9. Convocatoria para la selección de las vocal"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-60",
+      "Artículo 60. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades de las sociedades de tas"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title3",
+      "art-10",
+      "Artículo 10. Incompatibilidades de los servicios de tas"
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-13",
+      "Artículo 13. Incompatibilidades de los profesionales."
     ]
   ],
   "afectara": [
@@ -15209,6 +15275,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-88",
+      "Artículo 88. Constitución de organizaciones sindicales."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-90",
+      "Artículo 90. Organizaciones sindicales no representativ"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-92",
+      "Artículo 92. Responsabilidad de las organizaciones sind"
     ]
   ],
   "afectarles": [
@@ -15601,6 +15685,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-19",
+      "Artículo 19. Contratos bilaterales de energía eléctrica"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-20",
+      "Artículo 20. Características de los contratos bilateral"
     ]
   ],
   "afectaran": [
@@ -15983,6 +16079,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-9",
+      "Artículo 9"
     ]
   ],
   "afloren": [
@@ -16215,6 +16317,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-127",
       "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-8",
+      "Artículo 8. Información sobre modificaciones del tipo d"
     ]
   ],
   "afectividad": [
@@ -16679,6 +16787,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-9",
+      "Artículo 9"
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-1992-9509",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "afluencia": [
@@ -17221,6 +17353,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-42",
+      "Artículo 42. Dispositivo de seguridad."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios."
     ]
   ],
   "afirmativos": [
@@ -17615,6 +17759,60 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-8",
+      "Artículo 8. Control informatizado de acceso al recinto "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-9",
+      "Artículo 9. Asientos en las gradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-12",
+      "Artículo 12. Unidad de control Organizativo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-18",
+      "Artículo 18. Numeración y control de los billetes de en"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-47",
+      "Artículo 47. Control de aforo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-66",
+      "Artículo 66. Circuito cerrado de televisión."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-75",
+      "Artículo 75. Excesos del aforo del recinto."
     ]
   ],
   "aficiones": [
@@ -17641,6 +17839,60 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-9",
+      "Artículo 9. Asientos en las gradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-24",
+      "Artículo 24. Alto riesgo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-30",
+      "Artículo 30. Separación de aficiones de equipos contend"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-33",
+      "Artículo 33. Formación profesional. Simulacros y emerge"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-54",
+      "Artículo 54. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-87",
+      "Artículo 87. Creación."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
     ]
   ],
   "aficionadas": [
@@ -17711,6 +17963,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-5",
+      "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title3",
+      "art-6",
+      "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-85",
+      "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title10",
+      "art-88",
+      "Artículo 88. Modalidades y reglas de concesión."
     ]
   ],
   "aficion": [
@@ -17787,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de ejercicio colectivo."
     ]
   ],
   "afrontarse": [
@@ -17977,6 +18271,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title8",
+      "art-75",
+      "Artículo 75. Excesos del aforo del recinto."
     ]
   ],
   "afecciones": [
@@ -18471,6 +18771,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
     ]
   ],
   "afectarla": [
@@ -18581,6 +18887,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "afirme": [
@@ -18669,6 +18981,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-94",
       "Artículo 94. Uso de la zona de servidumbre por sus titu"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
     ]
   ],
   "afirmativas": [
@@ -18783,6 +19101,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-14",
       "Artículo 14. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-17",
+      "Artículo 17. Declaración UE de conformidad."
     ]
   ],
   "afiance": [
@@ -19007,6 +19331,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-8",
+      "Artículo 8. Elección y renovación del consejo escolar."
     ]
   ],
   "afianzar": [
@@ -20043,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "afrontando": [

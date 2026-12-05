@@ -15833,6 +15833,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title3",
+      "art-29",
+      "Artículo 29. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-39",
+      "Artículo 39. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-49",
+      "Artículo 49. Documentación justificativa de las actuaci"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-58",
+      "Artículo 58. Justificación de las subvenciones por la c"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-70",
+      "Artículo 70. Documentación justificativa."
     ]
   ],
   "jurisdiccional": [
@@ -24561,6 +24603,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-33",
+      "Artículo 33. Compromiso de permanencia."
     ]
   ],
   "jubilacion": [
@@ -25639,6 +25687,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-85",
+      "Artículo 85. Ascensos honoríficos."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-87",
+      "Artículo 87. Funcionarios jubilados."
     ]
   ],
   "justifique": [
@@ -27143,6 +27203,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-23",
       "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones y responsabilidades."
     ]
   ],
   "justificaron": [
@@ -27421,6 +27487,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-23",
       "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-38",
+      "Artículo 38. Control de eficacia y supervisión continua"
     ]
   ],
   "justificado": [
@@ -31927,6 +31999,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones del operador del sistema."
     ]
   ],
   "justificados": [
@@ -37471,6 +37549,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2008-3",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición del Observatorio de la Lectura "
     ]
   ],
   "juristas": [
@@ -40327,6 +40411,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-50",
       "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-12",
+      "Artículo 12. Constancia de la consulta, queja, reclamac"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
     ]
   ],
   "justificandolas": [
@@ -41049,6 +41157,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-61",
       "Artículo 61. Control de asignaciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-38",
+      "Artículo 38. Actividades de vigilancia del mercado."
     ]
   ],
   "jurado": [
@@ -41303,6 +41417,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "justifica": [
@@ -41665,6 +41785,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5. Objeto del contrato de formación en alterna"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
     ]
   ],
   "justificaciones": [
@@ -42261,6 +42387,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
     ]
   ],
   "juveniles": [
@@ -42335,6 +42467,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-236",
       "Artículo 236."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-75",
+      "Artículo 75. Funciones de la junta de delegados."
     ]
   ],
   "juridic": [
@@ -43505,6 +43643,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
     ]
   ],
   "jubilados": [
@@ -43681,6 +43825,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-87",
+      "Artículo 87. Funcionarios jubilados."
     ]
   ],
   "jurista": [
@@ -43771,6 +43921,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "articulo-doscientos-veinticuatro",
       "Artículo doscientos veinticuatro."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "justificarla": [
@@ -43849,6 +44005,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Identificación del contenido de los recipi"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "juzgar": [
@@ -44361,6 +44523,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-24",
+      "Artículo 24. Alto riesgo."
     ]
   ],
   "jurados": [

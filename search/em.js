@@ -7731,6 +7731,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2013-12323",
+      "title1",
+      "art-2",
+      "Artículo 2. Laboratorios de ensayo."
     ]
   ],
   "emitir": [
@@ -9909,6 +9915,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-135",
       "Artículo 135."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-8",
+      "Artículo 8. La Presidencia."
+    ],
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "emergencias": [
@@ -13409,6 +13427,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectivos."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-13",
+      "Artículo 13. Ascensos."
     ]
   ],
   "emplear": [
@@ -14825,6 +14855,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-38",
+      "Artículo 38. Actuaciones de inspección y comprobación."
     ]
   ],
   "embargo": [
@@ -15921,6 +15957,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empleados": [
@@ -22359,6 +22401,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-60",
       "Artículo 60. Condiciones particulares."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistemas de selección."
     ]
   ],
   "empleadas": [
@@ -22895,6 +22949,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Variedades excluidas."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
     ]
   ],
   "emas": [
@@ -24275,6 +24335,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-18",
       "Artículo 18. Menciones relativas a la fermentación o en"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-3",
+      "Artículo 3. Servicios de asesoramiento."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios de asesoramiento independiente."
     ]
   ],
   "emplean": [
@@ -24385,6 +24457,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "empleado": [
@@ -25505,6 +25583,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empleara": [
@@ -27221,6 +27317,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-7",
+      "Artículo 7. Emisión de certificado por el Registro e in"
+    ],
+    [
+      "BOE-A-2019-16862",
+      "title1",
+      "articulo-unico-valor-de-la-rentabilidad-razonable-de-aplicac",
+      "Artículo único. Valor de la rentabilidad razonable de a"
     ]
   ],
   "empleando": [
@@ -27493,6 +27613,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
     ]
   ],
   "emitio": [
@@ -28145,6 +28271,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16-quater",
       "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-7",
+      "Artículo 7. Emisión de certificado por el Registro e in"
     ]
   ],
   "empleador": [
@@ -30563,6 +30695,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de adquisición en el ámbito "
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-48",
+      "Artículo 48. Reglas y garantías para la provisión de pu"
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-16",
+      "Artículo 16. Escrutinio de votos y elaboración de actas"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-37",
+      "Artículo 37. Subasta simplificada."
     ]
   ],
   "emisiones": [
@@ -33327,6 +33489,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-7",
+      "Artículo 7. Emisión de certificado por el Registro e in"
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
     ]
   ],
   "emigrantes": [
@@ -34135,6 +34309,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre el servicio de atención a"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "emanan": [
@@ -35119,6 +35311,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-4",
       "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-22",
+      "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-13",
+      "Artículo 13. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-59",
+      "Artículo 59. Compatibilidad de la ayuda."
     ]
   ],
   "emprendedor": [
@@ -36049,6 +36259,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-24",
       "Artículo 24. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Posibilidad de que los consumidores y o"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-6",
+      "Artículo 6. Puesta en servicio y utilización."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title4",
+      "art-19",
+      "Artículo 19. Reglas y condiciones para la colocación de"
     ]
   ],
   "emprenda": [
@@ -36811,6 +37057,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "articulo-setenta-y-cuatro",
       "Artículo setenta y cuatro"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "empieza": [
@@ -38027,6 +38279,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-11",
+      "Artículo 11. Tarjeta acreditativa del grado de discapac"
     ]
   ],
   "emisor": [
@@ -39675,6 +39933,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-64",
       "Artículo 64. Base para el cálculo de la obligación de r"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title7",
+      "art-68",
+      "Artículo 68. Enlaces de radio y telecomunicaciones."
     ]
   ],
   "emplazamiento": [
@@ -41621,6 +41885,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-26",
       "Artículo 26. Modificación de la Ley 58/2003, de 17 de d"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-5",
+      "Artículo 5. Director General."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-6",
+      "Artículo 6. Subdirecciones Generales."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-10",
+      "Artículo 10. Inventario de bienes y registro."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title3",
+      "art-11",
+      "Artículo 11. Tramitación del expediente."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-19",
+      "Artículo 19. Ámbito de la gestión de activos."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-22",
+      "Artículo 22. Tasación de los bienes."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-39",
+      "Artículo 39. Utilización provisional de los bienes."
     ]
   ],
   "emitirlo": [
@@ -43179,6 +43497,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-41",
+      "Artículo 41. Asesoramiento en materia de ejecución de e"
     ]
   ],
   "empezando": [
@@ -43587,6 +43917,66 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-333",
       "Artículo 333."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-7",
+      "Artículo 7. Condición de vivienda habitual y permanente"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-44",
+      "Artículo 44. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-53",
+      "Artículo 53. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-112",
+      "Artículo 112. Requisitos."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-42",
+      "Artículo 42. Requisitos de las viviendas objeto de las "
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-35",
+      "Artículo 35. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title7",
+      "art-42",
+      "Artículo 42. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-57",
+      "Artículo 57. Beneficiarios."
     ]
   ],
   "empadronada": [
@@ -43595,6 +43985,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-70",
       "Art. 70."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencia territorial."
     ]
   ],
   "empadronados": [
@@ -44019,6 +44415,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
     ]
   ],
   "emblema": [
@@ -44063,6 +44465,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-93",
       "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title6",
+      "art-23",
+      "Artículo 23. Uniformidad y distintivos."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-87",
+      "Artículo 87. Funcionarios jubilados."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
     ]
   ],
   "emprestito": [
@@ -45603,6 +46029,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido general de la evaluación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title7",
+      "art-36",
+      "Artículo 36. Fase del curso académico."
     ]
   ],
   "empadronado": [
@@ -45705,6 +46137,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-87",
       "Artículo 87. Contabilidad en fábricas de bebidas deriva"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
     ]
   ],
   "embargaran": [
@@ -45919,6 +46363,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-106",
       "Artículo 106. Embargo de empresa."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-23",
+      "Artículo 23. Análisis económico."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-38",
+      "Artículo 38. Bienes no adjudicados."
     ]
   ],
   "embarguen": [
@@ -46247,6 +46709,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "emplazara": [
@@ -46789,6 +47257,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title27",
       "art-1263",
       "Artículo 1263."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "emplazando": [
@@ -47589,6 +48063,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Cese."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "embajador": [
@@ -47813,6 +48293,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-38",
       "Artículo 38. Constancia de la identidad."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "empeorado": [
@@ -48097,6 +48583,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-7",
       "Artículo 7. Actuaciones de transformación urbanística y"
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios de temporada y otros servicios de"
     ]
   ],
   "empalme": [
@@ -49319,6 +49811,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-137",
       "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-10",
+      "Artículo 10. Determinación de la altura significativa d"
     ]
   ],
   "emprendida": [
@@ -49919,6 +50417,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Indicación de la razón social mediante un "
+    ]
+  ],
+  "eminente": [
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ]
 };

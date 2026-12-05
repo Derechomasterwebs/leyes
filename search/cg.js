@@ -74,5 +74,13 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "art-53",
       "Artículo 53. Procedimiento de solicitud del régimen."
     ]
+  ],
+  "cgp": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
   ]
 };

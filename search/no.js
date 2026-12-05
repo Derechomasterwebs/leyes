@@ -3559,6 +3559,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
       "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los Servicios Públicos de E"
+    ],
+    [
+      "BOE-A-2003-3398",
+      "title2",
+      "art-6",
+      "Artículo 6. Uso de medios telemáticos."
     ]
   ],
   "normas": [
@@ -8733,6 +8757,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-172",
       "Artículo 172."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación del director por la Administra"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese del director."
     ]
   ],
   "notificara": [
@@ -12205,6 +12241,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto, régimen jurídico y ámbito territor"
     ]
   ],
   "notorio": [
@@ -12605,6 +12647,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "notificado": [
@@ -18633,6 +18681,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2005-18668",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
     ]
   ],
   "notario": [
@@ -21093,6 +21153,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios y requisitos técnicos."
     ]
   ],
   "notarial": [
@@ -22473,6 +22539,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-67",
+      "Artículo 67. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title5",
+      "art-28",
+      "Artículo 28. Cuantía de la ayuda."
     ]
   ],
   "notificar": [
@@ -26755,6 +26833,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-7",
+      "Artículo 7. Notificación de especificaciones relativas "
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistemas de evaluación."
     ]
   ],
   "normalizada": [
@@ -27177,6 +27267,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de distribución a las comunidades"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title9",
+      "art-35",
+      "Artículo 35. Contabilidad."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "notifique": [
@@ -28001,6 +28103,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
     ]
   ],
   "nombrar": [
@@ -30825,6 +30933,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-24",
       "Artículo 24. Autorización para la comercialización no o"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos de ejercicio colectivo."
+    ],
+    [
+      "BOE-A-2001-17027",
+      "title5",
+      "art-37",
+      "Artículo 37. Cuotas con destinos específicos."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-7",
+      "Artículo 7. Equipos multiprofesionales de calificación "
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-44",
+      "Artículo 44. Planes de estudios."
     ]
   ],
   "nombraran": [
@@ -31007,6 +31139,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías por designación."
     ]
   ],
   "nominativas": [
@@ -31327,6 +31465,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-34",
       "Artículo 34. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-15",
+      "Artículo 15. Venta de los billetes de entrada."
+    ],
+    [
+      "BOE-A-1997-12854",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para la homologación."
     ]
   ],
   "nomenclatura": [
@@ -31605,6 +31755,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Nomenclatura."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title5",
+      "art-17",
+      "Artículo 17. Estructura."
     ]
   ],
   "normativos": [
@@ -32411,6 +32567,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. La Presidencia y las vicepresidencias."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-42",
+      "Artículo 42. Especialización."
     ]
   ],
   "novecientos": [
@@ -35895,6 +36057,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title14",
+      "art-93",
+      "Artículo 93. Ejercicio de actividades sindicales."
     ]
   ],
   "nominativos": [
@@ -36905,6 +37073,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos de forma e información resaltad"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
     ]
   ],
   "normalizadas": [
@@ -40257,6 +40437,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2024-15936",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-organica-3-1980-de-2",
+      "Artículo tercero. Modificación de la Ley Orgánica 3/198"
+    ],
+    [
+      "BOE-A-2024-15936",
+      "title5",
+      "articulo-noveno-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo noveno. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ],
   "nonies": [
@@ -40467,6 +40665,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-191",
       "Artículo 191."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-44",
+      "Artículo 44. Planes de estudios."
     ]
   ],
   "notorias": [
@@ -40797,6 +41001,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-42",
+      "Artículo 42. Concesión directa de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-49",
+      "Artículo 49. Concesión directa de las ayudas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-10",
+      "Artículo 10. Ubicación en el recinto del personal de lo"
     ]
   ],
   "nombrarse": [
@@ -40895,6 +41117,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios directos y destinatarios últi"
     ]
   ],
   "nombradas": [
@@ -41299,6 +41527,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. Pérdida de condición de vocal."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías por elección."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-10",
+      "Artículo 10. Adquisición de la condición de alumno y al"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-32",
+      "Artículo 32. Nombramiento."
     ]
   ],
   "noticias": [
@@ -41553,6 +41799,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-treinta-y-seis",
       "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
     ]
   ],
   "nombro": [
@@ -42175,6 +42427,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-12",
+      "Artículo 12. La Dirección."
     ]
   ],
   "nombrarlos": [
@@ -42623,6 +42881,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title3",
+      "art-35",
+      "Artículo 35. Cese del jefe de estudios y del secretario"
     ]
   ],
   "nomenclator": [
@@ -42861,6 +43125,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2019-6299",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de remisión de documentación"
     ]
   ],
   "notificarla": [
@@ -43637,6 +43907,72 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-25",
       "Artículo 25. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-21",
+      "Artículo 21. Notificación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a la autoridad notifi"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-26",
+      "Artículo 26. Subcontrataciones y filiales de los organi"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-27",
+      "Artículo 27. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-28",
+      "Artículo 28. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-29",
+      "Artículo 29. Cambios en las notificaciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-30",
+      "Artículo 30. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-32",
+      "Artículo 32. Recurso frente a las decisiones de los org"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligación de información de los organismo"
     ]
   ],
   "noalcanzara": [
@@ -44021,6 +44357,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-105",
       "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación acreditativa."
     ]
   ],
   "nobiliarios": [
@@ -44623,6 +44965,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-15",
       "Artículo 15. Designación de vocalías en la Comisión Per"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicación del resultado de la casación "
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title3",
+      "art-20",
+      "Artículo 20. Características de los contratos bilateral"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-14",
+      "Artículo 14. El Consejo Científico Técnico."
     ]
   ],
   "nominar": [
@@ -45215,6 +45575,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-22",
+      "Artículo 22. Características del Libro de Registro de S"
     ]
   ],
   "notificarselo": [
@@ -45255,6 +45621,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicación del resultado de la casación "
     ]
   ],
   "nordeste": [
@@ -46513,6 +46885,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-19",
       "Artículo 19. Obligación de información de las autoridad"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-26",
+      "Artículo 26. Subcontrataciones y filiales de los organi"
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title5",
+      "art-29",
+      "Artículo 29. Cambios en las notificaciones."
     ]
   ],
   "noah": [
@@ -46671,6 +47061,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-18",
       "Artículo 18. Menciones relativas a la fermentación o en"
+    ]
+  ],
+  "nominado": [
+    [
+      "BOE-A-2001-17027",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas de Gestión Técnica del Sistema."
+    ]
+  ],
+  "nonagesima": [
+    [
+      "BOE-A-2015-12889",
+      "title1",
+      "articulo-unico-creacion-de-la-agencia-estatal-de-investigaci",
+      "Artículo único. Creación de la Agencia Estatal de Inves"
     ]
   ]
 };

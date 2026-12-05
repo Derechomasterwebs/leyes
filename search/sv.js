@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-8",
       "Artículo 8. Cálculo de la audiencia de un servicio de c"
     ]
+  ],
+  "svisual": [
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-18",
+      "Artículo 18. Implantación de un sistema de valoración d"
+    ]
   ]
 };

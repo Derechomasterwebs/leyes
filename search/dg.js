@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
     ]
+  ],
+  "dgmp": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo primero. Modificación del Reglamento electroté"
+    ]
   ]
 };

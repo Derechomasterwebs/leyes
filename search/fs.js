@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "art-43",
       "Artículo 43. Ayudas directas para la recuperación de ca"
     ]
+  ],
+  "fse": [
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Programación y Seguimiento Ec"
+    ]
   ]
 };

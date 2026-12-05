@@ -403,6 +403,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-28",
       "Artículo 28. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-9",
+      "Artículo 9. Transporte del cemento."
     ]
   ],
   "blanqueo": [
@@ -1991,6 +1997,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-13",
       "Artículo 13. Inspección, incumplimientos y reintegro."
+    ],
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
     ]
   ],
   "bloque": [
@@ -3103,6 +3115,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
     ]
   ],
   "bloquearan": [
@@ -3345,6 +3363,50 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-186",
       "Artículo 186."
+    ]
+  ],
+  "blancura": [
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-12",
+      "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2016-6167",
+      "title5",
+      "art-13",
+      "Artículo 13. Uso de los cementos."
+    ]
+  ],
+  "bloquearse": [
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
+    ]
+  ],
+  "bloqueara": [
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación diferenciada de la actividad de"
+    ]
+  ],
+  "bla": [
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de la discapacidad."
     ]
   ]
 };

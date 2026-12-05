@@ -295,6 +295,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-57",
       "Artículo 57. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-25",
+      "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-9",
+      "Artículo 9. Cumplimiento de los requisitos y méritos du"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "psicologicos": [
@@ -683,6 +719,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-103",
       "Artículo 103. Sanidad de la Guardia Civil."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
     ]
   ],
   "psiquiatricos": [
@@ -999,6 +1041,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-7",
       "Artículo 7. Organización de la actividad preventiva."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-26",
+      "Artículo 26. Requisitos."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos de las personas aspirantes."
     ]
   ],
   "psicologos": [
@@ -1219,6 +1273,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-94",
       "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "psiquico": [
@@ -1599,6 +1659,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-24",
       "Artículo 24. Examen médico previo de las personas adjud"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "psiquicos": [
@@ -1871,6 +1937,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-8",
       "Artículo 8. Aspectos a desarrollar."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
     ]
   ],
   "psicofisica": [
@@ -2065,6 +2137,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-57",
       "Artículo 57. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-66",
+      "Artículo 66. Situación de segunda actividad."
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title4",
+      "art-14",
+      "Artículo 14. Cambio de especialidad."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos de selección."
     ]
   ],
   "psicofisicas": [
@@ -2415,6 +2505,78 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-103",
       "Artículo 103. Sanidad de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos individuales."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-27",
+      "Artículo 27. Proceso de selección."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title10",
+      "art-46",
+      "Artículo 46. Destinos."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-54",
+      "Artículo 54. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-67",
+      "Artículo 67. Causas."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-68",
+      "Artículo 68. Pase a segunda actividad por insuficiencia"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-70",
+      "Artículo 70. Reingreso al servicio activo desde la situ"
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title12",
+      "art-80",
+      "Artículo 80. Evaluación y control de las condiciones ps"
+    ],
+    [
+      "BOE-A-2006-7319",
+      "title3",
+      "art-10",
+      "Artículo 10. Finalización y resolución del compromiso d"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales de las personas aspir"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-9",
+      "Artículo 9. Cumplimiento de los requisitos y méritos du"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title6",
+      "art-30",
+      "Artículo 30. Cumplimiento de los requisitos y méritos d"
     ]
   ],
   "psiquiatrico": [
@@ -2713,6 +2875,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-decimonoveno",
       "Artículo decimonoveno."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-20",
+      "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title4",
+      "art-28",
+      "Artículo 28. Efectividad de las obligaciones legales."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-45",
+      "Artículo 45. Control de alcoholemia y drogas."
     ]
   ],
   "psicologicas": [
@@ -2793,6 +2973,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-101",
       "Artículo 101. Insuficiencia temporal de condiciones psi"
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos de selección."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-tercero-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo tercero. Modificación de la Instrucción técnic"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo quinto. Modificación de la Instrucción técnica"
     ]
   ],
   "psicopedagogia": [
@@ -2801,6 +2999,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-168",
       "Artículo 168. Condiciones."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ],
   "psicomotriz": [
@@ -2889,6 +3093,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-61",
       "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-41",
+      "Artículo 41. Composición del departamento de orientació"
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-43",
+      "Artículo 43. Designación del jefe del departamento de o"
     ]
   ],
   "psicofarmacos": [
@@ -3231,6 +3453,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones del departamento de orientación."
     ]
   ],
   "psico": [
@@ -3247,6 +3475,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ]
+  ],
+  "psicometrico": [
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-27",
+      "Artículo 27. Proceso de selección."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title3",
+      "art-7",
+      "Artículo 7. Pruebas."
+    ]
+  ],
+  "psicotecnica": [
+    [
+      "BOE-A-2015-8468",
+      "title9",
+      "art-43",
+      "Artículo 43. Antigüedad selectiva."
+    ]
+  ],
+  "psicopatologia": [
+    [
+      "BOE-A-2013-7708",
+      "title1",
+      "art-6",
+      "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
     ]
   ]
 };

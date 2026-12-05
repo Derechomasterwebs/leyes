@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title8",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1995-4152",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "yacentes": [

@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title6",
+      "art-36",
+      "Artículo 36. Actuaciones subvencionables."
     ]
   ],
   "ilicitas": [
@@ -839,6 +845,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Ordenación del Juego."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title6",
+      "art-11",
+      "Artículo 11. Plan nacional de control de la legalidad d"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title3",
+      "art-8",
+      "Artículo 8. De los voluntarios."
     ]
   ],
   "ilegibilidad": [
@@ -1577,6 +1595,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title4",
+      "art-9",
+      "Artículo 9. Deberes."
     ]
   ],
   "ilegalidad": [
@@ -1849,6 +1873,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-61",
       "Artículo 61. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-13437",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y colaboración entre las admini"
     ]
   ],
   "ilicitos": [
@@ -2055,6 +2091,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-224",
       "Artículo 224."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías de cumplimiento de las sanciones"
     ]
   ],
   "ilustrisima": [
@@ -2989,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-6",
       "Artículo 6. Asistencia sanitaria en centros, servicios "
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title7",
+      "art-60",
+      "Artículo 60. Requisitos de los edificios objeto de las "
     ]
   ],
   "ilegales": [
@@ -3747,6 +3795,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-29",
       "Artículo 29. Licencia Global de Transferencia de Compon"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias."
     ]
   ],
   "iluminadores": [

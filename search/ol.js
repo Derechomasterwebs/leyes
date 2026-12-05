@@ -671,6 +671,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-1110",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las setas comercializadas."
     ]
   ],
   "olimpica": [
@@ -799,6 +805,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title23",
       "art-617",
       "Artículo 617."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oleoducto": [
@@ -1283,6 +1295,46 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos técnicos."
+    ]
+  ],
+  "ola": [
+    [
+      "BOE-A-2024-12861",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificado."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-8",
+      "Artículo 8. Alturas significativas de ola."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-9",
+      "Artículo 9. Zonas marítimas."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title3",
+      "art-10",
+      "Artículo 10. Determinación de la altura significativa d"
+    ]
+  ],
+  "oleohidraulica": [
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
     ]
   ]
 };

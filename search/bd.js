@@ -126,5 +126,13 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "art-13",
       "Artículo 13. Presentación de solicitudes de ayuda."
     ]
+  ],
+  "bdgp": [
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos."
+    ]
   ]
 };

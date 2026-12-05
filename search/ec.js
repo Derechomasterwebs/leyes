@@ -7551,6 +7551,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-44-bis",
       "Artículo 44 bis. Composición de la Junta de explotación"
+    ],
+    [
+      "BOE-A-2015-11072",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbitos de actuación del voluntariado."
     ]
   ],
   "economias": [
@@ -9379,6 +9385,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title25",
       "art-746",
       "Artículo 746."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "economato": [
@@ -9425,6 +9437,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías por designación."
     ]
   ],
   "ecodiseno": [

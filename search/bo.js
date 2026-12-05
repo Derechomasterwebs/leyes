@@ -3527,6 +3527,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-27",
       "Artículo 27. Adquisición y enajenación de valores mobil"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-39",
+      "Artículo 39. Cuantía de la ayuda."
     ]
   ],
   "boletines": [
@@ -6045,6 +6051,114 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Bono Alquiler Joven y régimen ju"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial de aplicación del Bono A"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación objeto de subvención."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos que han de reunir las personas b"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y complementariedad del Bon"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-12",
+      "Artículo 12. Plazo de concesión del Bono Alquiler Joven"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-13",
+      "Artículo 13. Acceso a la ayuda del Bono Alquiler Joven."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-14",
+      "Artículo 14. Procedimiento de concesión del Bono Alquil"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-15",
+      "Artículo 15. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación por parte de la persona bene"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-23",
+      "Artículo 23. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-55",
+      "Artículo 55. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title2",
+      "art-56",
+      "Artículo 56. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-133",
+      "Artículo 133. Órganos competentes para el seguimiento d"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-134",
+      "Artículo 134. Control e información del Bono Alquiler J"
+    ],
+    [
+      "BOE-A-2022-802",
+      "title3",
+      "art-135",
+      "Artículo 135. Evaluación del Bono Alquiler Joven y del "
     ]
   ],
   "botanicos": [
@@ -7101,6 +7215,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-8",
+      "Artículo 8. Presentación de ofertas de venta de energía"
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicación del resultado de la casación "
     ]
   ],
   "bonald": [
@@ -7257,6 +7383,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "bonificada": [
@@ -7537,6 +7669,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-14-bis",
       "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title5",
+      "art-40",
+      "Artículo 40. Reuniones previas."
+    ],
+    [
+      "BOE-A-2010-3904",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones del Coordinador de Seguridad en "
     ]
   ],
   "borde": [
@@ -7951,6 +8095,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
+      "Artículo undécimo. Modificación del Reglamento de insta"
     ]
   ],
   "bonificadas": [
@@ -10565,6 +10715,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ]
+  ],
+  "bots": [
+    [
+      "BOE-A-2025-26698",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención personalizada."
     ]
   ]
 };

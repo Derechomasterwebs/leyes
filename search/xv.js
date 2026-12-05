@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title4",
       "art-10",
       "Artículo 10. Número de homologación."
+    ],
+    [
+      "BOE-A-2024-12861",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios de temporada y otros servicios de"
     ]
   ],
   "xvi": [

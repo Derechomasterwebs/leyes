@@ -1455,6 +1455,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulación e inscripción."
+    ],
+    [
+      "BOE-A-1996-3834",
+      "title8",
+      "art-75",
+      "Artículo 75. Funciones de la junta de delegados."
     ]
   ],
   "oidos": [
@@ -1949,6 +1955,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-17105",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación y calificación del grado de disc"
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title8",
+      "art-44",
+      "Artículo 44. Planes de estudios."
     ]
   ],
   "oidas": [
@@ -2821,6 +2845,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-73",
       "Artículo 73. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-1962-24365",
+      "title2",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos."
     ]
   ],
   "oiran": [
@@ -2979,6 +3009,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-duodecimo-modificacion-de-la-ley-1-1996-de-10-de-en",
       "Artículo duodécimo. Modificación de la Ley 1/1996, de 1"
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "oiv": [

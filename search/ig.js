@@ -3929,6 +3929,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-24",
+      "Artículo 24. Propuesta de actuación."
     ]
   ],
   "igualitario": [
@@ -4287,6 +4293,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1981-16216",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "ignorancia": [
@@ -4947,6 +4959,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
     ]
   ],
   "igd": [
@@ -5547,6 +5565,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-52",
       "Artículo 52. Convocatoria extraordinaria para la integr"
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocalías de carácter nato."
     ]
   ],
   "igualarlo": [
@@ -5561,6 +5585,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-58",
       "Artículo 58. Progresión horizontal."
+    ]
+  ],
+  "igualara": [
+    [
+      "BOE-A-2015-11427",
+      "title6",
+      "art-36",
+      "Artículo 36. Subasta presencial."
     ]
   ]
 };

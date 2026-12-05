@@ -655,6 +655,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2018-3358",
+      "title9",
+      "art-61",
+      "Artículo 61. Incremento de cuantía de la ayuda para jóv"
     ]
   ],
   "otorgado": [
@@ -10539,6 +10563,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1997-27817",
+      "title7",
+      "art-34",
+      "Artículo 34. Intercambios de energía."
+    ],
+    [
+      "BOE-A-1980-11021",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "otorgarlos": [
@@ -11227,6 +11263,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2016-4444",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de vigilancia de mercado en "
     ]
   ],
   "otorgable": [

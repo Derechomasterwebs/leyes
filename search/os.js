@@ -3461,6 +3461,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title9",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title11",
+      "art-66",
+      "Artículo 66. Situación de segunda actividad."
+    ],
+    [
+      "BOE-A-2008-18413",
+      "title2",
+      "art-9",
+      "Artículo 9"
+    ],
+    [
+      "BOE-A-2015-12889",
+      "title5",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
     ]
   ],
   "oscilaciones": [
@@ -3759,6 +3777,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title13",
+      "art-87",
+      "Artículo 87. Funcionarios jubilados."
     ]
   ],
   "ostentada": [
@@ -4681,6 +4705,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title6",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-9837",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de bien de interés general."
+    ],
+    [
+      "BOE-A-2021-6879",
+      "title1",
+      "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-6",
+      "Artículo 6. Subdirecciones Generales."
     ]
   ],
   "ostentan": [
@@ -5291,6 +5351,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-35",
       "Artículo 35. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2009-13929",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías por elección."
+    ],
+    [
+      "BOE-A-1988-12909",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-11427",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Adjudicación de bienes producto"
     ]
   ],
   "ostentaria": [
@@ -5593,6 +5671,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-35",
       "Artículo 35. Sistemas de selección para ingreso en los "
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title7",
+      "art-28",
+      "Artículo 28. Tribunales."
+    ],
+    [
+      "BOE-A-2021-7352",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios generales."
+    ],
+    [
+      "BOE-A-2022-16582",
+      "title2",
+      "art-4",
+      "Artículo 4. Tribunales calificadores."
     ]
   ],
   "ostentaban": [
@@ -5975,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-8468",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos individuales."
     ]
   ],
   "osce": [

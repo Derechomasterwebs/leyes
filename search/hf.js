@@ -155,6 +155,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title3",
       "art-11",
       "Artículo 11. Reducción en 2024 del rendimiento neto cal"
+    ],
+    [
+      "BOE-A-2021-16233",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas del Plan."
     ]
   ]
 };
