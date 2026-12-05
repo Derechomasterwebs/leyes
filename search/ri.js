@@ -3403,6 +3403,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title33",
       "art-533",
       "Artículo 533."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-56",
+      "Artículo 56. Derechos de los menores internados."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "ritmo": [
@@ -5799,6 +5817,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-56",
       "Artículo 56. Control interno de la gestión económico-fi"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-53",
+      "Artículo 53. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "riego": [
@@ -6671,6 +6701,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "rinde": [
@@ -7783,6 +7819,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "riadas": [
@@ -8875,6 +8929,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-26",
       "Artículo 26. Previsiones contractuales y responsabilida"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "rigido": [
@@ -9151,6 +9211,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "ritmos": [
@@ -9195,6 +9267,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Áreas de conocimiento."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "rindan": [
@@ -9489,6 +9567,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-14",
+      "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "rinda": [
@@ -9617,6 +9707,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-35",
+      "Artículo 35. Asistentes y no publicidad de la audiencia"
     ]
   ],
   "rina": [
@@ -10133,6 +10229,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-121",
       "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title3",
+      "art-17",
+      "Artículo 17. Ingredientes facultativos de los derivados"
     ]
   ],
   "riquezas": [
@@ -11019,6 +11121,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title11",
       "art-154",
       "Artículo 154."
+    ]
+  ],
+  "ribereno": [
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

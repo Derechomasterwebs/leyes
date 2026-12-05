@@ -9789,6 +9789,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-20",
       "Artículo 20. Estatutos."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramitación, resolución y recurso."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-35",
+      "Artículo 35. Financiación."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas extraordinarias aplicables a las pe"
     ]
   ],
   "votacion": [
@@ -11269,6 +11287,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los mutualistas."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-35",
+      "Artículo 35. Funcionamiento del Consejo."
     ]
   ],
   "voten": [
@@ -12075,6 +12099,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "votada": [
@@ -12191,6 +12221,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "voluntariado": [
@@ -12781,6 +12817,66 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-24",
       "Artículo 24. Acreditación y reconocimiento de las actua"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintiseis-retribuciones-del-voluntariado-especial-",
+      "Artículo veintiséis. Retribuciones del Voluntariado Esp"
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del pleno."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del pleno."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funciones de la comisión perm"
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-5",
+      "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "vocalias": [
@@ -14025,6 +14121,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-81",
       "Artículo 81. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-6",
+      "Artículo 6. En relación con los riesgos extraordinarios"
     ]
   ],
   "voluntariedad": [
@@ -14295,6 +14397,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
     ]
   ],
   "volvera": [
@@ -14465,6 +14585,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title20",
       "art-448",
       "Artículo 448."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-38",
+      "Artículo 38. Citaciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-143",
+      "Artículo 143. Efectos de la admisión."
     ]
   ],
   "voluntarios": [
@@ -15241,6 +15373,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-5",
+      "Artículo 5. Exenciones y bonificaciones."
     ]
   ],
   "volante": [
@@ -17035,6 +17179,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Pactos sobre actividades promocionales"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "volatilidad": [
@@ -17379,6 +17529,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-10",
+      "Artículo 10. Prácticas permitidas en las diferentes cat"
     ]
   ],
   "vocalia": [
@@ -17703,6 +17877,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-51",
+      "Artículo 51. Sustitución de las medidas."
     ]
   ],
   "vocacional": [
@@ -17729,6 +17909,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-19",
       "Artículo 19. Apoyo al estudiantado."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "volatiles": [
@@ -17785,6 +17971,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "voltio": [
@@ -17893,6 +18085,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramitación, resolución y recurso."
     ]
   ],
   "volviesen": [
@@ -17963,6 +18161,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-98",
       "Artículo 98. Causas de extinción."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-47",
+      "Artículo 47. Refundición de medidas impuestas."
     ]
   ],
   "volanta": [
@@ -18247,6 +18451,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-12",
+      "Artículo 12. Características de los productos terminado"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ],
   "volumetria": [

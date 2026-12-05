@@ -5745,6 +5745,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-3",
       "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "muscular": [
@@ -8989,6 +8995,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-332",
       "Artículo 332."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "muestreo": [
@@ -9809,6 +9827,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-50",
       "Artículo 50. Tipología de derechos preferentes."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "multidisciplinar": [
@@ -10301,6 +10325,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-31",
       "Artículo 31. Precintado de semillas y plantas de vivero"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "multidisciplinares": [
@@ -10429,6 +10459,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-18",
+      "Artículo 18. La Dirección de Seguridad y Planificación."
     ]
   ],
   "mundial": [
@@ -11151,6 +11187,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "musicales": [
@@ -14129,6 +14171,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-121",
       "Artículo 121. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-28",
+      "Artículo 28. Derecho a percepción del bono social por p"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-33",
+      "Artículo 33. Subsidio de desempleo excepcional por fin "
     ]
   ],
   "multiple": [
@@ -14593,6 +14659,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-128",
       "Artículo 128. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas extraordinarias aplicables a las pe"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "muerte": [
@@ -18995,6 +19073,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-30",
       "Artículo 30. Recursos financieros."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-6",
+      "Artículo 6. Bases, tipos de gravamen y cuotas. Cuantía "
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title4",
+      "art-18",
+      "Artículo 18. Exenciones y bonificaciones."
     ]
   ],
   "multimodal": [
@@ -22301,6 +22391,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y clases de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title2",
+      "art-5",
+      "Artículo 5. Coordinación."
     ]
   ],
   "mutua": [
@@ -23907,6 +24021,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Enseñanzas de bachillerato, enseñanzas pro"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "multilateralidad": [
@@ -24391,6 +24553,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "multiplex": [
@@ -24641,6 +24815,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-133",
       "Artículo 133. Subsidio por defunción."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-seis-cuota-tributaria",
+      "Artículo setenta y seis. Cuota tributaria."
     ]
   ],
   "mutual": [
@@ -26059,6 +26245,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
     ]
   ],
   "multiplo": [
@@ -26213,6 +26405,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "murales": [
@@ -26577,6 +26775,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-61",
       "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-11",
+      "Artículo 11. Peso neto escurrido mínimo."
     ]
   ],
   "mutilacion": [
@@ -26843,6 +27059,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-41",
       "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-tres-recompensas-cruces-y-medallas",
+      "Artículo treinta y tres. Recompensas, cruces y medallas"
     ]
   ],
   "mutualismo": [
@@ -27959,6 +28181,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-20",
       "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ciento-dos-fondo-de-compensacion-interterritorial",
+      "Artículo ciento dos. Fondo de Compensación Interterrito"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
     ]
   ],
   "musical": [
@@ -28129,6 +28363,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "municipalizacion": [
@@ -31243,6 +31489,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Orden ETU/943/2017, de 6"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
+      "Artículo ochenta y siete. Participación de los Municipi"
     ]
   ],
   "multigrupo": [
@@ -31363,6 +31621,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mutualizacion": [
@@ -31487,6 +31751,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-11",
+      "Artículo 11. Peso neto escurrido mínimo."
     ]
   ],
   "mutagenicas": [
@@ -31545,6 +31815,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "muelle": [
@@ -32089,6 +32365,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
     ]
   ],
   "multiplicados": [
@@ -32141,6 +32423,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-94",
       "Artículo 94. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "museo": [
@@ -33135,6 +33423,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-72",
       "Artículo 72. Guías de abonados y servicios de informaci"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "multidimensionales": [
@@ -33697,6 +33991,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Registro de establecimientos de productos r"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-24",
+      "Artículo 24. Conformidad de los servicios."
     ]
   ],
   "mutandis": [
@@ -33999,6 +34299,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Registro de establecimientos de productos r"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-24",
+      "Artículo 24. Conformidad de los servicios."
     ]
   ],
   "muestrear": [
@@ -34057,6 +34363,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-288",
       "Artículo 288."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
     ]
   ],
   "multidivisa": [
@@ -34293,6 +34605,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-77",
       "Artículo 77. Reservas."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "multimodales": [
@@ -34671,6 +34995,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Información y documentación sobre entidade"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Impuesto Complementario."
     ]
   ],
   "multiplicadas": [
@@ -34947,6 +35277,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
     ]
   ],
   "muestreos": [
@@ -35009,6 +35345,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "mudas": [
@@ -36915,6 +37257,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "multiplica": [
@@ -37089,6 +37437,98 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-10",
       "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
+    ]
+  ],
+  "munecos": [
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ]
+  ],
+  "munecas": [
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas de vigilancia y seguridad."
+    ]
+  ],
+  "muleta": [
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ]
+  ],
+  "mulilleros": [
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ]
+  ],
+  "multicereal": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "musculares": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-6",
+      "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
+    ]
+  ],
+  "muschata": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ]
 };

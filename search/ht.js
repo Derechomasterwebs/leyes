@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
     ]
   ],
   "http": [
@@ -345,6 +351,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title6",
       "art-54",
       "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-17",
+      "Artículo 17. De los informes sobre accidentes e inciden"
     ]
   ],
   "htm": [

@@ -16627,6 +16627,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "eliminar": [
@@ -18937,6 +18949,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-76",
       "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "elaborada": [
@@ -19485,6 +19509,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-24",
+      "Artículo 24. Intercambio de información."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-32",
+      "Artículo 32. Ordenación de los puestos de trabajo."
     ]
   ],
   "electronicas": [
@@ -22179,6 +22227,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-33",
       "Artículo 33. Junta general."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "elegido": [
@@ -24417,6 +24477,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-29",
       "Artículo 29. Concepto y enumeración de la provisiones t"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title7",
+      "art-18",
+      "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "elegir": [
@@ -25639,6 +25729,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "elegiran": [
@@ -27097,6 +27199,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-5",
+      "Artículo 5. Procesos básicos de elaboración."
     ]
   ],
   "electoral": [
@@ -28841,6 +28949,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
     ]
   ],
   "elecciones": [
@@ -30621,6 +30735,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los mutualistas."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
     ]
   ],
   "elector": [
@@ -31488,6 +31608,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-1994-10830",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de las Salas de lo Contencios"
+    ],
+    [
+      "BOE-A-1998-16718",
       "title1",
       "art-12",
       "Artículo 12."
@@ -32369,6 +32501,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2021-9560",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para la presentación, tramita"
     ]
   ],
   "eleve": [
@@ -32581,6 +32737,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-2",
+      "Artículo 2. Formalización en escritura pública de la ex"
     ]
   ],
   "eluda": [
@@ -32901,6 +33075,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte."
     ]
   ],
   "elevada": [
@@ -33599,6 +33779,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "elegira": [
@@ -34069,6 +34261,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-15",
+      "Artículo 15. Los comités de apoyo a las direcciones."
     ]
   ],
   "els": [
@@ -35525,6 +35735,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de inclusión de productos ortopro"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-16",
+      "Artículo 16. Informe del Organismo Autónomo Organismo E"
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-37",
+      "Artículo 37. Direcciones de investigación técnica."
     ]
   ],
   "eleven": [
@@ -35647,6 +35875,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Protectorado del Estado."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
     ]
   ],
   "elegible": [
@@ -36359,6 +36593,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-19",
+      "Artículo 19. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "elevado": [
@@ -37867,6 +38113,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "elaborarlo": [
@@ -38047,6 +38299,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-20",
       "Artículo 20. Implantación de las enseñanzas elementales"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "electrica": [
@@ -39713,6 +39971,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-30",
       "Artículo 30. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "electromagneticos": [
@@ -40635,6 +40899,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-19",
       "Artículo 19. Adopción de medidas para asegurar el cumpl"
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-4",
+      "Artículo 4. Supuestos en los que procede el reconocimie"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de las solicitudes y presentació"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-21",
+      "Artículo 21. Resolución."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "elevando": [
@@ -40775,6 +41087,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-25",
       "Artículo 25. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "electas": [
@@ -40995,6 +41319,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramitación, resolución y recurso."
     ]
   ],
   "eliminatorias": [
@@ -43757,6 +44087,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-39",
+      "Artículo 39. Elusión fiscal mediante sociedades."
     ]
   ],
   "elevadas": [
@@ -44073,6 +44409,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-40",
       "Artículo 40. Destrucción de bienes."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-9",
+      "Artículo 9. Revisión y modificación o supresión de los "
     ]
   ],
   "elevandose": [
@@ -44515,6 +44857,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Facultades de los Presidentes del Pleno y "
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "elevarla": [
@@ -44553,6 +44901,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "elevarlas": [
@@ -44603,6 +44957,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-12",
       "Artículo 12. La Dirección."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-14",
+      "Artículo 14. La Dirección."
     ]
   ],
   "electrificado": [
@@ -44729,6 +45089,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Procesos de selección."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas en los mostos de manza"
     ]
   ],
   "eliminado": [
@@ -44827,6 +45193,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Ascenso a Cabo."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
     ]
   ],
   "elor": [
@@ -44887,6 +45259,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-78",
       "Artículo 78. Modificación de la Tasa por autorización y"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "elemental": [
@@ -44943,6 +45321,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Enseñanzas de Música, de Educación Física y"
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "electromecanicos": [
@@ -45125,6 +45539,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido mínimo de las bases."
     ]
   ],
   "elaborandose": [
@@ -45403,6 +45823,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-tres-tasas",
+      "Artículo ochenta y tres. Tasas."
     ]
   ],
   "electromagneticas": [
@@ -45653,6 +46079,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "electromovilidad": [
@@ -46275,6 +46707,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-56",
       "Artículo 56. Cobertura consolidada de provisiones técni"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Impuesto Complementario."
     ]
   ],
   "elaboradoras": [
@@ -46491,6 +46935,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-18",
       "Artículo 18. Baja de personas Académicas de Número o El"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
     ]
   ],
   "elche": [
@@ -46753,6 +47209,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
     ]
   ],
   "eligio": [
@@ -47063,6 +47531,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-71",
       "Artículo 71. Tipo de gravamen del Impuesto."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-ocho-porcentaje-de-participacion-de-las-p",
+      "Artículo ochenta y ocho. Porcentaje de participación de"
     ]
   ],
   "elevador": [
@@ -47523,6 +47997,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title20",
       "art-346",
       "Artículo 346."
+    ]
+  ],
+  "electricistas": [
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
     ]
   ]
 };

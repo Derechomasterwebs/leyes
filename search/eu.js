@@ -4603,6 +4603,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-20",
+      "Artículo 20. Base de datos europea sobre accidentes e i"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-15",
+      "Artículo 15. Métodos analíticos."
     ]
   ],
   "eutanasia": [
@@ -5177,6 +5189,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-33",
       "Artículo 33. Tipo de interés aplicable para el cálculo "
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-6",
+      "Artículo 6. Bases, tipos de gravamen y cuotas. Cuantía "
     ]
   ],
   "europa": [
@@ -5671,6 +5689,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones temporales relativas a los gasod"
     ]
   ],
   "euromediterranea": [
@@ -6215,6 +6239,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eusko": [
@@ -6369,6 +6399,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-33",
       "Artículo 33. Tipo de interés aplicable para el cálculo "
+    ]
+  ],
+  "euspa": [
+    [
+      "BOE-A-2023-6082",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias."
     ]
   ]
 };

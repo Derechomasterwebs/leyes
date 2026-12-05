@@ -1373,6 +1373,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas en el ámbito de la formación profes"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-21",
+      "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "duelo": [
@@ -2103,6 +2115,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-35",
       "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title6",
+      "art-40",
+      "Artículo 40. Suspensión de la ejecución del fallo."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación automática de la moratoria de la"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-32",
+      "Artículo 32. Nombramiento y mandato de la persona que o"
     ]
   ],
   "duplicacion": [
@@ -2401,6 +2443,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "duplicidades": [
@@ -3427,6 +3493,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Seguro privado."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "durara": [
@@ -4235,6 +4313,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-17",
       "Artículo 17. Recepción de informaciones."
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title3",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "duplicados": [
@@ -6617,6 +6701,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-117",
       "Artículo 117. Formalización del acta de inspección."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "duodecimo": [
@@ -7109,6 +7205,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-76",
       "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
+      "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "duplicadas": [
@@ -7665,6 +7785,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "duchas": [
@@ -8077,6 +8233,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-106",
+      "Artículo 106. Solicitud y tramitación."
     ]
   ],
   "duplicaran": [
@@ -8525,6 +8687,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title21",
       "art-520",
       "Artículo 520."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
     ]
   ],
   "dura": [
@@ -8587,6 +8755,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-59",
       "Artículo 59. Medidas de gestión de residuos."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
     ]
   ],
   "durabilidad": [
@@ -9127,6 +9301,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-31",
       "Artículo 31. Duración."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-8",
+      "Artículo 8. Principio acusatorio."
     ]
   ],
   "dulces": [
@@ -9165,6 +9345,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "duelas": [
@@ -9439,6 +9625,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-116",
       "Artículo 116. Modo de desempeñarlas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-80",
+      "Artículo 80. Resolución."
     ]
   ],
   "duplica": [
@@ -9623,6 +9815,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ]
+  ],
+  "dulcis": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

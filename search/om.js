@@ -1967,6 +1967,42 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-113",
       "Art. 113. Emergencias."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-16",
+      "Artículo 16. Colaboración con terceros países con inter"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-21",
+      "Artículo 21. Trato justo de la tripulación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico de la investigación técnic"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
     ]
   ],
   "omitidos": [
@@ -2053,6 +2089,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title21",
       "art-506",
       "Artículo 506."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "omitir": [
@@ -2519,6 +2561,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "omitida": [
@@ -2931,6 +2979,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "oms": [
@@ -3077,6 +3131,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-24",
+      "Artículo 24. Mención “natural” en el etiquetado de los "
     ]
   ],
   "omitidas": [
@@ -3219,6 +3285,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title18",
       "art-195",
       "Artículo 195."
+    ]
+  ],
+  "omel": [
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ]
 };

@@ -201,6 +201,12 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title14",
       "art-161",
       "Artículo 161. Anualidades."
+    ],
+    [
+      "BOE-A-2019-4668",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/1994, de 1 de jun"
     ]
   ],
   "cpll": [

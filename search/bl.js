@@ -427,6 +427,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-22",
+      "Artículo 22. Reglas para el uso de las designaciones de"
     ]
   ],
   "blanqueo": [
@@ -1607,6 +1637,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-22",
       "Artículo 22. Objeto y finalidad de las ayudas."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "bloqueada": [
@@ -1761,6 +1809,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ],
   "bloqueo": [
@@ -2087,6 +2159,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-32",
       "Artículo 32. Tratamiento de datos personales en el Sist"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "bloque": [
@@ -3151,6 +3229,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-28",
       "Artículo 28. Determinaciones en relación con la realiza"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "blancas": [
@@ -3191,6 +3275,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "blancos": [
@@ -3509,6 +3599,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de la discapacidad."
+    ]
+  ],
+  "blanda": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "blanquet": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ]
+  ],
+  "bloc": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ]
 };

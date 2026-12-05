@@ -325,6 +325,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-siete-requisitos-para-la-determinacion-o-",
+      "Artículo treinta y siete. Requisitos para la determinac"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-31",
+      "Artículo 31. Apertura de la fase de audiencia."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-35",
+      "Artículo 35. Asistentes y no publicidad de la audiencia"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-ter",
+      "Artículo 127 ter."
     ]
   ],
   "evaluacion": [
@@ -5467,6 +5521,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-72",
       "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cincuenta-y-dos-modificaciones-del-texto-refundido-",
+      "Artículo cincuenta y dos. Modificaciones del texto refu"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-5",
+      "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-35",
+      "Artículo 35. Funcionamiento del Consejo."
     ]
   ],
   "eventos": [
@@ -8355,6 +8439,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Gestión de marcas."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-39",
+      "Artículo 39. Tramitación."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-19",
+      "Artículo 19. La Dirección de Programas e Industria."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "eventuales": [
@@ -11647,6 +11773,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "evaluaran": [
@@ -13255,6 +13393,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "evaluada": [
@@ -14071,6 +14215,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-6",
       "Artículo 6. Modificación de la Ley 9/2014, de 9 de mayo"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-24",
+      "Artículo 24. Secreto del expediente."
     ]
   ],
   "evaluadas": [
@@ -14525,6 +14675,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "evacuados": [
@@ -15005,6 +15161,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "articulo-ciento-trece",
       "Artículo ciento trece."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-4",
+      "Artículo 4. Accidentes e incidentes ferroviarios."
     ]
   ],
   "evaporada": [
@@ -15609,6 +15789,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-26",
       "Artículo 26. Declaración definitiva de no aptitud para "
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "evitarla": [
@@ -16097,6 +16283,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13. Estatutos de las organizaciones."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "evitarse": [
@@ -17203,6 +17401,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "evolucionar": [
@@ -17465,6 +17669,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "evacuen": [
@@ -18387,6 +18597,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title20",
       "art-384",
       "Artículo 384."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-37",
+      "Artículo 37. Direcciones de investigación técnica."
     ]
   ],
   "evitados": [
@@ -18637,6 +18853,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-49",
       "Artículo 49. Competencias de los departamentos didáctic"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de los prestadores de servici"
     ]
   ],
   "evaluadoras": [
@@ -18981,6 +19203,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Gestión de marcas."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-18",
+      "Artículo 18. Declaración UE de conformidad de los produ"
     ]
   ],
   "eventualidad": [
@@ -20375,6 +20603,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-50",
+      "Artículo 50. Quebrantamiento de la ejecución."
     ]
   ],
   "evacuandose": [
@@ -20391,6 +20625,22 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title22",
       "art-544-ter",
       "Artículo 544 ter."
+    ]
+  ],
+  "evolucione": [
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-51",
+      "Artículo 51. Sustitución de las medidas."
+    ]
+  ],
+  "evoluciona": [
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-51",
+      "Artículo 51. Sustitución de las medidas."
     ]
   ]
 };

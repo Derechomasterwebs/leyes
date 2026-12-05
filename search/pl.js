@@ -9615,6 +9615,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
     ]
   ],
   "planeamiento": [
@@ -15837,6 +15849,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "planteadas": [
@@ -16355,6 +16373,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funciones de la comisión perm"
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-11",
+      "Artículo 11. Informe final."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "plurianuales": [
@@ -17029,6 +17083,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-88",
       "Art. 88."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Servicios e Inspecció"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-13",
+      "Artículo 13. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "plantillas": [
@@ -17863,6 +17941,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "planteados": [
@@ -18033,6 +18117,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "plantearse": [
@@ -18341,6 +18437,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15-2",
       "Artículo 15. bis. Agente gestor de las operaciones con "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-26",
+      "Artículo 26. Resolución de conflictos."
     ]
   ],
   "planteamiento": [
@@ -18745,6 +18853,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-120",
       "Artículo 120. Junta Consultiva de Seguros."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-ter",
+      "Artículo 122 ter. Procedimiento de autorización judicia"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "planteada": [
@@ -19035,6 +19161,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-2",
       "Artículo 2. Seguro privado."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "pluralidad": [
@@ -19733,6 +19871,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-28",
       "Artículo 28. Valoración catastral de bienes inmuebles u"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-11",
+      "Artículo 11. Pluralidad de infracciones."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de aplicación de medidas en "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "plantear": [
@@ -20347,6 +20533,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de reembolso del pago de la "
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-44",
+      "Artículo 44. Competencia judicial."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-46-bis",
+      "Artículo 46 bis. Coordinación de competencias inspector"
     ]
   ],
   "pluriprovinciales": [
@@ -20549,6 +20777,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-50",
       "Artículo 50. Objeto del programa."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-18",
+      "Artículo 18. Celebración de la comparecencia."
     ]
   ],
   "plenitud": [
@@ -21195,6 +21429,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-119",
       "Artículo 119. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
     ]
   ],
   "plenas": [
@@ -21395,6 +21641,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-9",
+      "Artículo 9. Comité Consultivo y Comisiones Asesoras."
     ]
   ],
   "pluralismo": [
@@ -21661,6 +21913,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "plen": [
@@ -24029,6 +24287,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-64",
+      "Artículo 64. Tramitación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "plurales": [
@@ -24339,6 +24639,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-bis",
+      "Artículo 87 bis."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-46-bis",
+      "Artículo 46 bis. Coordinación de competencias inspector"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "planos": [
@@ -26517,6 +26835,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-25",
       "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
     ]
   ],
   "plaguicidas": [
@@ -26711,6 +27053,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
     ]
   ],
   "plantacion": [
@@ -29453,6 +29801,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-19",
       "Artículo 19. Enseñanzas de grado superior de formación "
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "platicas": [
@@ -30009,6 +30381,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "articulo-veintitres",
       "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-20",
+      "Artículo 20. Reglas y condiciones para la colocación de"
     ]
   ],
   "pleito": [
@@ -30461,6 +30839,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title38",
       "art-786",
       "Artículo 786."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-139",
+      "Artículo 139. Procedencia de la conciliación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "plano": [
@@ -31111,6 +31555,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-27",
       "Artículo 27. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-139",
+      "Artículo 139. Procedencia de la conciliación."
     ]
   ],
   "planificara": [
@@ -31221,6 +31671,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "plenario": [
@@ -31277,6 +31733,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
     ]
   ],
   "plural": [
@@ -32147,6 +32609,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Decisión conjunta sobre el plan de resoluc"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Impuesto Complementario."
     ]
   ],
   "planificadas": [
@@ -32763,6 +33231,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "plato": [
@@ -33093,6 +33567,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "plantar": [
@@ -33349,6 +33829,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "plurilingues": [
@@ -33357,6 +33843,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-86",
       "Artículo 86. Igualdad en la aplicación de las normas de"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "plateadas": [
@@ -33685,6 +34177,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
     ]
   ],
   "plurilateral": [
@@ -34045,6 +34543,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
       "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "planteando": [
@@ -34059,6 +34563,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-47",
       "Artículo 47. Requisitos de notificación y consulta en l"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "pliegue": [
@@ -34567,6 +35077,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-111",
       "Artículo 111. Publicidad."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación excepcional y transitoria de l"
     ]
   ],
   "platica": [
@@ -35119,6 +35635,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-31",
+      "Artículo 31. Régimen de personal."
     ]
   ],
   "placards": [
@@ -35701,6 +36223,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-afecciones-al-territorio-e-infor",
       "Artículo cincuenta y cuatro. Afecciones al territorio e"
+    ]
+  ],
+  "plantearen": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General Técnica."
+    ]
+  ],
+  "platform": [
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-20",
+      "Artículo 20. Base de datos europea sobre accidentes e i"
+    ]
+  ],
+  "platyrhynchos": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ]
 };

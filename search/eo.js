@@ -202,5 +202,13 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "art-9",
       "Artículo 9. Contenido del registro."
     ]
+  ],
+  "eosina": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
   ]
 };

@@ -357,6 +357,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "ilegal": [
@@ -989,6 +1001,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintiocho-retribuciones-del-personal-al-servicio-d",
+      "Artículo veintiocho. Retribuciones del personal al serv"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General de Pesca."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
     ]
   ],
   "ilegibilidad": [
@@ -1431,6 +1467,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-14",
       "Artículo 14. Gestión de marcas."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias."
     ]
   ],
   "ilicito": [
@@ -1913,6 +1955,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title13",
       "articulo-ciento-veintidos",
       "Artículo ciento veintidós."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-20",
+      "Artículo 20. Relaciones con el Poder Judicial y el Mini"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-36",
+      "Artículo 36. Funciones de la persona que ostente la Pre"
     ]
   ],
   "ilegalidad": [
@@ -2065,6 +2125,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "ilimitada": [

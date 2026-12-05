@@ -859,6 +859,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-13",
       "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-14",
+      "Artículo 14. En relación con la liquidación de entidade"
     ]
   ],
   "llevara": [
@@ -4979,6 +4985,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-37",
       "Artículo 37. Comisión de control y seguimiento."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "llevarse": [
@@ -7283,6 +7301,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-30",
+      "Artículo 30. Remisión del expediente al Juez de Menores"
     ]
   ],
   "llevando": [
@@ -7615,6 +7639,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-18",
       "Artículo 18. Externalización de actividades."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title7",
+      "art-18",
+      "Art. 18. Etiquetado y rotulación."
     ]
   ],
   "llevan": [
@@ -8061,6 +8097,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-110",
       "Artículo 110. Control interno de las entidades asegurad"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los fabricantes."
     ]
   ],
   "llamamiento": [
@@ -8983,6 +9025,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llevadas": [
@@ -9873,6 +9921,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-37",
       "Artículo 37. Comisión de control y seguimiento."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funciones de la comisión perm"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-35",
+      "Artículo 35. Funcionamiento del Consejo."
     ]
   ],
   "llevado": [
@@ -11023,6 +11083,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-145",
       "Artículo 145. Presupuestos."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "llegasen": [
@@ -11963,6 +12035,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-115",
       "Artículo 115. Excusa, negativa o resistencia a la actua"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title6",
+      "art-39",
+      "Artículo 39. Contenido y registro de la sentencia."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-38",
+      "Artículo 38. Secretaría General."
     ]
   ],
   "llega": [
@@ -12579,6 +12663,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-19",
+      "Artículo 19. Sobreseimiento del expediente por concilia"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "llevaron": [
@@ -13751,6 +13859,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title50",
       "art-839-bis",
       "Artículo 839 bis."
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title3",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "llamamientos": [
@@ -14187,6 +14301,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-14",
       "Artículo 14. Responsabilidad de las entidades de pago r"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-8",
+      "Artículo 8. Control oficial y régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "llamados": [
@@ -14429,6 +14555,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-94",
+      "Artículo 94. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-95",
+      "Artículo 95. Resolución."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "llamando": [
@@ -14867,6 +15011,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-93",
+      "Artículo 93. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-94",
+      "Artículo 94. Competencia, legitimación y postulación."
     ]
   ],
   "llamaran": [
@@ -15177,6 +15333,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title34",
       "art-576",
       "Artículo 576."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "llevarlos": [
@@ -15227,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-112",
+      "Artículo 112. Ámbito de aplicación."
     ]
   ],
   "llenado": [
@@ -15829,6 +15997,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8",
       "Artículo 8. Agentes y gestores de la rehabilitación."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "llaves": [
@@ -16205,6 +16379,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-73",
       "Artículo 73. Petición y adopción de acuerdo sobre inter"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "llegan": [
@@ -16411,6 +16591,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-10",
       "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-dos-compensacion-de-los-beneficios-fiscal",
+      "Artículo noventa y dos. Compensación de los beneficios "
     ]
   ],
   "llego": [

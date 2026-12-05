@@ -5165,6 +5165,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-15",
       "Artículo 15. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de gestión de las aportacione"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-24",
+      "Artículo 24. Intercambio de información."
     ]
   ],
   "ultimaran": [
@@ -5509,6 +5521,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title18",
       "art-35-8",
       "Artículo 35. Criterios para la revisión y modificación "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "ultimasen": [
@@ -5549,6 +5567,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-72",
+      "Artículo 72. Medidas provisionales."
     ]
   ],
   "ultraperifericas": [
@@ -6419,6 +6443,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-10",
       "Artículo 10. Ámbitos de especial interés de la Segurida"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-35",
+      "Artículo 35. Financiación."
     ]
   ],
   "ultraperiferia": [

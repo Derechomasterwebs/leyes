@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["aw"] = {
       "art-12",
       "Artículo 12."
     ]
+  ],
+  "awareness": [
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-18",
+      "Artículo 18. La Dirección de Seguridad y Planificación."
+    ]
   ]
 };

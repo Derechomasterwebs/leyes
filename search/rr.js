@@ -16,5 +16,37 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "art-42",
       "Artículo 42. Correos y Telecomunicación. Derechos obven"
     ]
+  ],
+  "rrn": [
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
+    ]
+  ],
+  "rrre": [
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
+    ]
+  ],
+  "rrad": [
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
+    ]
+  ],
+  "rrtc": [
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
+    ]
   ]
 };

@@ -296,5 +296,13 @@ window.BOE_SEARCH_SHARDS["c1"] = {
       "art-14",
       "Artículo 14. Estructura de los ciclos inicial y final d"
     ]
+  ],
+  "c14": [
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ]
   ]
 };

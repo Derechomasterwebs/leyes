@@ -3463,6 +3463,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title17",
       "articulo-ciento-cuarenta-y-tres",
       "Artículo ciento cuarenta y tres."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-54",
+      "Artículo 54. Cargas del Estado no asumidas por la Comun"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "ejercera": [
@@ -11173,6 +11203,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "ejecutar": [
@@ -12699,6 +12741,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "ejecutiva": [
@@ -15941,6 +15995,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "ejercido": [
@@ -20049,6 +20109,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-80",
       "Artículo 80. Contenido de la gestión."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-23",
+      "Artículo 23. Actuación instructora del Ministerio Fisca"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
     ]
   ],
   "ejercitarse": [
@@ -20933,6 +21011,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-148",
+      "Artículo 148. Acción de nulidad."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-17",
+      "Artículo 17. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
     ]
   ],
   "ejercita": [
@@ -21649,6 +21745,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-51",
       "Artículo 51. Titularidad y situación de las inversiones"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-43",
+      "Artículo 43. Principio de legalidad."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-47",
+      "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-54",
+      "Artículo 54. Centros para la ejecución de las medidas p"
     ]
   ],
   "ejecutivos": [
@@ -22479,6 +22593,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title6",
+      "art-24",
+      "Artículo 24. Contenido del contrato plurianual de gesti"
     ]
   ],
   "ejercicios": [
@@ -23863,6 +23995,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-25",
       "Artículo 25. Valoración de las deudas."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-24",
+      "Artículo 24. Secreto del expediente."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-26",
+      "Artículo 26. Diligencias propuestas por las partes."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-61",
+      "Artículo 61. Reglas generales."
     ]
   ],
   "ejemplo": [
@@ -25439,6 +25589,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-117",
       "Artículo 117. Formalización del acta de inspección."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "ejercitara": [
@@ -25669,6 +25825,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de las víctimas y de las personas "
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-61",
+      "Artículo 61. Reglas generales."
     ]
   ],
   "ejecutoriedad": [
@@ -26497,6 +26665,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-56",
       "Artículo 56. Control interno de la gestión económico-fi"
+    ],
+    [
+      "BOE-A-2019-4668",
+      "title1",
+      "art-4",
+      "Artículo 4. Estabilidad y calidad en el empleo."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-17",
+      "Artículo 17. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "ejecuten": [
@@ -27159,6 +27339,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-14",
       "Artículo 14. Régimen contable, presupuestario y fiscal."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-55",
+      "Artículo 55. Principio de resocialización."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-21",
+      "Artículo 21. Informes y recomendaciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "ejecutado": [
@@ -28717,6 +28915,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-46",
       "Artículo 46. Informes anuales."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-14",
+      "Artículo 14. Mayoría de edad del condenado."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "ejecutara": [
@@ -29085,6 +29301,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-47",
+      "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-48",
+      "Artículo 48. Retribución del cargo."
     ]
   ],
   "ejecutarla": [
@@ -29681,6 +29915,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-94",
       "Artículo 94. Régimen económico y contable."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-47",
+      "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-54",
+      "Artículo 54. Centros para la ejecución de las medidas p"
     ]
   ],
   "ejecutarlas": [
@@ -30309,6 +30555,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-35",
       "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-44",
+      "Artículo 44. Competencia judicial."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "ejerciendolos": [
@@ -30793,6 +31051,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-16",
       "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-ocho-contratacion-de-personal-laboral-con",
+      "Artículo treinta y ocho. Contratación de personal labor"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-39",
+      "Artículo 39. Refinanciación de los préstamos concedidos"
     ]
   ],
   "ejercitadas": [
@@ -30957,6 +31227,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "ejercio": [
@@ -31249,6 +31525,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title46",
       "art-803-ter-h",
       "Artículo 803 ter h. Exclusividad del Ministerio Fiscal "
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-64",
+      "Artículo 64. Reglas de procedimiento."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-86",
+      "Artículo 86. Ámbito de aplicación, competencia y legiti"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-148",
+      "Artículo 148. Acción de nulidad."
     ]
   ],
   "ejerciten": [
@@ -31617,6 +31911,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-71",
       "Artículo 71. Transformación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-31",
+      "Artículo 31. Apertura de la fase de audiencia."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-35",
+      "Artículo 35. Asistentes y no publicidad de la audiencia"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-106",
+      "Artículo 106. Solicitud y tramitación."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
     ]
   ],
   "ejercerlo": [
@@ -31803,6 +32121,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title55",
       "art-988-bis",
       "Artículo 988 bis."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "ejecutorias": [
@@ -31997,6 +32321,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-105",
       "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ejercientes": [
@@ -32429,6 +32759,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title39",
       "art-790",
       "Artículo 790."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-148",
+      "Artículo 148. Acción de nulidad."
     ]
   ],
   "ejercitasen": [
@@ -32737,6 +33073,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title17",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Servicios e Inspecció"
     ]
   ],
   "ejecutoriados": [
@@ -34129,6 +34471,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title16",
       "art-245",
       "Artículo 245. Reglas para la suspensión de la ejecución"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance y efectos de las recomendaciones d"
     ]
   ],
   "ejecutores": [
@@ -34173,6 +34521,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title33",
       "art-480",
       "Artículo 480."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguimiento del estado de cumplimiento y c"
     ]
   ],
   "ejerciere": [
@@ -34235,6 +34589,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-53",
+      "Artículo 53. Competencia, legitimación y postulación."
     ]
   ],
   "ejercitables": [
@@ -34409,6 +34769,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-5",
       "Artículo 5. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-61",
+      "Artículo 61. Reglas generales."
     ]
   ],
   "ejecutoras": [
@@ -34897,6 +35263,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades y cometidos."
     ]
   ],
   "ejercieren": [
@@ -35085,6 +35457,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-27",
       "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
     ]
   ],
   "ejercito": [
@@ -35717,6 +36095,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Consecuencias de la superación de los plan"
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades y cometidos."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ejido": [
@@ -35781,6 +36183,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-9",
+      "Artículo 9. Revisión y modificación o supresión de los "
     ]
   ],
   "ejecutandose": [
@@ -35837,6 +36245,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-41",
       "Artículo 41. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-68",
+      "Artículo 68. Competencia, legitimación y postulación."
     ]
   ],
   "ejercieran": [

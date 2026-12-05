@@ -4325,6 +4325,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-30",
       "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "anclado": [
@@ -4345,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-241",
       "Artículo 241. Del servicio postal en la zona franca."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas de vigilancia y seguridad."
     ]
   ],
   "anualmente": [
@@ -7605,6 +7635,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-34",
       "Artículo 34. Junta directiva."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General Técnica."
     ]
   ],
   "anuales": [
@@ -9965,6 +10001,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Cupón precinto."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de las Salas de lo Contencios"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "anteproyecto": [
@@ -14415,6 +14469,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación de los apartados 9 y 10 de la "
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-6",
+      "Artículo 6. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-7",
+      "Artículo 7. Reducción de la edad de jubilación por apli"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-9",
+      "Artículo 9. Revisión y modificación o supresión de los "
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de las solicitudes y presentació"
     ]
   ],
   "analizar": [
@@ -16811,6 +16901,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. Actuaciones de los órganos médicos y de ps"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-12",
+      "Artículo 12. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-35",
+      "Artículo 35. Funcionamiento del Consejo."
     ]
   ],
   "anticipar": [
@@ -17197,6 +17299,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-110",
       "Artículo 110. Control interno de las entidades asegurad"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
+      "Artículo noventa y cinco. Anticipos a favor de los Ayun"
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-4",
+      "Artículo 4. Supuestos en los que procede el reconocimie"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-9",
+      "Artículo 9. Revisión y modificación o supresión de los "
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-10",
+      "Artículo 10. Legitimación."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-22",
+      "Artículo 22. Plazo de resolución."
     ]
   ],
   "animales": [
@@ -19647,6 +19797,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-21",
+      "Artículo 21. Informes y recomendaciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-23",
+      "Artículo 23. Del resultado de la investigación."
     ]
   ],
   "anuncios": [
@@ -22991,6 +23159,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-99",
       "Art. 99."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "aneca": [
@@ -23643,6 +23823,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-18",
+      "Artículo 18. La Dirección de Seguridad y Planificación."
     ]
   ],
   "anexos": [
@@ -27433,6 +27619,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Determinación de la aptitud para el ascens"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "anticipos": [
@@ -29129,6 +29339,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "articulo-ciento-treinta-y-tres",
       "Artículo ciento treinta y tres."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-cincuenta-y-seis-asuncion-por-el-estado-de-deuda-de",
+      "Artículo cincuenta y seis. Asunción por el Estado de de"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
+      "Artículo noventa y cinco. Anticipos a favor de los Ayun"
     ]
   ],
   "anadir": [
@@ -29545,6 +29767,72 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-seis-limitacion-del-importe-de-la-revalo",
+      "Artículo cuarenta y seis. Limitación del importe de la "
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas en los mostos de manza"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-9",
+      "Artículo 9. Prácticas prohibidas en las diferentes cate"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-13",
+      "Artículo 13. Derivados cárnicos marinado-adobados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-5",
+      "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "anulabilidad": [
@@ -29777,6 +30065,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "analogica": [
@@ -30021,6 +30315,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-6",
       "Artículo 6. Modificación de la Ley 9/2014, de 9 de mayo"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "anualidades": [
@@ -30665,6 +30977,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "articulo-ciento-treinta-y-tres",
       "Artículo ciento treinta y tres."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
+      "Artículo noventa y cinco. Anticipos a favor de los Ayun"
     ]
   ],
   "antecedentes": [
@@ -31689,6 +32013,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-38",
       "Artículo 38. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-37",
+      "Artículo 37. Régimen presupuestario."
     ]
   ],
   "analogas": [
@@ -34835,6 +35165,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-decimoseptimo-modificacion-de-la-ley-13-2011-de-27-",
       "Artículo decimoséptimo. Modificación de la Ley 13/2011,"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title5",
+      "art-41",
+      "Artículo 41. Modificación del Reglamento de los Impuest"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "andenes": [
@@ -35043,6 +35397,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "anejo": [
@@ -36481,6 +36847,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas."
     ]
   ],
   "antiguo": [
@@ -36873,6 +37257,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Órganos de evaluación y funciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "analoga": [
@@ -39023,6 +39443,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización para transferir anticipadamen"
     ]
   ],
   "analogo": [
@@ -43517,6 +43943,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "anotaciones": [
@@ -44601,6 +45033,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "analizadas": [
@@ -44801,6 +45239,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title20",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "antieconomica": [
@@ -45337,6 +45781,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-18",
       "Artículo 18. Procedimientos de subsanación de discrepan"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "anadido": [
@@ -46847,6 +47297,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-8",
+      "Artículo 8. Pago y devolución."
     ]
   ],
   "anunciados": [
@@ -46903,6 +47359,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-19",
       "Artículo 19. Solicitud de vacantes para atender a la co"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "anunciarse": [
@@ -47007,6 +47487,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "anunciado": [
@@ -47153,6 +47645,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-52",
       "Artículo 52. Plazos y trámites."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "antecedente": [
@@ -47511,6 +48027,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido mínimo de las bases."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-21",
+      "Artículo 21. Informes y recomendaciones."
     ]
   ],
   "anualizado": [
@@ -47749,6 +48277,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-72",
       "Artículo 72. Evaluación de medios, actuaciones y result"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-11",
+      "Artículo 11. Informe final."
     ]
   ],
   "antiguedades": [
@@ -48771,6 +49311,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Publicación de las evaluaciones anuales y "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
     ]
   ],
   "anticonceptivos": [
@@ -49379,6 +49937,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "anadirla": [
@@ -49731,6 +50313,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-73",
       "Artículo 73. Contabilidad, resultados y reservas."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Servicios e Inspecció"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-15",
+      "Artículo 15. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos de análisis."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-38",
+      "Artículo 38. Contabilidad."
     ]
   ],
   "angulo": [
@@ -49947,6 +50553,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-75",
       "Artículo 75. Recargos sobre prestaciones."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-8",
+      "Artículo 8. Pago y devolución."
     ]
   ],
   "antisemitas": [
@@ -50569,6 +51181,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Otras obligaciones de las escuelas de vuelo"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas de vigilancia y seguridad."
     ]
   ],
   "anotada": [
@@ -50897,6 +51515,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-44",
       "Artículo 44. Aprobación de la liquidación."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cincuenta-y-dos-modificaciones-del-texto-refundido-",
+      "Artículo cincuenta y dos. Modificaciones del texto refu"
     ]
   ],
   "andalucia": [
@@ -52073,6 +52697,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-32",
       "Artículo 32. Asignación de destinos con carácter forzos"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "anuncie": [
@@ -52135,6 +52789,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "anexion": [
@@ -52369,6 +53035,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-7",
       "Artículo 7. Consideraciones generales y organización de"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
     ]
   ],
   "antiguas": [
@@ -52491,6 +53163,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title2",
+      "articulo-catorce-modulo-economico-de-distribucion-de-fondos-",
+      "Artículo catorce. Módulo económico de distribución de f"
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "animacion": [
@@ -52757,6 +53447,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-69",
       "Artículo 69. Ampliación de plazos para películas benefi"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-5",
+      "Artículo 5. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "anule": [
@@ -52933,6 +53635,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-80",
       "Artículo 80. Contenido de la gestión."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "anular": [
@@ -53181,6 +53895,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ancianidad": [
@@ -53225,6 +53945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-55",
       "Artículo 55. Determinación inicial de pensiones asisten"
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-5",
+      "Artículo 5. Exenciones y bonificaciones."
     ]
   ],
   "ancha": [
@@ -54619,6 +55345,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-88",
       "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
     ]
   ],
   "anatomicas": [
@@ -54797,6 +55529,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-104",
       "Artículo 104. Situaciones determinantes de la gran inva"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-6",
+      "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-13",
+      "Artículo 13. Derivados cárnicos marinado-adobados."
     ]
   ],
   "anulen": [
@@ -54871,6 +55639,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-102",
       "Artículo 102. Concepto y grados de incapacidad permanen"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "ancianos": [
@@ -55039,6 +55819,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-60",
       "Artículo 60. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "anticipaciones": [
@@ -55199,6 +55985,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
     ]
   ],
   "anclados": [
@@ -55431,6 +56223,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-103",
       "Artículo 103. Declaración, efectos y prestaciones de la"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-10",
+      "Artículo 10. Legitimación."
     ]
   ],
   "andamios": [
@@ -55629,6 +56433,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Art. 15."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "antieconomicos": [
@@ -55741,6 +56551,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión de la tasa sobre reserva del domini"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingreso del porcentaje del rendimiento de l"
     ]
   ],
   "analiticos": [
@@ -56067,6 +56889,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title20",
       "art-367-ter",
       "Artículo 367 ter."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-15",
+      "Artículo 15. Métodos analíticos."
     ]
   ],
   "analcoholica": [
@@ -56127,6 +56961,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
     ]
   ],
   "anhidrico": [
@@ -56397,6 +57237,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "anclajes": [
@@ -56475,6 +57333,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "anunciarlo": [
@@ -56715,6 +57585,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title53",
       "art-958",
       "Artículo 958."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "anunciante": [
@@ -56957,6 +57839,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "anhidro": [
@@ -57653,6 +58541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
     ]
   ],
   "antropologico": [
@@ -57723,6 +58617,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-23",
       "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "anilla": [
@@ -57787,6 +58687,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-120",
       "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "anunciandola": [
@@ -58737,6 +59643,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-55",
       "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "anada": [
@@ -59181,6 +60099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
     ]
   ],
   "antropogenicos": [
@@ -59251,6 +60175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "anulase": [
@@ -59265,6 +60195,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "anillo": [
@@ -59293,6 +60229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "antennatus": [
@@ -60063,6 +61005,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-117",
       "Artículo 117. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ciento-dos-fondo-de-compensacion-interterritorial",
+      "Artículo ciento dos. Fondo de Compensación Interterrito"
     ]
   ],
   "analogias": [
@@ -60655,6 +61603,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Información al Gobierno, a las Cortes Gene"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "anexara": [
@@ -60975,6 +61929,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "analfabetismo": [
@@ -61103,6 +62063,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-98",
       "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "antiglicoproteina": [
@@ -62317,6 +63295,104 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Denominación."
+    ]
+  ],
+  "anularen": [
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "anulatorios": [
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ]
+  ],
+  "anunciador": [
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
+    ]
+  ],
+  "annuus": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "anatomicamente": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-6",
+      "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-13",
+      "Artículo 13. Derivados cárnicos marinado-adobados."
+    ]
+  ],
+  "androlla": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
+    ]
+  ],
+  "anas": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ]
 };

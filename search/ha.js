@@ -16359,6 +16359,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-51",
+      "Artículo 51. Refuerzo de las obligaciones de suministro"
     ]
   ],
   "halla": [
@@ -16835,6 +16853,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Patrimonio."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "haciendo": [
@@ -18291,6 +18315,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Resolución."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "habilitante": [
@@ -23267,6 +23315,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "habiles": [
@@ -24567,6 +24621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitud."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración entre administraciones pública"
     ]
   ],
   "habitadas": [
@@ -25893,6 +25953,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Dotación y recursos del FIDI."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-34",
+      "Artículo 34. Moratoria de las cotizaciones sociales a l"
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización de un crédito extraordinario p"
     ]
   ],
   "hardware": [
@@ -27189,6 +27267,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title50",
       "art-841",
       "Artículo 841."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-27",
+      "Artículo 27. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-90",
+      "Artículo 90. Ámbito de aplicación, competencia, postula"
     ]
   ],
   "habilidades": [
@@ -29169,6 +29259,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Examinador."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-cien-liquidacion-definitiva-de-la-participacion-de-",
+      "Artículo cien. Liquidación definitiva de la participaci"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-34",
+      "Artículo 34. Moratoria de las cotizaciones sociales a l"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-40",
+      "Artículo 40. Devolución de gastos y concesión de ayudas"
     ]
   ],
   "habiendolo": [
@@ -30791,6 +30905,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-9",
       "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
     ]
   ],
   "hacersele": [
@@ -31059,6 +31179,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-101",
       "Artículo 101. Prestación económica."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-seis-recaudacion-en-via-de-apremio",
+      "Artículo ochenta y seis. Recaudación en vía de apremio."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones del Consorcio en el"
     ]
   ],
   "habituales": [
@@ -31631,6 +31763,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los mostos de manz"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-19",
+      "Artículo 19. Etiquetado."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
     ]
   ],
   "habiendo": [
@@ -33345,6 +33495,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "haciendolo": [
@@ -33623,6 +33779,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-49",
       "Artículo 49. Constatación de la referencia catastral."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "habidas": [
@@ -33817,6 +33979,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "haberle": [
@@ -36813,6 +36981,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimientos de valoración colectiva de "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-2",
+      "Artículo 42 bis b). Procedimiento."
     ]
   ],
   "habitacion": [
@@ -37265,6 +37439,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-52",
       "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
     ]
   ],
   "habilitarse": [
@@ -38785,6 +38965,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-76",
       "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "hallarse": [
@@ -40645,6 +40837,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-103",
       "Artículo 103. Entidades reaseguradoras."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "habido": [
@@ -41067,6 +41265,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-18",
       "Artículo 18. Controles."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-seis-limitacion-del-importe-de-la-revalo",
+      "Artículo cuarenta y seis. Limitación del importe de la "
     ]
   ],
   "hacerlas": [
@@ -41179,6 +41383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-51",
       "Artículo 51. Forma y lugar de interposición del recurso"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "habilitaciones": [
@@ -41703,6 +41913,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title18",
       "articulo-ciento-cincuenta-y-uno",
       "Artículo ciento cincuenta y uno."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "haberlos": [
@@ -42109,6 +42325,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "habida": [
@@ -42609,6 +42831,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
     ]
   ],
   "hallan": [
@@ -42791,6 +43019,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Servicios sanitarios y recuperadores."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación del expediente."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "hayanse": [
@@ -42871,6 +43111,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title13",
       "art-226",
       "Artículo 226. Tramitación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-102-bis",
+      "Artículo 102 bis."
     ]
   ],
   "habitables": [
@@ -43007,6 +43259,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title3",
+      "art-17",
+      "Artículo 17. Ingredientes facultativos de los derivados"
     ]
   ],
   "habitualidad": [
@@ -43385,6 +43673,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-122",
       "Artículo 122. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "habria": [
@@ -43837,6 +44137,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-40",
       "Artículo 40. Supuestos de exención y atenuación de la s"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
+      "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-46-bis",
+      "Artículo 46 bis. Coordinación de competencias inspector"
     ]
   ],
   "habitante": [
@@ -44025,6 +44349,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
+      "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
     ]
   ],
   "hallada": [
@@ -44573,6 +44909,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Altas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-141",
+      "Artículo 141. Solicitud."
     ]
   ],
   "habitan": [
@@ -44635,6 +44977,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de las condiciones subjetivas."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-17",
+      "Artículo 17. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "habilitando": [
@@ -44987,6 +45353,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-57",
       "Artículo 57. Selección."
+    ],
+    [
+      "BOE-A-2018-13179",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-16-1987-de-30-de-julio",
+      "Artículo único. Modificación de la Ley 16/1987, de 30 d"
     ]
   ],
   "habilitaba": [
@@ -45275,6 +45647,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "habeas": [
@@ -45295,6 +45673,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-60",
       "Artículo 60. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
     ]
   ],
   "hallara": [
@@ -46069,6 +46453,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-seis-modificacion-de-la-ley-30-1984",
+      "Artículo treinta y seis. Modificación de la Ley 30/1984"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-cinco-pensiones-no-revalorizables-para-1",
+      "Artículo cuarenta y cinco. Pensiones no revalorizables "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "hallar": [
@@ -46175,6 +46583,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Miembros computables."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "habiten": [
@@ -46593,6 +47013,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-73",
       "Artículo 73. Contabilidad, resultados y reservas."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a las víctimas, familiares y a"
     ]
   ],
   "hablantes": [
@@ -47303,6 +47741,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-42",
       "Artículo 42. Concesión directa de la ayuda."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión del procedimiento de desahucio y"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-11",
+      "Artículo 11. Sustitución del programa de ayuda a las pe"
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "habilitare": [
@@ -47529,6 +47991,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-441",
       "Artículo 441. Casos especiales en la tramitación inicia"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
     ]
   ],
   "halones": [
@@ -47675,6 +48143,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "hacerle": [
@@ -47737,6 +48211,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title32",
       "art-718",
       "Artículo 718."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "hallazgo": [
@@ -49147,6 +49633,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-164",
       "Artículo 164."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de pan."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-8",
+      "Artículo 8. Definición de masa madre de cultivo."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
     ]
   ],
   "hambrunas": [
@@ -49181,6 +49715,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title41",
       "art-1910",
       "Artículo 1910."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
     ]
   ],
   "habilitarian": [
@@ -49747,6 +50287,22 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "hamburguesa": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-15",
+      "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ]
+  ],
+  "hacendistica": [
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ]
 };

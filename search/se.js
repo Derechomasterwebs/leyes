@@ -8589,6 +8589,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-14",
+      "Artículo 14. Información de la investigación."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "seran": [
@@ -27081,6 +27099,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-26",
       "Artículo 26. Matriculación."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-28",
+      "Artículo 28. Derecho a percepción del bono social por p"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title5",
+      "art-19",
+      "Artículo 19. Contabilidad y régimen de control."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-19",
+      "Artículo 19. Relaciones con las Cortes Generales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-39",
+      "Artículo 39. Cuentas anuales."
     ]
   ],
   "senalara": [
@@ -31737,6 +31785,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-36",
       "Artículo 36. Reintegro."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
     ]
   ],
   "sexies": [
@@ -32519,6 +32573,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-sexies",
+      "Artículo 26 sexies. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title5",
+      "art-41",
+      "Artículo 41. Modificación del Reglamento de los Impuest"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-37",
+      "Artículo 37. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "septies": [
@@ -32779,6 +32857,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-septies",
+      "Artículo 26 septies. Competencia, legitimación y postul"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title5",
+      "art-41",
+      "Artículo 41. Modificación del Reglamento de los Impuest"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "sexual": [
@@ -34723,6 +34819,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-55",
       "Artículo 55. El Consejo Asesor de Personal."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "semiespinal": [
@@ -35935,6 +36037,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Denominación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-13",
+      "Artículo 13. Información alimentaria facilitada al cons"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-19",
+      "Artículo 19. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "separar": [
@@ -36237,6 +36369,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title20",
       "art-354",
       "Artículo 354."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
     ]
   ],
   "semana": [
@@ -36797,6 +36935,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Componentes de las ayudas para el alumnado"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen general de aplicación y duración de"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglas especiales de aplicación y duración"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-15",
+      "Artículo 15. De la prescripción."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-50",
+      "Artículo 50. Quebrantamiento de la ejecución."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "secretaria": [
@@ -41719,6 +41899,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-76",
       "Artículo 76. Tasas de la Jefatura Central de Tráfico."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "separados": [
@@ -43277,6 +43463,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de las víctimas y de las personas "
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "sesgo": [
@@ -43761,6 +43959,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-10",
+      "Artículo 10. Elaboración artesana del pan."
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-5",
+      "Artículo 5. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-25",
+      "Artículo 25. Elaboración artesana de los derivados cárn"
     ]
   ],
   "seguras": [
@@ -47097,6 +47319,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "sexta": [
@@ -52633,6 +52861,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-87",
       "Artículo 87. Documentación a remitir a la Dirección Gen"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
     ]
   ],
   "seria": [
@@ -52953,6 +53193,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-29",
       "Artículo 29. Denuncias y confidencialidad."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "sesgos": [
@@ -53093,6 +53339,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-23",
       "Artículo 23. Inteligencia Artificial y mecanismos de to"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-12",
+      "Artículo 12. Inicio del procedimiento."
     ]
   ],
   "separadamente": [
@@ -55181,6 +55433,84 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-120",
       "Artículo 120. Junta Consultiva de Seguros."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Normativa aplicable y exacción del imp"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. Normativa aplicable y exacción de los "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-quater",
+      "Artículo 31 quáter. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-quinquies",
+      "Artículo 31 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-32",
+      "Artículo 32. Normativa aplicable."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35",
+      "Artículo 35. Exacción de los Impuestos Especiales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-36",
+      "Artículo 36. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40-ter",
+      "Artículo 40 ter. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40-quater",
+      "Artículo 40 quater. Exacción del impuesto y normativa a"
     ]
   ],
   "senor": [
@@ -56605,6 +56935,54 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-162",
       "Artículo 162. Procedimiento."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-3",
+      "Artículo 42 bis c). Auto y posterior revisión de las me"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-69",
+      "Artículo 69. Defensor judicial en caso de desaparición."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-quater",
+      "Artículo 127 quáter."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title6",
+      "art-24",
+      "Artículo 24. Contenido del contrato plurianual de gesti"
     ]
   ],
   "secreto": [
@@ -58979,6 +59357,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-6",
       "Artículo 6. Medios personales y materiales y responsabi"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "secreta": [
@@ -62447,6 +62831,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-27",
       "Artículo 27. Funciones de la Organización Interprofesio"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-8",
+      "Artículo 8. Pago y devolución."
     ]
   ],
   "sello": [
@@ -63187,6 +63583,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "septima": [
@@ -66303,6 +66711,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen interno de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
     ]
   ],
   "selectivas": [
@@ -67067,6 +67481,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18",
       "Artículo 18. Consecuencias de la superación de los plan"
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido mínimo de las bases."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-6",
+      "Artículo 6. Publicación."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución de las pruebas."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-8",
+      "Artículo 8. Ejercicios teóricos."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-9",
+      "Artículo 9. Ejercicios prácticos."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-31",
+      "Artículo 31. Régimen de personal."
     ]
   ],
   "secundarios": [
@@ -69341,6 +69797,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-27",
       "Artículo 27. Cursos de capacitación."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-31",
+      "Artículo 31. Régimen de personal."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "serle": [
@@ -69907,6 +70375,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-47",
       "Artículo 47. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-27",
+      "Artículo 27. Informe del equipo técnico."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title6",
+      "art-40",
+      "Artículo 40. Suspensión de la ejecución del fallo."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title5",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title4",
+      "art-40",
+      "Artículo 40. Bienes y medios económicos de la Autoridad"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-35",
+      "Artículo 35. Financiación."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-14",
+      "Artículo 14. En relación con la liquidación de entidade"
     ]
   ],
   "seleccionan": [
@@ -70739,6 +71243,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen de personal."
     ]
   ],
   "separarse": [
@@ -71599,6 +72109,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación de la documentación aportada."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-siete-impuesto-sobre-bienes-inmuebles",
+      "Artículo setenta y siete. Impuesto sobre Bienes Inmuebl"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
     ]
   ],
   "sextuplo": [
@@ -72575,6 +73103,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-15",
+      "Artículo 15. Comercialización del pan en el punto de ve"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "senadores": [
@@ -74085,6 +74631,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-54",
       "Artículo 54. Inspección."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-114",
+      "Artículo 114. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-142",
+      "Artículo 142. Admisión, señalamiento y citación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-11",
+      "Artículo 11. Nombramiento de los miembros del Comité Co"
     ]
   ],
   "servidumbres": [
@@ -75805,6 +76393,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen del personal."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido mínimo de las bases."
     ]
   ],
   "semillas": [
@@ -76389,6 +76983,54 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Certificado y marcado."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con el"
     ]
   ],
   "sensibilizacion": [
@@ -77925,6 +78567,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-123",
       "Artículo 123. Productos dietéticos."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-4",
+      "Artículo 4. Supuestos en los que procede el reconocimie"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-15",
+      "Artículo 15. Informe del Instituto Nacional de Segurida"
     ]
   ],
   "sensorial": [
@@ -78161,6 +78815,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Miembros computables."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-cuatro-base-liquidable",
+      "Artículo setenta y cuatro. Base liquidable."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
     ]
   ],
   "sensibilidad": [
@@ -78591,6 +79263,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de la cartera común suplementaria"
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-1",
+      "Artículo 1. Extensión de los plazos de vencimiento y de"
     ]
   ],
   "serian": [
@@ -78707,6 +79385,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-24",
+      "Artículo 24. Concesión de la suspensión."
     ]
   ],
   "segregacion": [
@@ -79243,6 +79927,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades preventivas."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "secundario": [
@@ -82101,6 +82791,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-27",
       "Artículo 27. Cursos de capacitación."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-2",
+      "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "segregadas": [
@@ -83145,6 +83853,60 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-22",
       "Artículo 22. Multas coercitivas."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cincuenta-y-dos-modificaciones-del-texto-refundido-",
+      "Artículo cincuenta y dos. Modificaciones del texto refu"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-34",
+      "Artículo 34. Pertinencia de pruebas y señalamiento de l"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-142",
+      "Artículo 142. Admisión, señalamiento y citación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "selectivo": [
@@ -83957,6 +84719,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido mínimo de las bases."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "seleccionada": [
@@ -84435,6 +85215,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-24",
       "Artículo 24. Secretaría General."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-38",
+      "Artículo 38. Secretaría General."
     ]
   ],
   "seguidos": [
@@ -85177,6 +85963,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5",
       "Artículo 5. Objetivo."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-siete-requisitos-para-la-determinacion-o-",
+      "Artículo treinta y siete. Requisitos para la determinac"
     ]
   ],
   "secuencia": [
@@ -85299,6 +86091,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "seleccionadas": [
@@ -85709,6 +86513,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Intensidad e importe de la ayuda."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas permitidas en las diferentes cate"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-14",
+      "Artículo 14. La Dirección."
     ]
   ],
   "segundas": [
@@ -87657,6 +88479,60 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25. Suspensión temporal de agentes consulares "
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-36",
+      "Artículo 36. Conformidad del menor."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "secundaria": [
@@ -88737,6 +89613,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Definición de productos semielaborados."
     ]
   ],
   "secado": [
@@ -88829,6 +89711,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-38",
       "Artículo 38. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de masa madre inactiva."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
     ]
   ],
   "sensoriales": [
@@ -88999,6 +89905,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Ayudas de asistencia social autorizada"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-13",
+      "Artículo 13. Derivados cárnicos marinado-adobados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-14",
+      "Artículo 14. Derivados cárnicos salmuerizados."
     ]
   ],
   "semovientes": [
@@ -89115,6 +90045,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-4",
       "Artículo 4. Facturas simplificadas."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "sexiesdecies": [
@@ -89495,6 +90431,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Ajustes para personas con discapacidad."
     ]
   ],
   "separador": [
@@ -89875,6 +90817,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-42",
       "Artículo 42. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "servi": [
@@ -90515,6 +91463,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title12",
       "articulo-noventa-y-dos",
       "Artículo noventa y dos."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-9",
+      "Artículo 9. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-20",
+      "Artículo 20. Peculiaridades de la tramitación de sinies"
     ]
   ],
   "servian": [
@@ -90553,6 +91543,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "senyera": [
@@ -90951,6 +91953,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-6",
+      "Artículo 6. En relación con los riesgos extraordinarios"
     ]
   ],
   "semanalmente": [
@@ -91287,6 +92295,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-81",
       "Artículo 81. Actos de determinación inicial del subsidi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "servidos": [
@@ -92443,6 +93463,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Oferta de productos ortoprotésicos del Sist"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-37",
+      "Artículo 37. Direcciones de investigación técnica."
     ]
   ],
   "senador": [
@@ -94365,6 +95391,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-54",
       "Artículo 54. Inspección."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "seleccionarse": [
@@ -95401,6 +96439,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "selecciones": [
@@ -95583,6 +96627,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Salud Pública y Equida"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "seroestatus": [
@@ -95929,6 +96979,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "sepa": [
@@ -97247,6 +98309,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-5",
+      "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "seco": [
@@ -97483,6 +98569,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-12",
+      "Artículo 12. Características de los productos terminado"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
     ]
   ],
   "secundariamente": [
@@ -98049,6 +99159,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5",
       "Artículo 5. Procedimientos de consulta y de notificació"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "sentenciador": [
@@ -98249,6 +99365,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-11",
+      "Artículo 11. Pluralidad de infracciones."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de aplicación de medidas en "
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-47",
+      "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "senalare": [
@@ -98883,6 +100023,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "semiurbanas": [
@@ -99157,6 +100315,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Importe de las ayudas por paralización defi"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-20",
+      "Artículo 20. La Dirección de Ciencia, Tecnología e Inno"
     ]
   ],
   "severos": [
@@ -99631,6 +100795,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title28",
       "art-626",
       "Artículo 626."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "sectorizado": [
@@ -99703,6 +100873,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-322",
       "Artículo 322."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "seprona": [
@@ -100123,6 +101299,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-63",
       "Artículo 63. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ],
   "seleccionador": [
@@ -100657,6 +101845,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Formación sobre salud sexual y reproductiva"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "seriado": [
@@ -101095,6 +102289,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico, adscripción, "
     ]
   ],
   "senas": [
@@ -101239,6 +102439,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-132",
       "Artículo 132. Doctrina legal."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "senda": [
@@ -101547,6 +102753,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "segmentacion": [
@@ -102001,6 +103213,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "selva": [
@@ -102439,6 +103657,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-130",
       "Artículo 130."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "sellara": [
@@ -102677,6 +103901,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para la financiación e inclusión"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
     ]
   ],
   "septimos": [
@@ -103399,6 +104629,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "articulo-ciento-siete",
       "Artículo ciento siete."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "sentandose": [
@@ -103743,6 +104979,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sefarad": [
@@ -104167,6 +105409,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title32",
       "art-469",
       "Artículo 469."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-56",
+      "Artículo 56. Derechos de los menores internados."
     ]
   ],
   "sentenciadores": [
@@ -104211,6 +105459,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
     ]
   ],
   "semigratuita": [
@@ -104447,6 +105701,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-33",
       "Artículo 33. Capacidad de respuesta a incidentes de seg"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias."
     ]
   ],
   "sembrados": [
@@ -104835,6 +106095,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de recuperación de la capacidad pr"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Agricultura y Alime"
     ]
   ],
   "sedia": [
@@ -105421,6 +106687,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-32",
       "Artículo 32. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
     ]
   ],
   "sentimiento": [
@@ -106045,6 +107323,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-20",
       "Artículo 20. Organización de los controles oficiales y "
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Definición de productos semielaborados."
     ]
   ],
   "selecto": [
@@ -106155,6 +107439,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-37",
       "Artículo 37. Procedimiento de concesión y pago."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-diez-sociedad-estatal-de-promocion-y-equipam",
+      "Artículo ciento diez. Sociedad Estatal de Promoción y E"
     ]
   ],
   "secularizado": [
@@ -106495,6 +107791,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
     ]
   ],
   "servilletas": [
@@ -106621,6 +107923,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Subvenciones de la E.P.E. Instituto para la"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
     ]
   ],
   "seitt": [
@@ -106801,6 +108109,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-10",
+      "Artículo 10. Categorías comerciales."
     ]
   ],
   "senegal": [
@@ -106989,6 +108303,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Movimientos desde los centros de concentrac"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "seudotuberculosis": [
@@ -107343,6 +108675,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title33",
       "art-531",
       "Artículo 531."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "seduzca": [
@@ -107407,6 +108745,130 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Secretaría Permanente para la Evaluación y"
+    ]
+  ],
+  "semiabierto": [
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-50",
+      "Artículo 50. Quebrantamiento de la ejecución."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-51",
+      "Artículo 51. Sustitución de las medidas."
+    ]
+  ],
+  "sec": [
+    [
+      "BOE-A-1991-16269",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ]
+  ],
+  "sedess": [
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-34",
+      "Artículo 34. Moratoria de las cotizaciones sociales a l"
+    ]
+  ],
+  "sentados": [
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ]
+  ],
+  "serrado": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "secandolos": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "sesamo": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "sesamum": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "semicocido": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ]
+  ],
+  "semidulce": [
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-11",
+      "Artículo 11. Etiquetado."
+    ]
+  ],
+  "segmentadas": [
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
+    ]
+  ],
+  "seccionada": [
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
+    ]
+  ],
+  "servirle": [
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ]
+  ],
+  "sexualidades": [
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ]
 };

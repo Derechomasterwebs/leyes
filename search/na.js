@@ -1997,6 +1997,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-92",
       "Artículo 92. Cuantías básicas de las tasas aplicables a"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-32",
+      "Artículo 32. Nombramiento y mandato de la persona que o"
     ]
   ],
   "nacional": [
@@ -2979,6 +2991,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de la Unión Europea vigente en el á"
     ]
   ],
   "nauticas": [
@@ -7581,6 +7611,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-9",
       "Artículo 9. Difusión y sensibilización."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-13",
+      "Artículo 13. Exenciones."
     ]
   ],
   "naval": [
@@ -7853,6 +7889,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-53",
       "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
     ]
   ],
   "navieros": [
@@ -7945,6 +7987,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
     ]
   ],
   "nacida": [
@@ -8039,6 +8093,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-149",
       "Artículo 149."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-5",
+      "Artículo 5. Exenciones y bonificaciones."
     ]
   ],
   "naufragado": [
@@ -8157,6 +8217,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
     ]
   ],
   "navegable": [
@@ -10467,6 +10539,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración como Zonas Especiales de Conser"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de protección preventiva."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación de planes, programas y proyectos"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración entre administraciones pública"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de infracciones y sanciones."
     ]
   ],
   "nacera": [
@@ -11227,6 +11347,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de la relación de equipos, apa"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "nacion": [
@@ -13203,6 +13329,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title23",
       "art-559",
       "Artículo 559."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General de Pesca."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "navarra": [
@@ -14157,6 +14313,156 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-8",
+      "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-9",
+      "Artículo 9. Exacción por la Comunidad Foral de Navarra."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-11",
+      "Artículo 11. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-12",
+      "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-14",
+      "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-17",
+      "Artículo 17. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-19",
+      "Artículo 19. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-23",
+      "Artículo 23. Inspección."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-28",
+      "Artículo 28. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-30",
+      "Artículo 30. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Normativa aplicable y exacción del imp"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. Normativa aplicable y exacción de los "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-quinquies",
+      "Artículo 31 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35",
+      "Artículo 35. Exacción de los Impuestos Especiales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-39",
+      "Artículo 39. Elusión fiscal mediante sociedades."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "nacionalidades": [
@@ -14787,6 +15093,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title28",
       "art-635",
       "Artículo 635."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-51",
+      "Artículo 51. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen y estatuto administrativo de la pe"
     ]
   ],
   "nace": [
@@ -15225,6 +15555,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-110",
       "Artículo 110. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-siete-retenciones-a-practicar-a-los-munic",
+      "Artículo noventa y siete. Retenciones a practicar a los"
     ]
   ],
   "nave": [
@@ -15395,6 +15731,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "nacidos": [
@@ -15921,6 +16281,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas permitidas."
     ]
   ],
   "nazcan": [
@@ -16209,6 +16575,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "narraran": [
@@ -16280,6 +16652,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
   "nariz": [
     [
       "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-6697",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -16695,6 +17073,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-27",
       "Artículo 27. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
     ]
   ],
   "nafo": [
@@ -16849,6 +17233,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "narrajera": [
@@ -16983,6 +17379,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
     ]
   ],
   "nazantini": [
@@ -17217,6 +17631,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. La Subdirección General de Acción Social Ma"
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-13",
+      "Artículo 13. Exenciones."
     ]
   ],
   "naufrago": [
@@ -17709,6 +18129,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "articulo-treinta-y-tres",
       "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veinticuatro-retribuciones-del-personal-de-las-fuer",
+      "Artículo veinticuatro. Retribuciones del personal de la"
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "navios": [
@@ -17797,6 +18235,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ],
   "navas": [
@@ -17957,6 +18401,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "narraciones": [
@@ -18003,6 +18453,38 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-62",
       "Artículo 62. Cuantía mínima del margen de solvencia en "
+    ]
+  ],
+  "naoh": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ]
+  ],
+  "napus": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "nature": [
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ]
+  ],
+  "nanomateriales": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-24",
+      "Artículo 24. Mención “natural” en el etiquetado de los "
     ]
   ]
 };

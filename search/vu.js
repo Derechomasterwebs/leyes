@@ -199,6 +199,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-bis-control-de-actuaciones-en-zo",
       "Artículo cincuenta y cuatro bis. Control de actuaciones"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-bis",
+      "Artículo 122 bis."
     ]
   ],
   "vulnerar": [
@@ -449,6 +467,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title51",
       "art-846-bis-3",
       "Artículo 846 bis c)"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
     ]
   ],
   "vuelva": [
@@ -637,6 +661,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
     ]
   ],
   "vulnera": [
@@ -1289,6 +1319,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-50",
       "Artículo 50. Administración."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-ter",
+      "Artículo 122 ter. Procedimiento de autorización judicia"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-ter",
+      "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "vulneraciones": [
@@ -2645,6 +2699,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title17",
       "articulo-ciento-cuarenta-y-cinco",
       "Artículo ciento cuarenta y cinco."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de la Unión Europea vigente en el á"
     ]
   ],
   "vuelo": [
@@ -3881,6 +3941,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-62",
       "Artículo 62. Cuantía del anticipo de las ayudas a perci"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "vulnerabilidad": [
@@ -5555,6 +5633,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-23",
+      "Artículo 23. Actuación instructora del Ministerio Fisca"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-28",
+      "Artículo 28. Derecho a percepción del bono social por p"
     ]
   ],
   "vui": [

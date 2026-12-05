@@ -1587,6 +1587,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "articulo-veintiocho",
       "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencia administrativa."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-quinquies",
+      "Artículo 31 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40-quater",
+      "Artículo 40 quater. Exacción del impuesto y normativa a"
     ]
   ],
   "ubicados": [
@@ -4351,6 +4375,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-12",
       "Artículo 12. Servicios sanitarios y recuperadores."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ubica": [
@@ -4725,6 +4755,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2018-13179",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-16-1987-de-30-de-julio",
+      "Artículo único. Modificación de la Ley 16/1987, de 30 d"
     ]
   ],
   "ubicada": [
@@ -5729,6 +5765,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-20",
       "Artículo 20. Registro nacional de organizaciones y asoc"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35",
+      "Artículo 35. Exacción de los Impuestos Especiales."
     ]
   ],
   "ubicaran": [

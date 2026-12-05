@@ -4693,6 +4693,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "usados": [
@@ -6349,6 +6355,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Uso de bases informáticas por la Agencia de"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-23",
+      "Artículo 23. Información a las personas que participen "
     ]
   ],
   "usando": [
@@ -6459,6 +6471,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title25",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2026-1483",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de las medidas de coordinación "
     ]
   ],
   "usufructo": [
@@ -7121,6 +7139,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title15",
       "articulo-ciento-treinta",
       "Artículo ciento treinta."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-100",
+      "Artículo 100. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-103",
+      "Artículo 103. Tramitación y resolución."
     ]
   ],
   "usualmente": [
@@ -7253,6 +7283,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-187",
       "Artículo 187."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "usuaria": [
@@ -8105,6 +8141,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-73",
       "Artículo 73. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-100",
+      "Artículo 100. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-102",
+      "Artículo 102. Solicitud."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-103",
+      "Artículo 103. Tramitación y resolución."
     ]
   ],
   "usufructos": [
@@ -8387,6 +8441,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title52",
       "art-897",
       "Artículo 897."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "usual": [
@@ -9179,6 +9239,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-79",
       "Artículo 79. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
     ]
   ],
   "usarlo": [
@@ -9475,6 +9541,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "usitatissimum": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

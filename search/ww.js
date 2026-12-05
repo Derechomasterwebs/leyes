@@ -409,6 +409,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-17",
+      "Artículo 17. De los informes sobre accidentes e inciden"
     ]
   ]
 };

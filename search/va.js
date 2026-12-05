@@ -11697,6 +11697,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Importes máximos de financiación en la pres"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "validados": [
@@ -11873,6 +11897,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-9",
+      "Artículo 9. Métodos de análisis."
     ]
   ],
   "vayan": [
@@ -13377,6 +13407,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios de la enseñanza de formación."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "validada": [
@@ -13885,6 +13921,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-28",
       "Artículo 28. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión de las ZEC y ZEPA."
     ]
   ],
   "validaciones": [
@@ -16717,6 +16759,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-90",
       "Artículo 90. Intervención administrativa de las entidad"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title4",
+      "art-18",
+      "Artículo 18. Exenciones y bonificaciones."
     ]
   ],
   "valorizarlas": [
@@ -17965,6 +18019,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia sanitaria prestada en España a p"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-siete-instituto-nacional-de-industria",
+      "Artículo ciento siete. Instituto Nacional de Industria."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
     ]
   ],
   "variables": [
@@ -21665,6 +21731,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title54",
       "art-967",
       "Artículo 967."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-30",
+      "Artículo 30. Remisión del expediente al Juez de Menores"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-17",
+      "Artículo 17. Admisión de la solicitud y citación de los"
     ]
   ],
   "valoraciones": [
@@ -22531,6 +22609,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-52",
       "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintitres-retribuciones-de-los-funcionarios-del-es",
+      "Artículo veintitrés. Retribuciones de los funcionarios "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veinticuatro-retribuciones-del-personal-de-las-fuer",
+      "Artículo veinticuatro. Retribuciones del personal de la"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title7",
+      "art-42",
+      "Artículo 42. Recurso de casación para unificación de do"
+    ],
+    [
+      "BOE-A-2026-1483",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Comité de Lucha contra Incend"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "variable": [
@@ -23765,6 +23873,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-36",
       "Artículo 36. Régimen retributivo."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-tres-tasas",
+      "Artículo ochenta y tres. Tasas."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión del procedimiento de desahucio y"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "valorando": [
@@ -24211,6 +24349,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Situaciones de incapacidad temporal."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title6",
+      "art-39",
+      "Artículo 39. Contenido y registro de la sentencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-55",
+      "Artículo 55. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-65",
+      "Artículo 65. Resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-95",
+      "Artículo 95. Resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-103",
+      "Artículo 103. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "vagones": [
@@ -25681,6 +25867,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-45",
       "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-8",
+      "Artículo 8. Pago y devolución."
     ]
   ],
   "valorado": [
@@ -26037,6 +26229,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-48",
       "Artículo 48. Concepto y alcance del derecho preferente."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-23",
+      "Artículo 23. Actuación instructora del Ministerio Fisca"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title7",
+      "art-42",
+      "Artículo 42. Recurso de casación para unificación de do"
     ]
   ],
   "valoren": [
@@ -26201,6 +26405,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18",
       "Art. 18."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-10",
+      "Artículo 10. Nuevo programa de ayudas para contribuir a"
     ]
   ],
   "variar": [
@@ -26599,6 +26809,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title17",
       "articulo-ciento-cuarenta-y-siete",
       "Artículo ciento cuarenta y siete."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de aceitunas según el color."
     ]
   ],
   "valorativas": [
@@ -27259,6 +27475,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligación de confidencialidad."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "varien": [
@@ -27357,6 +27585,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-41",
       "Artículo 41. Terminación y efectos del acuerdo."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "validas": [
@@ -28087,6 +28321,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Actas de ensayo."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-once",
+      "Artículo once."
     ]
   ],
   "variaran": [
@@ -28379,6 +28619,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-33",
       "Artículo 33. Principios y criterios de prioridad."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-19",
+      "Artículo 19. Informe de la Comisión de Evaluación."
     ]
   ],
   "valorados": [
@@ -28789,6 +29035,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-43",
       "Artículo 43. Métodos estadísticos de cálculo de la prov"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-siete-impuesto-sobre-bienes-inmuebles",
+      "Artículo setenta y siete. Impuesto sobre Bienes Inmuebl"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "valorizacion": [
@@ -29811,6 +30069,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ciento-dos-fondo-de-compensacion-interterritorial",
+      "Artículo ciento dos. Fondo de Compensación Interterrito"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
     ]
   ],
   "valenciana": [
@@ -30293,6 +30569,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen excepcional en materia de endeudami"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "valenciano": [
@@ -31257,6 +31539,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title2",
+      "articulo-catorce-modulo-economico-de-distribucion-de-fondos-",
+      "Artículo catorce. Módulo económico de distribución de f"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-14",
+      "Artículo 14. Derivados cárnicos salmuerizados."
     ]
   ],
   "valuable": [
@@ -33037,6 +33331,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "variante": [
@@ -33743,6 +34043,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-102",
       "Artículo 102. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "varian": [
@@ -34665,6 +34971,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-30",
       "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con el"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-10",
+      "Artículo 10. Categorías comerciales."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-12",
+      "Artículo 12. Información alimentaria facilitada al cons"
     ]
   ],
   "varietales": [
@@ -35143,6 +35485,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "valorable": [
@@ -35339,6 +35687,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-25",
       "Artículo 25. Redes limitadas."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de resolución de determinados cont"
     ]
   ],
   "vacunacion": [
@@ -35921,6 +36275,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-30",
+      "Artículo 30. Remisión del expediente al Juez de Menores"
     ]
   ],
   "varada": [
@@ -35965,6 +36325,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "validen": [
@@ -36829,6 +37195,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-369",
       "Artículo 369."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "valorizara": [
@@ -37485,6 +37863,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "articulo-treinta-y-uno-cuantia-de-la-pension",
       "Artículo treinta y uno. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "vallados": [
@@ -38435,6 +38831,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-106",
       "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-dos-tipos-impositivos-de-los-impuestos-es",
+      "Artículo ochenta y dos. Tipos impositivos de los Impues"
     ]
   ],
   "vac": [
@@ -38661,6 +39063,46 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ]
+  ],
+  "varas": [
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ]
+  ],
+  "vaqueros": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-65",
+      "Artículo 65."
     ]
   ]
 };

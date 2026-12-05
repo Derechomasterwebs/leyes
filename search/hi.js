@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-172",
       "Artículo 172."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "historico": [
@@ -3075,6 +3081,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas de vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de las solicitudes y presentació"
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
     ]
   ],
   "hipoteca": [
@@ -4483,6 +4513,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-65",
       "Artículo 65. Revalorización de pensiones y otras presta"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "hijos": [
@@ -6759,6 +6795,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-43",
       "Artículo 43. Métodos estadísticos de cálculo de la prov"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "historicos": [
@@ -8271,6 +8313,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "hierbas": [
@@ -8423,6 +8477,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "higiene": [
@@ -9417,6 +9477,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "historia": [
@@ -10049,6 +10115,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a facilitar por los proveedores"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "hidraulica": [
@@ -11619,6 +11691,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocalías por elección."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "hidricos": [
@@ -14821,6 +14899,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Ayudas de asistencia social autorizada"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación automática de la moratoria de la"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-19",
+      "Artículo 19. Moratoria de deuda hipotecaria."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-24",
+      "Artículo 24. Concesión de la suspensión."
     ]
   ],
   "hidrologicos": [
@@ -15461,6 +15557,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-34",
       "Artículo 34. Junta directiva."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-37",
+      "Artículo 37. Asentimiento y audiencia."
     ]
   ],
   "hipotecaria": [
@@ -16905,6 +17013,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "articulo-ciento-veintinueve",
       "Artículo ciento veintinueve."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-17",
+      "Artículo 17. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-18",
+      "Artículo 18. Definición de la situación de vulnerabilid"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-19",
+      "Artículo 19. Moratoria de deuda hipotecaria."
     ]
   ],
   "hipotesis": [
@@ -17417,6 +17549,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-24",
+      "Artículo 24. Intercambio de información."
     ]
   ],
   "hipotecados": [
@@ -17731,6 +17869,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-52",
       "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "historial": [
@@ -18905,6 +19049,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title8",
+      "art-111",
+      "Artículo 111. Tramitación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "hipotecarias": [
@@ -19147,6 +19327,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
     ]
   ],
   "hipotecado": [
@@ -19661,6 +19847,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitud."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "hicieran": [
@@ -19885,6 +20083,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-49",
       "Artículo 49. Autorización."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de pruebas y acceso a las misma"
     ]
   ],
   "hitos": [
@@ -20277,6 +20481,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de gestión de las aportacione"
     ]
   ],
   "hidroelectricos": [
@@ -21249,6 +21459,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-395",
       "Artículo 395."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-57",
+      "Artículo 57. Deberes de los menores internados."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "hidrologico": [
@@ -24649,6 +24871,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con el"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hibridada": [
@@ -25431,6 +25677,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "higienica": [
@@ -26143,6 +26413,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-122",
       "Artículo 122. Consideraciones generales de la autorizac"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-10",
+      "Artículo 10. Utilización del fondo de reserva."
     ]
   ],
   "hipoteticos": [
@@ -26269,6 +26545,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-10",
+      "Artículo 10. Prácticas permitidas en las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-11",
+      "Artículo 11. Prácticas prohibidas en las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-12",
+      "Artículo 12. Características de los productos terminado"
     ]
   ],
   "hibridado": [
@@ -26629,6 +26935,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-78",
       "Artículo 78. Provisión de destinos."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen general."
     ]
   ],
   "hipodermicas": [
@@ -27161,6 +27473,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-18",
       "Artículo 18. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "hidromasaje": [
@@ -27197,6 +27515,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-18",
       "Artículo 18. Menús especiales y necesidades nutricional"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-8",
+      "Artículo 8. Definición de masa madre de cultivo."
     ]
   ],
   "hipoclorito": [
@@ -28655,6 +28979,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "hispanoamerica": [
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ]
+  ],
+  "hispasat": [
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-sesenta-avales-de-los-organismos-autonomos-y-otros-",
+      "Artículo sesenta. Avales de los Organismos autónomos y "
+    ]
+  ],
+  "histologico": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "hirta": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "hipertrofia": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "higado": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ]
 };

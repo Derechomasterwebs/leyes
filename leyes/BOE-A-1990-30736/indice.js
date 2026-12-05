@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-1990-30736 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-1990-30736"] = {
+  "idBoe": "BOE-A-1990-30736",
+  "titulo": "Ley 21/1990, de 19 de diciembre, para adaptar el Derecho español a la Directiva 88/357/CEE, sobre libertad de servicios en seguros distintos al de vida, y de actualización de la legislación de seguros privados.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "19901219",
+  "fechaPublicacion": "19901220",
+  "fechaVigencia": "19901221",
+  "fechaActualizacionBoe": "20260225T113220Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/1990/12/19/21",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero",
+      "titulo": "Artículo primero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1990-30736/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo",
+      "titulo": "Artículo segundo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1990-30736/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero",
+      "titulo": "Artículo tercero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1990-30736/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto",
+      "titulo": "Artículo cuarto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1990-30736/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto",
+      "titulo": "Artículo quinto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1990-30736/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto",
+      "titulo": "Artículo sexto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1990-30736/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

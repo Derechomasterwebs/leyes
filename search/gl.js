@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
     ]
   ],
   "globales": [
@@ -849,6 +855,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas de impulso de la factura electrónic"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintitres-retribuciones-de-los-funcionarios-del-es",
+      "Artículo veintitrés. Retribuciones de los funcionarios "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintisiete-retribuciones-del-personal-del-cuerpo-n",
+      "Artículo veintisiete. Retribuciones del personal del Cu"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-siete-retenciones-a-practicar-a-los-munic",
+      "Artículo noventa y siete. Retenciones a practicar a los"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "global": [
@@ -1843,6 +1873,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "glp": [
@@ -2199,6 +2235,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title3",
+      "art-17",
+      "Artículo 17. Ingredientes facultativos de los derivados"
     ]
   ],
   "glucosas": [
@@ -2247,6 +2289,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
     ]
   ],
   "glifosato": [
@@ -2285,6 +2345,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas."
     ]
   ],
   "gliceridica": [
@@ -2293,6 +2359,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas."
     ]
   ],
   "glandulas": [
@@ -2435,6 +2507,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ],
   "globulina": [

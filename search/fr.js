@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-15",
+      "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ],
   "frecuencias": [
@@ -1957,6 +1969,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "fresco": [
@@ -2061,6 +2079,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-15",
+      "Artículo 15. Derivados cárnicos no sometidos a tratamie"
     ]
   ],
   "frondosas": [
@@ -3099,6 +3123,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-15",
+      "Artículo 15. Derivados cárnicos no sometidos a tratamie"
     ]
   ],
   "frontera": [
@@ -3905,6 +3935,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-28",
+      "Artículo 28. Unidad técnica de apoyo y coordinación."
     ]
   ],
   "fraude": [
@@ -5067,6 +5109,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "fraccionada": [
@@ -8233,6 +8281,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones del Consorcio en el"
     ]
   ],
   "frio": [
@@ -8433,6 +8487,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-30-ter",
       "Artículo 30 ter. Peaje de carga de GNL a buque."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fronteriza": [
@@ -8639,6 +8699,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "franca": [
@@ -10417,6 +10483,72 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-11",
+      "Artículo 11. Prácticas prohibidas en las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-13",
+      "Artículo 13. Información alimentaria facilitada al cons"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "franqueados": [
@@ -10451,6 +10583,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "frascos": [
@@ -11379,6 +11517,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Controles."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
     ]
   ],
   "fronterizo": [
@@ -11961,6 +12105,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "fraudulenta": [
@@ -12197,6 +12347,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-26",
+      "Artículo 26. Consecuencias de la actuación fraudulenta "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "fraccionados": [
@@ -12613,6 +12787,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-15",
+      "Artículo 15. Pagos fraccionados."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-30",
+      "Artículo 30. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "frustrado": [
@@ -12983,6 +13175,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27-ter",
+      "Artículo 27 ter. Impuesto sobre el margen de intereses "
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "franjas": [
@@ -13177,6 +13387,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "frustrar": [
@@ -13835,6 +14051,54 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-28",
       "Artículo 28. Inversiones reales."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-seis-recaudacion-en-via-de-apremio",
+      "Artículo ochenta y seis. Recaudación en vía de apremio."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-tres-otras-subvenciones-a-las-entidades-l",
+      "Artículo noventa y tres. Otras subvenciones a las Entid"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
+      "Artículo noventa y cinco. Anticipos a favor de los Ayun"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación automática de la moratoria de la"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación excepcional y transitoria de l"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-7",
+      "Artículo 7. Proporcionalidad de la obligación de realiz"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "francisco": [
@@ -13975,6 +14239,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-9",
+      "Art. 9. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "fraccionamientos": [
@@ -14249,6 +14525,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
     ]
   ],
   "frigorificos": [
@@ -14961,6 +15243,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-19",
       "Artículo 19. Informe de control."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-8",
+      "Artículo 8. Control oficial y régimen sancionador."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title7",
+      "art-18",
+      "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de aceitunas según el color."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "fracturacion": [
@@ -15435,6 +15759,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-49",
       "Artículo 49. Recursos ajenos del Fondo de Reestructurac"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "frescas": [
@@ -15817,6 +16147,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-8",
+      "Artículo 8. Estructura básica del organismo autónomo."
     ]
   ],
   "fregeneda": [
@@ -16089,6 +16431,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-13",
+      "Artículo 13. Información alimentaria facilitada al cons"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "freir": [
@@ -16143,6 +16509,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
     ]
   ],
   "frias": [
@@ -16345,6 +16717,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación y restauración."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "friccion": [
@@ -16501,6 +16879,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title15",
       "art-14-6",
       "Artículo 14. Reserva de potencial hidroeléctrico."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "frutal": [
@@ -16555,6 +16945,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "frigorifica": [
@@ -16695,6 +17091,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "freno": [
@@ -16761,6 +17163,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-33",
       "Artículo 33. Cuerpo de Ingenieros de la Armada."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veinticuatro-retribuciones-del-personal-de-las-fuer",
+      "Artículo veinticuatro. Retribuciones del personal de la"
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fragmentado": [
@@ -17133,6 +17553,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title20",
       "art-328",
       "Artículo 328."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fraganti": [
@@ -17197,6 +17623,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "frontex": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ]
+  ],
+  "fracturas": [
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

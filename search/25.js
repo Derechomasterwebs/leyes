@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["25"] = {
       "art-254",
       "Artículo 254. Infracciones y sanciones en el orden soci"
     ]
+  ],
+  "251m": [
+    [
+      "BOE-A-2020-14368",
+      "title3",
+      "art-9",
+      "Artículo 9. Concesión de un crédito extraordinario dest"
+    ]
   ]
 };

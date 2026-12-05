@@ -1473,6 +1473,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto de las inversiones."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del pleno."
     ]
   ],
   "jerarquica": [
@@ -1853,6 +1859,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-17",
+      "Artículo 17. Estructura básica."
     ]
   ],
   "jerarquicamente": [
@@ -2101,6 +2119,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-6",
       "Artículo 6. Del Director general."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-8",
+      "Artículo 8. Estructura básica del organismo autónomo."
     ]
   ],
   "jerarquico": [

@@ -837,6 +837,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de las solicitudes y presentació"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ira": [
@@ -2497,6 +2527,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-128",
       "Artículo 128. Ordenación y supervisión de entidades ase"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-36",
+      "Artículo 36. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "irrecurrible": [
@@ -2823,6 +2877,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Publicaciones asimiladas a libro."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
     ]
   ],
   "irregularidades": [
@@ -3539,6 +3599,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-59",
       "Artículo 59. Supuestos de irregularidades de gestión."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-21",
+      "Artículo 21. Informes y recomendaciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-23",
+      "Artículo 23. Del resultado de la investigación."
     ]
   ],
   "irrevocables": [
@@ -4225,6 +4309,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-119",
       "Artículo 119. Objeto de reclamaciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "irrelevante": [
@@ -4957,6 +5047,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-segundo-definiciones",
       "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-24",
+      "Artículo 24. Mención “natural” en el etiquetado de los "
     ]
   ],
   "irrogados": [
@@ -5179,6 +5275,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de protección."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "irrecuperable": [
@@ -5487,6 +5607,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-96",
       "Art. 96. Emergencias."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "irrita": [

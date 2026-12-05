@@ -227,6 +227,12 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "title3",
       "art-50",
       "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
     ]
   ]
 };

@@ -6271,6 +6271,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-12",
       "Artículo 12. Devoluciones."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de transparencia, de participaci"
     ]
   ],
   "dato": [
@@ -8057,6 +8069,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "darse": [
@@ -10223,6 +10253,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "articulo-sesenta-y-uno",
       "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-138",
+      "Artículo 138. Tramitación."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-37",
+      "Artículo 37. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "dada": [
@@ -11331,6 +11379,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-21",
       "Artículo 21. Incomparecencia a reconocimiento médico."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-6",
+      "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
     ]
   ],
   "danoso": [
@@ -11761,6 +11821,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-18",
       "Artículo 18. Enseñanzas de bachillerato, enseñanzas pro"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "darsele": [
@@ -11935,6 +12031,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title17",
       "art-276",
       "Artículo 276."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
     ]
   ],
   "dandosele": [
@@ -12727,6 +12841,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-56-quater-2",
       "Artículo 56 quater 2."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "danosas": [
@@ -12949,6 +13075,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title33",
       "art-491",
       "Artículo 491."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión de las ZEC y ZEPA."
     ]
   ],
   "danando": [
@@ -14037,6 +14175,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "damasquinados": [
@@ -14123,6 +14273,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
       "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "dasocraticos": [
@@ -14689,6 +14845,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title25",
       "art-1057",
       "Artículo 1057."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-92",
+      "Artículo 92. Ámbito de aplicación, competencia, postula"
     ]
   ],
   "darsena": [
@@ -14865,6 +15027,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-71",
+      "Artículo 71. Resolución y nombramiento de representante"
     ]
   ],
   "dativa": [
@@ -14919,6 +15087,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "dadiva": [
@@ -15055,6 +15229,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-nueve-otras-modificaciones-presupuestarias",
       "Artículo nueve. Otras modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "dakar": [

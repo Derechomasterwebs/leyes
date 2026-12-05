@@ -191,6 +191,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "pcm": [

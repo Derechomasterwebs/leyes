@@ -1353,6 +1353,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-55",
       "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-34",
+      "Artículo 34. Régimen retributivo."
     ]
   ],
   "oceanografia": [
@@ -2865,6 +2877,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-67",
       "Artículo 67. Comisión de prestaciones especiales."
+    ],
+    [
+      "BOE-A-2021-9560",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para la presentación, tramita"
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-9",
+      "Artículo 9. Costes complementarios."
     ]
   ],
   "octubre": [
@@ -4147,6 +4171,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "ocasion": [
@@ -6453,6 +6483,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "articulo-ciento-doce",
       "Artículo ciento doce."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-4",
+      "Artículo 4. Supuestos en los que procede el reconocimie"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocupabilidad": [
@@ -7359,6 +7407,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title21",
       "art-522",
       "Artículo 522."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-4",
+      "Artículo 4. Supuestos en los que procede el reconocimie"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-7",
+      "Artículo 7. Reducción de la edad de jubilación por apli"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-8",
+      "Artículo 8. Cotización adicional."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de las solicitudes y presentació"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-16",
+      "Artículo 16. Informe del Organismo Autónomo Organismo E"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-21",
+      "Artículo 21. Resolución."
     ]
   ],
   "ocupadas": [
@@ -8035,6 +8131,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-octies",
+      "Artículo 26 octies. Tramitación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ocupados": [
@@ -9853,6 +9961,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-24",
       "Artículo 24. Tiempos de mando o función."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ocupe": [
@@ -12141,6 +12255,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "ocurra": [
@@ -12269,6 +12395,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title20",
       "art-355",
       "Artículo 355."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
     ]
   ],
   "octavo": [
@@ -12793,6 +12931,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title4",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "ocupen": [
@@ -15171,6 +15351,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Lugar y tiempo de las actuaciones."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-15",
+      "Artículo 15. Informe del Instituto Nacional de Segurida"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con el"
     ]
   ],
   "ocurridas": [
@@ -15575,6 +15767,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-61",
       "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "ocupando": [
@@ -15871,6 +16069,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-25",
       "Artículo 25. Otras retribuciones y complementos por raz"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-31",
+      "Artículo 31. Régimen de personal."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
     ]
   ],
   "oculten": [
@@ -15927,6 +16137,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "ocultarlos": [
@@ -16693,6 +16909,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "octava": [
@@ -17379,6 +17613,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Establecimientos importadores de piensos."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ochocientos": [
@@ -18371,6 +18611,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title23",
       "art-588-ter-b",
       "Artículo 588 ter b. Ámbito."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-36",
+      "Artículo 36. Endeudamiento."
     ]
   ],
   "octiesdecies": [
@@ -18683,6 +18929,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16",
       "Artículo 16. Uso de bandera y escudo nacionales."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "ocasionan": [
@@ -18943,6 +19201,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del pleno."
+    ],
+    [
+      "BOE-A-2019-4668",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/1994, de 1 de jun"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "ocuparen": [
@@ -19355,6 +19649,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title8",
+      "art-110",
+      "Artículo 110. Solicitud."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocasionadas": [
@@ -19599,6 +19905,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title36",
       "art-779",
       "Artículo 779."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-18",
+      "Artículo 18. Definición de la situación de vulnerabilid"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-30",
+      "Artículo 30. Beneficiarios del subsidio extraordinario "
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-33",
+      "Artículo 33. Subsidio de desempleo excepcional por fin "
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación del momento y plazo para apor"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-45",
+      "Artículo 45. Modificación de la fecha de efectos de las"
     ]
   ],
   "ocultando": [
@@ -20081,6 +20429,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-42",
       "Artículo 42. Colaboración de los directivos."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-22",
+      "Artículo 22. Iniciación de la Investigación."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones de investigación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-31",
+      "Artículo 31. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-37",
+      "Artículo 37. Direcciones de investigación técnica."
     ]
   ],
   "ocean": [
@@ -20509,6 +20905,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title55",
       "art-993",
       "Artículo 993."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "octanaje": [
@@ -20767,6 +21169,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title3",
+      "art-9",
+      "Artículo 9. Concesión de un crédito extraordinario dest"
     ]
   ],
   "ocurriere": [
@@ -20905,6 +21319,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
     ]
   ],
   "ocultase": [
@@ -21489,6 +21909,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Pesca Sostenible."
     ]
   ],
   "oceanos": [
@@ -21625,6 +22051,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title32",
       "art-727",
       "Artículo 727."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ocupandose": [
@@ -21977,6 +22415,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Pesca Sostenible."
     ]
   ],
   "ocultaciones": [
@@ -22019,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-40",
       "Artículo 40. Partidas presupuestarias en materia agrari"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
     ]
   ],
   "ocurrieron": [
@@ -22311,6 +22761,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title29",
       "art-382",
       "Artículo 382."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-146",
+      "Artículo 146. Testimonio y gastos."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "ocm": [
@@ -22361,6 +22823,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ],
   "oculto": [
@@ -22595,6 +23063,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-55",
       "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ]
+  ],
+  "oca": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ]
 };

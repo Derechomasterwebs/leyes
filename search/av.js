@@ -2487,6 +2487,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-51",
+      "Artículo 51. Refuerzo de las obligaciones de suministro"
     ]
   ],
   "aviso": [
@@ -3359,6 +3371,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-12",
       "Artículo 12. Lugar y tiempo de las actuaciones."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-6",
+      "Artículo 6. Bases, tipos de gravamen y cuotas. Cuantía "
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "avalen": [
@@ -3699,6 +3741,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-1",
+      "Artículo 1. Extensión de los plazos de vencimiento y de"
     ]
   ],
   "avalados": [
@@ -3945,6 +3993,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-51",
       "Artículo 51. Titularidad y situación de las inversiones"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-1",
+      "Artículo 1. Extensión de los plazos de vencimiento y de"
     ]
   ],
   "avalar": [
@@ -4201,6 +4261,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-23",
       "Artículo 23. Contratos en los ámbitos de la defensa y d"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "avalista": [
@@ -4853,6 +4919,126 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-28",
       "Artículo 28. Designación de la Autoridad de Ejecución e"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-15",
+      "Artículo 15. Resultado de la investigación."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de transparencia, de participaci"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-11",
+      "Artículo 11. Informe final."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a las víctimas, familiares y a"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Normativa aplicable y exacción del imp"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. Normativa aplicable y exacción de los "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-quater",
+      "Artículo 31 quáter. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-quinquies",
+      "Artículo 31 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-32",
+      "Artículo 32. Normativa aplicable."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35",
+      "Artículo 35. Exacción de los Impuestos Especiales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-36",
+      "Artículo 36. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40-ter",
+      "Artículo 40 ter. Normativa aplicable, exacción e inspec"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40-quater",
+      "Artículo 40 quater. Exacción del impuesto y normativa a"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "averias": [
@@ -5197,6 +5383,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-120",
       "Artículo 120. Junta Consultiva de Seguros."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuantía de la tasa."
     ]
   ],
   "aviones": [
@@ -5453,6 +5657,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
     ]
   ],
   "aviacion": [
@@ -6815,6 +7025,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "averiguacion": [
@@ -7207,6 +7423,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-25",
+      "Artículo 25. De la acusación particular."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-38",
+      "Artículo 38. Citaciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-70",
+      "Artículo 70. Declaración de ausencia."
     ]
   ],
   "avenidas": [
@@ -7949,6 +8183,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-18",
       "Art. 18."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-39",
+      "Artículo 39. Refinanciación de los préstamos concedidos"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "avanzados": [
@@ -8333,6 +8585,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-13",
       "Artículo 13. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-106",
+      "Artículo 106. Solicitud y tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-107",
+      "Artículo 107. Resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-141",
+      "Artículo 141. Solicitud."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-145",
+      "Artículo 145. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-147",
+      "Artículo 147. Ejecución."
     ]
   ],
   "avenamiento": [
@@ -8551,6 +8833,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title21",
       "art-520",
       "Artículo 520."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-140",
+      "Artículo 140. Competencia."
     ]
   ],
   "averiguar": [
@@ -8801,6 +9095,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-39",
       "Artículo 39. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-21",
+      "Artículo 21. Suspensión de las obligaciones derivadas d"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-22",
+      "Artículo 22. Fiadores o avalistas."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-27",
+      "Artículo 27. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-1",
+      "Artículo 1. Extensión de los plazos de vencimiento y de"
     ]
   ],
   "averiguados": [
@@ -9259,6 +9577,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-24",
       "Artículo 24. Secretaría General."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "avisado": [
@@ -9713,6 +10037,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title13",
       "articulo-ciento-veinticuatro",
       "Artículo ciento veinticuatro."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avanzaran": [
@@ -10299,6 +10635,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
     ]
   ],
   "avocarlas": [
@@ -10439,6 +10787,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-47",
       "Artículo 47. Requisitos para la obtención de la beca y "
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-1",
+      "Artículo 1. Extensión de los plazos de vencimiento y de"
     ]
   ],
   "avise": [
@@ -10489,6 +10843,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-ci",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-145",
+      "Artículo 145. Celebración del acto de conciliación."
     ]
   ],
   "aviation": [
@@ -11259,6 +11619,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-65",
       "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ],
   "avicolas": [
@@ -11641,6 +12007,28 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title48",
       "art-819",
       "Artículo 819."
+    ]
+  ],
+  "avisandoles": [
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-17",
+      "Artículo 17. Admisión de la solicitud y citación de los"
+    ]
+  ],
+  "avellana": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ]
 };

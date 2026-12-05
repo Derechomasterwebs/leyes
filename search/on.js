@@ -1763,6 +1763,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-28-bis",
       "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-90",
+      "Artículo 90. Ámbito de aplicación, competencia, postula"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "onerosas": [
@@ -1987,6 +1999,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "onzas": [
@@ -2219,6 +2237,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-40",
       "Artículo 40. Destrucción de bienes."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "onomastica": [

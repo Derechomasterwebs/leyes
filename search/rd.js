@@ -758,5 +758,25 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "art-23",
       "Artículo 23. Solicitudes."
     ]
+  ],
+  "rdt": [
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
+    ]
   ]
 };

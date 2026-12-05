@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["vm"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
     ]
   ],
   "vmx": [

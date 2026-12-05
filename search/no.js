@@ -8871,6 +8871,84 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Órganos de evaluación y funciones."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-22",
+      "Artículo 22. De la incoación del expediente."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-27",
+      "Artículo 27. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-30",
+      "Artículo 30. Comparecencia y resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-49",
+      "Artículo 49. Remoción."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-50",
+      "Artículo 50. Excusa."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-54",
+      "Artículo 54. Solicitud."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-69",
+      "Artículo 69. Defensor judicial en caso de desaparición."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-71",
+      "Artículo 71. Resolución y nombramiento de representante"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-119",
+      "Artículo 119. Tramitación."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-22",
+      "Artículo 22. Iniciación de la Investigación."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-33",
+      "Artículo 33. Personal directivo de la Agencia."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "notificara": [
@@ -11307,6 +11385,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "normativas": [
@@ -12863,6 +12965,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-37",
       "Art. 37."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de resolución de determinados cont"
     ]
   ],
   "notificado": [
@@ -18951,6 +19059,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-decimonoveno-modificacion-de-la-ley-del-notariado-d",
       "Artículo decimonoveno. Modificación de la Ley del Notar"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title4",
+      "art-34",
+      "Artículo 34. Modificación de la Ley del Notariado de 28"
     ]
   ],
   "notario": [
@@ -21495,6 +21609,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "articulo-treinta-y-tres",
       "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title1",
+      "art-6",
+      "Artículo 6. Tramitación simultánea o posterior de exped"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-19",
+      "Artículo 19. Decisión del expediente."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-2",
+      "Artículo 2. Formalización en escritura pública de la ex"
     ]
   ],
   "notarial": [
@@ -22765,6 +22903,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Instrucción."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-16",
+      "Artículo 16. Incoación del expediente."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-75",
+      "Artículo 75. Hechos posteriores a la declaración de aus"
     ]
   ],
   "notaria": [
@@ -26175,6 +26325,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "normalmente": [
@@ -26759,6 +26915,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "articulo-treinta-y-nueve",
       "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
     ]
   ],
   "notificadas": [
@@ -27831,6 +27999,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-38",
+      "Artículo 38. Contabilidad."
     ]
   ],
   "notifique": [
@@ -28727,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-132",
       "Artículo 132. Determinación de las condiciones de ejerc"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-61",
+      "Artículo 61. Reglas generales."
     ]
   ],
   "nombrar": [
@@ -30315,6 +30495,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de reembolso del pago de la "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación del expediente."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
     ]
   ],
   "nominativamente": [
@@ -31641,6 +31833,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Uso de bases informáticas por la Agencia de"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-dos-prohibicion-de-ingresos-atipicos",
+      "Artículo treinta y dos. Prohibición de ingresos atípico"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General de Pesca."
     ]
   ],
   "nombraran": [
@@ -32227,6 +32437,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-37",
+      "Artículo 37. Régimen presupuestario."
     ]
   ],
   "nomenclatura": [
@@ -33359,6 +33575,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del pleno."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General Técnica."
     ]
   ],
   "novecientos": [
@@ -33571,6 +33805,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "notariales": [
@@ -34041,6 +34281,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-49",
       "Artículo 49. Constatación de la referencia catastral."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-24",
+      "Artículo 24. Concesión de la suspensión."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-2",
+      "Artículo 2. Hechos imponibles."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title6",
+      "art-23",
+      "Artículo 23. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title6",
+      "art-24",
+      "Artículo 24. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuantía de la tasa."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-2",
+      "Artículo 2. Formalización en escritura pública de la ex"
     ]
   ],
   "nombrarle": [
@@ -37521,6 +37809,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-84",
       "Artículo 84. Vencimiento anticipado de los contratos de"
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento de investigación."
     ]
   ],
   "normalizados": [
@@ -38027,6 +38321,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-80-ter",
+      "Artículo 80 ter. Competencia, legitimación y postulació"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-141",
+      "Artículo 141. Solicitud."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-51",
+      "Artículo 51. Refuerzo de las obligaciones de suministro"
     ]
   ],
   "normalizadas": [
@@ -38379,6 +38703,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title20",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-ter",
+      "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "notoriamente": [
@@ -38879,6 +39215,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "notificados": [
@@ -39915,6 +40269,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "norte": [
@@ -40947,6 +41307,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-27",
       "Artículo 27. Nota media."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "nominativo": [
@@ -41583,6 +41949,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación del momento y plazo para apor"
     ]
   ],
   "nonies": [
@@ -41723,6 +42113,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-2",
+      "Artículo 26 nonies. Resolución."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "novovicies": [
@@ -42249,6 +42651,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "nombrarse": [
@@ -43113,6 +43527,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title16",
       "art-267",
       "Artículo 267."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-75",
+      "Artículo 75. Hechos posteriores a la declaración de aus"
     ]
   ],
   "nombro": [
@@ -43753,6 +44179,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-53",
       "Artículo 53. De la Presidencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-46",
+      "Artículo 46. Prestación de fianza, aceptación y posesió"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-6",
+      "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-32",
+      "Artículo 32. Nombramiento y mandato de la persona que o"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-14",
+      "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-15",
+      "Artículo 15. Los comités de apoyo a las direcciones."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-21",
+      "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-22",
+      "Artículo 22. La Secretaría General."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-33",
+      "Artículo 33. Personal directivo de la Agencia."
     ]
   ],
   "nombrarlos": [
@@ -43817,6 +44297,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-87",
       "Artículo 87. Documentación a remitir a la Dirección Gen"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-49",
+      "Artículo 49. Remoción."
     ]
   ],
   "notorios": [
@@ -44249,6 +44735,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-58",
       "Artículo 58. Incorporación al destino."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "nomenclator": [
@@ -44535,6 +45027,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de remisión de documentación"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-64",
+      "Artículo 64. Reglas de procedimiento."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "notificarla": [
@@ -44983,6 +45487,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notifica": [
@@ -45687,6 +46197,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas específicas."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-24",
+      "Artículo 24. Concesión de la suspensión."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-2",
+      "Artículo 2. Formalización en escritura pública de la ex"
     ]
   ],
   "notoriedad": [
@@ -45909,6 +46431,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-243-ter",
       "Artículo 243 ter. Perímetros de protección de captacion"
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-2",
+      "Artículo 2. Formalización en escritura pública de la ex"
     ]
   ],
   "nomina": [
@@ -46159,6 +46687,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-104",
       "Artículo 104. Mandamiento de anotación de embargo de bi"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-12",
+      "Artículo 12. Inicio del procedimiento."
     ]
   ],
   "notarialmente": [
@@ -46397,6 +46931,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-50",
       "Artículo 50. Sentencias orales."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-134",
+      "Artículo 134. Denuncia del hecho en el caso de valores "
     ]
   ],
   "notar": [
@@ -46717,6 +47257,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-29",
       "Artículo 29. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "nocivas": [
@@ -47681,6 +48227,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-33",
       "Artículo 33. Profesionales taurinos."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "nominalmente": [
@@ -47999,6 +48551,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title34",
       "art-1721",
       "Artículo 1721."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-138",
+      "Artículo 138. Tramitación."
     ]
   ],
   "notificables": [
@@ -48569,6 +49127,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4-quater",
       "Artículo 4 quáter. Registro y control de técnicos compe"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-30",
+      "Artículo 30. Remisión del expediente al Juez de Menores"
     ]
   ],
   "noticandose": [
@@ -48767,6 +49331,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-58",
+      "Artículo 58. Solicitud, tramitación y resolución del ex"
     ]
   ],
   "notarse": [
@@ -48845,6 +49415,208 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ]
+  ],
+  "nocturnidad": [
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "novillos": [
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title11",
+      "art-95",
+      "Artículo 95."
+    ]
+  ],
+  "novilladas": [
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
+    ]
+  ],
+  "novillostoros": [
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ]
+  ],
+  "novillo": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-61",
+      "Artículo 61."
+    ]
+  ],
+  "novillero": [
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
+    ]
+  ],
+  "novillada": [
+    [
+      "BOE-A-1996-4945",
+      "title11",
+      "art-95",
+      "Artículo 95."
+    ]
+  ],
+  "nogal": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

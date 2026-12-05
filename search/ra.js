@@ -1991,6 +1991,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-138",
       "Artículo 138. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-7",
+      "Artículo 7. Ramos de seguro con recargo obligatorio a f"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title6",
+      "art-24",
+      "Artículo 24. Patrimonio y provisión técnica de estabili"
     ]
   ],
   "razones": [
@@ -3421,6 +3439,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Condiciones para el ejercicio profesional "
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-13",
+      "Artículo 13. Exenciones."
     ]
   ],
   "radas": [
@@ -5077,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "radial": [
@@ -5423,6 +5453,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "raza": [
@@ -6031,6 +6073,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-22",
+      "Artículo 22. Reglas para el uso de las designaciones de"
     ]
   ],
   "raciales": [
@@ -6937,6 +7021,78 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-18",
       "Artículo 18. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title8",
+      "art-109",
+      "Artículo 109. Competencia y postulación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-17",
+      "Artículo 17. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-36",
+      "Artículo 36. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-39",
+      "Artículo 39. Elusión fiscal mediante sociedades."
     ]
   ],
   "radique": [
@@ -7889,6 +8045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-21",
       "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación."
     ]
   ],
   "ratificara": [
@@ -7993,6 +8155,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title22",
       "art-544-quinquies",
       "Artículo 544 quinquies."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-75",
+      "Artículo 75. Hechos posteriores a la declaración de aus"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-135",
+      "Artículo 135. Tramitación."
     ]
   ],
   "razonables": [
@@ -9209,6 +9383,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-35",
       "Artículo 35. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "razonable": [
@@ -10511,6 +10697,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones de los Consejeros y Consejeras."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "racionalizacion": [
@@ -11125,6 +11341,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-91",
       "Artículo 91. Modalidades de colaboración y cooperación "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-tres-reordenacion-de-organismos-autonomos-y-",
+      "Artículo ciento tres. Reordenación de Organismos autóno"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Servicios e Inspecció"
     ]
   ],
   "razonada": [
@@ -14429,6 +14657,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-58",
       "Artículo 58. Causas de cese de la Presidencia."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-quater",
+      "Artículo 122 quater. Autorización o ratificación judici"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "ratificado": [
@@ -14865,6 +15129,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-53",
       "Artículo 53. De la Presidencia."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "rastrojeras": [
@@ -15547,6 +15823,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-uno-ambito-de-los-presupuestos-generales-del-estado",
+      "Artículo uno. Ámbito de los Presupuestos Generales del "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veinte-personal-al-servicio-del-sector-publico-no-s",
+      "Artículo veinte. Personal al servicio del Sector Públic"
     ]
   ],
   "radio": [
@@ -16811,6 +17105,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-entregas-a-cuenta-y-liquidacion-definitiva-",
+      "Artículo noventa. Entregas a cuenta y liquidación defin"
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
     ]
   ],
   "racismo": [
@@ -18149,6 +18461,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ratifican": [
@@ -18747,6 +19065,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title17",
       "articulo-ciento-cuarenta-y-dos",
       "Artículo ciento cuarenta y dos."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistema de alerta rápida."
     ]
   ],
   "ratificadas": [
@@ -18863,6 +19187,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglas especiales de aplicación y duración"
     ]
   ],
   "ratificase": [
@@ -19393,6 +19723,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-23",
       "Artículo 23. Carga lectiva superada."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición del Comité Consultivo del Comi"
     ]
   ],
   "razonadamente": [
@@ -19599,6 +19935,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "ratio": [
@@ -20101,6 +20455,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de las empresas de inserción."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "rangos": [
@@ -20471,6 +20831,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-17",
+      "Artículo 17. Extensión y límites del carácter reservado"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-27",
+      "Artículo 27. Participación de personas adscritas a la A"
     ]
   ],
   "racionalizar": [
@@ -21087,6 +21459,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-138",
       "Artículo 138. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-7",
+      "Artículo 7. Ramos de seguro con recargo obligatorio a f"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-16",
+      "Artículo 16. Otras funciones públicas."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "radiologicas": [
@@ -21587,6 +21977,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "radiactivas": [
@@ -22697,6 +23093,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de aplicación de medidas en "
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-18",
+      "Artículo 18. Recogida de datos."
     ]
   ],
   "racionales": [
@@ -23029,6 +23437,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-18",
       "Artículo 18. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "razonar": [
@@ -23543,6 +23969,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-52",
       "Artículo 52. Asunción de deuda del Ente Público Radiote"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-uno-ambito-de-los-presupuestos-generales-del-estado",
+      "Artículo uno. Ámbito de los Presupuestos Generales del "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-siete-requisitos-para-la-determinacion-o-",
+      "Artículo treinta y siete. Requisitos para la determinac"
     ]
   ],
   "radicado": [
@@ -25599,6 +26049,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios de temporada y otros servicios de"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación."
     ]
   ],
   "racionalmente": [
@@ -26061,6 +26517,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "articulo-cuarenta-y-ocho",
       "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Impuesto Complementario."
     ]
   ],
   "ratificarla": [
@@ -26219,6 +26681,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-103",
       "Artículo 103. Enmiendas."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title6",
+      "art-39",
+      "Artículo 39. Contenido y registro de la sentencia."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-ter",
+      "Artículo 127 ter."
     ]
   ],
   "ratificarse": [
@@ -26283,6 +26757,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "razonandolo": [
@@ -26387,6 +26867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "radical": [
@@ -26489,6 +26975,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title52",
       "art-902",
       "Artículo 902."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitud."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "ratifiquen": [
@@ -26521,6 +27025,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title37",
       "art-800",
       "Artículo 800."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-69",
+      "Artículo 69. Defensor judicial en caso de desaparición."
     ]
   ],
   "rato": [
@@ -27421,6 +27931,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 12/2011, de 27 de m"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. Normativa aplicable y exacción de los "
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-9",
+      "Artículo 9. En relación con el seguro de riesgos nuclea"
     ]
   ],
   "rating": [
@@ -27911,6 +28439,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-9",
+      "Artículo 9. En relación con el seguro de riesgos nuclea"
     ]
   ],
   "radiacion": [
@@ -28811,6 +29351,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-36",
+      "Artículo 36. Conformidad del menor."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "raspaduras": [
@@ -29127,6 +29679,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-67",
       "Artículo 67. Comisión de prestaciones especiales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
     ]
   ],
   "radioavisos": [
@@ -30249,6 +30807,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-tres-tasas",
+      "Artículo ochenta y tres. Tasas."
     ]
   ],
   "radiocomunicaciones": [
@@ -33139,6 +33703,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-171-bis",
       "Artículo 171 bis. Contenido del programa de actuación d"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ],
   "rasas": [
@@ -33301,6 +33871,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-103",
       "Artículo 103. Otros Impuestos Locales."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "ramillas": [
@@ -33619,6 +34195,58 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones."
+    ]
+  ],
+  "ratificaciones": [
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-quater",
+      "Artículo 122 quater. Autorización o ratificación judici"
+    ]
+  ],
+  "rabo": [
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-83",
+      "Artículo 83."
+    ]
+  ],
+  "rallado": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "rayadas": [
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
+    ]
+  ],
+  "radicantes": [
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-39",
+      "Artículo 39. Elusión fiscal mediante sociedades."
     ]
   ]
 };

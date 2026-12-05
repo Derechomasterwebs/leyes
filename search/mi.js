@@ -11621,6 +11621,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13-bis",
       "Artículo 13 bis. Principio de prudencia financiera."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-10",
+      "Artículo 10. Nuevo programa de ayudas para contribuir a"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para la disposición inmediata"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-15",
+      "Artículo 15. No sujeción del nuevo programa de ayudas p"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "millon": [
@@ -16631,6 +16655,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-84",
       "Artículo 84. Reintegro de cantidades indebidamente perc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
     ]
   ],
   "migraciones": [
@@ -18123,6 +18153,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-8",
+      "Art. 8. Prácticas obligatorias."
     ]
   ],
   "ministerial": [
@@ -20681,6 +20741,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-67",
       "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "minero": [
@@ -21013,6 +21079,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "minerales": [
@@ -21681,6 +21753,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-79",
       "Artículo 79. Contenido de la prestación."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas."
     ]
   ],
   "minas": [
@@ -22789,6 +22873,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-49",
       "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title2",
+      "articulo-diecinueve-pagos-por-cuenta-del-estado-y-cancelacio",
+      "Artículo diecinueve. Pagos por cuenta del Estado y canc"
     ]
   ],
   "mineros": [
@@ -23555,6 +23645,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-60",
       "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "mixta": [
@@ -24729,6 +24825,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-62",
       "Artículo 62. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-sesenta",
+      "Artículo sesenta."
     ]
   ],
   "minoraran": [
@@ -25015,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-60",
       "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-6",
+      "Artículo 6. Publicación."
     ]
   ],
   "mitigacion": [
@@ -25485,6 +25593,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Pesca Sostenible."
     ]
   ],
   "minorara": [
@@ -26099,6 +26213,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-59",
       "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-seis-limitacion-del-importe-de-la-revalo",
+      "Artículo cuarenta y seis. Limitación del importe de la "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
     ]
   ],
   "mineras": [
@@ -26395,6 +26527,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios generales de armonización."
     ]
   ],
   "minusvalia": [
@@ -26709,6 +26847,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-16",
       "Artículo 16. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-cuatro-base-liquidable",
+      "Artículo setenta y cuatro. Base liquidable."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido mínimo de las bases."
     ]
   ],
   "minorias": [
@@ -26837,6 +26987,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas trabajadoras en inserción."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "microfilmes": [
@@ -27133,6 +27295,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificaciones de crédito por reprogramaci"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
+      "Artículo cuarenta y tres. Limitación del señalamiento i"
     ]
   ],
   "milesimas": [
@@ -28113,6 +28281,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-25",
       "Artículo 25. Redes limitadas."
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-4",
+      "Artículo 4. Aportación de los operadores de comunicacio"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-8",
+      "Artículo 8. Estructura básica del organismo autónomo."
     ]
   ],
   "minorista": [
@@ -28643,6 +28829,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-25",
       "Artículo 25. Redes limitadas."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de resolución de determinados cont"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas permitidas."
     ]
   ],
   "milesima": [
@@ -29611,6 +29809,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y fuentes."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-5",
+      "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-16",
+      "Artículo 16. Funciones de los comités de apoyo."
     ]
   ],
   "minorada": [
@@ -30247,6 +30481,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-65",
       "Artículo 65. Revalorización de pensiones y otras presta"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-56",
+      "Artículo 56. Derechos de los menores internados."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-5",
+      "Artículo 5. Exenciones y bonificaciones."
     ]
   ],
   "miras": [
@@ -30847,6 +31093,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Agricultura y Alime"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General de Pesca."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-28",
+      "Artículo 28. Derecho a percepción del bono social por p"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-47",
+      "Artículo 47. Donaciones para apoyo frente al COVID-19."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-49",
+      "Artículo 49. Disponibilidades líquidas de los organismo"
     ]
   ],
   "microempresas": [
@@ -31095,6 +31395,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas de impulso de la factura electrónic"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de accesibilidad universal."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación sustancial y carga desproporc"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-18",
+      "Artículo 18. Declaración UE de conformidad de los produ"
     ]
   ],
   "miento": [
@@ -32011,6 +32329,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1",
+      "Artículo dos. De la aprobación de los Estados de gastos"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-21",
+      "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
     ]
   ],
   "minoritarios": [
@@ -32523,6 +32853,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-102",
       "Art. 102."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
     ]
   ],
   "mililitros": [
@@ -32567,6 +32903,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-25",
       "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "miles": [
@@ -33319,6 +33667,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-119",
       "Artículo 119. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1",
+      "Artículo dos. De la aprobación de los Estados de gastos"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-tres-de-los-beneficios-fiscales",
+      "Artículo tres. De los beneficios fiscales."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-2",
+      "Artículo cuatro. De la financiación de los créditos apr"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-once-de-la-seguridad-social",
+      "Artículo once. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-cincuenta-y-tres-deuda-publica",
+      "Artículo cincuenta y tres. Deuda Pública."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingresos procedentes de las subastas de der"
     ]
   ],
   "milimetros": [
@@ -33465,6 +33855,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-18",
       "Artículo 18. Principios generales del marcado CE."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "mililitro": [
@@ -33491,6 +33917,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-22",
       "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "miligramos": [
@@ -33941,6 +34373,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de resolución de determinados cont"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "miercoles": [
@@ -34745,6 +35207,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición del Comité Consultivo del Comi"
     ]
   ],
   "minimizaran": [
@@ -34839,6 +35307,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "mimeticas": [
@@ -34945,6 +35419,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Elección y renovación del consejo escolar."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-32",
+      "Artículo 32. Nombramiento y mandato de la persona que o"
     ]
   ],
   "milimetro": [
@@ -35581,6 +36073,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-259-quater",
       "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "microeconomicos": [
@@ -36353,6 +36851,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de masa madre inactiva."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
     ]
   ],
   "migas": [
@@ -36811,6 +37327,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-norma-de-calidad-relativa-a-",
       "Artículo único. Aprobación de la Norma de calidad relat"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ],
   "microbios": [
@@ -37151,6 +37685,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
     ]
   ],
   "miera": [
@@ -37347,6 +37887,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "minarina": [
@@ -37447,6 +37993,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "micronutriente": [
@@ -37505,6 +38057,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-36",
       "Artículo 36. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-24",
+      "Artículo 24. Concesión de la suspensión."
     ]
   ],
   "microbianas": [
@@ -37939,6 +38497,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-54",
       "Artículo 54. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
     ]
   ],
   "micelio": [
@@ -38009,6 +38573,50 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "articulo-cincuenta",
       "Artículo cincuenta."
+    ]
+  ],
+  "miga": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "microflora": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-8",
+      "Artículo 8. Definición de masa madre de cultivo."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ]
+  ],
+  "miller": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "mill": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

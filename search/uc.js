@@ -1058,5 +1058,13 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "art-12",
       "Artículo 12. Relación de cualificaciones y unidades de "
     ]
+  ],
+  "uci": [
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ]
   ]
 };

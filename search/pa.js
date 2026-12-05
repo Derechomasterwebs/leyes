@@ -10709,6 +10709,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Información parlamentaria."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-ocho-red-nacional-de-ferrocarriles-espanoles",
+      "Artículo ciento ocho. Red Nacional de Ferrocarriles Esp"
     ]
   ],
   "pasivo": [
@@ -14775,6 +14781,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "articulo-noventa-y-cinco",
       "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "pabellon": [
@@ -15131,6 +15161,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones generales."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
     ]
   ],
   "parcialmente": [
@@ -20357,6 +20423,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuantía de la tasa."
     ]
   ],
   "participado": [
@@ -21079,6 +21151,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-14",
       "Artículo 14. Comisión Nacional de Coordinación en mater"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-tipos-de-gravamen-en-el-impuesto-sobre-soci",
+      "Artículo setenta. Tipos de gravamen en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "parados": [
@@ -25541,6 +25631,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-36",
       "Artículo 36. Justificantes de pago."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Servicios e Inspecció"
     ]
   ],
   "paritario": [
@@ -26729,6 +26825,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Contenidos formativos."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "paleta": [
@@ -26797,6 +26905,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan de participación de las explotaciones "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-22",
+      "Artículo 22. Reglas para el uso de las designaciones de"
     ]
   ],
   "partido": [
@@ -29529,6 +29661,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-124",
       "Artículo 124. Beneficiarios de la prestación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación, competencia y legiti"
     ]
   ],
   "parcela": [
@@ -30115,6 +30259,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "parciales": [
@@ -31133,6 +31289,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-15",
       "Artículo 15. Relaciones de colaboración y cooperación d"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "parlamento": [
@@ -35117,6 +35291,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-42",
       "Artículo 42. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-42",
+      "Artículo 42. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "parametros": [
@@ -39205,6 +39397,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-67",
       "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "participaciones": [
@@ -40991,6 +41189,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-140",
+      "Artículo 140. Competencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-142",
+      "Artículo 142. Admisión, señalamiento y citación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-143",
+      "Artículo 143. Efectos de la admisión."
     ]
   ],
   "participen": [
@@ -42731,6 +42947,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title21",
       "art-523",
       "Artículo 523."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramitación, resolución y recurso."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-68",
+      "Artículo 68. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-70",
+      "Artículo 70. Declaración de ausencia."
     ]
   ],
   "pactadas": [
@@ -42973,6 +43207,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-25",
+      "Artículo 25. Efectos de la suspensión."
     ]
   ],
   "pactada": [
@@ -43317,6 +43557,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Pactos sobre actividades promocionales"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-63",
+      "Artículo 63. Responsabilidad civil de los aseguradores."
     ]
   ],
   "padres": [
@@ -44875,6 +45121,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Situación del personal inspector."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-56",
+      "Artículo 56. Derechos de los menores internados."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title7",
+      "art-18",
+      "Art. 18. Etiquetado y rotulación."
     ]
   ],
   "pactado": [
@@ -49115,6 +49403,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-35",
       "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-cuatro-base-liquidable",
+      "Artículo setenta y cuatro. Base liquidable."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-seis-cuota-tributaria",
+      "Artículo setenta y seis. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-quater",
+      "Artículo 26 quater. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-81",
+      "Artículo 81. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-82",
+      "Artículo 82. Solicitud."
     ]
   ],
   "paralizacion": [
@@ -50319,6 +50637,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2019-4668",
+      "title1",
+      "art-3",
+      "Artículo 3. Facultades de organización y dirección."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-24",
+      "Artículo 24. Concesión de la suspensión."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "pagas": [
@@ -51649,6 +51985,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-96",
       "Artículo 96. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintitres-retribuciones-de-los-funcionarios-del-es",
+      "Artículo veintitrés. Retribuciones de los funcionarios "
     ]
   ],
   "pagar": [
@@ -52911,6 +53253,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Negociación comercial."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "paliativos": [
@@ -53611,6 +53959,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Ayudas de asistencia social autorizada"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de las condiciones subjetivas."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-17",
+      "Artículo 17. Acreditación de las condiciones subjetivas"
     ]
   ],
   "parto": [
@@ -54447,6 +54819,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-80",
       "Artículo 80. Peculiaridades de las bases técnicas de lo"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "padecimiento": [
@@ -54819,6 +55197,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-6",
+      "Artículo 6. Cómputo del tiempo trabajado."
     ]
   ],
   "paso": [
@@ -55851,6 +56235,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-74",
       "Artículo 74. Obligaciones del porteador."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "papeletas": [
@@ -56583,6 +56973,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-72",
       "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "paralizado": [
@@ -57097,6 +57493,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 40/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
+      "Artículo noventa y cinco. Anticipos a favor de los Ayun"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-seis-informacion-a-suministrar-por-las-co",
+      "Artículo noventa y seis. Información a suministrar por "
     ]
   ],
   "participando": [
@@ -57339,6 +57753,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "patrocinios": [
@@ -57389,6 +57815,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Financiación."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title5",
+      "art-14",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "patrocinio": [
@@ -57787,6 +58219,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-37",
       "Artículo 37. Financiación."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-35",
+      "Artículo 35. Financiación."
     ]
   ],
   "pase": [
@@ -63039,6 +63477,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-26",
       "Artículo 26. Declaración definitiva de no aptitud para "
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "paris": [
@@ -66327,6 +66777,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 14/2013, de 27 de s"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "paramentos": [
@@ -66415,6 +66883,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "paralelo": [
@@ -67073,6 +67553,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Capacidad de endeudamiento."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-sesenta-avales-de-los-organismos-autonomos-y-otros-",
+      "Artículo sesenta. Avales de los Organismos autónomos y "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-siete-instituto-nacional-de-industria",
+      "Artículo ciento siete. Instituto Nacional de Industria."
+    ],
+    [
+      "BOE-A-2026-1483",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de las medidas de coordinación "
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-15",
+      "Artículo 15. Costes."
     ]
   ],
   "parlamentaria": [
@@ -67447,6 +67951,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Información parlamentaria."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-32",
+      "Artículo 32. Nombramiento y mandato de la persona que o"
     ]
   ],
   "paccionada": [
@@ -67473,6 +67989,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-48",
+      "Artículo 48. Principio general."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-54",
+      "Artículo 54. Cargas del Estado no asumidas por la Comun"
     ]
   ],
   "pamplona": [
@@ -68353,6 +68881,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title11",
       "art-195",
       "Artículo 195."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-19",
+      "Artículo 19. Relaciones con las Cortes Generales."
     ]
   ],
   "partidos": [
@@ -69263,6 +69821,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-48",
+      "Artículo 48. Principio general."
     ]
   ],
   "pastos": [
@@ -69775,6 +70339,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Arrendamientos exceptuados de esta ley."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "parlamentarias": [
@@ -70179,6 +70749,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Información parlamentaria."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-17",
+      "Artículo 17. Extensión y límites del carácter reservado"
     ]
   ],
   "paliativo": [
@@ -71449,6 +72025,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-59",
       "Artículo 59. Control parlamentario."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title1",
+      "art-1",
+      "Artículo 1. Autoridad Administrativa Independiente para"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración con otras instituciones en el"
     ]
   ],
   "parcelaria": [
@@ -72143,6 +72737,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
     ]
   ],
   "participativas": [
@@ -72435,6 +73035,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2015, de 1 de oct"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "paradores": [
@@ -74441,6 +75047,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-60",
       "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-15",
+      "Artículo 15. Comercialización del pan en el punto de ve"
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "paraisos": [
@@ -74677,6 +75295,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-tipos-de-gravamen-en-el-impuesto-sobre-soci",
+      "Artículo setenta. Tipos de gravamen en el Impuesto sobr"
     ]
   ],
   "paritarios": [
@@ -75515,6 +76139,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de la Sociedad Estatal."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title6",
+      "art-26",
+      "Artículo 26. Régimen de contratación y acceso al crédit"
     ]
   ],
   "paginas": [
@@ -76265,6 +76901,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "articulo-sesenta-y-siete",
       "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-80-bis",
+      "Artículo 80 bis. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-80-quater",
+      "Artículo 80 quater. Tramitación y resolución."
     ]
   ],
   "participada": [
@@ -77947,6 +78595,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-42",
       "Artículo 42. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-16",
+      "Artículo 16. Colaboración con terceros países con inter"
     ]
   ],
   "padecidos": [
@@ -78341,6 +79007,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-14",
       "Artículo 14. Régimen jurídico de las entidades de volun"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Pesca Sostenible."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
     ]
   ],
   "paladio": [
@@ -79311,6 +79989,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-47",
+      "Artículo 47. Formación de inventario."
     ]
   ],
   "patatas": [
@@ -79717,6 +80401,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-81",
       "Artículo 81. Actos de determinación inicial del subsidi"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-40",
+      "Artículo 40. Devolución de gastos y concesión de ayudas"
     ]
   ],
   "participaba": [
@@ -79765,6 +80455,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-11",
+      "Art. 11. Temperaturas máximas de conservación, distribu"
     ]
   ],
   "pan": [
@@ -79857,6 +80559,84 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de pan."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Definición de productos semielaborados."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-8",
+      "Artículo 8. Definición de masa madre de cultivo."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-10",
+      "Artículo 10. Elaboración artesana del pan."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-15",
+      "Artículo 15. Comercialización del pan en el punto de ve"
     ]
   ],
   "partituras": [
@@ -79933,6 +80713,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "pague": [
@@ -80335,6 +81121,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "pasaron": [
@@ -80361,6 +81159,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "palacio": [
@@ -80947,6 +81757,60 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-57",
       "Artículo 57. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-dos-compensacion-de-los-beneficios-fiscal",
+      "Artículo noventa y dos. Compensación de los beneficios "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-24",
+      "Artículo 24. Concesión de la suspensión."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-39",
+      "Artículo 39. Refinanciación de los préstamos concedidos"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-49",
+      "Artículo 49. Disponibilidades líquidas de los organismo"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
     ]
   ],
   "parlamentariamente": [
@@ -81501,6 +82365,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-4",
+      "Artículo 4. Accidentes e incidentes ferroviarios."
     ]
   ],
   "pasaportes": [
@@ -81659,6 +82535,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title4",
+      "art-17",
+      "Artículo 17. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title4",
+      "art-18",
+      "Artículo 18. Exenciones y bonificaciones."
     ]
   ],
   "padecen": [
@@ -82227,6 +83115,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "patria": [
@@ -82985,6 +83879,60 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-35",
       "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-35",
+      "Artículo 35. Propuesta de la Entidad Pública y solicitu"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-53",
+      "Artículo 53. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-54",
+      "Artículo 54. Solicitud."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-85",
+      "Artículo 85. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-86",
+      "Artículo 86. Ámbito de aplicación, competencia y legiti"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación, competencia y legiti"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-93",
+      "Artículo 93. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "padece": [
@@ -83627,6 +84575,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-60",
       "Artículo 60. Patrimonio propio no comprometido de los g"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-cuatro-numero-de-identificacion-fiscal",
+      "Artículo ochenta y cuatro. Número de Identificación Fis"
     ]
   ],
   "paternidad": [
@@ -84149,6 +85103,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-8",
       "Artículo 8. Órganos de evaluación y funciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40-ter",
+      "Artículo 40 ter. Normativa aplicable, exacción e inspec"
     ]
   ],
   "pareceres": [
@@ -85423,6 +86383,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-22",
       "Artículo 22. Enajenación de la finca arrendada. Derecho"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26",
+      "Artículo 26. Resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación, competencia y legiti"
     ]
   ],
   "paralizados": [
@@ -87651,6 +88623,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "padezcan": [
@@ -87779,6 +88757,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Explotaciones de animales."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "padecido": [
@@ -87927,6 +88911,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-88",
       "Artículo 88. Requisitos de la situación de incapacidad "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "particularidad": [
@@ -88801,6 +89791,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación del programa de fomento del p"
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "pavimentacion": [
@@ -89249,6 +90251,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones generales."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
     ]
   ],
   "pacifico": [
@@ -90743,6 +91757,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-25",
       "Artículo 25. Otras retribuciones y complementos por raz"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
     ]
   ],
   "particional": [
@@ -90925,6 +91951,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
     ]
   ],
   "patologias": [
@@ -91365,6 +92403,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
     ]
   ],
   "paralimpicos": [
@@ -91743,6 +92787,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-49",
       "Artículo 49. Provisiones técnicas a cubrir."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "pagan": [
@@ -91887,6 +92937,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-92",
+      "Artículo 92. Ámbito de aplicación, competencia, postula"
     ]
   ],
   "pantanosas": [
@@ -92065,6 +93121,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
     ]
   ],
   "padecidas": [
@@ -93157,6 +94225,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-sesenta-y-uno-dotacion-para-la-subrogacion-del-esta",
+      "Artículo sesenta y uno. Dotación para la subrogación de"
     ]
   ],
   "padecida": [
@@ -93625,6 +94699,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Potencia."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-9",
+      "Art. 9. Prácticas permitidas."
     ]
   ],
   "pala": [
@@ -94295,6 +95387,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-69",
       "Artículo 69. Obligación de declarar."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-seis-limitacion-del-importe-de-la-revalo",
+      "Artículo cuarenta y seis. Limitación del importe de la "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-14",
+      "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
     ]
   ],
   "pagaran": [
@@ -94789,6 +95905,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-81",
       "Artículo 81. Causas de la revocación."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-27",
+      "Artículo 27. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-38",
+      "Artículo 38. Citaciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-70",
+      "Artículo 70. Declaración de ausencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-75",
+      "Artículo 75. Hechos posteriores a la declaración de aus"
     ]
   ],
   "participaron": [
@@ -94821,6 +95967,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-60",
       "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "pasada": [
@@ -95185,6 +96337,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title35",
       "art-597",
       "Artículo 597."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-47",
+      "Artículo 47. Refundición de medidas impuestas."
     ]
   ],
   "paralizar": [
@@ -95599,6 +96757,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-92",
+      "Artículo 92. Ámbito de aplicación, competencia, postula"
     ]
   ],
   "partible": [
@@ -96183,6 +97347,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title20",
       "art-588",
       "Artículo 588."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "pasta": [
@@ -96293,6 +97463,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-6",
+      "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-12",
+      "Artículo 12. Información alimentaria facilitada al cons"
     ]
   ],
   "parafrasis": [
@@ -96501,6 +97707,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-6",
+      "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
     ]
   ],
   "paralelos": [
@@ -96771,6 +98007,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de incorporación mediante co"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "paralelas": [
@@ -96839,6 +98081,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-91",
       "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "paneles": [
@@ -97349,6 +98609,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de aceitunas según el color."
     ]
   ],
   "palos": [
@@ -97369,6 +98635,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
     ]
   ],
   "pacas": [
@@ -97771,6 +99043,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title33",
       "art-540",
       "Artículo 540."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "pacificamente": [
@@ -97797,6 +99075,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "paraje": [
@@ -99607,6 +100891,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de la entidad beneficiaria."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
     ]
   ],
   "pagadores": [
@@ -99981,6 +101283,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-74",
       "Art. 74."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-30",
+      "Artículo 30. Pagos a cuenta."
     ]
   ],
   "pasto": [
@@ -100285,6 +101593,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-28",
       "Artículo 28. Requisitos para optar a la ayuda."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas permitidas."
     ]
   ],
   "panda": [
@@ -101521,6 +102853,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ],
   "pagaduria": [
@@ -101699,6 +103037,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "patentados": [
@@ -101887,6 +103231,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "parcelario": [
@@ -102585,6 +103935,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "parafo": [
@@ -102669,6 +104025,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "pasamanerias": [
@@ -102843,6 +104223,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-50",
+      "Artículo 50. Excusa."
     ]
   ],
   "pasillo": [
@@ -103379,6 +104765,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
     ]
   ],
   "parecidos": [
@@ -104033,6 +105449,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "palmar": [
@@ -104123,6 +105545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title15",
       "art-12-2",
       "Artículo 12. Asignación de recursos."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "palancia": [
@@ -104309,6 +105737,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
     ]
   ],
   "patrimonializacion": [
@@ -104483,6 +105929,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-11",
+      "Art. 11. Temperaturas máximas de conservación, distribu"
     ]
   ],
   "parasito": [
@@ -104569,6 +106027,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-70",
       "Artículo 70. Vehículos no prioritarios en servicio de u"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "parezcan": [
@@ -104797,6 +106273,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title27",
       "art-1271",
       "Artículo 1271."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitud."
     ]
   ],
   "palomares": [
@@ -104935,6 +106417,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title20",
       "art-484",
       "Artículo 484."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramitación, resolución y recurso."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-46",
+      "Artículo 46. Prestación de fianza, aceptación y posesió"
     ]
   ],
   "pagarles": [
@@ -105111,6 +106605,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "panaderia": [
@@ -106197,6 +107697,242 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ]
+  ],
+  "patrim": [
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1",
+      "Artículo dos. De la aprobación de los Estados de gastos"
+    ]
+  ],
+  "parcelado": [
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ]
+  ],
+  "palomar": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ]
+  ],
+  "palo": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-67",
+      "Artículo 67."
+    ]
+  ],
+  "paseillo": [
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ]
+  ],
+  "pararla": [
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "panificacion": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de pan."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ]
+  ],
+  "payes": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ]
+  ],
+  "palillos": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "panaria": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ]
+  ],
+  "pasterizacion": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de masa madre inactiva."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
+    ]
+  ],
+  "panadero": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-10",
+      "Artículo 10. Elaboración artesana del pan."
+    ]
+  ],
+  "pasas": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ]
+  ],
+  "panadera": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ]
+  ],
+  "parda": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "pasteurizados": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-5",
+      "Artículo 5. Clasificación."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ]
+  ],
+  "pavo": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ]
+  ],
+  "pato": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "patos": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "parfait": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "pate": [
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "pasavantes": [
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuantía de la tasa."
     ]
   ]
 };

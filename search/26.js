@@ -31,6 +31,18 @@ window.BOE_SEARCH_SHARDS["26"] = {
       "title2",
       "art-22",
       "Artículo 22. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-9",
+      "Artículo 9. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización para transferir anticipadamen"
     ]
   ],
   "260a": [

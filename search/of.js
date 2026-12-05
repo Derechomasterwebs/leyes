@@ -3825,6 +3825,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación para una nueva especialización."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ofrecer": [
@@ -5993,6 +5999,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-35",
+      "Artículo 35. Propuesta de la Entidad Pública y solicitu"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-38",
+      "Artículo 38. Citaciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title6",
+      "art-99",
+      "Artículo 99. Tramitación."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de resolución de determinados cont"
     ]
   ],
   "oficiales": [
@@ -9247,6 +9277,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-22",
       "Artículo 22. Información sobre las Enfermedades Raras."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ofertados": [
@@ -9525,6 +9561,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Oferta de productos ortoprotésicos del Sist"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "oficina": [
@@ -11195,6 +11237,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen de atención telefónica."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ofertadas": [
@@ -11745,6 +11793,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia sanitaria prestada en España a p"
+    ],
+    [
+      "BOE-A-2021-9560",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para la presentación, tramita"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "ofertar": [
@@ -11981,6 +12041,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-12-ter",
       "Artículo 12 ter. Destrucción de valor en la cadena."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ofrecido": [
@@ -12493,6 +12559,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title16",
       "articulo-ciento-treinta-y-nueve",
       "Artículo ciento treinta y nueve."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación sustancial y carga desproporc"
     ]
   ],
   "ofensas": [
@@ -12543,6 +12615,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title33",
       "art-543",
       "Artículo 543."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "ofrezca": [
@@ -13831,6 +13909,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-43",
       "Artículo 43. Información, comunicación y visibilidad. P"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-2",
+      "Artículo 42 bis b). Procedimiento."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-55",
+      "Artículo 55. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-65",
+      "Artículo 65. Resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-83",
+      "Artículo 83. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-95",
+      "Artículo 95. Resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title6",
+      "art-99",
+      "Artículo 99. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-103",
+      "Artículo 103. Tramitación y resolución."
     ]
   ],
   "ofrecen": [
@@ -14295,6 +14415,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-105-bis",
       "Artículo 105 bis. Deber particular de información en el"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "oferentes": [
@@ -14701,6 +14827,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Recepción de informaciones."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-11",
+      "Artículo 11. Nombramiento de los miembros del Comité Co"
     ]
   ],
   "ofertado": [
@@ -15215,6 +15347,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title20",
       "art-472",
       "Artículo 472."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ofreciera": [
@@ -15737,6 +15887,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-105",
       "Artículo 105. Deber particular de información en el cas"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de resolución de determinados cont"
     ]
   ],
   "oficinales": [
@@ -16099,6 +16255,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Del aprendizaje en la formación reglada."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ofendido": [
@@ -16671,6 +16833,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title16",
       "art-262",
       "Artículo 262."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "ofimaticos": [
@@ -16783,6 +16957,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Derechos Sociales, Consumo"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Servicios e Inspecció"
     ]
   ],
   "oferente": [
@@ -17015,6 +17195,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title12",
       "articulo-ciento-tres",
       "Artículo ciento tres."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "ofrecio": [
@@ -17723,6 +17909,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title55",
       "art-990",
       "Artículo 990."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-18",
+      "Artículo 18. Desistimiento de la incoación del expedien"
     ]
   ],
   "offices": [
@@ -17839,6 +18031,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ofico": [
@@ -18035,6 +18233,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42",
+      "Artículo 42. Conversión de adopción simple o no plena e"
     ]
   ],
   "oficioso": [
@@ -18071,6 +18275,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-61",
       "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "offshore": [
@@ -18141,6 +18351,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title36",
       "art-606",
       "Artículo 606."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-25",
+      "Artículo 25. De la acusación particular."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
     ]
   ],
   "ofensores": [

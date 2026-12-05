@@ -2297,6 +2297,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title36",
       "art-609",
       "Artículo 609."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilateral": [
@@ -3013,6 +3019,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para la disposición inmediata"
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-6",
+      "Artículo 6. Bases, tipos de gravamen y cuotas. Cuantía "
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title4",
+      "art-18",
+      "Artículo 18. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-1",
+      "Artículo 1. Extensión de los plazos de vencimiento y de"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "biodiversidad": [
@@ -4277,6 +4313,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "biologica": [
@@ -4627,6 +4669,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-8",
       "Artículo 8. Consideraciones generales de la incapacidad"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
     ]
   ],
   "bilaterales": [
@@ -5217,6 +5271,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
       "Artículo primero. Modificación de la Ley 16/2003, de 28"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2021-9560",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para que las comunidades autónom"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "biologicas": [
@@ -5591,6 +5669,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "billete": [
@@ -5845,6 +5929,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title12",
       "articulo-ciento",
       "Artículo ciento."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "billetes": [
@@ -6279,6 +6381,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bienal": [
@@ -7923,6 +8067,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "biotica": [
@@ -9079,6 +9259,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos específicos de la autorización "
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General Técnica."
     ]
   ],
   "bibliograficos": [
@@ -9675,6 +9861,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-45",
+      "Artículo 45. Modificación de la fecha de efectos de las"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "bingo": [
@@ -9733,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "bic": [
@@ -9951,6 +10155,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-23",
       "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
     ]
   ],
   "bim": [
@@ -10545,6 +10755,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
     ]
   ],
   "bibliografia": [
@@ -10777,6 +10993,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
     ]
   ],
   "bicentenario": [
@@ -11587,6 +11809,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-17",
       "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "bilateralmente": [
@@ -12459,6 +12687,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
     ]
   ],
   "biomedica": [
@@ -12795,6 +13029,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "biopsicosocial": [
@@ -12851,6 +13091,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "bicicleta": [
@@ -13201,6 +13447,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-97",
       "Artículo 97. Modificación de la Ley 10/1975, de 12 de m"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "bioseguridad": [
@@ -13875,6 +14127,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
     ]
   ],
   "bibliometricos": [
@@ -14525,6 +14783,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-88",
       "Artículo 88. Idioma de trabajo en los buques."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuantía de la tasa."
     ]
   ],
   "binomios": [
@@ -14609,6 +14879,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-15",
       "Artículo 15. Cooperación internacional para la conserva"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración como Zonas Especiales de Conser"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
     ]
   ],
   "big": [
@@ -14843,6 +15125,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "articulo-setenta-y-seis-g",
       "Artículo setenta y seis g)."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "bioalcoholes": [
@@ -14903,6 +15191,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Art. 3.º Materias primas y equipos técnicos."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "bioquimicos": [
@@ -14931,6 +15225,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-105",
       "Artículo 105. Deber particular de información en el cas"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "bidireccionales": [
@@ -15105,6 +15405,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "binomial": [
@@ -15185,6 +15491,46 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "biseladas": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-66",
+      "Artículo 66."
+    ]
+  ],
+  "binacional": [
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "biscote": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "bizcochado": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "bisbe": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
     ]
   ]
 };

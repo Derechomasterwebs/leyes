@@ -3147,6 +3147,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos mínimos de las organizaciones p"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "agente": [
@@ -8823,6 +8829,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-70",
       "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "agroalimentaria": [
@@ -9425,6 +9443,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Agricultura y Alime"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
     ]
   ],
   "agropecuaria": [
@@ -10115,6 +10157,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Agricultura y Alime"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
     ]
   ],
   "agrario": [
@@ -10807,6 +10873,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones contractuales."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Servicios e Inspecció"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-10",
+      "Artículo 10. En relación con el seguro agrario combinad"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title6",
+      "art-24",
+      "Artículo 24. Patrimonio y provisión técnica de estabili"
     ]
   ],
   "agrarias": [
@@ -12191,6 +12311,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
     ]
   ],
   "agricola": [
@@ -13463,6 +13613,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-146",
       "Artículo 146. Tesorería"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title2",
+      "articulo-dieciocho-procedimientos-especiales-de-gestion",
+      "Artículo dieciocho. Procedimientos especiales de gestió"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "agrupen": [
@@ -16373,6 +16535,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-44",
       "Artículo 44. Aprobación de la liquidación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "agota": [
@@ -17085,6 +17253,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-16",
       "Artículo 16. Resolución de anuncio de vacantes."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "agregada": [
@@ -18087,6 +18267,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-23",
       "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "agravamiento": [
@@ -18845,6 +19031,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-15",
       "Artículo 15. Método de cálculo de las cuantías de repar"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "agilizacion": [
@@ -18943,6 +19135,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-17",
       "Artículo 17. De las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "agrupa": [
@@ -20551,6 +20749,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Renta familiar."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "agropecuarios": [
@@ -21743,6 +21959,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición del Comité Consultivo del Comi"
     ]
   ],
   "agricultores": [
@@ -22531,6 +22753,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición del Comité Consultivo del Comi"
     ]
   ],
   "agotadas": [
@@ -22927,6 +23155,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-61",
       "Artículo 61. Circunstancias que provocan el cese en el "
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-22",
+      "Artículo 22. Fiadores o avalistas."
     ]
   ],
   "agresion": [
@@ -27523,6 +27757,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "agilice": [
@@ -27611,6 +27851,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-15",
       "Artículo 15. Secretaría General de Política de Defensa."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
     ]
   ],
   "agroalimentarios": [
@@ -27703,6 +27949,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-27",
       "Artículo 27. Reglas generales de actuación."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
     ]
   ],
   "agrifish": [
@@ -28261,6 +28531,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-7",
+      "Artículo 7. Ramos de seguro con recargo obligatorio a f"
     ]
   ],
   "agotando": [
@@ -28643,6 +28919,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ],
   "aguada": [
@@ -28899,6 +29181,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agresividad": [
@@ -28913,6 +29201,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-cuarenta-y-dos",
       "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
     ]
   ],
   "agredirlos": [
@@ -29353,6 +29647,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Sacrificio o matanza de animales."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-8",
+      "Art. 8. Prácticas obligatorias."
     ]
   ],
   "agarrar": [
@@ -29565,6 +29865,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-29",
       "Artículo 29. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "agravio": [
@@ -29919,6 +30225,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "agravase": [
@@ -30059,6 +30371,38 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-32",
       "Artículo 32. Aparcería asociativa."
+    ]
+  ],
+  "agroclimatica": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ]
+  ],
+  "agroganadero": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ]
+  ],
+  "agroenergeticos": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
+    ]
+  ],
+  "aguacate": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

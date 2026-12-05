@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title34",
       "art-574",
       "Artículo 574."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-9",
+      "Artículo 9. En relación con el seguro de riesgos nuclea"
     ]
   ],
   "ion": [

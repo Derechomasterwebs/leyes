@@ -4205,6 +4205,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title17",
       "articulo-ciento-cuarenta-y-nueve",
       "Artículo ciento cuarenta y nueve."
+    ],
+    [
+      "BOE-A-2018-13179",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-16-1987-de-30-de-julio",
+      "Artículo único. Modificación de la Ley 16/1987, de 30 d"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación especial."
     ]
   ],
   "aeroportuarios": [
@@ -4827,6 +4839,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title18",
       "articulo-ciento-cincuenta",
       "Artículo ciento cincuenta."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-32",
+      "Artículo 32. Nombramiento y mandato de la persona que o"
     ]
   ],
   "aespj": [
@@ -7447,6 +7465,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title14",
       "articulo-ciento-veintiseis",
       "Artículo ciento veintiséis."
+    ],
+    [
+      "BOE-A-2026-1483",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-1483",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de las medidas de coordinación "
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de la Unión Europea vigente en el á"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-32",
+      "Artículo 32. Nombramiento y mandato de la persona que o"
     ]
   ],
   "aeronautica": [
@@ -8585,6 +8627,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title18",
       "articulo-ciento-cincuenta-y-uno",
       "Artículo ciento cincuenta y uno."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación especial."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-21",
+      "Artículo 21. Informes y recomendaciones."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
     ]
   ],
   "aeroespaciales": [
@@ -8887,6 +8947,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-51",
       "Artículo 51. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-sesenta-avales-de-los-organismos-autonomos-y-otros-",
+      "Artículo sesenta. Avales de los Organismos autónomos y "
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación administrativa."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-13",
+      "Artículo 13. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-14",
+      "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-18",
+      "Artículo 18. La Dirección de Seguridad y Planificación."
     ]
   ],
   "aerotermica": [
@@ -10057,6 +10165,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido de la factura."
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "aeronauticos": [
@@ -10245,6 +10359,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de pruebas y acceso a las misma"
     ]
   ],
   "aeronautico": [
@@ -10715,6 +10841,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "aerotransportado": [
@@ -10847,6 +10979,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-17",
       "Artículo 17. Presunción de conformidad."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico, adscripción, "
     ]
   ],
   "aecid": [
@@ -11727,6 +11865,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "articulo-setenta",
       "Artículo setenta."
+    ]
+  ],
+  "aerolitos": [
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-6",
+      "Artículo 6. En relación con los riesgos extraordinarios"
     ]
   ]
 };

@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-4",
       "Artículo 4. Alumno piloto."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "dnsh": [

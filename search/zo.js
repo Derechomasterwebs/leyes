@@ -2725,6 +2725,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "zorro": [
@@ -2927,6 +2939,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-78",
       "Artículo 78. Modificación de la Tasa por autorización y"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
     ]
   ],
   "zoosanitario": [

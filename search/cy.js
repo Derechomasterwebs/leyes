@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-11",
       "Artículo 11. Investigación y restauración."
     ]
+  ],
+  "cyperus": [
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-2",
+      "Art. 2. Horchatas de chufa."
+    ]
   ]
 };

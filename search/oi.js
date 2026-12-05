@@ -1719,6 +1719,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-19",
       "Artículo 19. Instrucción."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "oidos": [
@@ -2279,6 +2285,120 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-14",
+      "Artículo 14. Mayoría de edad del condenado."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-35",
+      "Artículo 35. Asistentes y no publicidad de la audiencia"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-36",
+      "Artículo 36. Conformidad del menor."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title6",
+      "art-40",
+      "Artículo 40. Suspensión de la ejecución del fallo."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-44",
+      "Artículo 44. Competencia judicial."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-50",
+      "Artículo 50. Quebrantamiento de la ejecución."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-51",
+      "Artículo 51. Sustitución de las medidas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-17",
+      "Artículo 17. Admisión de la solicitud y citación de los"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-18",
+      "Artículo 18. Celebración de la comparecencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-35",
+      "Artículo 35. Propuesta de la Entidad Pública y solicitu"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-37",
+      "Artículo 37. Asentimiento y audiencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-55",
+      "Artículo 55. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-83",
+      "Artículo 83. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title6",
+      "art-99",
+      "Artículo 99. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-103",
+      "Artículo 103. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-114",
+      "Artículo 114. Tramitación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "oidas": [
@@ -2905,6 +3025,48 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-5",
       "Artículo 5. Naturaleza de la inscripción."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title2",
+      "articulo-catorce-modulo-economico-de-distribucion-de-fondos-",
+      "Artículo catorce. Módulo económico de distribución de f"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-51",
+      "Artículo 51. Sustitución de las medidas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-38",
+      "Artículo 38. Citaciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-2",
+      "Artículo 42 bis b). Procedimiento."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "oicvm": [
@@ -3337,6 +3499,108 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title55",
       "art-993",
       "Artículo 993."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-18",
+      "Artículo 18. Celebración de la comparecencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42",
+      "Artículo 42. Conversión de adopción simple o no plena e"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-2",
+      "Artículo 42 bis b). Procedimiento."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-45",
+      "Artículo 45. Tramitación, resolución y recurso."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-49",
+      "Artículo 49. Remoción."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-50",
+      "Artículo 50. Excusa."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-51",
+      "Artículo 51. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-69",
+      "Artículo 69. Defensor judicial en caso de desaparición."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-90",
+      "Artículo 90. Ámbito de aplicación, competencia, postula"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "oiran": [
@@ -3445,6 +3709,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-49",
       "Artículo 49. Actuaciones de advertencia y recomendación"
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico de la investigación técnic"
     ]
   ],
   "oirse": [
@@ -3527,6 +3797,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-44",
       "Artículo 44. Retirada de orujos de uva y lías de vino m"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-15",
+      "Artículo 15. Métodos analíticos."
     ]
   ],
   "oimbra": [

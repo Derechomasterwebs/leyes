@@ -309,6 +309,30 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-14",
       "Articulo 14. Procedimiento de control de la veracidad d"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-6",
+      "Artículo 6. Sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ]
 };

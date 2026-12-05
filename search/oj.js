@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulares del derecho a obtener la tarjeta "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
     ]
   ]
 };

@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-85",
       "Artículo 85. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-tres-otras-subvenciones-a-las-entidades-l",
+      "Artículo noventa y tres. Otras subvenciones a las Entid"
     ]
   ]
 };

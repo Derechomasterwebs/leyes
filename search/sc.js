@@ -502,5 +502,13 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-3",
       "Artículo 3. Requisito previo para la venta de los produ"
     ]
+  ],
+  "sculentus": [
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-2",
+      "Art. 2. Horchatas de chufa."
+    ]
   ]
 };

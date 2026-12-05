@@ -4181,6 +4181,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Pesca Sostenible."
     ]
   ],
   "cesion": [
@@ -10105,6 +10111,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title14",
       "articulo-noventa-y-uno-procedimiento-y-competencias",
       "Artículo noventa y uno. Procedimiento y competencias."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-31",
+      "Artículo 31. Cesación del defensor judicial y de la hab"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "certificado": [
@@ -12427,6 +12445,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto del presente Reglamento."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-tres-reordenacion-de-organismos-autonomos-y-",
+      "Artículo ciento tres. Reordenación de Organismos autóno"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-8",
+      "Artículo 8. Domicilio fiscal y residencia habitual."
     ]
   ],
   "cerdas": [
@@ -12557,6 +12593,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-6",
+      "Artículo 6. Derivados cárnicos esterilizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-22",
+      "Artículo 22. Reglas para el uso de las designaciones de"
     ]
   ],
   "cerdos": [
@@ -13775,6 +13847,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-55",
       "Artículo 55. Tasa por la realización del ensayo de valo"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ],
   "cebo": [
@@ -16831,6 +16951,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "certificara": [
@@ -17097,6 +17223,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión de la tasa sobre reserva del domini"
     ]
   ],
   "certificar": [
@@ -17803,6 +17941,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
     ]
   ],
   "cedidas": [
@@ -18123,6 +18267,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-73",
       "Artículo 73. Arrendatarios y cesionarios."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-42",
+      "Artículo 42. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "celebrar": [
@@ -22363,6 +22519,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-29",
       "Artículo 29. Funciones del Pleno y convocatoria."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-35",
+      "Artículo 35. Asistentes y no publicidad de la audiencia"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-18",
+      "Artículo 18. Celebración de la comparecencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-144",
+      "Artículo 144. Comparecencia al acto de conciliación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-ter",
+      "Artículo 122 ter. Procedimiento de autorización judicia"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
     ]
   ],
   "cedida": [
@@ -22599,6 +22791,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-70",
       "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-17",
+      "Artículo 17. Extensión y límites del carácter reservado"
     ]
   ],
   "celeridad": [
@@ -23015,6 +23213,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "cesionaria": [
@@ -23311,6 +23527,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cedente": [
@@ -24177,6 +24417,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "cederlos": [
@@ -25383,6 +25659,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-51",
+      "Artículo 51. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-131",
+      "Artículo 131. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-135",
+      "Artículo 135. Tramitación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas extraordinarias aplicables a las pe"
     ]
   ],
   "cesar": [
@@ -26539,6 +26863,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-66",
       "Artículo 66. Publicación de los ceses."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cerradas": [
@@ -28423,6 +28753,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-48",
       "Artículo 48. Solicitud."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las diferentes cat"
     ]
   ],
   "cesados": [
@@ -28653,6 +28995,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-15",
+      "Artículo 15. Los comités de apoyo a las direcciones."
     ]
   ],
   "cesado": [
@@ -30299,6 +30647,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y clases de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title7",
+      "art-41",
+      "Artículo 41. Recursos procedentes y tramitación."
     ]
   ],
   "celebra": [
@@ -30991,6 +31345,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title33",
       "art-538",
       "Artículo 538."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
     ]
   ],
   "cesara": [
@@ -31967,6 +32333,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-29",
       "Artículo 29. Cese."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-ter",
+      "Artículo 127 ter."
     ]
   ],
   "cesa": [
@@ -32257,6 +32641,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-59",
       "Artículo 59. Relevos en el destino."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
     ]
   ],
   "cedido": [
@@ -32931,6 +33321,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title6",
+      "art-23",
+      "Artículo 23. Recursos económicos."
     ]
   ],
   "cede": [
@@ -35031,6 +35439,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title32",
       "art-743",
       "Artículo 743."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "certificarse": [
@@ -36095,6 +36521,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-85",
       "Artículo 85. Cesión de oficio de la cartera de seguros "
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "cesiones": [
@@ -37153,6 +37585,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-198",
       "Artículo 198. Escritura de aumento de capital social."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-107",
+      "Artículo 107. Resolución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-145",
+      "Artículo 145. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-148",
+      "Artículo 148. Acción de nulidad."
     ]
   ],
   "ceda": [
@@ -38589,6 +39039,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-30",
       "Artículo 30. Adjudicación de las vacantes y concesión d"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
     ]
   ],
   "cerramientos": [
@@ -39079,6 +39541,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-25",
       "Artículo 25. Declaración de fábricas de cerveza y perso"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
     ]
   ],
   "ceremonias": [
@@ -39375,6 +39843,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión del informe de compatibilidad."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-12",
+      "Artículo 12. Características de los productos terminado"
     ]
   ],
   "certificadas": [
@@ -39847,6 +40321,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "cedan": [
@@ -39987,6 +40473,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28-bis",
       "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "cero": [
@@ -40927,6 +41419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "certifiquen": [
@@ -41363,6 +41861,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-60",
+      "Artículo 60. Índice de actualización."
     ]
   ],
   "centesima": [
@@ -41503,6 +42007,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title3",
+      "art-10",
+      "Artículo 10. Aplicación a las Administraciones Territor"
     ]
   ],
   "celebraran": [
@@ -42119,6 +42629,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos exigibles a los solicitantes de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "centrara": [
@@ -42627,6 +43155,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-60",
       "Artículo 60. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title3",
+      "art-34",
+      "Artículo 34. Cese de los miembros del Consejo."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "cervantes": [
@@ -42755,6 +43301,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-uno-ambito-de-los-presupuestos-generales-del-estado",
+      "Artículo uno. Ámbito de los Presupuestos Generales del "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1",
+      "Artículo dos. De la aprobación de los Estados de gastos"
     ]
   ],
   "certificando": [
@@ -42905,6 +43463,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title41",
       "art-1897",
       "Artículo 1897."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cesaren": [
@@ -43963,6 +44527,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-51",
+      "Artículo 51. Refuerzo de las obligaciones de suministro"
     ]
   ],
   "celulares": [
@@ -44289,6 +44859,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title23",
       "art-588-quater-e",
       "Artículo 588 quater e. Cese."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title8",
+      "art-33",
+      "Artículo 33. Personal directivo de la Agencia."
     ]
   ],
   "centraran": [
@@ -44315,6 +44891,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-23",
       "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-7",
+      "Artículo 7. Proporcionalidad de la obligación de realiz"
     ]
   ],
   "celebran": [
@@ -44691,6 +45273,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Secretaría General."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas cautelares."
     ]
   ],
   "centenario": [
@@ -44791,6 +45379,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Los centros asesores."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-16",
+      "Artículo 16. Definición de vulnerabilidad económica a l"
     ]
   ],
   "ceso": [
@@ -45181,6 +45781,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-18",
       "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "cervezas": [
@@ -45579,6 +46203,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración con otras Autoridades de Inve"
     ]
   ],
   "cercarlo": [
@@ -45841,6 +46477,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-24",
       "Artículo 24. Disolución del Consorcio BSC-CNS y entrada"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "ceg": [
@@ -46035,6 +46677,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Información, participación y formación de l"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "cercanos": [
@@ -46127,6 +46775,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Autorización de nuevas explotaciones, ampl"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-46",
+      "Artículo 46. Liquidación de la medida y traslado del me"
     ]
   ],
   "cerramiento": [
@@ -46485,6 +47139,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-56",
+      "Artículo 56. Derechos de los menores internados."
     ]
   ],
   "certificable": [
@@ -47269,6 +47929,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-125",
       "Artículo 125. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-20",
+      "Artículo 20. Aplicación del artículo 3 del Real Decreto"
     ]
   ],
   "celdas": [
@@ -47833,6 +48499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-11",
+      "Artículo 11. Nombramiento de los miembros del Comité Co"
     ]
   ],
   "cerqueros": [
@@ -48053,6 +48725,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ],
   "certifican": [
@@ -48093,6 +48771,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-12",
       "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-6",
+      "Artículo 6. Prácticas permitidas en los mostos de manza"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-8",
+      "Artículo 8. Prácticas permitidas en las diferentes cate"
     ]
   ],
   "cem": [
@@ -48803,6 +49499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la denominación de venta de lo"
     ]
   ],
   "censado": [
@@ -49127,6 +49829,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. Normativa aplicable y exacción de los "
     ]
   ],
   "centesimo": [
@@ -49206,6 +49914,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6435",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -49327,6 +50041,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-74",
       "Artículo 74. Balance final."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
     ]
   ],
   "cesase": [
@@ -49583,6 +50303,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cebra": [
@@ -50279,6 +51005,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-36",
       "Artículo 36. Vehículo adelantado."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "cerrarlas": [
@@ -50341,6 +51073,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-15",
       "Artículo 15. Toma de posesión y discurso de ingreso."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ceseden": [
@@ -50465,6 +51203,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-8",
       "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-ter",
+      "Artículo 122 ter. Procedimiento de autorización judicia"
     ]
   ],
   "cercar": [
@@ -50779,6 +51523,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "cementos": [
@@ -50871,6 +51627,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "cebolla": [
@@ -50885,6 +51665,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Categorías de reconocimiento."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "cebollas": [
@@ -51373,6 +52159,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cementado": [
@@ -51463,6 +52255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title18",
       "art-283",
       "Artículo 283."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
     ]
   ],
   "ceacog": [
@@ -51521,6 +52319,88 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-80",
       "Artículo 80. Contenido de la gestión."
+    ]
+  ],
+  "cenca": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ]
+  ],
+  "cetarsa": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ]
+  ],
+  "cediendole": [
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ]
+  ],
+  "cereal": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-8",
+      "Artículo 8. Definición de masa madre de cultivo."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-15",
+      "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title3",
+      "art-17",
+      "Artículo 17. Ingredientes facultativos de los derivados"
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "cebada": [
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-7",
+      "Artículo 7. Materias primas e ingredientes facultativos"
     ]
   ]
 };

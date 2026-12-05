@@ -423,6 +423,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title6",
       "art-58",
       "Artículo 58. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "yacente": [
@@ -631,6 +643,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "articulo-veintiuno",
       "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-31-quinquies",
+      "Artículo 31 quinquies. Normativa aplicable y exacción d"
     ]
   ],
   "yacijas": [
@@ -677,6 +695,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen de entradas y salidas del territor"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
     ]
   ],
   "yate": [

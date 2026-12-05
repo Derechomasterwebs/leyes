@@ -7955,6 +7955,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-10",
       "Artículo 10. Principios generales para el reembolso de "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "obstante": [
@@ -16345,6 +16351,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "obstaculizacion": [
@@ -19537,6 +19549,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-77",
       "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-y-seis-limitacion-del-importe-de-la-revalo",
+      "Artículo cuarenta y seis. Limitación del importe de la "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-cuatro-base-liquidable",
+      "Artículo setenta y cuatro. Base liquidable."
     ]
   ],
   "observatorio": [
@@ -20253,6 +20283,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-21",
       "Artículo 21. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del pleno."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
     ]
   ],
   "obtencion": [
@@ -21859,6 +21901,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-34",
       "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-20",
+      "Artículo 20. La Dirección de Ciencia, Tecnología e Inno"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-21",
+      "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
     ]
   ],
   "obtenida": [
@@ -25817,6 +25877,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "obran": [
@@ -26697,6 +26769,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
       "Artículo cincuenta y tres bis. Vigilancia y medidas de "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-22",
+      "Artículo 22. Cumplimiento y ejecución de la resolución "
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "observada": [
@@ -28257,6 +28347,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25. Supuestos de aprovechamiento académico exc"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title2",
+      "art-1",
+      "Art. 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "observados": [
@@ -28481,6 +28595,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-120",
       "Artículo 120. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "obrantes": [
@@ -29167,6 +29287,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
       "Artículo primero. Modificación de la Ley 16/2003, de 28"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cincuenta-y-uno-pago-a-cuenta-de-las-pensiones-de-c",
+      "Artículo cincuenta y uno. Pago a cuenta de las pensione"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-siete-impuesto-sobre-bienes-inmuebles",
+      "Artículo setenta y siete. Impuesto sobre Bienes Inmuebl"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-64",
+      "Artículo 64. Reglas de procedimiento."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-14",
+      "Artículo 14. Información de la investigación."
     ]
   ],
   "observar": [
@@ -29949,6 +30099,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuación en España de entidades de pago au"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-57",
+      "Artículo 57. Deberes de los menores internados."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "observaran": [
@@ -30761,6 +30929,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-28",
       "Artículo 28. Valoración catastral de bienes inmuebles u"
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración con la autoridad judicial."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento de investigación."
     ]
   ],
   "observarse": [
@@ -31135,6 +31315,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Estatutos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-38",
+      "Artículo 38. Contabilidad."
+    ],
+    [
+      "BOE-A-1988-25427",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "obedezca": [
@@ -36573,6 +36777,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-46",
       "Artículo 46. Compatibilidad."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
     ]
   ],
   "observando": [
@@ -36883,6 +37099,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "objetiva": [
@@ -40025,6 +40247,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Información y publicidad."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-35",
+      "Artículo 35. Asistentes y no publicidad de la audiencia"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-46",
+      "Artículo 46. Liquidación de la medida y traslado del me"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
     ]
   ],
   "objecion": [
@@ -40345,6 +40591,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento para los productos que no cu"
     ]
   ],
   "obligarse": [
@@ -40931,6 +41183,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-35",
       "Artículo 35. Procedimiento de vigilancia de mercado en "
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento para los productos que no cu"
     ]
   ],
   "observaciones": [
@@ -41997,6 +42255,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Art. 21."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "obtenerla": [
@@ -42233,6 +42503,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-26",
       "Artículo 26. Matriculación."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
     ]
   ],
   "obtuviese": [
@@ -42735,6 +43011,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-73",
       "Artículo 73. Contabilidad, resultados y reservas."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con el"
     ]
   ],
   "observara": [
@@ -43409,6 +43691,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-28",
       "Artículo 28. Inversiones reales."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "observan": [
@@ -44531,6 +44831,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-102",
       "Artículo 102. Concepto y grados de incapacidad permanen"
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "observadas": [
@@ -44827,6 +45133,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-87",
       "Artículo 87. Documentación a remitir a la Dirección Gen"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
     ]
   ],
   "objetivamente": [
@@ -46017,6 +46335,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
     ]
   ],
   "obstaculizada": [
@@ -48541,6 +48865,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-129",
+      "Artículo 129. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-131",
+      "Artículo 131. Tramitación."
     ]
   ],
   "obraran": [
@@ -48763,6 +49099,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
     ]
   ],
   "obligaran": [
@@ -49243,6 +49585,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen jurídico de acceso a la informació"
     ]
   ],
   "objetivadas": [
@@ -49319,6 +49673,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-24",
       "Artículo 24. Cobertura y ordenación de los puestos de t"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
     ]
   ],
   "obste": [
@@ -49599,6 +49959,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title32",
       "art-714",
       "Artículo 714."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "obtendria": [
@@ -49703,6 +50069,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-34",
       "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
+      "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
     ]
   ],
   "obedeciere": [
@@ -49827,6 +50205,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-cuatro-numero-de-identificacion-fiscal",
+      "Artículo ochenta y cuatro. Número de Identificación Fis"
     ]
   ],
   "obstar": [
@@ -49841,6 +50225,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "obrara": [
@@ -49969,6 +50359,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-116",
+      "Artículo 116. Multas coercitivas."
     ]
   ],
   "obstruir": [
@@ -50001,6 +50397,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
     ]
   ],
   "observadora": [
@@ -50601,6 +51003,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title12",
       "articulo-ciento-seis",
       "Artículo ciento seis."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "observandose": [
@@ -50863,6 +51271,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Determinación de la aptitud para el ascens"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "obligacionista": [
@@ -51003,6 +51417,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-34",
       "Artículo 34. Vigilancia del mercado y control de equipo"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "observo": [
@@ -51097,6 +51517,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title20",
       "art-453",
       "Artículo 453."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "obscenos": [
@@ -51255,6 +51681,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "obligandolas": [
@@ -51465,6 +51897,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-quinto-funciones-y-organismos-del-estado",
       "Artículo quinto. Funciones y Organismos del Estado."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
     ]
   ],
   "objetivable": [
@@ -51777,6 +52215,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-177",
       "Artículo 177. Colegios de Supervisores."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
     ]
   ],
   "obstaculizasen": [
@@ -51903,6 +52347,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "obtenia": [
@@ -52063,6 +52513,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-73",
       "Artículo 73. Deberes generales."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-14",
+      "Artículo 14. Cooperación."
     ]
   ],
   "observable": [
@@ -52085,6 +52541,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "articulo-quince",
       "Artículo quince."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "obturacion": [
@@ -52149,6 +52611,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title13",
       "articulo-ciento-veintiuno",
       "Artículo ciento veintiuno."
+    ]
+  ],
+  "obraren": [
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ]
+  ],
+  "observarlas": [
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ]
+  ],
+  "objetiven": [
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-21",
+      "Artículo 21. Resolución."
     ]
   ]
 };

@@ -169,6 +169,18 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title53",
       "art-959",
       "Artículo 959."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de transparencia, de participaci"
     ]
   ],
   "oyente": [
@@ -201,6 +213,14 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title4",
       "art-81",
       "Artículo 81. Ejecución de la maniobra."
+    ]
+  ],
+  "oyendose": [
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
     ]
   ]
 };

@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-80",
       "Artículo 80. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
+      "Artículo ochenta y siete. Participación de los Municipi"
     ]
   ],
   "rcm": [

@@ -2443,6 +2443,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title22",
       "art-544-quinquies",
       "Artículo 544 quinquies."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-50",
+      "Artículo 50. Excusa."
     ]
   ],
   "tuviere": [
@@ -3863,6 +3869,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-63",
       "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
+      "Artículo setenta y dos. Deducciones por inversiones y c"
     ]
   ],
   "tuvieran": [
@@ -4923,6 +4935,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación para una nueva especialización."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "tutorizado": [
@@ -5275,6 +5293,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios de la enseñanza de formación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "tutora": [
@@ -5535,6 +5559,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan formativo individual, tutorización y "
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "tutor": [
@@ -7243,6 +7273,54 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title6",
+      "art-40",
+      "Artículo 40. Suspensión de la ejecución del fallo."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-61",
+      "Artículo 61. Reglas generales."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-32",
+      "Artículo 32. Rendición de cuentas, excusa y remoción de"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-71",
+      "Artículo 71. Resolución y nombramiento de representante"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-85",
+      "Artículo 85. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-93",
+      "Artículo 93. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "tuviera": [
@@ -8597,6 +8675,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tuviese": [
@@ -9319,6 +9409,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-14",
       "Artículo 14. Emisión del parte médico de baja temporal."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del pleno."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-19",
+      "Artículo 19. Exacción del impuesto."
     ]
   ],
   "turno": [
@@ -10775,6 +10895,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title32",
       "art-745",
       "Artículo 745."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-16",
+      "Artículo 16. Incoación del expediente."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-30",
+      "Artículo 30. Comparecencia y resolución."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
     ]
   ],
   "tuvo": [
@@ -11215,6 +11353,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title14",
       "articulo-ciento-veintinueve",
       "Artículo ciento veintinueve."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "tuviesen": [
@@ -11745,6 +11889,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "tutelado": [
@@ -11909,6 +12071,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Asistencia sanitaria derivada de usos t"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-49",
+      "Artículo 49. Remoción."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-51",
+      "Artículo 51. Rendición de cuentas."
     ]
   ],
   "tudela": [
@@ -12645,6 +12819,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-8",
       "Artículo 8. Bienes inmuebles de características especia"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "turisticas": [
@@ -12945,6 +13125,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-2",
+      "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-8",
+      "Art. 8. Prácticas obligatorias."
     ]
   ],
   "tunel": [
@@ -13151,6 +13349,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-116",
       "Artículo 116. Turnos de reparto."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
     ]
   ],
   "turnar": [
@@ -13273,6 +13477,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas cautelares en los casos de exenció"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento para la exclusión de funcion"
     ]
   ],
   "tuteladas": [
@@ -13905,6 +14121,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "tutorias": [
@@ -14851,6 +15073,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-67",
       "Artículo 67. Proyecto curricular de etapa."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "tutoras": [
@@ -15803,6 +16031,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-18",
       "Artículo 18. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "turnando": [
@@ -16129,6 +16363,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title33",
       "art-523",
       "Artículo 523."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-6",
+      "Artículo 6. En relación con los riesgos extraordinarios"
     ]
   ],
   "turnara": [
@@ -16145,6 +16385,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title32",
       "art-684",
       "Artículo 684."
+    ]
+  ],
+  "turnandose": [
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ]
+  ],
+  "tuertas": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ]
+  ],
+  "tubulos": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "tuberculo": [
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-2",
+      "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-8",
+      "Art. 8. Prácticas obligatorias."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title7",
+      "art-18",
+      "Art. 18. Etiquetado y rotulación."
+    ]
+  ],
+  "turgencia": [
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-8",
+      "Art. 8. Prácticas obligatorias."
+    ]
+  ],
+  "turoperadores": [
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

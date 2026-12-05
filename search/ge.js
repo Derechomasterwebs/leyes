@@ -3499,6 +3499,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-84",
       "Artículo 84. Reintegro de cantidades indebidamente perc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-siete-instituto-nacional-de-industria",
+      "Artículo ciento siete. Instituto Nacional de Industria."
     ]
   ],
   "gestionados": [
@@ -8865,6 +8871,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Información sobre prestación ortoprotésica"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión de la tasa sobre reserva del domini"
     ]
   ],
   "genere": [
@@ -9581,6 +9599,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones en la gestión."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35",
+      "Artículo 35. Exacción de los Impuestos Especiales."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Impuesto especial sobre los envases de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-36",
+      "Artículo 36. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "gerentes": [
@@ -10065,6 +10107,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de protección preventiva."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "generar": [
@@ -15015,6 +15081,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Régimen contable, presupuestario y fiscal."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "geografico": [
@@ -16681,6 +16753,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-48",
       "Artículo 48. Programa nacional de conservación y utiliz"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
     ]
   ],
   "genetica": [
@@ -17151,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
     ]
   ],
   "genealogico": [
@@ -17261,6 +17345,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-82",
+      "Artículo 82. Solicitud."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "gestor": [
@@ -19715,6 +19835,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Sistema interno de información."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-42",
+      "Artículo 42. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-43",
+      "Artículo 43. Flexibilización de los contratos de sumini"
     ]
   ],
   "generan": [
@@ -21885,6 +22017,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-73",
       "Artículo 73. Contabilidad, resultados y reservas."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-19",
+      "Artículo 19. Asistencia jurídica y servicio de inspecci"
     ]
   ],
   "gestantes": [
@@ -22027,6 +22165,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "generalizado": [
@@ -23063,6 +23213,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Régimen contable, presupuestario y fiscal."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-48",
+      "Artículo 48. Expediente personal de la persona sometida"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para la disposición inmediata"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-35",
+      "Artículo 35. Exacción de los Impuestos Especiales."
     ]
   ],
   "generos": [
@@ -24723,6 +24891,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-nueve-competencias-especificas-en-materia-de-modifi",
+      "Artículo nueve. Competencias especificas en materia de "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-diez-de-la-limitacion-al-reconocimiento-de-obligaci",
+      "Artículo diez. De la limitación al reconocimiento de ob"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-once-de-la-seguridad-social",
+      "Artículo once. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingresos procedentes de las subastas de der"
     ]
   ],
   "generaus": [
@@ -24943,6 +25135,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-24",
+      "Artículo 24. Mención “natural” en el etiquetado de los "
     ]
   ],
   "gestoras": [
@@ -25949,6 +26165,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title35",
       "art-582",
       "Artículo 582."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico de la investigación técnic"
     ]
   ],
   "generado": [
@@ -26713,6 +26935,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-69",
       "Artículo 69. Ejercicio de la opción."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen general de aplicación y duración de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "generadoras": [
@@ -27283,6 +27517,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Ausencia de lucro."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-103",
+      "Artículo 103. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title3",
+      "art-15",
+      "Artículo 15. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title3",
+      "art-16",
+      "Artículo 16. Cuantía de la tasa."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title5",
+      "art-21",
+      "Artículo 21. Exenciones."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title5",
+      "art-22",
+      "Artículo 22. Cuantía de la tasa."
     ]
   ],
   "generica": [
@@ -27813,6 +28077,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-64",
+      "Artículo 64. Reglas de procedimiento."
     ]
   ],
   "generalmente": [
@@ -28403,6 +28673,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-52-quater",
       "Artículo 52 quáter. Instrumentos derivados contratados "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-8",
+      "Artículo 8. Derivados cárnicos con tratamiento térmico "
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-12",
+      "Artículo 12. Derivados cárnicos oreados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-13",
+      "Artículo 13. Derivados cárnicos marinado-adobados."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de presentación."
     ]
   ],
   "gestione": [
@@ -28975,6 +29275,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28-bis",
       "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "generico": [
@@ -29925,6 +30237,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "articulo-setenta-y-siete",
       "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "gerencia": [
@@ -31399,6 +31723,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-37",
       "Artículo 37. Comisión de control y seguimiento."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
     ]
   ],
   "genericos": [
@@ -33431,6 +33761,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a los mostos de manz"
     ]
   ],
   "geoportal": [
@@ -33665,6 +34001,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-40",
       "Artículo 40. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "geofisicos": [
@@ -34731,6 +35073,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-58",
       "Artículo 58. Incorporación al destino."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-47",
+      "Artículo 47. Donaciones para apoyo frente al COVID-19."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen de personal."
     ]
   ],
   "generarse": [
@@ -35411,6 +35765,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-266",
       "Artículo 266."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
     ]
   ],
   "generase": [
@@ -36113,6 +36473,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "generalizaran": [
@@ -36193,6 +36565,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ged": [
@@ -36965,6 +37343,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title7",
+      "art-106",
+      "Artículo 106. Solicitud y tramitación."
     ]
   ],
   "gespro": [
@@ -37025,6 +37409,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Principio de simplificación de cargas."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "gei": [
@@ -38185,6 +38575,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "gel": [
@@ -38499,6 +38895,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "genica": [
@@ -38919,6 +39321,46 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title35",
       "art-586",
       "Artículo 586."
+    ]
+  ],
+  "generalizara": [
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ]
+  ],
+  "germen": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "gelatinas": [
+    [
+      "BOE-A-2014-6435",
+      "title3",
+      "art-17",
+      "Artículo 17. Ingredientes facultativos de los derivados"
+    ]
+  ],
+  "germicida": [
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-8",
+      "Art. 8. Prácticas obligatorias."
+    ]
+  ],
+  "germicidas": [
+    [
+      "BOE-A-1988-25809",
+      "title4",
+      "art-8",
+      "Art. 8. Prácticas obligatorias."
     ]
   ]
 };

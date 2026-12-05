@@ -6453,6 +6453,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de gestión de informaciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "quedara": [
@@ -8461,6 +8467,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrucción."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-39",
+      "Artículo 39. Refinanciación de los préstamos concedidos"
     ]
   ],
   "quality": [
@@ -8743,6 +8755,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title22",
       "art-285",
       "Artículo 285."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "quorum": [
@@ -12413,6 +12431,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title3",
+      "art-18",
+      "Artículo 18. Características físico-químicas de los der"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "quioscos": [
@@ -12439,6 +12481,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "quintas": [
@@ -12597,6 +12645,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-28",
       "Artículo 28. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
+      "Artículo noventa y cinco. Anticipos a favor de los Ayun"
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-8",
+      "Artículo 8. Ejercicios teóricos."
     ]
   ],
   "queja": [
@@ -13109,6 +13175,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de las Salas de lo Contencios"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "quinto": [
@@ -14835,6 +14943,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12",
       "Artículo 12. Establecimientos fabricantes y/o comercial"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "quebrantos": [
@@ -17061,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quesos": [
@@ -17093,6 +17219,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-objeto-y-ambito-de-aplicacion",
       "Artículo único. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "quinque": [
@@ -17681,6 +17813,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-60",
+      "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia en materia de jurisdicción volu"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de resolución de determinados cont"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "quaterdecies": [
@@ -18165,6 +18321,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title12",
       "articulo-ciento-nueve",
       "Artículo ciento nueve."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
     ]
   ],
   "quisiera": [
@@ -18951,6 +19119,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-47",
+      "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-50",
+      "Artículo 50. Quebrantamiento de la ejecución."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-116",
+      "Artículo 116. Multas coercitivas."
     ]
   ],
   "quebrantado": [
@@ -19697,6 +19883,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "quimico": [
@@ -20161,6 +20359,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title20",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas."
     ]
   ],
   "quiebra": [
@@ -20427,6 +20631,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-91",
       "Artículo 91. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
+      "Artículo noventa y cinco. Anticipos a favor de los Ayun"
     ]
   ],
   "quieres": [
@@ -20869,6 +21079,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-82",
       "Artículo 82. Actuaciones sanitarias de urgencia de las "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Resolución."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "quirurgicas": [
@@ -20931,6 +21153,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-83",
       "Artículo 83. Cooperación y coordinación."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title3",
+      "art-7",
+      "Artículo 7. Aplicación del tipo del 4 por ciento del Im"
     ]
   ],
   "queriendo": [
@@ -21199,6 +21427,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-60",
+      "Artículo 60. Tramitación y resolución."
     ]
   ],
   "quisiere": [
@@ -21509,6 +21743,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title33",
       "art-499",
       "Artículo 499."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-50",
+      "Artículo 50. Quebrantamiento de la ejecución."
     ]
   ],
   "quirofanos": [
@@ -21791,6 +22031,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "quedaria": [
@@ -21937,6 +22183,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title25",
       "art-598",
       "Artículo 598."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-145",
+      "Artículo 145. Celebración del acto de conciliación."
     ]
   ],
   "querellante": [
@@ -22291,6 +22543,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
+      "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-ocho-porcentaje-de-participacion-de-las-p",
+      "Artículo ochenta y ocho. Porcentaje de participación de"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-59",
+      "Artículo 59. Periodicidad y actualización de la aportac"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-60",
+      "Artículo 60. Índice de actualización."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "quedasen": [
@@ -22849,6 +23143,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objeto de la seguridad."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quitarle": [
@@ -22923,6 +23223,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "quemados": [
@@ -23105,6 +23411,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-50",
+      "Artículo 50. Quebrantamiento de la ejecución."
     ]
   ],
   "quier": [
@@ -23413,6 +23725,52 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title47",
       "art-811",
       "Artículo 811."
+    ]
+  ],
+  "quebrantara": [
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-116",
+      "Artículo 116. Multas coercitivas."
+    ]
+  ],
+  "queratina": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "quites": [
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ]
+  ],
+  "quinua": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "quebradiza": [
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones del pan especial."
     ]
   ]
 };

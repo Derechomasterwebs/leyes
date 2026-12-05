@@ -952,5 +952,13 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "webb": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
   ]
 };

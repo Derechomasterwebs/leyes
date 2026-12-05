@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["31"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-47",
+      "Artículo 47. Donaciones para apoyo frente al COVID-19."
     ]
   ]
 };

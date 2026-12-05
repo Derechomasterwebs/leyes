@@ -3375,6 +3375,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "herramientas": [
@@ -4675,6 +4699,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Protectorado del Estado."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title9",
+      "art-35",
+      "Artículo 35. Financiación."
     ]
   ],
   "helipuertos": [
@@ -4869,6 +4911,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-82",
       "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "hemerotecas": [
@@ -5913,6 +5961,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-26",
       "Artículo 26. Atención a la sordoceguera."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "hechas": [
@@ -8271,6 +8325,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title36",
       "art-778",
       "Artículo 778."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2014-7651",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-4",
+      "Artículo 4. Accidentes e incidentes ferroviarios."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso al lugar del accidente o incidente."
     ]
   ],
   "herbicidas": [
@@ -8745,6 +8823,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-14",
       "Artículo 14. Miembros computables."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis a). Ámbito de aplicación, competencia, "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-2",
+      "Artículo 42 bis b). Procedimiento."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "hepatitis": [
@@ -8975,6 +9071,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26",
+      "Artículo 26. Resolución."
     ]
   ],
   "heligoland": [
@@ -9871,6 +9979,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-93",
+      "Artículo 93. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-94",
+      "Artículo 94. Competencia, legitimación y postulación."
     ]
   ],
   "hereditarias": [
@@ -10177,6 +10297,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación, competencia, postula"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-92",
+      "Artículo 92. Ámbito de aplicación, competencia, postula"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title5",
+      "art-94",
+      "Artículo 94. Competencia, legitimación y postulación."
     ]
   ],
   "heredera": [
@@ -10285,6 +10423,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones relativas a las diferentes cat"
     ]
   ],
   "hexafluoruro": [
@@ -10337,6 +10481,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "hereditarios": [
@@ -10503,6 +10653,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "heterogenea": [
@@ -10523,6 +10679,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-340",
       "Artículo 340. Nombramiento de expertos independientes."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "hectareas": [
@@ -11047,6 +11209,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-31",
       "Artículo 31. Límite y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
     ]
   ],
   "hermosura": [
@@ -11263,6 +11431,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title20",
       "art-350",
       "Artículo 350."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title10",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
     ]
   ],
   "heladas": [
@@ -11419,6 +11599,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
     ]
   ],
   "herrera": [
@@ -11881,6 +12067,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title20",
       "art-355",
       "Artículo 355."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "helio": [
@@ -11945,6 +12143,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Producciones y Mercado"
     ]
   ],
   "hemicelulosa": [
@@ -12009,6 +12213,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-24",
       "Artículo 24. Transferencias de autorizaciones de planta"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación, competencia y legiti"
     ]
   ],
   "hermetica": [
@@ -12155,6 +12365,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "articulo-veintidos",
       "Artículo veintidós."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hemoderivados": [
@@ -12229,6 +12445,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "hebra": [
@@ -12531,6 +12753,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ],
   "hevc": [
@@ -12831,6 +13059,38 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "hematolxilina": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "herirla": [
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-80",
+      "Artículo 80."
+    ]
+  ],
+  "hemorragias": [
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "helianthus": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

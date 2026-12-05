@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title6",
       "art-52",
       "Artículo 52. Contabilidad."
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
     ]
   ]
 };

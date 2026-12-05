@@ -3283,6 +3283,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-81",
       "Artículo 81. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-6",
+      "Artículo 6. En relación con los riesgos extraordinarios"
     ]
   ],
   "erario": [
@@ -3457,6 +3463,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-58",
       "Artículo 58. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "eruptivos": [
@@ -3701,6 +3713,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-38",
       "Artículo 38. Medidas de protección frente a represalias"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-sesenta-y-uno-dotacion-para-la-subrogacion-del-esta",
+      "Artículo sesenta y uno. Dotación para la subrogación de"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "erasmus": [
@@ -4459,6 +4483,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-51",
       "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de la situación de vulnerabilida"
     ]
   ],
   "eras": [
@@ -4561,6 +4591,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación y restauración."
+    ]
+  ],
+  "ers": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ]
+  ],
+  "erales": [
+    [
+      "BOE-A-1996-4945",
+      "title9",
+      "art-92",
+      "Artículo 92."
+    ]
+  ],
+  "erucico": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

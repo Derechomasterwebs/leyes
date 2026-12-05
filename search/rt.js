@@ -243,6 +243,48 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-6",
       "Artículo 6. Instituto Nacional de las Artes Escénicas y"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión de la tasa sobre reserva del domini"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingreso del porcentaje del rendimiento de l"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-4",
+      "Artículo 4. Aportación de los operadores de comunicacio"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-5",
+      "Artículo 5. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de gestión de las aportacione"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-8",
+      "Artículo 8. Exceso de ingresos sobre el límite establec"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-9",
+      "Artículo 9. Dotación del fondo de reserva."
     ]
   ],
   "rtc": [
@@ -299,6 +341,14 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "rtes": [
+    [
+      "BOE-A-1991-16269",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ]
 };

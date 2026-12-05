@@ -8149,6 +8149,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
       "Artículo cincuenta y uno bis. Integración en el planeam"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "urbanos": [
@@ -11087,6 +11093,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "url": [
@@ -12725,6 +12737,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-30",
       "Artículo 30. Procedimiento simplificado de valoración c"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "urbanizables": [
@@ -12921,6 +12939,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-89",
       "Artículo 89. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
     ]
   ],
   "urbanizador": [
@@ -13061,6 +13085,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas cautelares."
     ]
   ],
   "urda": [

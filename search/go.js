@@ -2627,6 +2627,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-11",
       "Artículo 11. Grupos de sociedades."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Agricultura y Alime"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General de Pesca."
     ]
   ],
   "gozando": [
@@ -3027,6 +3045,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen jurídico y patrimonio."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
     ]
   ],
   "gobiernos": [
@@ -3425,6 +3449,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "goce": [
@@ -4371,6 +4401,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-28",
       "Artículo 28. Clases de personal."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
     ]
   ],
   "gozan": [
@@ -4853,6 +4907,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "goza": [
@@ -5493,6 +5553,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso obligado de la denominación varietal."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-1",
+      "Artículo 1. Extensión de los plazos de vencimiento y de"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "gob": [
@@ -5789,6 +5861,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
     ]
   ],
   "goya": [
@@ -6267,6 +6345,78 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title11",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "goma": [
@@ -6981,6 +7131,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title20",
       "art-412",
       "Artículo 412."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "gorgojo": [
@@ -7553,6 +7709,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Las Vicepresidencias."
+    ]
+  ],
+  "gouan": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "gossypium": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

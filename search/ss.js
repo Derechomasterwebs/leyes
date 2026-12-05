@@ -122,5 +122,47 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-41",
       "Artículo 41. Indicación por parte de la aeronave de la "
     ]
+  ],
+  "sst": [
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-18",
+      "Artículo 18. La Dirección de Seguridad y Planificación."
+    ]
+  ],
+  "ssa": [
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-18",
+      "Artículo 18. La Dirección de Seguridad y Planificación."
+    ]
+  ],
+  "ssim": [
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración como Zonas Especiales de Conser"
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de los planes de gestión."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-5",
+      "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de protección preventiva."
+    ]
   ]
 };

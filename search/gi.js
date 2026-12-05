@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. La Dirección General de Diversidad Familiar"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "giro": [
@@ -321,6 +327,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title13",
       "articulo-ciento-diecinueve",
       "Artículo ciento diecinueve."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "girar": [
@@ -461,6 +485,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "giros": [
@@ -685,6 +715,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-99",
       "Artículo 99. Recurso de las Cámaras Oficiales de Comerc"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-tres-recurso-de-las-camaras-oficiales-de-",
+      "Artículo setenta y tres. Recurso de las Cámaras Oficial"
     ]
   ],
   "girara": [
@@ -1255,6 +1291,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ginecologicas": [
@@ -1355,6 +1397,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión de la tasa sobre reserva del domini"
+    ],
+    [
+      "BOE-A-2010-12625",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingreso del porcentaje del rendimiento de l"
     ]
   ],
   "girona": [
@@ -1493,6 +1547,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en relación con el"
     ]
   ],
   "gijon": [
@@ -1943,6 +2009,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-27",
       "Artículo 27. Sujetos pasivos."
+    ]
+  ],
+  "gienson": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ]
 };

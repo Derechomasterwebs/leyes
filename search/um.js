@@ -859,6 +859,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title3",
       "art-72",
       "Artículo 72. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-14",
+      "Artículo 14. Informe de morbilidad y mortalidad."
     ]
   ],
   "umbral": [
@@ -1743,6 +1749,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title5",
       "art-40",
       "Artículo 40. Becas convocadas sin número predeterminado"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-42",
+      "Artículo 42. Flexibilización de los contratos de sumini"
     ]
   ],
   "umts": [

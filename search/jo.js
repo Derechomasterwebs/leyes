@@ -2549,6 +2549,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-42",
       "Artículo 42. Comisiones de servicio que no llevan consi"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
     ]
   ],
   "joven": [

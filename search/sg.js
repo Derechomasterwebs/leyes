@@ -640,5 +640,19 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "art-1",
       "Artículo 1. Concesión directa de subvenciones a Socieda"
     ]
+  ],
+  "sgipyme": [
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación del momento y plazo para apor"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-39",
+      "Artículo 39. Refinanciación de los préstamos concedidos"
+    ]
   ]
 };

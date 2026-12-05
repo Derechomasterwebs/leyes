@@ -80,5 +80,13 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
     ]
+  ],
+  "winterizacion": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

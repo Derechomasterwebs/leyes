@@ -2375,6 +2375,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "fuera": [
@@ -6249,6 +6261,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-11",
       "Artículo 11. Actos de instrucción."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación del expediente."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-quinquies",
+      "Artículo 127 quinquies."
     ]
   ],
   "futuro": [
@@ -18801,6 +18831,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title52",
       "art-870",
       "Artículo 870."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "fundadas": [
@@ -21905,6 +21953,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title52",
       "art-902",
       "Artículo 902."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "fundamentada": [
@@ -24101,6 +24173,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title52",
       "art-901-bis",
       "Artículo 901 bis a)"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "funcionalmente": [
@@ -24787,6 +24865,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-25",
       "Artículo 25. Redes limitadas."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-27",
+      "Artículo 27. Informe del equipo técnico."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
     ]
   ],
   "funcionario": [
@@ -26817,6 +26907,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación del expediente."
     ]
   ],
   "futura": [
@@ -27503,6 +27599,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-62",
       "Artículo 62. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-55",
+      "Artículo 55. Principio de resocialización."
     ]
   ],
   "fusionados": [
@@ -29989,6 +30091,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-65-bis",
       "Artículo 65 bis."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y régimen de funcionamiento."
     ]
   ],
   "fumando": [
@@ -30467,6 +30575,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title19",
       "art-303",
       "Artículo 303."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "funcionara": [
@@ -30841,6 +30967,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-3",
       "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-siete-instituto-nacional-de-industria",
+      "Artículo ciento siete. Instituto Nacional de Industria."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-9",
+      "Artículo 9. Comité Consultivo y Comisiones Asesoras."
     ]
   ],
   "fuesen": [
@@ -32579,6 +32729,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-19",
+      "Artículo 19. Decisión del expediente."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "funcionaria": [
@@ -33127,6 +33295,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-15",
+      "Artículo 15. Los comités de apoyo a las direcciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "funerario": [
@@ -33461,6 +33641,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-22",
       "Artículo 22. Contenido y efectos de los reconocimientos"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-46",
+      "Artículo 46. Liquidación de la medida y traslado del me"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "funde": [
@@ -33907,6 +34099,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title49",
       "art-832",
       "Artículo 832."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title7",
+      "art-42",
+      "Artículo 42. Recurso de casación para unificación de do"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-ter",
+      "Artículo 127 ter."
     ]
   ],
   "fundadamente": [
@@ -34119,6 +34329,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-81",
       "Artículo 81. Causas de la revocación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-68",
+      "Artículo 68. Competencia, legitimación y postulación."
     ]
   ],
   "fundamente": [
@@ -34397,6 +34613,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación y libros de reclamaciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "fundacionales": [
@@ -35303,6 +35525,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos en España de los expedientes y act"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "funcionalidad": [
@@ -37023,6 +37263,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-12",
       "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-30",
+      "Artículo 30. Remisión del expediente al Juez de Menores"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciación del expediente."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-145",
+      "Artículo 145. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "funcionaran": [
@@ -37323,6 +37605,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones de la Ley 59/2003, de 19 de "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-ter",
+      "Artículo 127 ter."
     ]
   ],
   "fundamentadas": [
@@ -37515,6 +37821,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title55",
       "art-988-bis",
       "Artículo 988 bis."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-36",
+      "Artículo 36. Conformidad del menor."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-145",
+      "Artículo 145. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "funcionarias": [
@@ -37841,6 +38165,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-6",
+      "Artículo 6. Cómputo del tiempo trabajado."
     ]
   ],
   "funcionarial": [
@@ -38313,6 +38643,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Solicitud de ejercicio del derecho de esta"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
     ]
   ],
   "funcionado": [
@@ -38677,6 +39031,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "funerarias": [
@@ -39373,6 +39733,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-47",
+      "Artículo 47. Fusiones y escisiones de empresas."
     ]
   ],
   "funcionariado": [
@@ -39725,6 +40091,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-45",
+      "Artículo 45. Modificación de la fecha de efectos de las"
     ]
   ],
   "fueloleo": [
@@ -39851,6 +40223,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title24",
       "art-651",
       "Artículo 651."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "fundaran": [
@@ -39943,6 +40321,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-36",
       "Artículo 36. Emisión del informe sobre el estado de la "
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "fundamentarse": [
@@ -40071,6 +40455,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-76",
       "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-119",
+      "Artículo 119. Tramitación."
     ]
   ],
   "funerarios": [
@@ -40255,6 +40645,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-26",
       "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "fugas": [
@@ -40679,6 +41075,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-48",
       "Artículo 48. Inventario de bienes y derechos."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title7",
+      "art-30",
+      "Artículo 30. Inventario."
     ]
   ],
   "fumadoras": [
@@ -41237,6 +41639,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title23",
       "art-570",
       "Artículo 570."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas de vigilancia y seguridad."
     ]
   ],
   "fuerte": [
@@ -41389,6 +41803,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-227",
       "Artículo 227. Escritura pública de fusión."
+    ],
+    [
+      "BOE-A-2025-15425",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de los planes de gestión."
     ]
   ],
   "funcione": [
@@ -42569,6 +42989,20 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ]
+  ],
+  "fuet": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-21",
+      "Artículo 21. Reglas para la denominación de venta de lo"
     ]
   ]
 };

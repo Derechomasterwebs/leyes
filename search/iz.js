@@ -109,6 +109,18 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title6",
       "art-383",
       "Artículo 383."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "izquierda": [
@@ -345,6 +357,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1457-1986-de-",
       "Artículo primero. Modificación del Real Decreto 1457/19"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "izado": [

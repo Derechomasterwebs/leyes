@@ -5375,6 +5375,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "eficiente": [
@@ -11943,6 +11961,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-116",
       "Artículo 116. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ciento-uno-transferencias-a-comunidades-autonomas-c",
+      "Artículo ciento uno. Transferencias a Comunidades Autón"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "efectuara": [
@@ -18555,6 +18591,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title20",
       "art-357",
       "Artículo 357."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "efectuadas": [
@@ -22859,6 +22901,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-66",
       "Artículo 66. Resultados económicos positivos."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración con otras instituciones en el"
     ]
   ],
   "eficientes": [
@@ -23639,6 +23687,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-70",
       "Artículo 70. Infracciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "efectuaron": [
@@ -24145,6 +24205,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-9",
       "Artículo 9. Relaciones interprofesionales y trabajo en "
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "efe": [
@@ -24243,6 +24309,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-35",
       "Artículo 35. Efectos especiales de las altas y bajas de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "efimero": [
@@ -24295,6 +24367,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "articulo-diecisiete",
       "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "efectuarlos": [

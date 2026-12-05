@@ -2225,6 +2225,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Ayudas de asistencia social autorizada"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-once-de-la-seguridad-social",
+      "Artículo once. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-sesenta-y-uno-dotacion-para-la-subrogacion-del-esta",
+      "Artículo sesenta y uno. Dotación para la subrogación de"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-17",
+      "Artículo 17. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "afectos": [
@@ -12437,6 +12467,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-35",
       "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-cuatro-base-liquidable",
+      "Artículo setenta y cuatro. Base liquidable."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-quater",
+      "Artículo 26 quater. Tramitación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-68",
+      "Artículo 68. Competencia, legitimación y postulación."
     ]
   ],
   "afectara": [
@@ -14501,6 +14549,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-20",
       "Artículo 20. Terminación de las actuaciones."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "afiliado": [
@@ -14683,6 +14749,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Documento de afiliación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "afianzado": [
@@ -14727,6 +14805,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-3",
       "Artículo 3. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "afiliadas": [
@@ -14879,6 +14963,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-17",
       "Artículo 17. Asociaciones de organizaciones de producto"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "afirmativo": [
@@ -15683,6 +15773,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-25",
       "Artículo 25. Redes limitadas."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "afectarles": [
@@ -15765,6 +15861,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "afirmen": [
@@ -16129,6 +16231,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-58",
       "Artículo 58. Obligación de disponer del margen de solve"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
+      "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "afectaran": [
@@ -16491,6 +16605,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-48",
       "Artículo 48. Provisión de desviaciones en las operacion"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "afectiva": [
@@ -16541,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-22",
+      "Artículo 22. De la incoación del expediente."
     ]
   ],
   "afloren": [
@@ -16821,6 +16947,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-11",
       "Artículo 11. Creación o adquisición de participaciones "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title1",
+      "art-6",
+      "Artículo 6. Tramitación simultánea o posterior de exped"
     ]
   ],
   "afectividad": [
@@ -17471,6 +17603,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-39",
       "Artículo 39. Asignación de destinos a los guardias civi"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-35",
+      "Artículo 35. Propuesta de la Entidad Pública y solicitu"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42",
+      "Artículo 42. Conversión de adopción simple o no plena e"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-68",
+      "Artículo 68. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-81",
+      "Artículo 81. Competencia, legitimación y postulación."
     ]
   ],
   "afluencia": [
@@ -18055,6 +18211,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-42",
       "Artículo 42. Provisión de gastos internos de liquidació"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "afirmativos": [
@@ -18503,6 +18665,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-75",
       "Artículo 75. Excesos del aforo del recinto."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "aficiones": [
@@ -18695,6 +18863,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos de los procesos de producción y"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "aficion": [
@@ -18703,6 +18895,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-46",
       "Artículo 46. Contenido mínimo de los estatutos de las f"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "afiliarse": [
@@ -19509,6 +19707,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-afecciones-al-territorio-e-infor",
       "Artículo cincuenta y cuatro. Afecciones al territorio e"
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "afectarla": [
@@ -19597,6 +19801,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-63",
       "Artículo 63. Inscripción parcial del título."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-26",
+      "Artículo 26. Diligencias propuestas por las partes."
     ]
   ],
   "afirmadas": [
@@ -19831,6 +20041,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-127-quater",
+      "Artículo 127 quáter."
     ]
   ],
   "afirma": [
@@ -20141,6 +20363,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas extraordinarias aplicables en rela"
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
     ]
   ],
   "afianzar": [
@@ -20263,6 +20497,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-14",
       "Artículo 14. Endeudamiento de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "afinidades": [
@@ -20411,6 +20651,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "afectivas": [
@@ -20819,6 +21065,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-87",
       "Artículo 87. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
     ]
   ],
   "afectaria": [

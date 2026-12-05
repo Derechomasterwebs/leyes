@@ -5989,6 +5989,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-106",
       "Artículo 106. Seguros colectivos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-cincuenta-y-cinco-asuncion-por-el-estado-de-deuda-d",
+      "Artículo cincuenta y cinco. Asunción por el Estado de D"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-cincuenta-y-seis-asuncion-por-el-estado-de-deuda-de",
+      "Artículo cincuenta y seis. Asunción por el Estado de de"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-cincuenta-y-ocho-informacion-de-la-evolucion-de-la-",
+      "Artículo cincuenta y ocho. Información de la evolución "
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title5",
+      "articulo-sesenta-y-uno-dotacion-para-la-subrogacion-del-esta",
+      "Artículo sesenta y uno. Dotación para la subrogación de"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-8",
+      "Artículo 8. La Presidencia."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones del Consorcio en el"
     ]
   ],
   "asignarse": [
@@ -6273,6 +6315,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-31",
       "Artículo 31. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintitres-retribuciones-de-los-funcionarios-del-es",
+      "Artículo veintitrés. Retribuciones de los funcionarios "
     ]
   ],
   "asistencia": [
@@ -7747,6 +7795,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-12",
+      "Artículo 12. La Comisión de Control."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-13",
+      "Artículo 13. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-15",
+      "Artículo 15. Los comités de apoyo a las direcciones."
     ]
   ],
   "asigna": [
@@ -8211,6 +8277,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo de los órganos de psicología."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
     ]
   ],
   "asignados": [
@@ -9829,6 +9901,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-62",
       "Artículo 62. Convenio de asociación."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintidos-retribuciones-de-los-altos-cargos",
+      "Artículo veintidós. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-13",
+      "Artículo 13. La Comisión Permanente."
     ]
   ],
   "asumidas": [
@@ -12031,6 +12115,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Protección de datos de carácter personal y "
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-6",
+      "Artículo 6. En relación con los riesgos extraordinarios"
     ]
   ],
   "aseguradas": [
@@ -12201,6 +12291,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-76",
       "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones del Consorcio en el"
     ]
   ],
   "asimilables": [
@@ -16983,6 +17079,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-104",
       "Artículo 104. Deber general de información al tomador."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-136",
+      "Artículo 136. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1990-30736",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-17",
+      "Artículo 17. Determinación de modelos de pólizas, tarif"
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-20",
+      "Artículo 20. Peculiaridades de la tramitación de sinies"
     ]
   ],
   "asiento": [
@@ -21169,6 +21301,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-80",
       "Artículo 80. Contenido de la gestión."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-16",
+      "Artículo 16. Funciones de los comités de apoyo."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "asumidos": [
@@ -25497,6 +25641,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-49",
       "Artículo 49. Provisiones técnicas a cubrir."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
     ]
   ],
   "aspecto": [
@@ -26195,6 +26345,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-56",
       "Artículo 56. Control interno de la gestión económico-fi"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-11",
+      "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-2",
+      "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-9",
+      "Artículo 9. Comité Consultivo y Comisiones Asesoras."
     ]
   ],
   "asici": [
@@ -33297,6 +33483,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-35",
       "Artículo 35. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "asociadas": [
@@ -35915,6 +36107,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de inclusión, alteración y ex"
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "asalariados": [
@@ -36085,6 +36283,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-13",
       "Artículo 13. Causas de pérdida de la condición de coope"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-27",
+      "Artículo 27. Régimen de supervisión y sanción."
     ]
   ],
   "asumiendo": [
@@ -36615,6 +36819,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-40",
       "Artículo 40. Nombramiento de liquidadores."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de aplicación de medidas en "
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-44",
+      "Artículo 44. Competencia judicial."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-9",
+      "Artículo 9. En relación con el seguro de riesgos nuclea"
     ]
   ],
   "ascendientes": [
@@ -37433,6 +37655,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-14",
       "Artículo 14. Miembros computables."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-cuatro-base-liquidable",
+      "Artículo setenta y cuatro. Base liquidable."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis a). Ámbito de aplicación, competencia, "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-2",
+      "Artículo 42 bis b). Procedimiento."
     ]
   ],
   "asociare": [
@@ -39751,6 +39991,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-31",
       "Artículo 31. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-5",
+      "Artículo 5. Ascensos."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "asumira": [
@@ -42849,6 +43101,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "asamblea": [
@@ -44041,6 +44305,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-7",
+      "Artículo 7. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección de pruebas y acceso a las misma"
     ]
   ],
   "asunto": [
@@ -45737,6 +46019,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "articulo-sesenta-y-cinco",
       "Artículo sesenta y cinco."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title4",
+      "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
+      "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición del Comité Consultivo del Comi"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros de referencia estatales y autonómic"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "asambleas": [
@@ -46549,6 +46867,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de las Salas de lo Contencios"
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas extraordinarias aplicables a las pe"
     ]
   ],
   "asistir": [
@@ -47771,6 +48107,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-92",
       "Artículo 92. Intervención para garantizar el correcto c"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-22",
+      "Artículo 22. De la incoación del expediente."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-37",
+      "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "asistentes": [
@@ -48619,6 +48991,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-36",
       "Artículo 36. Reuniones y acuerdos."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title5",
+      "art-35",
+      "Artículo 35. Asistentes y no publicidad de la audiencia"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-79",
+      "Artículo 79. Solicitud y tramitación del expediente."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-80",
+      "Artículo 80. Resolución."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "asimilable": [
@@ -48849,6 +49275,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-131",
       "Artículo 131. Actuaciones inspectoras sobre la presenci"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis a). Ámbito de aplicación, competencia, "
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42-bis-2",
+      "Artículo 42 bis b). Procedimiento."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-42",
+      "Artículo 42. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-43",
+      "Artículo 43. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-44",
+      "Artículo 44. Suspensión de facturas de electricidad, ga"
     ]
   ],
   "asistenciales": [
@@ -52211,6 +52667,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Matriculación."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "asesorar": [
@@ -53325,6 +53793,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Instrucción."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "asimila": [
@@ -53387,6 +53867,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1983-12484",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "asimilacion": [
@@ -53635,6 +54127,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-36",
       "Artículo 36. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-treinta-y-cinco-otras-normas-comunes",
+      "Artículo treinta y cinco. Otras normas comunes."
     ]
   ],
   "ascensores": [
@@ -54083,6 +54581,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "articulo-setenta-y-ocho",
       "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-17",
+      "Artículo 17. Estructura básica."
     ]
   ],
   "asesoria": [
@@ -55481,6 +55991,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-51",
       "Artículo 51. Colaboración de las universidades."
+    ],
+    [
+      "BOE-A-1992-260",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title2",
+      "articulo-catorce-modulo-economico-de-distribucion-de-fondos-",
+      "Artículo catorce. Módulo económico de distribución de f"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veinticuatro-retribuciones-del-personal-de-las-fuer",
+      "Artículo veinticuatro. Retribuciones del personal de la"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-6",
+      "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "asignaciones": [
@@ -57149,6 +57689,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
     ]
   ],
   "asociativa": [
@@ -57355,6 +57901,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-11",
+      "Artículo 11. Nombramiento de los miembros del Comité Co"
     ]
   ],
   "asesora": [
@@ -57567,6 +58119,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-47",
       "Artículo 47. Comisiones Asesoras Técnicas."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de gobierno y de Asesoramiento del "
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-9",
+      "Artículo 9. Comité Consultivo y Comisiones Asesoras."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición del Comité Consultivo del Comi"
     ]
   ],
   "asociarse": [
@@ -58821,6 +59391,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-236",
       "Artículo 236."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Ordenación Pesquera y"
     ]
   ],
   "asumirla": [
@@ -59413,6 +59995,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-49",
       "Artículo 49. Condiciones del derecho a las prestaciones"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
     ]
   ],
   "asignan": [
@@ -61155,6 +61743,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-2",
       "Artículo 2. Seguro privado."
+    ],
+    [
+      "BOE-A-1991-30763",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "asegurado": [
@@ -63639,6 +64239,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-54",
       "Artículo 54. De la Comisión Consultiva de Protección de"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title3",
+      "articulo-veintidos-retribuciones-de-los-altos-cargos",
+      "Artículo veintidós. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
+      "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-10",
+      "Artículo 10. Elaboración artesana del pan."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title4",
+      "art-25",
+      "Artículo 25. Elaboración artesana de los derivados cárn"
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-7",
+      "Artículo 7. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuantía de la tasa."
     ]
   ],
   "asignando": [
@@ -63743,6 +64379,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
     ]
   ],
   "aseguradores": [
@@ -63877,6 +64519,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title15",
       "articulo-ciento-treinta-y-tres",
       "Artículo ciento treinta y tres."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title9",
+      "art-63",
+      "Artículo 63. Responsabilidad civil de los aseguradores."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones del Consorcio en el"
     ]
   ],
   "asesor": [
@@ -65611,6 +66265,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-62",
       "Artículo 62. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-51",
+      "Artículo 51. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "asientan": [
@@ -65789,6 +66485,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Asistencia de representantes y asesores a "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "asegurables": [
@@ -65833,6 +66541,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-16",
       "Artículo 16. Contrato de seguro."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title4",
+      "art-9",
+      "Artículo 9. En relación con el seguro de riesgos nuclea"
     ]
   ],
   "asimilaran": [
@@ -66443,6 +67157,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Distribución de la compensación en cada mod"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "asilados": [
@@ -67301,6 +68021,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "asta": [
@@ -67333,6 +68059,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Uso de bandera y escudo nacionales."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "asumirlas": [
@@ -67843,6 +68575,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-18",
       "Artículo 18. Controles."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title6",
+      "art-135",
+      "Artículo 135."
     ]
   ],
   "ascendiente": [
@@ -68101,6 +68851,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-289-ter",
       "Artículo 289 ter. Infracciones por incumplimientos del "
+    ],
+    [
+      "BOE-A-2011-8222",
+      "title4",
+      "art-18",
+      "Artículo 18. Exenciones y bonificaciones."
     ]
   ],
   "asumiera": [
@@ -68777,6 +69533,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1982-19295",
+      "title1",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ciento-dos-fondo-de-compensacion-interterritorial",
+      "Artículo ciento dos. Fondo de Compensación Interterrito"
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "asistiran": [
@@ -69103,6 +69907,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-27",
       "Artículo 27. Cursos de capacitación."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-12",
+      "Artículo 12. La Comisión de Control."
     ]
   ],
   "asistieren": [
@@ -69367,6 +70189,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-41",
       "Artículo 41. Órganos de asistencia a la Presidencia y a"
+    ],
+    [
+      "BOE-A-1988-11386",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ascienda": [
@@ -69635,6 +70463,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-29",
       "Artículo 29. Ordenación para el ascenso."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "asciendan": [
@@ -69725,6 +70559,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-16",
       "Artículo 16. Antigüedad selectiva."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "aspirante": [
@@ -70315,6 +71155,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Habilitación Multiejes de ala fija (MAF), "
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "aspiren": [
@@ -70649,6 +71513,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-27",
       "Artículo 27. Funciones de la Organización Interprofesio"
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "asumiendolas": [
@@ -71231,6 +72101,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-64",
       "Artículo 64. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a las víctimas, familiares y a"
     ]
   ],
   "astronomia": [
@@ -71651,6 +72527,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-42",
       "Artículo 42. Comisiones de servicio que no llevan consi"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "asemejaran": [
@@ -71835,6 +72717,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-17",
       "Artículo 17. Deberes de las personas Académicas de Núme"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-11",
+      "Artículo 11. La Secretaría del Consejo Rector."
     ]
   ],
   "asegurandose": [
@@ -72287,6 +73175,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Competencia, legitimación y postulació"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "asignandoseles": [
@@ -72365,6 +73271,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title16",
       "art-280",
       "Artículo 280. Incidente de no readmisión."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-18",
+      "Artículo 18. Celebración de la comparecencia."
     ]
   ],
   "asistirles": [
@@ -72447,6 +73359,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-35",
+      "Artículo 35. Propuesta de la Entidad Pública y solicitu"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-37",
+      "Artículo 37. Asentimiento y audiencia."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-38",
+      "Artículo 38. Citaciones."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
     ]
   ],
   "aseos": [
@@ -72673,6 +73609,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-47",
       "Artículo 47. Comisiones Asesoras Técnicas."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-9",
+      "Artículo 9. Comité Consultivo y Comisiones Asesoras."
     ]
   ],
   "asumirse": [
@@ -73429,6 +74371,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title2",
+      "art-18",
+      "Artículo 18. Celebración de la comparecencia."
     ]
   ],
   "asequibles": [
@@ -74327,6 +75275,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-2",
+      "Artículo cuatro. De la financiación de los créditos apr"
     ]
   ],
   "asunciones": [
@@ -74411,6 +75365,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-28",
       "Artículo 28. Ascenso a Cabo."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title8",
+      "articulo-ciento-cinco-recursos-propios-del-instituto-de-cred",
+      "Artículo ciento cinco. Recursos propios del Instituto d"
     ]
   ],
   "astilleros": [
@@ -74703,6 +75663,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios de la enseñanza de formación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "asistiesen": [
@@ -74797,6 +75763,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-57",
+      "Artículo 57. Deberes de los menores internados."
     ]
   ],
   "aspiradoras": [
@@ -75097,6 +76069,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-117",
       "Artículo 117. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
     ]
   ],
   "asociativos": [
@@ -75899,6 +76877,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "aseveraciones": [
@@ -76077,6 +77073,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-13",
       "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "as4": [
@@ -76291,6 +77293,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-42",
+      "Artículo 42. Conversión de adopción simple o no plena e"
     ]
   ],
   "asentimientos": [
@@ -76747,6 +77755,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title45",
       "art-803-bis-f",
       "Artículo 803 bis f. Notificación del auto y citación de"
+    ]
+  ],
+  "asambleayalajunta": [
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ]
+  ],
+  "asignatarios": [
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ]
+  ],
+  "astado": [
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ]
+  ],
+  "association": [
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-15",
+      "Artículo 15. Métodos analíticos."
+    ]
+  ],
+  "aseptico": [
+    [
+      "BOE-A-1988-25809",
+      "title3",
+      "art-3",
+      "Art. 3. Clases de horchata de chufa."
+    ]
+  ],
+  "asigno": [
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-44",
+      "Artículo 44. Asignación, revocación y rehabilitación de"
     ]
   ]
 };

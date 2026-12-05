@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-3",
       "Artículo 3. Limitación del precio máximo de venta de lo"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-41",
+      "Artículo 41. EMPRENDETUR."
     ]
   ],
   "ie2004": [

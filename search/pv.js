@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del Real Decreto 216/2014, de"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-28",
+      "Artículo 28. Derecho a percepción del bono social por p"
     ]
   ],
   "pvc": [

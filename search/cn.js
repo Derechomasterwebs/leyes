@@ -265,6 +265,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-79",
       "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de las solicitudes y presentació"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-27",
+      "Artículo 27. Régimen de supervisión y sanción."
     ]
   ],
   "cnig": [
@@ -1313,6 +1325,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones de la Dirección de Competencia."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingresos procedentes de las subastas de der"
     ]
   ],
   "cnvm": [
@@ -2149,6 +2167,50 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-13",
       "Artículo 13. La Comisión Delegada para la Investigación"
+    ]
+  ],
+  "cno": [
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de las solicitudes y presentació"
+    ]
+  ],
+  "cnudm": [
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-5",
+      "Artículo 5. Accidentes e incidentes marítimos."
+    ]
+  ],
+  "cncs": [
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
+    ]
+  ],
+  "cncs1": [
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de notificación y de comunicaci"
     ]
   ]
 };

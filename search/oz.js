@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["oz"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-7",
+      "Artículo 7. Prácticas prohibidas."
     ]
   ]
 };

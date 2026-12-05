@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-21",
       "Artículo 21. Manteca de palma."
     ]
+  ],
+  "koch": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
   ]
 };

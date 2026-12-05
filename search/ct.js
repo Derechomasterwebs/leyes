@@ -94,5 +94,13 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-9",
       "Artículo 9. Modalidades de las becas en las enseñanzas "
     ]
+  ],
+  "ctra": [
+    [
+      "BOE-A-2020-16824",
+      "title2",
+      "art-2",
+      "Artículo 2. Reequilibrio económico de los contratos de "
+    ]
   ]
 };

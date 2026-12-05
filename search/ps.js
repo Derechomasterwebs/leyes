@@ -403,6 +403,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "psicologicos": [
@@ -833,6 +839,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Estructura y composición."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-17",
+      "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-22",
+      "Artículo 22. De la incoación del expediente."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-25",
+      "Artículo 25. De la acusación particular."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title4",
+      "art-27",
+      "Artículo 27. Informe del equipo técnico."
     ]
   ],
   "psiquiatricos": [
@@ -1245,6 +1275,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-14",
       "Artículo 14. Miembros computables."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-setenta-y-cuatro-base-liquidable",
+      "Artículo setenta y cuatro. Base liquidable."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "psicologos": [
@@ -1495,6 +1537,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos del sistema de gestión de la in"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-quinquies",
+      "Artículo 26 quinquies. Resolución."
     ]
   ],
   "psiquico": [
@@ -1905,6 +1953,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "psiquicos": [
@@ -2081,6 +2135,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title2",
+      "art-4",
+      "Artículo 4. Supuestos en los que procede el reconocimie"
     ]
   ],
   "psicotecnicas": [
@@ -2207,6 +2267,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones del departamento de orientación."
+    ],
+    [
+      "BOE-A-1991-16269",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "psicofisica": [
@@ -3125,6 +3191,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos del sistema de gestión de la in"
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title7",
+      "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
+      "Artículo ochenta y nueve. Participación de las Provinci"
     ]
   ],
   "psicosocial": [
@@ -3895,6 +3967,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-83",
       "Artículo 83. Obligación de conservación, custodia y uti"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Sanidad de la Producci"
     ]
   ],
   "psitacidas": [
@@ -4095,6 +4173,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones."
+    ]
+  ],
+  "psicotecnicos": [
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-9",
+      "Artículo 9. Ejercicios prácticos."
+    ]
+  ],
+  "psap": [
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de accesibilidad universal."
     ]
   ]
 };

@@ -343,6 +343,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title31",
       "art-407",
       "Artículo 407."
+    ],
+    [
+      "BOE-A-2012-5529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Decreto 2484/1967, de 21 d"
     ]
   ],
   "xxvi": [

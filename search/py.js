@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-34",
       "Artículo 34. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-39",
+      "Artículo 39. Refinanciación de los préstamos concedidos"
     ]
   ],
   "pymes": [
@@ -591,6 +597,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-25",
       "Artículo 25. Limitaciones a las negociaciones contractu"
+    ],
+    [
+      "BOE-A-2023-11022",
+      "title1",
+      "art-18",
+      "Artículo 18. Declaración UE de conformidad de los produ"
     ]
   ],
   "pygmaeus": [

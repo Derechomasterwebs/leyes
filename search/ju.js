@@ -23255,6 +23255,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasas."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "jugadores": [
@@ -23473,6 +23479,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasas."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "jugada": [
@@ -23531,6 +23543,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "justo": [
@@ -24043,6 +24061,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-39",
+      "Artículo 39. Refinanciación de los préstamos concedidos"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplazamiento extraordinario del calendario"
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-21",
+      "Artículo 21. Trato justo de la tripulación."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico de la investigación técnic"
     ]
   ],
   "justifican": [
@@ -24777,6 +24837,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-26",
       "Artículo 26. Establecimiento de reservas singulares."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "articulo-ocho-principios-generales",
+      "Artículo ocho. Principios generales."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title5",
+      "art-122-bis",
+      "Artículo 122 bis."
     ]
   ],
   "jubilacion": [
@@ -27413,6 +27485,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de los estatutos sociales y am"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-73",
+      "Artículo 73. Práctica de inventario de bienes."
     ]
   ],
   "justificaron": [
@@ -30411,6 +30489,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2007-13024",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
+      "Artículo único. Modificaciones de la Ley 54/1997, de 27"
     ]
   ],
   "justificandolo": [
@@ -30937,6 +31021,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title55",
       "art-988-bis",
       "Artículo 988 bis."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-102-bis",
+      "Artículo 102 bis."
     ]
   ],
   "justa": [
@@ -32395,6 +32503,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-122",
       "Artículo 122. Registro administrativo de entidades aseg"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1991-28791",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "justificados": [
@@ -33551,6 +33671,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-16",
       "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "jueces": [
@@ -35825,6 +35951,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-decimo",
       "Artículo décimo."
+    ],
+    [
+      "BOE-A-2000-641",
+      "title8",
+      "art-51",
+      "Artículo 51. Sustitución de las medidas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-70",
+      "Artículo 70. Declaración de ausencia."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "juvenil": [
@@ -36157,6 +36301,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "junta": [
@@ -38113,6 +38263,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2024-21127",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del pleno."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "juristas": [
@@ -38325,6 +38493,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-54",
       "Artículo 54. De la Comisión Consultiva de Protección de"
+    ],
+    [
+      "BOE-A-1983-6190",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
     ]
   ],
   "jurisdiccionalmente": [
@@ -41113,6 +41287,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-49",
       "Artículo 49. Constatación de la referencia catastral."
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title3",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "justificandolas": [
@@ -41669,6 +41849,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-77",
       "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title9",
+      "art-135",
+      "Artículo 135. Tramitación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "justificables": [
@@ -41889,6 +42087,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title37",
       "art-781",
       "Artículo 781."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
     ]
   ],
   "jurado": [
@@ -43029,6 +43233,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-100",
       "Artículo 100. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2025-10488",
+      "title3",
+      "art-20",
+      "Artículo 20. Trámite de audiencia."
     ]
   ],
   "justificase": [
@@ -43995,6 +44205,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y constitución."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "juicios": [
@@ -44657,6 +44903,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title55",
       "art-984",
       "Artículo 984."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title10",
+      "art-139",
+      "Artículo 139. Procedencia de la conciliación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión del procedimiento de desahucio y"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2020-16824",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "jubilados": [
@@ -45201,6 +45477,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title38",
       "art-788",
       "Artículo 788."
+    ],
+    [
+      "BOE-A-1991-15126",
+      "title1",
+      "art-9",
+      "Artículo 9. Ejercicios prácticos."
     ]
   ],
   "jurisprudencial": [
@@ -45511,6 +45793,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "articulo-noventa-y-siete",
       "Artículo noventa y siete."
+    ],
+    [
+      "BOE-A-2004-18910",
+      "title5",
+      "art-18",
+      "Artículo 18. Recargos a favor del Consorcio."
     ]
   ],
   "juzguen": [
@@ -45675,6 +45963,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Inspección, control y suspensión de instala"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-35",
+      "Artículo 35. Propuesta de la Entidad Pública y solicitu"
     ]
   ],
   "jurados": [
@@ -46265,6 +46559,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "juzgador": [
@@ -46311,6 +46617,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-641",
+      "title3",
+      "art-7",
+      "Artículo 7. Definición de las medidas susceptibles de s"
     ]
   ],
   "juzga": [
@@ -46689,6 +47001,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio de responsabilidad social."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "jucar": [
@@ -46981,6 +47299,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title25",
       "art-973",
       "Artículo 973."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title4",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación, competencia y legiti"
     ]
   ],
   "justipreciada": [
@@ -47051,6 +47375,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title22",
       "art-542",
       "Artículo 542."
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-60",
+      "Artículo 60. Tramitación y resolución."
     ]
   ],
   "juguete": [
@@ -48289,6 +48619,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ],
   "judia": [
@@ -48363,6 +48699,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-139",
       "Artículo 139."
+    ]
+  ],
+  "juzgaran": [
+    [
+      "BOE-A-1998-16718",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ]
+  ],
+  "juglans": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "judio": [
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ]
 };

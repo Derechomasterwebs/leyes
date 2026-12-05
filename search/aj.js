@@ -5361,6 +5361,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-34",
       "Artículo 34. Tablas de mortalidad, de supervivencia, de"
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2020-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo COVID-19 entre las c"
     ]
   ],
   "ajustan": [
@@ -5879,6 +5897,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-118",
       "Artículo 118. Constitución, autorización e inscripción."
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title8",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "ajusta": [
@@ -8917,6 +8941,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-afecciones-al-territorio-e-infor",
       "Artículo cincuenta y cuatro. Afecciones al territorio e"
+    ],
+    [
+      "BOE-A-2017-1749",
+      "title1",
+      "art-10",
+      "Artículo 10. Prácticas permitidas en las diferentes cat"
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuantificación y liquidación de los ajuste"
     ]
   ],
   "ajustados": [
@@ -9695,6 +9731,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2011-10133",
+      "title3",
+      "art-20",
+      "Artículo 20. Base de datos europea sobre accidentes e i"
     ]
   ],
   "ajusten": [
@@ -11963,6 +12011,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-138",
       "Artículo 138. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2020-17264",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2006,"
     ]
   ],
   "ajeno": [
@@ -12811,6 +12865,14 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-20",
       "Artículo 20. Resolución registral."
+    ]
+  ],
+  "ajonjoli": [
+    [
+      "BOE-A-2025-9738",
+      "title1",
+      "art-4",
+      "Artículo 4. Aceites vegetales comestibles."
     ]
   ]
 };

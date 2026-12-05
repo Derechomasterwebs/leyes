@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-16",
       "Artículo 16. Suspensión de la obligación de destinar lo"
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación del momento y plazo para apor"
     ]
   ],
   "icp": [
@@ -353,6 +359,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-61",
       "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title1",
+      "art-1-2",
+      "Artículo seis. De los Presupuestos de los Entes referid"
     ]
   ],
   "icom": [
@@ -453,6 +465,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-13",
       "Artículo 13. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2020-4208",
+      "title2",
+      "art-40",
+      "Artículo 40. Devolución de gastos y concesión de ayudas"
     ]
   ],
   "icts": [

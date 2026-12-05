@@ -3533,6 +3533,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-18",
       "Artículo 18. Acreditación de los beneficiarios."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title4",
+      "art-87-ter",
+      "Artículo 87 ter."
+    ],
+    [
+      "BOE-A-1998-29658",
+      "title4",
+      "art-7",
+      "Artículo 7. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-15937",
+      "title2",
+      "art-8",
+      "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-1990-31117",
+      "title2",
+      "art-4",
+      "Artículo 4. Facultades y prerrogativas de la Hacienda P"
     ]
   ],
   "oscilaciones": [
@@ -3849,6 +3873,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-90",
       "Artículo 90. Intervención administrativa de las entidad"
+    ],
+    [
+      "BOE-A-2019-4668",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/1994, de 1 de jun"
+    ],
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
     ]
   ],
   "ostentada": [
@@ -5477,6 +5513,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title20",
       "art-384-bis",
       "Artículo 384 bis."
+    ],
+    [
+      "BOE-A-1991-30903",
+      "title6",
+      "articulo-ochenta-y-seis-recaudacion-en-via-de-apremio",
+      "Artículo ochenta y seis. Recaudación en vía de apremio."
     ]
   ],
   "ostentaria": [
@@ -5557,6 +5599,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title3",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ostentado": [
@@ -5715,6 +5763,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1996-4945",
+      "title7",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "oscuro": [
@@ -5771,6 +5825,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de aceitunas según el color."
     ]
   ],
   "ostentarse": [
@@ -6299,6 +6359,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-36",
       "Artículo 36. Prohibición de represalias."
+    ]
+  ],
+  "osea": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1998-6697",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "oseo": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "oscurecidos": [
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de aceitunas según el color."
     ]
   ]
 };

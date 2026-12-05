@@ -157,6 +157,18 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title4",
       "art-17",
       "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2015-7391",
+      "title3",
+      "art-26-sexies",
+      "Artículo 26 sexies. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-16718",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "lgtbifobia": [

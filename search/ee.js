@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title11",
       "articulo-setenta-y-uno",
       "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-14",
+      "Artículo 14. Información alimentaria voluntaria."
     ]
   ],
   "eets": [

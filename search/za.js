@@ -480,5 +480,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-17",
       "Artículo 17. Otras medidas de transparencia."
     ]
+  ],
+  "zarajos": [
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-13",
+      "Artículo 13. Derivados cárnicos marinado-adobados."
+    ]
   ]
 };

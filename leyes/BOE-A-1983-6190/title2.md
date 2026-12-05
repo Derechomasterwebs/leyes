@@ -1,0 +1,1785 @@
+<!-- ART:articulo-septimo -->
+# Artículo séptimo.
+
+1. Corresponde a la Comunidad Autónoma la competencia exclusiva en las siguientes materias:
+
+1. Organización de sus instituciones de autogobierno.
+
+2. Ordenación del territorio, urbanismo y vivienda.
+
+3. Obras públicas de interés para la Comunidad Autónoma, dentro de su territorio y que no tengan la calificación legal de interés general del Estado ni afecten a otra Comunidad Autónoma.
+
+4. Ferrocarriles, carreteras y caminos, cuyo itinerario se desarrolle íntegramente en el territorio de la región y, en los mismos términos, los transportes terrestres, fluviales, por cable o tubería, centros de contratación y terminales de carga en materia de transporte terrestre en el ámbito de la Comunidad.
+
+5. Aeropuertos, helipuertos y puertos deportivos y, en general, los que no desarrollen actividades comerciales.
+
+6. Agricultura, ganadería e industrias agroalimentarias de acuerdo con la ordenación general de la economía.
+
+7. Los proyectos, construcción y explotación de los aprovechamientos hidráulicos, canales y regadíos de interés de la Comunidad Autónoma; aguas minerales, termales y subterráneas cuando discurran íntegramente por el ámbito territorial de la Comunidad Autónoma; la ordenación y la concesión de recursos y aprovechamientos hidráulicos, canales y regadíos cuando las aguas discurran íntegramente dentro del territorio de Extremadura.
+
+8. Caza, pesca fluvial y lacustre. Acuicultura.
+
+Protección de los ecosistemas en lo que se desarrollan dichas actividades.
+
+9. Ferias y mercados interiores.
+
+Establecimiento de bolsas de valores y establecimiento y regulación de centros de contratación de mercancías, conforme a la legislación mercantil.
+
+10. Fomento del desarrollo económico de la Comunidad Autónoma dentro de los objetivos marcados por la política económica nacional y, en especial, la creación y gestión de un sector público regional propio de la Comunidad Autónoma.
+
+11. Artesanía.
+
+12. Museos, archivos y bibliotecas, conservatorios de música y danza y centros de Bellas Artes, de interés de la Comunidad Autónoma, de titularidad no estatal.
+
+13. Patrimonio monumental, histórico, artístico, arqueológico de interés para la Comunidad Autónoma, sin perjuicio de lo previsto en el artículo 149.1.28. a de la Constitución.
+
+14. Folklore, tradiciones y fiestas de interés histórico o cultural.
+
+15. Cultura, sin perjuicio de lo dispuesto en el artículo 149.2 de la Constitución y defensa del derecho de los extremeños a sus peculiaridades culturales.
+
+16. Fomento de la investigación científica y técnica en orden a los intereses de la región, sin perjuicio de lo dispuesto en el artículo 149.1.15. a de la Constitución.
+
+17. Promoción y ordenación del turismo en el ámbito territorial de la Comunidad Autónoma.
+
+18. Promoción del deporte y la adecuada utilización del ocio.
+
+19. Promoción de la participación libre y eficaz de la juventud y de la mujer en el desarrollo político, social, económico y cultural.
+
+20. Asistencia y bienestar social.
+
+21. La vigilancia y protección de sus edificios e instalaciones. La coordinación y demás facultades en relación con las policías locales en los términos que establezca una ley orgánica.
+
+22. Casinos, juegos y apuestas, con exclusión de las Apuestas Mutuo Deportivo-Benéficas y Loterías Nacionales.
+
+23. Cooperativas, mutuas no integradas en el sistema de la Seguridad Social, respetando la legislación mercantil.
+
+24. Espectáculos públicos.
+
+25. Estadística para fines de interés de la Comunidad Autónoma.
+
+26. Fundaciones que desarrollen principalmente sus funciones en la Comunidad Autónoma.
+
+27. Industria, sin perjuicio de lo que determinen las normas del Estado por razones de seguridad, sanitarias o de interés militar, y las normas relacionadas con las industrias que están sujetas a la legislación de minas, hidrocarburos y energía nuclear. El ejercicio de la competencia se realizará de acuerdo con las bases y la ordenación de la actividad económica general y la política monetaria del Estado, en los términos de lo dispuesto en los artículos 38, 131 y números 11 y 13 del apartado 1 del artículo 149 de la Constitución.
+
+28. Instalaciones de producción, distribución y transporte de energía cuando el transporte no salga de su territorio y su aprovechamiento no afecte a otra Comunidad Autónoma, sin perjuicio de lo establecido en los números 22 y 25 del apartado 1 del artículo 149 de la Constitución.
+
+29. Procedimiento administrativo derivado de las especialidades de la organización propia.
+
+30. Publicidad, sin perjuicio de las normas dictadas por el Estado para sectores y medios específicos de acuerdo con los números 1, 6 y 8 del apartado 1 del artículo 149 de la Constitución.
+
+31. Servicio meteorológico de la Comunidad Autónoma.
+
+32. Instituciones públicas de protección y tutela de menores, de conformidad con la legislación civil, penal y penitenciaria del Estado.
+
+33. Comercio interior, de acuerdo con las bases y la ordenación de la actividad económica general y la política monetaria del Estado, en los términos de lo dispuesto en los artículos 38, 131, y los números 11 y 13 del apartado 1 del artículo 149 de la Constitución.
+
+34. Denominaciones de origen, en colaboración con el Estado.
+
+35. Tratamiento especial de las zonas de montaña.
+
+36. Cajas de ahorro e instituciones de crédito cooperativo público y territorial, en el marco de la ordenación general de la economía y de acuerdo con las disposiciones que en uso de sus facultades dicte el Estado.
+
+2. En el ejercicio de estas competencias corresponderá a la Comunidad Autónoma las potestades legislativas y reglamentarias y la función ejecutiva, respetando, en todo caso, lo dispuesto en los artículos 140 y 149.1 de la Constitución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1994-04-14 | redacción BOE-A-1994-6947 | Se modifica por el art. único.1 de la Ley Orgánica 8/1994, de 24 de marzo. Ref. BOE-A-1994-6947)
+
+# Artículo séptimo.
+
+1. Corresponde a la Comunidad Autónoma la competencia exclusiva en las siguientes materias:
+
+1. Organización de sus instituciones de autogobierno.
+
+2. Ordenación del territorio, urbanismo y vivienda.
+
+3. Obras públicas de interés para la Comunidad Autónoma dentro de su propio territorio.
+
+4. Ferrocarriles y carreteras cuyo itinerario se desarrolle íntegramente en el territorio de la Comunidad Autónoma, y en los mismos términos el transporte desarrollado por estos medios o por cable.
+
+5. Puertos y aeropuertos deportivos y, en general, los que no desarrollen actividades comerciales.
+
+6. Agricultura, ganadería e industrias agroalimentarias, de acuerdo con la ordenación general de la economía. 7. Los proyectos, construcción y explotación de aprovechamientos hidráulicos, incluidos los hidroeléctricos, canales y regadíos de interés para la Comunidad Autónoma, cuando las aguas discurran íntegramente dentro del territorio de la Comunidad. Aguas minerales, termales y subterráneas.
+
+Ordenación y concesión de recursos y aprovechamientos hidráulicos cuando las aguas discurren íntegramente por el ámbito territorial de la Comunidad Autónoma.
+
+8. Caza, pesca fluvial y lacustre. Acuicultura. Protección de los ecosistemas en los que se desarrollan dichas actividades.
+
+9. Ferias y mercados interiores.
+
+10. Fomento del desarrollo económico de la Comunidad Autónoma dentro de los objetivos marcados por la política económica nacional y, en especial, la creación y gestión de un sector público regional propio de la Comunidad Autónoma.
+
+11. La artesanía.
+
+12. Museos, archivos, bibliotecas y conservatorios de música de interés para la Comunidad Autónoma.
+
+13. Patrimonio cultural, histórico-arqueológico, monumental, artístico y científico de interés para Extremadura.
+
+14. Folklore, tradiciones y fiestas de interés histórico o cultural.
+
+15. El fomento de la cultura y defensa del derecho de los extremeños a sus peculiaridades culturales.
+
+16. Fomento de la investigación científica en orden a los intereses de la región y, en especial, en lo que hace referencia a sus aspectos y aplicaciones agrarias.
+
+17. Promoción y ordenación del turismo en el ámbito de la Comunidad.
+
+18. Promoción del deporte, de la educación física y de la adecuada utilización del ocio.
+
+19. Promoción de la participación libre y eficaz de la juventud en el desarrollo político, social, económico y cultural.
+
+20. Asistencia social y bienestar social.
+
+21. La vigilancia y protección de sus edificios e instalaciones. La coordinación y demás facultades en relación con las policías locales en los términos que establezca una Ley Orgánica.
+
+22. Casinos, juegos y apuestas con exclusión de las Apuestas Mutuas Deportivo-Benéficas.
+
+23. Cooperativas, mutuas no integradas en el sistema de Seguridad Social, respetando la legislación mercantil.
+
+24. Espectáculos públicos.
+
+25. Estadística para fines no estatales.
+
+26. Fundaciones que desarrollen principalmente sus funciones en la Comunidad Autónoma.
+
+27. Industria, sin perjuicio de lo que determinen las normas del Estado por razones de seguridad, sanitarias o de interés militar y las normas relacionadas con las industrias que estén sujetas a la legislación de minas, hidrocarburos y energía nuclear. El ejercicio de la competencia se realizará de acuerdo con las bases y la ordenación de la actividad económica general y la política monetaria del Estado, en los términos de lo dispuesto en los artículos 38, 131 y números 11 y 13 del apartado 1 del artículo 149 de la Constitución.
+
+28. Instalaciones de producción, distribución y transporte de energía, cuando el transporte no salga de su territorio y su aprovechamiento no afecte a otra Comunidad Autónoma. Todo ello sin perjuicio de lo establecido en los números 22 y 25 del apartado 1 del artículo 149 de la Constitución.
+
+29. Procedimiento administrativo derivado de las especialidades de la organización propia.
+
+30. Publicidad, sin perjuicio de las normas dictadas por el Estado para sectores y medios específicos, de acuerdo con los números 1, 6 y 8 del apartado 1 del artículo 149 de la Constitución.
+
+31. Servicio meteorológico de la Comunidad Autónoma.
+
+2. En el ejercicio de estas competencias, corresponderá a las Comunidad Autónoma las potestades legislativas y reglamentarias y la función ejecutiva, respetando, en todo caso, lo dispuesto en los artículos 140 y 149.1 de la Constitución.
+
+---
+
+### Anterior (vigente hasta el 1994-04-14 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo séptimo.
+
+1. Corresponde a la Comunidad Autónoma la competencia exclusiva en las siguientes materias:
+
+1) Organización de sus instituciones de autogobierno.
+
+2) Ordenación del territorio, urbanismo y vivienda.
+
+3) Obras Públicas de interés para la Comunidad Autónoma dentro de su propio territorio.
+
+4) Ferrocarriles y carreteras cuyo itinerario se desarrolle íntegramente en el territorio de la Comunidad Autónoma y en los mismos términos el transporte desarrollado por estos medios o por cable.
+
+5) Puertos y aeropuertos deportivos y, en general, los que no desarrollen actividades comerciales.
+
+6) Agricultura, ganadería e industrias agroalimentarias, de acuerdo con la ordenación general de la economía.
+
+7) Los proyectos, construcción, ordenación y explotación de los recursos y aprovechamientos hidráulicos, incluidos los hidroeléctricos, canales y regadíos de interés para la Comunidad Autónoma, cuando las aguas discurran íntegramente dentro del territorio de la Comunidad. Instalaciones de producción, distribución y transporte de energía, cuando este transporte no salga de su territorio y su aprovechamiento no afecte a otra Comunidad Autónoma, Aguas minerales, termales y subterráneas.
+
+8) Caza, pesca fluvial y lacustre. Acuicultura. Protección de los ecosistemas en los que se desarrollan dichas actividades.
+
+9) Ferias y mercados interiores.
+
+10) Fomento del desarrollo económico de la Comunidad Autónoma dentro de los objetivos marcados por la política económica nacional y en especial, la creación y gestión de un sector público regional propio de la Comunidad Autónoma.
+
+11) La artesanía.
+
+12) Museos, archivos, bibliotecas y conservatorios de música de interés para la Comunidad Autónoma.
+
+13) Patrimonio cultural histórico-arqueológico, monumental, artístico y científico de interés para Extremadura.
+
+14) Folklore, tradiciones y fiestas de interés histórico o cultural
+
+15) El fomento de la cultura y defensa del derecho de los extremeños a sus peculiaridades culturales.
+
+16) Fomento de la investigación científica en orden a los intereses de la Región y en especial en lo que hace referencia a sus aspectos y aplicaciones agrarias.
+
+17) Promoción y ordenación del turismo en el ámbito de la Comunidad.
+
+18) Promoción del deporte, de la educación física y de la adecuada utilización del ocio.
+
+19) Promoción de la participación libre y eficaz de la juventud en el desarrollo político, social, económico y cultural.
+
+20) Asistencia social y bienestar social.
+
+21) La vigilancia y protección de sus edificios e instalaciones. La coordinación y demás facultades en relación con las policías locales en los términos que establezca una Ley Orgánica.
+
+2. En el ejercicio de estas competencias corresponderá a la Comunidad Autónoma las potestades legislativas y reglamentarias, y la función ejecutiva, respetando, en todo caso, lo dispuesto en los artículos 140 y 149, 1, de la Constitución.
+
+<!-- ART:articulo-octavo -->
+# Artículo octavo.
+
+En el marco de la legislación básica del Estado y en los términos que la misma establezca corresponde a la Comunidad Autónoma el desarrollo legislativo y ejecución de:
+
+1. Régimen local en la forma prevista en el artículo 148.1.2.ª de la Constitución y, en especial, la alteración de los términos y denominaciones de los municipios comprendidos en su territorio, así como la creación de organizaciones de ámbito inferior y superior a los mismos, en los términos establecidos en el artículo 2. 2 de este Estatuto.
+
+2. Montes, aprovechamiento y servicios forestales, vías pecuarias, pastos y espacios naturales protegidos.
+
+3. Ordenación y planificación de la actividad económica regional, en el ejercicio las competencias asumidas en el marco de este Estatuto.
+
+4. Sanidad e higiene. Centros sanitarios y hospitalarios públicos. Coordinación hospitalaria en general.
+
+5. Régimen estatutario de los funcionarios de la Comunidad Autónoma y de la Administración local.
+
+6. Colegios profesionales y ejercicio de las profesiones tituladas. Cámaras Agrarias, Cámaras de Comercio e Industria y demás corporaciones de derecho público representativas de intereses económicos y profesionales.
+
+7. Defensa del consumidor y usuario, de acuerdo con las bases y la ordenación de la actividad económica general y la política monetaria del Estado, las bases y coordinación general de la sanidad, en los términos de lo dispuesto en los artículos 38, 131, y en los números 11, 13 y 16 del apartado 1 del artículo 149 de la Constitución.
+
+8. Protección del medio ambiente. Normas adicionales de protección.
+
+9. Régimen minero y energético.
+
+10. Prensa, radio y televisión y otros medios de comunicación social, en el marco de las normas básicas que el Estado establece de acuerdo con el número 27 del apartado 1 del artículo 149 de la Constitución, así como en el Estatuto Jurídico de Radiotelevisión.
+
+11. Ordenación farmacéutica.
+
+12. Sistema de consultas populares en el ámbito de Extremadura, de conformidad con lo que disponga la Ley a que se refiere el apartado 3 del artículo 92 de la Constitución y demás leyes del Estado, correspondiendo a éste la autorización de su convocatoria.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1994-04-14 | redacción BOE-A-1994-6947 | Se modifica por el art. único.2 de la Ley Orgánica 8/1994, de 24 de marzo. Ref. BOE-A-1994-6947)
+
+# Artículo octavo.
+
+En el marco de la legislación básica del Estado y, en los términos que la misma establezca, corresponde a la Comunidad Autónoma el desarrollo legislativo y ejecución de:
+
+1. Régimen local en la forma prevista en el artículo 148.1.2 de la Constitución y, en especial, la alteración de los términos y denominaciones de los municipios comprendidos en su territorio, así como la creación de organizaciones de ámbito inferior y superior a los mismos, en los términos establecidos en el artículo 2.2 de este Estatuto.
+
+2. Montes y aprovechamientos forestales, con especial referencia al régimen jurídico de los montes vecinales en mano común, a los montes comunales, vías pecuarias y pastos; régimen de la zona de montaña.
+
+3. Ordenación de las instituciones de crédito cooperativo público territorial, Cajas de Ahorro y Rurales.
+
+4. Ordenación y planificación de la actividad económica regional, en el ejercicio de las competencias asumidas en el marco de este Estatuto.
+
+5. Sanidad e higiene. Centros sanitarios y hospitalarios públicos. Coordinación hospitalaria en general.
+
+6. Régimen estatutario de los funcionarios de la Comunidad Autónoma y de la Administración Local.
+
+7. Corporaciones de derecho público representativas de intereses económicos y profesionales.
+
+8. Defensa del consumidor y usuario, de acuerdo con las bases y la ordenación de la actividad económica general y la política monetaria del Estado, las bases y coordinación general de la sanidad, en los términos de lo dispuesto en los artículos 38, 131 y en los números 11, 13 y 16 del apartado 1 del artículo 149 de la Constitución.
+
+9. Normas adicionales de protección del medio ambiente.
+
+10. Régimen minero y energético.
+
+11. Prensa, radio, televisión y otros medios de comunicación social, en el marco de las normas básicas que el Estado establezca de acuerdo con el número 27 del apartado uno del artículo 149 de la Constitución.
+
+12. Denominación de origen en colaboración con el Estado.
+
+---
+
+### Anterior (vigente hasta el 1994-04-14 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo octavo.
+
+En el marco de la legislación básica del Estado, y en los términos que la misma establezca corresponde a la Comunidad Autónoma el desarrollo legislativo y ejecución de:
+
+1. Régimen local en la forma prevista en el artículo 148, 1, 2, de la Constitución y, en especial, la alteración de los términos y denominaciones de los municipios comprendidos en su territorio, así como la creación de organizaciones de ámbito inferior y superior a los mismos en los términos establecidos en el artículo 2.º, 2, de este Estatuto.
+
+2. Montes y aprovechamientos forestales, con especial referencia al régimen jurídico de los montes vecinales en mano común, a los montes comunales, vías pecuarias y pastos; régimen de la zona de montaña.
+
+3. Ordenación de las instituciones de crédito cooperativo público territorial, Cajas de Ahorro y Rurales.
+
+4. Ordenación y planificación de la actividad económica regional, en el ejercicio de las competencias asumidas en el marco de este Estatuto.
+
+5. Régimen minero y energético.
+
+6. Sanidad e higiene. Centros sanitarios y hospitalarios públicos. Coordinación hospitalaria en general.
+
+7. Especialidades del régimen jurídico y del procedimiento administrativo, derivadas de la organización de sus propias Instituciones.
+
+8. Localización de los centros de enseñanza y ordenación de las necesidades de la misma.
+
+9. Estadísticas de la región extremeña para sus propios fines y competencias.
+
+10. Régimen estatutario de los funcionarios de la Comunidad Autónoma y de la Administración Local.
+
+<!-- ART:articulo-noveno -->
+# Artículo noveno.
+
+Corresponde a la Comunidad Autónoma, en los términos que establezcan las leyes y normas reglamentarias del Estado, la función ejecutiva en las siguientes materias:
+
+1. Distribución y gestión de los fondos para la protección del desempleo.
+
+2. Asociaciones que desarrollan principalmente sus funciones en la Comunidad Autónoma.
+
+3. Ferias internacionales.
+
+4. Gestión de las prestaciones y servicios sociales del sistema de Seguridad Social: Imserso. La determinación de las prestaciones del sistema, los requisitos para establecer las condiciones del beneficiario y la financiación se efectuará de acuerdo con las normas establecidas por el Estado en el ejercicio de sus competencias, de conformidad con lo dispuesto en el número 17 del apartado 1 del artículo 149 de la Constitución.
+
+5. Gestión de museos, archivos y bibliotecas de titularidad estatal, que no se reserve el Estado.
+
+Los términos de la gestión serán fijados mediante convenio.
+
+6. Pesas y medidas. Contraste de metales.
+
+7. Planes estatales de implantación o reestructuración de sectores económicos.
+
+8. Productos farmacéuticos.
+
+9. Propiedad industrial.
+
+10. Propiedad intelectual.
+
+11. Laboral. De conformidad con el número 7 del apartado 1 del artículo 149 de la Constitución, corresponde al Estado la competencia sobre legislación laboral y la alta inspección. Quedan reservadas al Estado todas las competencias en materia de migraciones interiores y exteriores, fondos de ámbito nacional y de empleo, sin perjuicio de lo que establezcan las normas del Estado sobre estas materias.
+
+12. Ordenación del transporte de mercancías y viajeros que tengan su origen y destino dentro de la Comunidad Autónoma, sin perjuicio de la ejecución directa que se reserve el Estado.
+
+13. La gestión de la asistencia sanitaria de la Seguridad Social, de acuerdo con lo previsto en el número 17 del apartado 1 del artículo 149 de la Constitución, reservándose el Estado la alta inspección conducente al cumplimiento de la función a la que se refiere este precepto.
+
+14. Crédito, banca y seguros, de acuerdo con las previsiones de las reglas 6, 11 y 13 del apartado 1 del artículo 149 de la Constitución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1994-04-14 | redacción BOE-A-1994-6947 | Se modifica por el art. único.3 de la Ley Orgánica 8/1994, de 24 de marzo. Ref. BOE-A-1994-6947)
+
+# Artículo noveno.
+
+Corresponde a la Comunidad Autónoma, en los términos que establezcan las leyes y las normas reglamentarias del Estado, la función ejecutiva en las siguientes materias:
+
+1. Ejecución, dentro de su territorio, de los tratados internacionales en lo que afecte a las materias propias de las competencias de la Comunidad.
+
+2. Protección del medio ambiente, incluidos los vertidos industriales y contaminantes de las aguas.
+
+3. Comercio interior.
+
+4. Distribución y gestión de los fondos para la protección del empleo.
+
+5. Asociaciones.
+
+6. Ferias internacionales.
+
+7. Gestión de las prestaciones y servicios sociales del sistema de Seguridad Social: Inserso. La determinación de las prestaciones del sistema, los requisitos para establecer la condición de beneficiario y la financiación se efectuará de acuerdo con las normas establecidas por el Estado en el ejercicio de sus competencias, de conformidad con lo dispuesto en el número 17 del apartado 1 del artículo 149 de la Constitución.
+
+8. Gestión de museos, archivos y bibliotecas de titularidad estatal que no se reserve el Estado. Los términos de la gestión serán fijados mediante convenio.
+
+9. Pesas y medidas. Contraste de metales.
+
+10. Planes establecidos por el Estado para la implantación o reestructuración de sectores económicos.
+
+11. Productos farmacéuticos.
+
+12. Propiedad industrial.
+
+13. Propiedad intelectual.
+
+14. Laboral. De conformidad con el número 7 del apartado 1 del artículo 149 de la Constitución, corresponde al Estado la competencia sobre legislación laboral y la alta inspección. Quedan reservadas al Estado todas las competencias en materia de migraciones interiores y exteriores, fondos de ámbito nacional y de empleo, sin perjuicio de lo que establezcan las normas del Estado sobre estas materias.
+
+---
+
+### Anterior (vigente hasta el 1994-04-14 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo noveno.
+
+Corresponde a la Comunidad Autónoma, en los términos que establezcan las leyes y las normas reglamentarias del Estado, la función ejecutiva en las siguientes materias:
+
+1. Ejecución, dentro de su territorio, de los tratados internacionales en lo que afecte a las materias propias de las competencias de la Comunidad.
+
+2. Protección del medio ambiente, incluidos los vertidos industriales y contaminantes de las aguas.
+
+3. Denominaciones de origen, en colaboración con el Estado.
+
+4. Comercio interior y defensa del consumidor.
+
+5. Distribución y gestión de los fondos para la protección del empleo.
+
+6. Industria, a efectos de impulsar el desarrollo económico de Extremadura.
+
+<!-- ART:articulo-diez -->
+# Artículo diez.
+
+La Comunidad Autónoma, previo acuerdo de la Asamblea de Extremadura adoptado por mayoría absoluta y a iniciativa de la Junta, podrá ampliar el ámbito de sus competencias en materias que no estén atribuidas en exclusiva al Estado, o de las que sólo estén atribuidas las bases o principios. El acuerdo de asumir las nuevas competencias se someterá a las Cortes Generales para su aprobación mediante ley orgánica. Las nuevas competencias se incorporarán al Estatuto mediante su reforma de acuerdo con el procedimiento previsto en el artículo 62.
+
+Asimismo, podrá asumir competencias a través de los procedimientos establecidos en los números 1 y 2 del artículo 150 de la Constitución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1994-04-14 | redacción BOE-A-1994-6947 | Se modifica por el art. único.4 de la Ley Orgánica 8/1994, de 24 de marzo. Ref. BOE-A-1994-6947)
+
+# Artículo diez.
+
+Transcurridos los cinco años previstos en el apartado 2 del artículo 148 de la Constitución, previo acuerdo de la Asamblea de Extremadura, adoptado por mayoría absoluta, la Comunidad Autónoma podrá ampliar el ámbito de sus competencias en materias que no estén atribuidas en exclusiva al Estado, o de las que sólo estén atribuidas las bases o principios. El acuerdo de asumir las nuevas competencias se someterá a las Cortes Generales para su aprobación mediante Ley Orgánica.
+
+Asimismo, podrá asumir competencias a través de los procedimientos establecidos en los números 1 y 2 del artículo 150 de la Constitución.
+
+---
+
+### Anterior (vigente hasta el 1994-04-14 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo diez.
+
+1. La Comunidad Autónoma extremeña ejercerá también competencias en las siguientes materias, de acuerdo con lo establecido en el apartado 2 de este artículo:
+
+a) La enseñanza en toda su extensión, niveles y grado, modalidades y especialidades, sin perjuicio de lo dispuesto en el artículo 27 de la Constitución y en las Leyes Orgánicas que, conforme al apartado 1 del artículo 81 de la misma, lo desarrollen, de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149 de la Constitución y de la alta inspección, necesaria para su cumplimiento y garantía.
+
+b) Casinos, juegos, espectáculos y apuestas, con exclusión de las Apuestas Mutuas Deportivo-Benéficas.
+
+c) Fundaciones y asociaciones de carácter docente, cultural, artístico, benéfico-asistencial y similares.
+
+d) Cooperativas, pósitos, sociedades agrarias, mutualismo y cualquier otra entidad asociativa que actúe dentro del territorio de la Comunidad.
+
+e) Consultas populares por vía de referéndum, de acuerdo con lo establecido en la Constitución.
+
+f) Prensa, radio e instalaciones de televisión en el territorio de la Comunidad Autónoma.
+
+g) Propiedad industrial e intelectual.
+
+h) Colegios profesionales.
+
+i) Cámaras agrarias, de la Propiedad urbana y de Comercio e Industria.
+
+j) Trabajo.
+
+k) Seguridad Social.
+
+l) Planificación y ordenación de la actividad económica, con especial referencia a la aplicación y ejecución en la región de:
+
+1º. Planes establecidos por el Estado para el desarrollo y reestructuración de los sectores económicos.
+
+2º. Programas elaborados por el Estado para la Comunidad Autónoma, en orden a la implantación de nuevas Empresas, reactivación del sector agrario y estímulos generales a las actividades productivas.
+
+3º. Programas especiales para comarcas deprimidas o sectores en crisis.
+
+2. La asunción de las competencias previstas en el apartado anterior, así como de aquellas otras que, reguladas en este Estatuto estén incluidas en el ámbito del artículo 149 de la Constitución se realizará por uno de los siguientes procedimientos:
+
+1) Transcurridos los cinco años a que se refiere el artículo 148.2, de la Constitución, previo acuerdo de la Asamblea de Extremadura, adoptado por mayoría absoluta y mediante Ley orgánica aprobada por las Cortes Generales. según lo previsto en el artículo 147. 3, de la Constitución.
+
+2) A través de los procedimientos establecidos en los números 1 y 2 del artículo 150 de la Constitución, bien a iniciativa de la Asamblea de Extremadura, bien a propuesta del Gobierno de la Nación, del Senado o del Congreso de los Diputados.
+
+Tanto en uno como en otro procedimiento, la Ley Orgánica señalará las competencias, que pasarán a ser ejercidas y los términos en que debe llevarse a cabo.
+
+<!-- ART:articulo-once -->
+# Artículo once.
+
+1. Corresponde a la Comunidad Autónoma la conservación, defensa y protección del Fuero del Baylío y demás instituciones de Derecho consuetudinario.
+
+2. Asimismo, corresponde a la Comunidad Autónoma la protección de las peculiaridades lingüísticas y culturales, así como el acervo de las costumbres y tradiciones populares de la región, respetando, en todo caso, las variantes locales y comarcales.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo once.
+
+En materia de medios audiovisuales de comunicación social del Estado, la Comunidad Autónoma de Extremadura ejercerá todas las potestades y competencias que le correspondan en los términos y casos establecidos en la Ley Reguladora del Estatuto Jurídico de Radiotelevisión.
+
+<!-- ART:articulo-doce -->
+# Artículo doce.
+
+1. Corresponde a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y Leyes Orgánicas que conforme al apartado 1 del artículo 81 de la misma lo desarrollen, y sin perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149, y de la Alta Inspección para su cumplimiento y garantía.
+
+2. Para garantizar una prestación homogénea y eficaz del servicio público de la educación que permita corregir las desigualdades o desequilibrios que puedan producirse, la Comunidad Autónoma facilitará a la Administración del Estado la información que ésta le solicite sobre el funcionamiento del sistema educativo en sus aspectos cualitativos y cuantitativos y colaborará con la Administración del Estado en las actuaciones de seguimiento y evaluación del sistema educativo nacional.
+
+3. Además de las competencias en materia de enseñanza y centros universitarios previstos en el apartado anterior y en relación con estos últimos la Comunidad Autónoma, dentro de su territorio, asumirá las competencias y desempeñará las funciones que puedan corresponderle en el marco de la legislación general o, en su caso, de las delegaciones que pudieran producirse, conforme al artículo 150.2 de la Constitución, fomentando en el ámbito universitario la investigación, especialmente referida a materias o aspectos peculiares de la Comunidad Autónoma.
+
+4. Las competencias de desarrollo legislativo previstas en el presente artículo se regularán por ley de la Asamblea aprobada por mayoría absoluta de sus miembros.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo doce.
+
+Corresponde a la Comunidad Autónoma la defensa y protección de las peculiaridades de su derecho consuetudinario y las culturales, así como el acervo de las costumbres y tradiciones populares de la región respetando en todo caso las variantes locales y comarcales.
+
+<!-- ART:articulo-trece -->
+# Artículo trece.
+
+1. La Comunidad Autónoma de Extremadura podrá celebrar convenios con otras Comunidades Autónomas para la gestión y prestación de servicios propios de la exclusiva competencia de las mismas. La celebración de los citados convenios, antes de su entrada en vigor, deberá ser comunicada a las Cortes Generales y a la Asamblea de Extremadura. Si las Cortes Generales, alguna de las Cámaras o la Asamblea de Extremadura manifiestan reparos en el plazo de treinta días, a partir de la recepción de la comunicación, el convenio deberá seguir el requisito previsto en el apartado siguiente.
+
+Si transcurrido dicho plazo no se hubiesen manifestado reparos al convenio, entrará en vigor.
+
+2. A propuesta de la Junta de Extremadura, que deberá ser aprobada por la Asamblea, la Comunidad Autónoma podrá establecer también acuerdos de cooperación con otras Comunidades Autónomas, previa autorización de las Cortes Generales.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1994-04-14 | redacción BOE-A-1994-6947 | Se modifica por el art. único.5 de la Ley Orgánica 8/1994, de 24 de marzo. Ref. BOE-A-1994-6947)
+
+# Artículo trece.
+
+1. Corresponde a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y leyes orgánicas que conforme al apartado 1 del artículo 81 de la misma lo desarrollen, y sin perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149, y de la Alta Inspección para su cumplimiento y garantía.
+
+2. Para garantizar una prestación homogénea y eficaz del servicio público de la educación que permita corregir las desigualdades o desequilibrios que puedan producirse, la Comunidad Autónoma facilitará a la Administración del Estado la información que ésta le solicite sobre el funcionamiento del sistema educativo en sus aspectos cualitativos y cuantitativos y colaborará con la Administración del Estado en las actuaciones de seguimiento y evaluación del sistema educativo nacional.
+
+---
+
+### Anterior (vigente hasta el 1994-04-14 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo trece.
+
+En relación con las enseñanzas universitarias. La Comunidad Autónoma asumirá todas las competencias y funciones que puedan corresponderle en el marco de la legislación vigente o, en su caso, de las delegaciones que pudieran producirse, fomentando, en el ámbito universitario, la investigación, especialmente referida a materias o aspectos peculiares de la región.
+
+<!-- ART:articulo-catorce -->
+# Artículo catorce.
+
+1. Tanto en el ejercicio de las competencias propias como de las que la Comunidad reciba del Estado por transferencia o delegación, sus instituciones de gobierno tendrán como objetivo primordial promover, con el apoyo necesario del Estado, las condiciones favorables para el progreso social y económico en la región y velarán por la consecución de un equilibrio económico adecuado y justo con respecto al resto de las Comunidades del Estado español, cifrado en un nivel y calidad de vida para todos los que viven y trabajan en Extremadura igual, como mínimo, a los valores medios alcanzados en el resto de España.
+
+2. Las competencias de la Comunidad Autónoma serán ejercidas de acuerdo con los principios de mutua colaboración, auxilio e información recíproca con el resto de los poderes públicos del Estado.
+
+3. Podrán celebrarse convenios con la Administración del Estado en asuntos de interés común dentro de sus respectivas competencias.
+
+4. La Comunidad Autónoma de Extremadura participará en la elaboración y ejecución de los planes y programas de interés general de la Nación, formará parte de los órganos o entidades de cooperación que se creen y, en su caso, gestionará los fondos que sean objeto de distribución territorial.
+
+5. Para el ejercicio de la competencia prevista en el artículo 7.1.21 la Comunidad Autónoma podrá convenir con el Estado la adscripción de una Unidad del Cuerpo Nacional de Policía en los términos y para el ejercicio de las funciones previstas en la Ley Orgánica aludida en la regla 29. ª del apartado 1 del artículo 149 de la Constitución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo catorce.
+
+1. La Comunidad Autónoma de Extremadura podrá celebrar convenios con otras Comunidades Autónomas para la gestión y prestación de servicios propios de la exclusiva competencia de las mismas, La celebración de los citados convenios. antes de su entrada en vigor, deberá ser comunicada a las Cortes Generales. Si las Cortes Generales o alguna de las Cámaras manifiestan reparos en el plazo de treinta días a partir de la recepción de la comunicación, el convenio deberá seguir el requisito previsto en el apartado siguiente.
+
+Si transcurrido dicho plazo no se hubiesen manifestado reparos al convenio entrará en vigor.
+
+2. La Comunidad Autónoma podrá establecer también acuerdos de cooperación con otras Comunidades Autónomas, previa autorización de las Cortes Generales.
+
+<!-- ART:articulo-quince -->
+# Artículo quince.
+
+1. La Comunidad Autónoma de Extremadura será informada por el Gobierno de la Nación del proceso de negociación y elaboración de los trabajos y convenios internacionales que afecten a materias de su específico interés, pudiendo emitir, en su caso, su parecer.
+
+2. La Comunidad Autónoma ejecutará los tratados y convenios internacionales suscritos por el Reino de España en lo que afecten a materias de su competencia.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo quince.
+
+Tanto en el ejercicio de las competencias propias como de las que la Comunidad reciba del Estado por transferencia o delegación, sus instituciones de gobierno tendrán como objetivo primordial promover, con el apoyo necesario del Estado, las condiciones favorables para el progreso social y económico en la región y velarán por la consecución de un equilibrio económico adecuado y justo con respecto al resto de las Comunidades del Estado español cifrado en un nivel y calidad de vida para todos los que viven y trabajan en Extremadura igual, como mínimo, a los valores medios alcanzados en el resto de España.
+
+<!-- ART:articulo-dieciseis -->
+# Artículo dieciséis.
+
+1. Las relaciones entre la Comunidad Autónoma y las entidades territoriales que la forman se regirán por lo establecido en la legislación del Estado y en el presente Estatuto.
+
+2. En los términos que disponga una ley de la Asamblea de Extremadura, la Comunidad Autónoma podrá articular la gestión ordinaria de sus servicios a través de las entidades locales de Extremadura.
+
+Dicha ley establecerá los mecanismos de dirección y control por parte de la Comunidad.
+
+3. La Comunidad Autónoma coordinará las funciones propias de las Diputaciones Provinciales que sean de interés general de Extremadura. A estos efectos, y en el marco de la legislación del Estado, por una ley de la Asamblea de Extremadura, aprobada por mayoría absoluta, se establecerán las fórmulas generales de coordinación y la relación de funciones que deban ser coordinadas, fijándose, en su caso, las singularidades que, según la naturaleza de la función, sean indispensables para su más adecuada coordinación.
+
+4. La Comunidad Autónoma podrá transferir o delegar en las diputaciones y los municipios, mediante ley aprobada por mayoría absoluta, facultades correspondientes a materias de su competencia. Esta ley preverá, en cada caso, la correspondiente transferencia de medios financieros, así como la forma de dirección y control que se reserve la Comunidad.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo dieciséis.
+
+1. Las relaciones entre la Comunidad Autónoma y las Entidades territoriales que la forman se regirán por lo establecido en la legislación del Estado y en el presente Estatuto.
+
+2. En los términos que disponga una ley de la Asamblea de Extremadura, la Comunidad Autónoma articulará la gestión ordinaria de sus servicios periféricos propios a través de las Diputaciones Provinciales.
+
+Dicha ley establecerá los mecanismos de dirección y control por parte de la Comunidad.
+
+3. La Comunidad Autónoma coordinará las funciones propias de las Diputaciones Provinciales que sean de interés general de Extremadura. A estos efectos, y en el marco de la legislación del Estado por una ley de la Asamblea de Extremadura, aprobada por mayoría absoluta, se establecerán las fórmulas generales de coordinación y la relación de funciones que deban ser coordinadas, fijándose, en su caso, las singularidades que, según la naturaleza de la función, sean indispensables para su más adecuada coordinación.
+
+4. La Comunidad Autónoma podrá transferir o delegar en las Diputaciones, mediante ley aprobada por mayoría absoluta, facultades correspondientes a materias de su competencia. Esta ley preverá en cada caso la correspondiente transferencia de medios financieros así como la forma de dirección y control que se reserve la Comunidad.
+
+<!-- ART:articulo-diecisiete -->
+# Artículo diecisiete.
+
+La Junta de Extremadura podrá participar en los órganos de gestión, control y administración de las empresas en las que participe el Estado y particularmente en los monopolios estatales y empresas públicas que desarrollen preferentemente su actividad en la región. La designación de sus miembros corresponderá al órgano competente de la Administración del Estado, previa propuesta de la Junta de Extremadura, que informará previamente a la Asamblea y en el número y forma que establezca la legislación del Estado.
+
+La Junta de Extremadura podrá elaborar y remitir al Gobierno de la Nación cualquier informe, estudio o propuesta relativo a la gestión de los monopolios estatales, empresas públicas o servicios de la Administración Central del Estado en la Comunidad en orden a su incidencia en la situación socioeconómica de la región.
+
+Los informes, estudios o propuestas serán objeto de comunicación a la Asamblea de Extremadura y el acuerdo que ésta adopte, debidamente notificado, dará lugar a resolución motivada del Gobierno de la Nación o de los organismos o entidades titulares de la participación de las empresas.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo diecisiete.
+
+La Comunidad Autónoma tendrá derecho a participar en los Organos de gestión, control y administración de las Empresas en las que participe el Estado y particularmente en los monopolios estatales que desarrollen preferentemente su actividad en la región. La designación de sus miembros corresponderá al Organo competente de la Administración del Estado, previa propuesta de la Comunidad Autónoma y en el numero y forma que establezca la legislación del Estado.
+
+<!-- ART:articulo-dieciocho -->
+# Artículo dieciocho.
+
+La Comunidad Autónoma ejercerá sus poderes a través de la Asamblea de Extremadura, de la Junta de Extremadura y de su Presidente.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo dieciocho.
+
+La Comunidad Autónoma podrá elaborar y remitir al Gobierno de la Nación cualquier informe estudio o propuesta relativo a la gestión de dichas Empresas o a su incidencia en la situación socioeconómica de la región.
+
+Los informes, estudios y propuestas darán lugar a resolución motivada del Gobierno de la Nación o de los Organismos o Entidades titulares de la participación de las Empresas.
+
+<!-- ART:articulo-diecinueve -->
+# Artículo diecinueve.
+
+1. La Asamblea, que representa al pueblo extremeño, es inviolable y no podrá ser disuelta salvo en los supuestos previstos en el presente Estatuto.
+
+2. Corresponde a la Asamblea de Extremadura:
+
+a) El ejercicio de la potestad legislativa de la Comunidad Autónoma.
+
+b) Promover y controlar la acción de la Junta de Extremadura.
+
+c) Aprobar los Presupuestos de la Comunidad Autónoma.
+
+d) Elaborar su Reglamento, cuya aprobación y modificación exigirá mayoría absoluta de la Cámara en una votación final sobre el conjunto del proyecto.
+
+e) Designar, de entre sus miembros, los senadores correspondientes a la Comunidad Autónoma según lo establecido en el artículo 69.5 de la Constitución. Dichos senadores serán designados en proporción al número de miembros de los Grupos Políticos representados en la Asamblea y su mandato terminará el día de la disolución de la Cámara.
+
+f) Interponer recurso de inconstitucionalidad de acuerdo con lo dispuesto en el artículo 162.1 a) de la Constitución.
+
+g) Solicitar al Gobierno de la Nación la adopción de proyectos de ley o remitir a la Mesa del Congreso de los Diputados proposiciones de ley conforme al artículo 87.2 de la Constitución.
+
+h) El control de los medios de comunicación social dependientes de la Comunidad Autónoma.
+
+i) Aprobar, a propuesta de la Junta de Extremadura, los acuerdos de cooperación a que se refiere el número 2 del artículo 13 de este Estatuto.
+
+j) 1. Delegar en la Junta de Extremadura la potestad de dictar normas con rango de ley sobre materias determinadas, que no exijan una mayoría cualificada de la Asamblea, en los siguientes supuestos:
+
+A) Cuando tenga por objeto la formación de textos articulados, en cuyo caso la delegación deberá otorgarse mediante una ley de bases, que delimitará con precisión el objeto y alcance de la delegación legislativa y los principios o criterios que han de seguirse en su ejercicio.
+
+Las leyes de bases no podrán, en ningún caso, autorizar la modificación de la propia ley de bases ni facultar para dictar normas con carácter retroactivo.
+
+B) Cuando tenga por objeto refundir varios textos legales en uno sólo, la delegación legislativa se hará por ley ordinaria de carácter específico, determinándose el ámbito normativo a que se refiere el contenido de la delegación, especificando si se circunscribe a la mera formulación de un texto único o si se incluye la de regularizar, aclarar y armonizar los textos legales que han de ser refundidos.
+
+2. La delegación legislativa habrá de otorgarse al Gobierno en forma expresa, para materia concreta y con fijación del plazo para su ejercicio. La delegación se extingue por el transcurso de dicho plazo y por el uso que de ella haga la Junta de Extremadura mediante la publicación de la norma correspondiente. No podrá entenderse concedida de modo implícito o por tiempo indeterminado. Tampoco podrá permitir la subdelegación a autoridades distintas del propio Gobierno regional.
+
+Sin perjuicio de la competencia propia de los Tribunales, las leyes de delegación podrán establecer, en cada caso, fórmulas adicionales de control y, en su caso, a requerimiento de dos Grupos Parlamentarios o el 15 por 100 de los Diputados, deberá someterse a debate o votación de totalidad el ejercicio de la delegación dentro de los treinta días siguientes a la publicación del Decreto legislativo.
+
+Cuando una proposición de ley fuere contraria a una delegación legislativa en vigor, la Junta de Extremadura está facultada para oponerse a su tramitación, en cuyo caso sólo podrá seguir ésta después de un debate y votación de totalidad en la que se apruebe la derogación total o parcial de la ley de delegación en los términos que especifique el autor de la proposición de ley o enmienda.
+
+k) Y cualquier otra facultad o función que se derive de la Constitución, del presente Estatuto y del ordenamiento jurídico vigente, instando especialmente por el cumplimiento del principio de solidaridad nacional, expresado en los artículos 2 y 138 de la Constitución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo diecinueve.
+
+La Comunidad Autónoma ejercerá sus poderes a través de la Asamblea de Extremadura, de la Junta de Extremadura y de su Presidente.
+
+<!-- ART:articulo-veinte -->
+# Artículo veinte.
+
+1. La Asamblea elegirá, de entre sus miembros, un Presidente, una Mesa y una Diputación Permanente, de acuerdo con lo dispuesto en su Reglamento.
+
+2. El Presidente representa a la Asamblea de Extremadura, dirige las sesiones de la misma, sostiene su competencia y ejerce aquellas funciones que le encomiende el Reglamento de la Cámara o la ley.
+
+3. La Mesa, que se compone del Presidente y de los Vicepresidentes y Secretarios de la Cámara, en el número que establezca el Reglamento, es el órgano de gobierno interior de la misma, ejerce las potestades administrativas para el funcionamiento de la misma y elabora y ejecuta su Presupuesto, de acuerdo con la ley.
+
+4. La Diputación Permanente velará por los poderes de la Cámara cuando ésta no se encuentre reunida o se halle disuelta.
+
+5. El Reglamento de la Cámara determinará el régimen jurídico y elección de estos órganos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veinte.
+
+1. A la Asamblea, que representa al pueblo extremeño, le corresponde:
+
+a) El ejercicio de la potestad legislativa de la Comunidad Autónoma.
+
+b) Promover y controlar la acción de la Junta de Extremadura.
+
+c) Aprobar los presupuestos de la Comunidad Autónoma.
+
+d) Designar de entre sus miembros los Senadores correspondientes a la Comunidad Autónoma, según lo establecido en el artículo 69.5 de la Constitución Dichos Senadores serán designados en proporción al número de miembros de los grupos políticos representados en la Asamblea.
+
+e) Interponer recurso de inconstitucionalidad de acuerdo con lo dispuesto en el artículo 162.1.a), de la Constitución.
+
+f) Solicitar del Gobierno de la Nación la adopción de proyectos de ley o remitir a la Mesa del Congreso de los Diputados proposiciones de ley conforme al artículo 87.2 de la Constitución.
+
+g) El control de los medios de comunicación social dependientes de la Comunidad Autónoma.
+
+h) Y cualquier otra facultad o función que se derive de la Constitución, del presente Estatuto y del Ordenamiento jurídico vigente, instado especialmente por el cumplimiento del principio de solidaridad nacional, expresado en los artículos 2.º y 138 de la Constitución.
+
+2. La Asamblea de Extremadura es inviolable y no podrá ser disuelta salvo en el supuesto previsto en el artículo 34.4 del presente Estatuto.
+
+<!-- ART:articulo-veintiuno -->
+# Artículo veintiuno.
+
+1. Los miembros de la Asamblea de Extremadura serán elegidos por sufragio universal, libre, igual, directo y secreto, de acuerdo con criterios de representación proporcional, en número máximo de 65 por un período de cuatro años, sin perjuicio de los supuestos de disolución anticipada.
+
+Una ley de la Comunidad, aprobada por mayoría absoluta, regulará el procedimiento de elección.
+
+2. La circunscripción electoral es la provincia. La ley distribuirá el número total de miembros de la Asamblea, asignando una representación mínima inicial a cada circunscripción y distribuyendo los demás en proporción a la población.
+
+3. Serán electores y elegibles los ciudadanos que, teniendo la condición política de extremeños, estén en pleno uso de sus derechos políticos.
+
+4. Las elecciones serán convocadas por el Presidente de la Junta de Extremadura en los términos previstos en la Ley que regule el Régimen Electoral General, de manera que se realicen el cuarto domingo de mayo cada cuatro años, sin perjuicio de lo que dispongan las Cortes Generales, con el fin exclusivo de coordinar el calendario de las diversas consultas electorales.
+
+5. La Asamblea electa será convocada por el Presidente de la Junta cesante dentro de los quince días siguientes a la celebración de las elecciones.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veintiuno.
+
+La Asamblea elegirá de entre sus miembros un Presidente, una Mesa y una Diputación Permanente. Funcionará en Pleno y en Comisiones y elaborará un Reglamento cuya aprobación exigirá mayoría absoluta de la Asamblea en una votación final sobre el conjunto del proyecto.
+
+<!-- ART:articulo-veintidos -->
+# Artículo veintidós.
+
+Sin perjuicio, de lo establecido en las leyes del Estado, la Asamblea de Extremadura establecerá un sistema específico de inelegibilidad e incompatibilidad para acceder a la misma.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1991-04-03 | redacción BOE-A-1991-6821 | Se modifica el apartado 4 por el art. único de la Ley Orgánica 5/1991, de 13 de marzo. Ref. BOE-A-1991-6821)
+
+# Artículo veintidós.
+
+1. Los miembros de la Asamblea de Extremadura serán elegidos por sufragio universal, libre, igual, directo y secreto de acuerdo con criterios de representación proporcional, en número máximo de 65, por un período de cuatro años.
+
+Una ley de la Comunidad regulará el procedimiento de elección.
+
+2. La circunscripción electoral es la provincia La ley distribuirá el número total de miembros de la Asamblea, asignando una representación mínima inicial a cada circunscripción y distribuyendo los demás en proporción a la población.
+
+3. Serán electores y elegibles los ciudadanos que, teniendo la condición política de extremeños, estén en pleno uso de sus derechos políticos.
+
+4. Las elecciones serán convocadas por el Presidente de la Junta de Extremadura en los términos previstos en la Ley que regula el Régimen Electoral General, de manera que se realicen en cuarto domingo de mayo cada cuatro años.
+
+5. La Asamblea electa será convocada por el Presidente de la Junta cesante dentro de los quince días siguientes a la celebración de las elecciones.
+
+---
+
+### Anterior (vigente hasta el 1991-04-03 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veintidós.
+
+1. Los miembros de la Asamblea de Extremadura serán elegidos por sufragio universal, libre, igual, directo y secreto de acuerdo con criterios de representación proporcional, en número máximo de 65, por un período de cuatro años.
+
+Una ley de la Comunidad regulará el procedimiento de elección.
+
+2. La circunscripción electoral es la provincia La ley distribuirá el número total de miembros de la Asamblea, asignando una representación mínima inicial a cada circunscripción y distribuyendo los demás en proporción a la población.
+
+3. Serán electores y elegibles los ciudadanos que, teniendo la condición política de extremeños, estén en pleno uso de sus derechos políticos.
+
+4. Las Elecciones serán convocadas por el Presidente de la Junta de Extremadura, de manera que coincidan con las consultas electorales de otras Comunidades Autónomas, y tendrán lugar entre los treinta y sesenta días desde la terminación del mandato.
+
+5. La Asamblea electa será convocada por el Presidente de la Junta cesante dentro de los quince días siguientes a la celebración de las elecciones.
+
+<!-- ART:articulo-veintitres -->
+# Artículo veintitrés.
+
+1. La iniciativa legislativa corresponde a los miembros de la AsambleayalaJunta de Extremadura en los términos que establezca el Reglamento de la Asamblea y el presente Estatuto.
+
+2. La iniciativa popular para la presentación de proposiciones de ley que hayan de ser tramitadas por la Asamblea serán avaladas por un número de firmas acreditadas no inferior al 5 por 100 del censo electoral, y se ejercerá en los términos que determine una ley de la Asamblea de Extremadura, de acuerdo con lo que establezca la ley orgánica prevista en el artículo 87.3 de la Constitución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veintitrés.
+
+Sin perjuicio de lo establecido en las leyes del Estado, la Asamblea Regional establecerá un sistema especifico de inelegibilidad e incompatibilidad para acceder a la misma. En todo caso, la condición de miembro de la Asamblea Regional es compatible con la de Concejal y Diputado provincial.
+
+<!-- ART:articulo-veinticuatro -->
+# Artículo veinticuatro.
+
+1. Los miembros de la Asamblea gozarán, aun después de haber cesado su mandato, de inviolabilidad por los votos y opiniones que emitan en el ejercicio de su cargo. Durante su mandato no podrán ser detenidos ni retenidos en el territorio de la Comunidad sino en caso de flagrante delito, correspondiendo decidir, en todo caso, sobre su inculpación, prisión, procesamiento y juicio al Tribunal Superior de Justicia de la Comunidad. Fuera de dicho territorio la responsabilidad penal será exigible, en los mismos términos, ante la Sala de lo Penal del Tribunal Supremo.
+
+2. Los miembros de la Asamblea representan a la totalidad de la región y no estarán sujetos a mandato imperativo.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veinticuatro.
+
+La iniciativa legislativa corresponde a los miembros de la Asamblea y a la Junta de Extremadura en los términos que establezca el Reglamento de la Asamblea.
+
+<!-- ART:articulo-veinticinco -->
+# Artículo veinticinco.
+
+1. La Asamblea de Extremadura puede recibir peticiones individuales y colectivas, siempre por escrito, quedando prohibida la presentación por manifestaciones ciudadanas.
+
+2. La Asamblea de Extremadura puede remitir a la Junta las peticiones que reciba. La Junta estará obligada a explicarse sobre su contenido, siempre que la Asamblea lo exija.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veinticinco.
+
+La iniciativa popular para la presentación de proposiciones de ley que hayan de ser tramitadas por la Asamblea serán avaladas por un número de firmas acreditadas, no inferior al 5 por 100 del censo electoral, y se ejercerá en los términos que determine una ley de la Asamblea de Extremadura, de acuerdo con lo que establezca la Ley Orgánica prevista en el artículo 87. 3, de la Constitución.
+
+<!-- ART:articulo-veintiseis -->
+# Artículo veintiséis.
+
+El Reglamento precisará un número mínimo de miembros para la formación de Grupos Parlamentarios, la intervención de éstos en las actividades de la Asamblea, así como las funciones de la Junta de Portavoces, Los Grupos de la Asamblea participarán en todas las Comisiones en proporción a sus miembros.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veintiséis.
+
+1. Los miembros de la Asamblea gozarán, aun después de haber cesado su mandato, de la inviolabilidad por los votos y opiniones que emitan en el ejercicio de su cargo. Durante su mandato no podrán ser detenidos ni retenidos en el territorio de la Comunidad sino en caso de flagrante delito, correspondiendo decidir, en todo caso, sobre su inculpación, prisión, procesamiento y juicio al Tribunal Superior de Justicia de la Comunidad, Fuera de dicho territorio la responsabilidad penal será exigible en los mismos términos, ante la Sala de lo Penal del Tribunal Supremo.
+
+2. Los miembros de la Asamblea no estarán sujetos a mandato imperativo.
+
+3. Los miembros de la Asamblea no percibirán retribución fija por su cargo representativo, sino únicamente las dietas que se determinen por el ejercicio del mismo.
+
+<!-- ART:articulo-veintisiete -->
+# Artículo veintisiete.
+
+1. La Asamblea se reunirá en sesiones ordinarias y extraordinarias.
+
+2. Los períodos ordinarios de sesiones serán dos, que comprenderán los meses de septiembre a diciembre, ambos inclusive, y de febrero a junio, ambos inclusive.
+
+3. Las sesiones extraordinarias habrán de ser convocadas por su Presidente, con especificación, en todo caso, del orden del día, a petición de la Diputación Permanente, de una quinta parte de los miembros de la Asamblea de Extremadura o del número de Grupos Parlamentarios que el Reglamento determine, así como a petición de la Junta de Extremadura.
+
+4. El Reglamento regulará el régimen de sesiones de la Asamblea de Extremadura.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veintisiete.
+
+1. La Asamblea de Extremadura puede recibir peticiones individuales y colectivas, siempre por escrito, quedando prohibida la presentación por manifestaciones ciudadanas.
+
+2. La Asamblea de Extremadura puede remitir a la Junta las peticiones que reciba. La Junta estará obligada a explicarse sobre su contenido, siempre que la Asamblea lo exija.
+
+<!-- ART:articulo-veintiocho -->
+# Artículo veintiocho.
+
+1. La Asamblea funcionará en Pleno y en Comisiones.
+
+2. Para ser válidos los acuerdos, tanto en Pleno como en Comisión, deberán adoptarse en reuniones reglamentarias con asistencia de la mayoría de sus componentes y con la aprobación de la mayoría de votos, excepto en los casos en que el Reglamento de la Asamblea o la ley exijan una mayoría cualificada.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veintiocho.
+
+El Reglamento de la Asamblea regulará la elección de su Presidente así como la elección y composición de la Mesa y de la Diputación Permanente.
+
+<!-- ART:articulo-veintinueve -->
+# Artículo veintinueve.
+
+Los miembros de la Asamblea de Extremadura deberán tener vecindad administrativa en Extremadura.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo veintinueve.
+
+El Reglamento precisará un número mínimo de miembros para la formación de Grupos Parlamentarios, la intervención de éstos en las actividades de la Asamblea, así como las funciones de la Junta de Portavoces, Los Grupos de la Asamblea participarán en todas las Comisiones en proporción a sus miembros.
+
+<!-- ART:articulo-treinta -->
+# Artículo treinta.
+
+El Presidente de la Junta de Extremadura es el Presidente de la Comunidad Autónoma y será elegido por la Asamblea de Extremadura de entre sus miembros y nombrados por el Rey.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta.
+
+1. La Asamblea se reunirá en sesiones ordinarias y extraordinarias.
+
+Los períodos ordinarios de sesiones comprenderán cuatro meses y se celebrarán entre septiembre y diciembre el primer período y entre febrero y junio el segundo.
+
+Las sesiones extraordinarias habrán de ser convocadas por su Presidente, con especificación en todo caso, del orden del día a petición de la Diputación Permanente, de una quinta parte de los miembros de la Asamblea de Extremadura o del número de Grupos Parlamentarios que el Reglamento determine, así como a petición de la Junta de Extremadura.
+
+2. El Reglamento regulará el régimen de sesiones de la Asamblea de Extremadura.
+
+<!-- ART:articulo-treinta-y-uno -->
+# Artículo treinta y uno.
+
+1. El Presidente de la Asamblea de Extremadura, previa consulta a los Portavoces designados por los Grupos Parlamentarios, en el plazo de quince días desde la constitución del Parlamento, propondrá un candidato a la Presidencia de la Junta. El candidato deberá ser presentado, al menos, por la cuarta parte de los miembros de la Asamblea.
+
+2. El candidato propuesto presentará su programa a la Asamblea dentro del mes siguiente a su designación y, tras el correspondiente debate, se procederá a su elección.
+
+3. Para ser proclamado Presidente de la Junta de Extremadura, el candidato deberá obtener la mayoría absoluta. De no obtenerla se procederá a una nueva votación cuarenta y ocho horas después de la primera.
+
+Si no obtuviera mayoría simple en la segunda votación, el Presidente de la Asamblea podrá reiniciar el proceso de investidura con otro candidato que reúna también los requisitos previstos en el punto 1 de este artículo.
+
+4. El proceso podrá repetirse cuantas veces lo considere oportuno el Presidente de la Asamblea, pero si en el plazo de dos meses, a partir de la primera votación, ninguno de los candidatos hubiera sido elegido Presidente, la Asamblea quedará disuelta y su Diputación Permanente procederá a convocar nuevas elecciones.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y uno.
+
+Para ser válidos los acuerdos, tanto en Pleno como en Comisión, deberán adoptarse en reuniones reglamentarias con asistencia de la mayoría de sus oponentes y con aprobación de la mayoría de votos, excepto en los casos en que el Reglamento de la Asamblea o la ley exijan una mayoría cualificada.
+
+<!-- ART:articulo-treinta-y-dos -->
+# Artículo treinta y dos.
+
+1. El Presidente de la Junta de Extremadura será políticamente responsable ante la Asamblea.
+
+La Asamblea, por ley, regulará el Estatuto personal del Presidente, sus atribuciones y, en general, las relaciones entre la Junta y la Asamblea.
+
+2. El Presidente de la Junta de Extremadura, previa deliberación de la misma, puede plantear ante la Asamblea la cuestión de confianza sobre una declaración política general en el marco de las competencias que se atribuyen a la Comunidad Autónoma en este Estatuto. La confianza se entenderá otorgada cuando vote a favor de la misma la mayoría simple de los miembros de la Asamblea.
+
+3. Si la Asamblea negara su confianza al Presidente de la Junta, éste presentará su dimisión ante aquélla, cuyo Presidente convocará, en el plazo máximo de quince días, la sesión plenaria para la elección de nuevo Presidente, de acuerdo con el procedimiento del artículo 34, sin que en ningún caso suponga la disolución de la Asamblea.
+
+4. La Asamblea de Extremadura puede exigir la responsabilidad política de la Junta mediante la adopción por mayoría absoluta de la moción de censura. Esta habrá de ser propuesta al menos por un 15 por ciento de los miembros de la Asamblea y habrá de incluir un candidato a Presidente de la Junta de Extremadura La moción de censura no podrá ser votada hasta que transcurran cinco días desde su presentación. En los dos primeros días de dicho plazo podrán presentarse mociones alternativas Si la moción de censura no fuese aprobada por la Asamblea, sus asignatarios no podrán presentar otras mientras no transcurra un año desde aquélla dentro de la misma legislatura.
+
+5. Si la Asamblea adoptara una moción de censura, el Presidente de la Junta presentará la dimisión ante aquélla, y el candidato incluido en dicha moción se entenderá investido de la confianza de la Asamblea. El Rey lo nombrará Presidente de la Junta de Extremadura.
+
+6. El Presidente de la Junta no podrá plantear la cuestión de confianza mientras esté en trámite una moción de censura.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y dos.
+
+Los miembros de la Asamblea de Extremadura deberán tener vecindad administrativa en Extremadura.
+
+<!-- ART:articulo-treinta-y-tres -->
+# Artículo treinta y tres.
+
+El Presidente dirige y coordina la acción de la Junta de Extremadura, ostenta la más alta representación de Extremadura y la ordinaria del Estado en la Comunidad Autónoma y ejerce cuantas funciones le atribuyen las leyes.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y tres.
+
+El Presidente de la Junta de Extremadura es el Presidente de la Comunidad Autónoma y será elegido por la Asamblea de Extremadura de entre sus miembros y nombrados por el Rey.
+
+<!-- ART:articulo-treinta-y-cuatro -->
+# Artículo treinta y cuatro.
+
+1. El Presidente de la Junta de Extremadura, previa deliberación del Consejo de Gobierno y bajo su exclusiva responsabilidad, podrá acordar la disolución de la Asamblea de Extremadura, mediante Decreto en el que se convocarán a su vez elecciones y se establecerán cuantos requisitos exija la legislación electoral aplicable. El mandato de la nueva Asamblea finalizará, en todo caso, cuando debiera hacerlo el de la disuelta.
+
+2. El Decreto de disolución no podrá aprobarse cuando esté en trámite una moción de censura, ni acordarse durante el primer período de sesiones, ni antes de que transcurra un año desde la anterior disolución o reste menos de un año para extinguirse el mandato de la electa. Asimismo, tampoco podrá aprobarse la disolución de la Asamblea cuando se encuentre convocado un proceso electoral estatal.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y cuatro.
+
+1. Los candidatos a Presidente serán presentados, al menos, por la cuarta parte de los miembros de la Asamblea.
+
+2. Proclamados los candidatos por el Presidente de la Asamblea expondrán su programa y tras el correspondiente debate se procederá a su elección.
+
+3. Será proclamado Presidente el candidato que obtuviere la mayoría absoluta De no obtenerla se procederá a una nueva votación cuarenta y ocho horas después de la primera, siendo elegido Presidente quien obtuviera la mayoría simple en la segunda o sucesivas votaciones.
+
+4. Si en el plazo de dos meses, a partir de la primera votación, ninguno hubiera sido proclamado Presidente, la Asamblea quedará disuelta y su Diputación Permanente procederá a convocar nuevas elecciones.
+
+5. El mandato de la nueva Asamblea durará, en todo caso, hasta la fecha en que debiera concluir el de la primera.
+
+<!-- ART:articulo-treinta-y-cinco -->
+# Artículo treinta y cinco.
+
+Los miembros de la Junta de Extremadura son nombrados y separados libremente por el Presidente, dando cuenta a la Asamblea.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y cinco.
+
+1. El Presidente de la Junta de Extremadura será políticamente responsable ante la Asamblea.
+
+La Asamblea, por ley, regulará el Estatuto personal del Presidente, sus atribuciones y, en general, las relaciones entre la Junta y la Asamblea.
+
+2. El Presidente de la Junta de Extremadura, previa deliberación de la misma, puede plantear ante la Asamblea la cuestión de confianza sobre una declaración política general en el marco de las competencias que se atribuyen a la Comunidad Autónoma en este Estatuto. La confianza se entenderá otorgada cuando vote a favor de la misma la mayoría simple de los miembros de la Asamblea.
+
+3. Si la Asamblea negara su confianza al Presidente de la Junta, éste presentará su dimisión ante aquélla, cuyo Presidente convocará, en el plazo máximo de quince días, la sesión plenaria para la elección de nuevo Presidente, de acuerdo con el procedimiento del artículo 34, sin que en ningún caso suponga la disolución de la Asamblea.
+
+4. La Asamblea de Extremadura puede exigir la responsabilidad política de la Junta mediante la adopción por mayoría absoluta de la moción de censura. Esta habrá de ser propuesta al menos por un 15 por ciento de los miembros de la Asamblea y habrá de incluir un candidato a Presidente de la Junta de Extremadura La moción de censura no podrá ser votada hasta que transcurran cinco días desde su presentación. En los dos primeros días de dicho plazo podrán presentarse mociones alternativas Si la moción de censura no fuese aprobada por la Asamblea, sus asignatarios no podrán presentar otras mientras no transcurra un año desde aquélla dentro de la misma legislatura.
+
+5. Si la Asamblea adoptara una moción de censura, el Presidente de la Junta presentará la dimisión ante aquélla, y el candidato incluido en dicha moción se entenderá investido de la confianza de la Asamblea. El Rey lo nombrará Presidente de la Junta de Extremadura.
+
+6. El Presidente de la Junta no podrá plantear la cuestión de confianza mientras esté en trámite una moción de censura.
+
+<!-- ART:articulo-treinta-y-seis -->
+# Artículo treinta y seis.
+
+La Junta de Extremadura responde políticamente ante la Asamblea de forma solidaria, sin perjuicio de la responsabilidad directa de cada Consejero por su gestión.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y seis.
+
+El Presidente dirige y coordina la acción de la Junta de Extremadura, ostenta la más alta representación de Extremadura y la ordinaria del Estado en la Comunidad Autónoma y ejerce cuantas funciones le atribuyen las leyes.
+
+<!-- ART:articulo-treinta-y-siete -->
+# Artículo treinta y siete.
+
+1. La Junta de Extremadura es el órgano colegiado que ejerce las funciones propias del Gobierno de la Comunidad.
+
+2. Asimismo, ejercerá aquellas otras que le sean encomendadas por Ley y, en especial, interponer el recurso de inconstitucionalidad, plantear y personarse, por propia iniciativa o previo acuerdo de la Asamblea, ante el Tribunal Constitucional en los conflictos de competencia a que se refiere el artículo 161.1.c) de la Constitución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y siete
+
+1. El Presidente nombra y separa libremente a los miembros de la Junta de Extremadura, dando cuenta a la Asamblea.
+
+2. Los miembros de la Junta de Extremadura no excederán de diez, además del Presidente.
+
+<!-- ART:articulo-treinta-y-ocho -->
+# Artículo treinta y ocho.
+
+1. La Junta de Extremadura cesa tras la celebración de elecciones a la Asamblea, en los casos de la pérdida de confianza parlamentaria o por dimisión o fallecimiento de su Presidente.
+
+2. La Junta de Extremadura cesante continuará en funciones hasta la toma de posesión de la nueva Junta.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y ocho.
+
+La Junta de Extremadura responde políticamente ante la Asamblea de forma solidaria, sin perjuicio de la responsabilidad directa de cada Consejero por su gestión.
+
+<!-- ART:articulo-treinta-y-nueve -->
+# Artículo treinta y nueve.
+
+1. Los miembros de la Junta de Extremadura residirán necesariamente en Extremadura.
+
+2. Los miembros de la Junta de Extremadura no podrán ejercer otras funciones representativas que las propias del mandato parlamentario, ni cualquier otra función pública que no derive de su cargo, ni actividad profesional o empresarial alguna.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo treinta y nueve.
+
+1. La Junta de Extremadura es el órgano colegiado que ejerce las funciones ejecutivas y administrativas propias del Gobierno de la Comunidad.
+
+2. Asimismo, ejercerá aquellas otras que le sean encomendadas por ley, y en especial, interponer el recurso de inconstitucionalidad, plantear y personarse, por propia iniciativa o previo acuerdo de la Asamblea, ante el Tribunal Constitucional en los conflictos de competencia a que se refiere el artículo 161, 1, c), de la Constitución.
+
+<!-- ART:articulo-cuarenta -->
+# Artículo cuarenta.
+
+1. El régimen jurídico y administrativo de la Junta será regulado en una ley de la Asamblea.
+
+2. La responsabilidad penal del Presidente de la Junta y los Consejeros será exigible ante el Tribunal Superior de Justicia de Extremadura, por los actos delictivos cometidos dentro del territorio de la Comunidad Autónoma. Fuera de éste, tal responsabilidad será exigible ante la Sala de lo Penal correspondiente del Tribunal Supremo. La responsabilidad civil por hechos relativos a su función será exigible ante aquel Tribunal Superior.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta.
+
+1. La Junta de Extremadura cesa tras la celebración de elecciones a la Asamblea, en los casos de la pérdida de confianza o por dimisión, incapacidad o fallecimiento de su Presidente.
+
+2. La Junta de Extremadura cesante continuará en funciones hasta la toma de posesión de la nueva Junta.
+
+<!-- ART:articulo-cuarenta-y-uno -->
+# Artículo cuarenta y uno.
+
+1. El Tribunal Superior de Justicia de Extremadura, con sede en la ciudad de Cáceres, es el órgano en el que culmina la organización judicial de Extremadura.
+
+2. El Presidente del Tribunal Superior de Justicia de Extremadura representa ordinariamente el Poder Judicial en el territorio de la Comunidad Autónoma, será nombrado por el Rey a propuesta del Consejo General del Poder Judicial. Su nombramiento será publicado en el "Diario Oficial" de la Comunidad Autónoma.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y uno.
+
+1. Los miembros de la Junta de Extremadura residirán necesariamente en Extremadura.
+
+2. Los miembros de la Junta de Extremadura no podrán ejercer otras funciones representativas que las propias del mandato parlamentario, ni cualquier otra función pública que no derive de su cargo, ni actividad profesional o empresarial alguna.
+
+<!-- ART:articulo-cuarenta-y-dos -->
+# Artículo cuarenta y dos.
+
+La competencia de los Juzgados y Tribunales de la Comunidad Autónoma de Extremadura será la establecida en las leyes orgánicas y procesales del Estado. No obstante, en materia civil se extenderá a todas las instancias y grados, incluidos los recursos de casación y revisión en cuestiones relacionadas con el Fuero del Baylío y las demás instituciones de Derecho consuetudinario extremeño.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y dos.
+
+El régimen jurídico y administrativo de la Junta será regulado en una Ley de la Asamblea.
+
+<!-- ART:articulo-cuarenta-y-tres -->
+# Artículo cuarenta y tres.
+
+En relación con la Administración de Justicia corresponderán a la Asamblea de Extremadura, y de acuerdo con las leyes orgánicas y procesales del Estado:
+
+a) Fijar por ley la capitalidad de las demarcaciones judiciales de ámbito inferior a la provincia.
+
+b) Presentar al Consejo General del Poder Judicial la terna de juristas de reconocida competencia y prestigio, para proveer las plazas vacantes que corresponda cubrir en el Tribunal Superior de Justicia, de acuerdo con lo dispuesto en la Ley Orgánica del Poder Judicial.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y tres.
+
+1. El Tribunal Superior de Justicia de Extremadura, en el que se integrará la actual Audiencia Territorial de Cáceres, es el órgano judicial en el que culminará la organización judicial en su ámbito territorial y ante el que se agotarán las sucesivas instancias procesales, en los términos del artículo 152 de la Constitución y de acuerdo con el presente Estatuto y las Leyes orgánicas del Poder Judicial y del Consejo General del Poder Judicial.
+
+2. El Presidente del Tribunal Superior de Justicia de Extremadura será nombrado por el Rey a propuesta del Consejo General del Poder Judicial.
+
+El Presidente de la Junta de Extremadura ordenará la publicación de dicho nombramiento en el «Diario Oficial de Extremadura».
+
+<!-- ART:articulo-cuarenta-y-cuatro -->
+# Artículo cuarenta y cuatro.
+
+1. Corresponde a la Junta de Extremadura, de conformidad con lo dispuesto en las leyes orgánicas y procesales del Estado:
+
+a) Ejercer las facultades que la ley orgánica del Poder Judicial reconozca o atribuya al Gobierno del Estado.
+
+b) Participar en la fijación de las demarcaciones judiciales extremeñas.
+
+2. Los notarios y registradores de la propiedad y mercantiles y otros fedatarios públicos, serán nombrados por la Junta de Extremadura de conformidad con las leyes del Estado. La Comunidad Autónoma participará en la fijación de las demarcaciones correspondientes a los Registros de la Propiedad y Mercantiles. También participará en la fijación de las demarcaciones notariales y del número de notarios, de acuerdo con lo previsto en las leyes del Estado.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y cuatro.
+
+1. La Comunidad Autónoma fijará las demarcaciones territoriales de los órganos jurisdiccionales en Extremadura y su localización, de acuerdo con lo que establezca al respecto la Ley Orgánica del Poder Judicial.
+
+2. Asimismo, la Comunidad Autónoma participará en la fijación de las demarcaciones notariales y registrales radicadas en su territorio.
+
+<!-- ART:articulo-cuarenta-y-cinco -->
+# Artículo cuarenta y cinco.
+
+En Extremadura se propiciará la participación de los ciudadanos en la Administración de Justicia en las formas que la legislación estatal prevea.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y cinco.
+
+1. La competencia de los órganos jurisdiccionales de la Comunidad Autónoma se extiende:
+
+a) En materia civil, a todas las instancias y grados, incluidos los recursos de casación y revisión en cuestiones de Derecho foral extremeño.
+
+b) En materia penal y social, a todas las instancias y grados, a excepción de los recursos de casación, revisión y suplicación.
+
+c) En el orden contencioso-administrativo, a los recursos que se deduzcan contra los actos y disposiciones de las Administraciones públicas, en los términos que establezca la Ley Orgánica del Poder Judicial.
+
+d) A conocer de acciones o recursos:
+
+- En materia electoral, los relacionados con la constitución de la Asamblea de Extremadura.
+
+- De la constitución de la Junta de Extremadura.
+
+e) A las cuestiones de competencia entre los distintos órganos de la Comunidad.
+
+2. En las restantes materias se podrá interponer ante el Tribunal Supremo del Estado los recursos que sean procedentes según la Ley. El Tribunal Supremo del Estado resolverá también los conflictos de competencias y jurisdicción entre órganos judiciales de Extremadura y los del resto de España.
+
+<!-- ART:articulo-cuarenta-y-seis -->
+# Artículo cuarenta y seis.
+
+1. Las leyes de la Asamblea de Extremadura estarán excluidas del recurso contencioso-administrativo y únicamente sujetas al control de su constitucionalidad, ejercido por el Tribunal Constitucional.
+
+2. Las normas reglamentarias, así como los actos y acuerdos de los órganos ejecutivos y administrativos de la Comunidad Autónoma, serán recurribles ante la jurisdicción contencioso-administrativa y, en su caso, ante la jurisdicción competente que corresponda.
+
+3. Respecto a la revisión de los actos en vía administrativa se estará a lo dispuesto en la legislación básica del Estado, sin perjuicio de su desarrollo y de la adaptación a las peculiaridades organizativas de la Comunidad Autónoma de Extremadura.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y seis.
+
+1. El nombramiento de los Magistrados, Jueces y Secretarios del Tribunal Superior de Justicia de Extremadura se efectuará en la forma prevista en las Leyes Orgánicas del Poder Judicial y de su Consejo General.
+
+2. A instancia de la Comunidad Autónoma, el órgano competente deberá convocar los concursos y oposiciones para cubrir las plazas vacantes de Magistrados Jueces y Secretarios en Extremadura, de acuerdo con lo que disponga la Ley Orgánica del Poder Judicial.
+
+<!-- ART:articulo-cuarenta-y-siete -->
+# Artículo cuarenta y siete.
+
+En ejercicio de sus competencias, la Comunidad Autónoma gozará de las facultades y privilegios propios de la Administración de Estado, entre los que se comprenderán:
+
+a) La presunción de legitimidad y el carácter ejecutivo de sus actos, así como los poderes de ejecución forzosa y revisión.
+
+b) La potestad expropiatoria y los poderes de investigación, deslinde y recuperación de oficio en materia de bienes.
+
+c) La potestad de sanción, dentro de los límites que establezca la ley y las disposiciones que la desarrollen.
+
+d) La inembargabilidad de sus bienes y derechos y los privilegios de prelación, preferencia y demás reconocidos a la Hacienda Pública en materia de cobros de crédito a su favor. Estas preferencias o prelaciones se entenderán sin perjuicio de las que correspondan a la Hacienda Pública del Estado según su regulación específica.
+
+e) La Comunidad Autónoma estará exceptuada de la obligación de prestar toda clase de cauciones o garantías ante los Tribunales de cualquier jurisdicción u organismo administrativo.
+
+f) La comparecencia en juicio en los mismos términos que la Administración del Estado.
+
+g) La fe pública de sus actos en los términos que determine la ley.
+
+h) En general, cualquier otra facultad de autotutela que le reconozca el ordenamiento jurídico vigente.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y siete.
+
+En relación con la Administración de Justicia, exceptuada la Jurisdicción Militar, corresponde a la Comunidad Autónoma ejercer todas las facultades que las Leyes Orgánicas del Poder Judicial y de su Consejo General reconozcan o atribuyan al Gobierno de Estado.
+
+<!-- ART:articulo-cuarenta-y-ocho -->
+# Artículo cuarenta y ocho.
+
+La responsabilidad de la Comunidad Autónoma y de sus autoridades y funcionarios procederá y se exigirá en los mismos términos y casos que establezca la legislación del Estado para esta materia.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y ocho.
+
+En Extremadura se propiciará el ejercicio de la acción popular y la participación en la Administración de Justicia mediante la institución del Jurado en la forma que las Leyes determinen, de acuerdo con lo dispuesto en el artículo 125 de la Constitución.
+
+<!-- ART:articulo-cuarenta-y-nueve -->
+# Artículo cuarenta y nueve.
+
+1. Las leyes de la Asamblea de Extremadura serán promulgadas en nombre del Rey por el Presidente, en el plazo de quince días, que dispondrá su publicación en el "Diario Oficial'' de la Comunidad Autónoma. Las leyes de la Asamblea serán publicadas igualmente en el "Boletín Oficial del Estado''.
+
+2. Las leyes de la Asamblea de Extremadura entrarán en vigor a los veinte días de su publicación en el "Diario Oficial'', salvo que en ellas se disponga otra cosa.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cuarenta y nueve.
+
+1. Las Leyes de la Asamblea de Extremadura estarán excluidas del recurso contencioso-administrativo y únicamente sujetas al control de su constitucionalidad, ejercido por el Tribunal Constitucional.
+
+2. Las normas reglamentarias, así como los actos y acuerdos de los órganos ejecutivos y administrativos de la Comunidad Autónoma, serán recurribles ante la jurisdicción contencioso administrativa y, en su caso, ante la jurisdicción competente que corresponda.
+
+3. Respecto a la revisión de los actos en vía administrativa se estará a lo dispuesto en la legislación del Estado.
+
+<!-- ART:articulo-cincuenta -->
+# Artículo cincuenta.
+
+Las normas, disposiciones y actos que lo requieran, emanados de los órganos de la Comunidad Autónoma, serán publicados en el «Diario Oficial». Esta publicación será suficiente a todos los efectos para la validez de los actos y la entrada en vigor de tales disposiciones y normas. En relación con la publicación en el «Boletín Oficial del Estado» se estará a lo que disponga la correspondiente norma estatal.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta.
+
+En el ejercicio de sus competencias, la Comunidad Autónoma gozara de las facultades y privilegios propios de la Administración del Estado, entre los que se comprenderán:
+
+a) La presunción de legitimidad y el carácter ejecutivo de sus actos, así como los poderes de ejecución forzosa y revisión.
+
+b) La potestad expropiatoria y los poderes de investigación, deslinde y recuperación de oficio en materia de bienes.
+
+c) La potestad de sanción, dentro de los límites que establezca la Ley y las disposiciones que la desarrollen.
+
+d) La inembargabilidad de sus bienes y derechos y los privilegios de prelación, preferencia y demás reconocidos a la Hacienda Pública en materia de cobros de créditos a su favor.
+
+Las preferencias o prelaciones reconocidas en el párrafo anterior a favor de la Comunidad Autónoma se entenderán sin perjuicio de las que correspondan a la Hacienda Pública del Estado según su especifica regulación.
+
+La Comunidad Autónoma estará exceptuada de la obligación de prestar toda clase de cauciones o garantías ante los Tribunales de cualquier jurisdicción u organismo administrativo.
+
+<!-- ART:articulo-cincuenta-y-uno -->
+# Artículo cincuenta y uno.
+
+Una ley de la Asamblea creará y regulará el funcionamiento de un órgano de carácter consultivo no vinculante que dictaminará, en los casos que la propia ley determine, sobre la adecuación, al presente Estatuto y al ordenamiento jurídico vigente, de las normas, disposiciones o leyes que hayan de ser aprobadas por los órganos de la Comunidad Autónoma.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y uno.
+
+La responsabilidad de la Comunidad Autónoma y de sus autoridades y funcionarios procederá y se exigirá en los mismos términos y casos que establezca la legislación del Estado para esta materia.
+
+<!-- ART:articulo-cincuenta-y-dos -->
+# Artículo cincuenta y dos.
+
+Una ley de la Asamblea creará y regulará el régimen jurídico y funcionamiento de un órgano similar al Defensor del Pueblo previsto en el artículo 54 de la Constitución, cuyo titular deberá ser elegido por las tres quintas partes de los miembros de la Asamblea de Extremadura.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y dos.
+
+1. Las Leyes de la Asamblea de Extremadura serán promulgadas en nombre del Rey por el Presidente, que dispondrá su publicación en el «Diario Oficial» de la Comunidad Autónoma. Las Leyes de la Asamblea serán publicadas igualmente en el «Boletín Oficial del Estado».
+
+2. Las Leyes de la Asamblea de Extremadura entrarán en vigor a los veinte días de su publicación en el «Diario Oficial», salvo que en ellas se disponga otra cosa.
+
+<!-- ART:articulo-cincuenta-y-tres -->
+# Artículo cincuenta y tres.
+
+Una ley de la Asamblea creará y regulará el régimen jurídico y funcionamiento de un órgano de control económico y presupuestario de las instituciones de la Comunidad Autónoma, sin perjuicio de las atribuciones del Tribunal de Cuentas del Estado.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y tres.
+
+Las normas, disposiciones y actos que lo requieran, emanados de los órganos de la Comunidad Autónoma, serán publicados en el «Diario Oficial». Esta publicación será suficiente a todos los efectos para la validez de los actos y la entrada en vigor de tales disposiciones y normas. En relación con la publicación en el «Boletín Oficial del Estado» se estará a lo que disponga la correspondiente norma estatal.
+
+<!-- ART:articulo-cincuenta-y-cuatro -->
+# Artículo cincuenta y cuatro.
+
+Para el ejercicio y desarrollo de sus competencias, la Comunidad Autónoma gozará de autonomía financiera, dominio público y patrimonio propio de acuerdo con la Constitución, la Ley Orgánica de Financiación de las Comunidades Autónomas y el presente Estatuto.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y cuatro.
+
+Una Ley de la Asamblea, a propuesta de la Junta de Extremadura creará y regulará el funcionamiento de un órgano de carácter consultivo no vinculante que dictaminará, en los casos que la propia Ley determine, sobre la adecuación, al presente Estatuto y al ordenamiento jurídico vigente, de las normas, disposiciones o leyes que hayan de ser aprobadas por los órganos de la Comunidad Autónoma.
+
+<!-- ART:articulo-cincuenta-y-cinco -->
+# Artículo cincuenta y cinco.
+
+1. El patrimonio de la Comunidad Autónoma estará formado por:
+
+a) Los bienes y derecho pertenecientes a la Junta Regional de Extremadura.
+
+b) Los bienes afectos a Servicios traspasados o que en el futuro se transfieran a la Comunidad Autónoma.
+
+c) Los bienes y derechos adquiridos por la Comunidad Autónoma por cualquier título jurídico válido.
+
+2. El régimen jurídico de los bienes patrimoniales y de dominio publico de la Comunidad Autónoma, su administración, defensa y conservación serán regulados por una Ley de la Asamblea de Extremadura, en el marco de la legislación básica del Estado.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y cinco.
+
+Para el ejercicio y desarrollo de sus competencias, la Comunidad Autónoma gozará de autonomía financiera, dominio público y patrimonio propio de acuerdo con la Constitución, la Ley Orgánica de Financiación de las Comunidades Autónomas y el presente Estatuto.
+
+<!-- ART:articulo-cincuenta-y-seis -->
+# Artículo cincuenta y seis.
+
+1. Dentro del principio de solidaridad, la actividad financiera de la Comunidad Autónoma se ejercerá en coordinación con la Hacienda del Estado y de conformidad con los principios generales establecidos en la Ley Orgánica de Financiación de las Comunidades Autónomas.
+
+2. La Junta de Extremadura, bajo el control de la Asamblea de Extremadura, ejercerá sus poderes en materia fiscal y financiera. de acuerdo con dicho principios generales.
+
+3. La Comunidad Autónoma extremeña gozará del tratamiento fiscal que la Ley establezca para el Estado.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y seis.
+
+1. El patrimonio de la Comunidad Autónoma estará formado por:
+
+a) Los bienes y derecho pertenecientes a la Junta Regional de Extremadura.
+
+b) Los bienes afectos a Servicios traspasados o que en el futuro se transfieran a la Comunidad Autónoma.
+
+c) Los bienes y derechos adquiridos por la Comunidad Autónoma por cualquier título jurídico válido.
+
+2. El régimen jurídico de los bienes patrimoniales y de dominio publico de la Comunidad Autónoma, su administración, defensa y conservación serán regulados por una Ley de la Asamblea de Extremadura, en el marco de la legislación básica del Estado.
+
+<!-- ART:articulo-cincuenta-y-siete -->
+# Artículo cincuenta y siete.
+
+Para el ejercicio de sus competencias, la Hacienda de la Comunidad Autónoma de Extremadura dispondrá de:
+
+a) Los ingresos procedentes de su patrimonio y demás de derecho privado.
+
+b) Sus propios tributos y precios públicos.
+
+c) Los tributos cedidos, total o parcialmente, por el Estado y los recargos que sobre los impuestos estatales puedan establecerse.
+
+d) Las participaciones en los ingresos del Estado.
+
+e) El producto de las operaciones de crédito.
+
+f) El producto de las multas y sanciones en el ámbito de su competencia.
+
+g) Otras asignaciones con cargo a los Presupuestos Generales del Estado.
+
+h) Las subvenciones o aportaciones de fondos de otras Administraciones públicas por el ejercicio de acciones concertadas.
+
+i) Cualesquiera otros ingresos de derecho público o privado.
+
+j) Las transferencias del Fondo de Compensación Interterritorial y otros Fondos previstos en la Constitución y en las leyes del Estado.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y siete.
+
+1. Dentro del principio de solidaridad, la actividad financiera de la Comunidad Autónoma se ejercerá en coordinación con la Hacienda del Estado y de conformidad con los principios generales establecidos en la Ley Orgánica de Financiación de las Comunidades Autónomas.
+
+2. La Junta de Extremadura, bajo el control de la Asamblea de Extremadura, ejercerá sus poderes en materia fiscal y financiera. de acuerdo con dicho principios generales.
+
+3. La Comunidad Autónoma extremeña gozará del tratamiento fiscal que la Ley establezca para el Estado.
+
+<!-- ART:articulo-cincuenta-y-ocho -->
+# Artículo cincuenta y ocho.
+
+Corresponde a la Asamblea de Extremadura:
+
+a) Establecer, modificar y suprimir los tributos propios de la Comunidad Autónoma, de acuerdo con la Constitución y las leyes, a iniciativa propia o de la Junta de Extremadura, en la forma prevista en este Estatuto para el ejercicio de la potestad legislativa. Igualmente, podrá regular los tributos cedidos en los términos de la Ley de cesión acordada de conformidad con lo dispuesto en la disposición adicional primera de este Estatuto.
+
+b) Establecer, modificar y suprimir los recargos sobre los impuestos del Estado en la forma prevista en este Estatuto para el ejercicio de la potestad legislativa y de acuerdo con la Constitución y las leyes.
+
+c) Autorizar a la Junta de Extremadura para concertar operaciones de crédito por plazo superior a un año y con destino exclusivamente a gastos de inversión. El importe total de las anualidades de amortización por capital e intereses no podrá exceder del 25 por 100 de los ingresos corrientes de la Comunidad Autónoma.
+
+d) Aprobar la solicitud de autorización al Estado, formulada por la Junta de Extremadura, para concertar operaciones de crédito en el extranjero, así como la emisión de deuda o cualquier otra apelación al crédito público.
+
+La Deuda Pública de Extremadura y los títulos-valores de carácter análogo emitidos por la Comunidad Autónoma de Extremadura tendrán, a todos los efectos, la consideración de fondos públicos y gozarán de los mismos beneficios y condiciones que los del Estado.
+
+e) Autorizar a la Junta de Extremadura a negociar la participación de la Comunidad en la recaudación de los impuestos estatales no cedidos, para lo que se tendrán en cuenta las bases establecidas en la Ley Orgánica de Financiación de las Comunidades Autónomas.
+
+Asimismo, autorizar a la Junta de Extremadura para solicitar la revisión del porcentaje de participación fijado en los impuestos estatales no cedidos.
+
+f) Autorizar a la Junta de Extremadura para que solicite del Estado asignaciones complementarias a través de los Presupuestos Generales del Estado para garantizar el nivel mínimo en la prestación de los servicios públicos fundamentales que haya asumido. Conocer la rendición anual de cuentas presentadas por la Junta de Extremadura ante las Cortes Generales sobre la utilización de dichas asignaciones y el nivel de prestación alcanzado en los servicios con ellas financiados.
+
+g) Conocer y, en su caso, censurar los acuerdos convenidos por la Junta de Extremadura con el Estado y las Comunidades Autónomas en los que se determinen los proyectos en que se materializan las inversiones realizadas con cargo al Fondo de Compensación Interterritorial.
+
+Conocer y, en su caso, censurar la rendición de cuentas anual presentada por la Junta de Extremadura a las Cortes Generales del destino de los recursos recibidos con cargo a dicho Fondo de Compensación Interterritorial y del estado de realización de los proyectos que con cargo al mismo estén en curso de ejecución.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y ocho.
+
+La Hacienda de la Comunidad estará constituida por:
+
+a) Los ingresos procedentes de su patrimonio y demás de derecho privado.
+
+b) Sus propios impuestos, tasas y contribuciones especiales,. c) Los tributos cedidos total o parcialmente por el Estado.
+
+d) Los recargos que pudieran establecerse sobre los impuestos del Estado
+
+e) Las participaciones en los ingresos del Estado.
+
+f) El producto de las operaciones de crédito.
+
+g) El producto de las multas y sanciones en el ámbito de su competencia.
+
+h) Las asignaciones que se establezcan, en su caso, en los Presupuestos Generales del Estado.
+
+i) Cualesquiera otros ingresos públicos o privados.
+
+j) Las transferencias del Fondo de Compensación Interterritorial previsto en la Constitución y de otros fondos para el desarrollo regional.
+
+<!-- ART:articulo-cincuenta-y-nueve -->
+# Artículo cincuenta y nueve.
+
+A la Junta de Extremadura le corresponden todas las funciones y facultades necesarias para la administración y aplicación de los recursos de la Comunidad Autónoma, de acuerdo con la Constitución y las Leyes, salvo los poderes específicamente reservados a la Asamblea de Extremadura en el artículo anterior y demás concordantes de este Estatuto.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo cincuenta y nueve.
+
+Corresponde a la Asamblea de Extremadura:
+
+a) Establecer, modificar y suprimir sus propios impuestos, tasas y contribuciones especiales, de acuerdo con la Constitución y las Leyes, a iniciativa propia o de la Junta de Extremadura, en la forma prevista en este Estatuto para el ejercicio de la potestad legislativa.
+
+b) Establecer, modificar y suprimir los recargos sobre los impuestos del Estado en la forma prevista en este Estatuto para el ejercicio de la potestad legislativa y de acuerdo con la Constitución y las Leyes.
+
+c) Autorizar a la Junta de Extremadura para concertar operaciones de crédito por plazo superior a un año y con destino exclusivamente, a gastos de inversión. El importe total de las anualidades de amortización por capital e intereses no podrá exceder del 25 por 100 de los ingresos corrientes de la Comunidad Autónoma.
+
+d) Aprobar la solicitud de autorización al Estado, formulada por la Junta de Extremadura, para concertar operaciones de crédito en el extranjero, así como la emisión de deuda o cualquier otra apelación al crédito público.
+
+e) Autorizar a la Junta de Extremadura a negociar la participación de la Comunidad en la recaudación de los impuestos estatales no cedidos, para lo que se tendrán en cuenta las bases establecidas en la Ley Orgánica de Financiación de las Comunidades Autónomas.
+
+Asimismo, autorizar a la Junta de Extremadura para solicitar la revisión del porcentaje de participación fijado en los impuestos estatales no cedidos.
+
+f) Autorizar a la Junta de Extremadura para que solicite del Estado asignaciones complementarias a través de los Presupuestos Generales del Estado para garantizar el nivel mínimo en la prestación de los servicios públicos fundamentales que haya asumido.
+
+Conocer la rendición anual de cuentas presentadas por la Junta de Extremadura ante las Cortes Generales sobre la utilización de dichas asignaciones y el nivel de prestación alcanzado en los servicios con ellas financiados.
+
+g) Conocer y, en su caso, censurar los acuerdos convenidos por la Junta de Extremadura con el Estado, Comunidades Autónomas, provincias que no forman parte de alguna Comunidad Autónoma y territorios no integrados en la organización provincial en los que se determinen los proyectos en que se materializan las inversiones realizadas con cargo al Fondo de Compensación Interterritorial.
+
+Conocer, y en su caso censurar, la rendición de cuentas anual presentada por la Junta de Extremadura a las Cortes Generales del destino de los recursos recibidos con cargo a dicho Fondo de Compensación Interterritorial y del estado de realización de los proyectos que con cargo al mismo estén en curso de ejecución.
+
+<!-- ART:articulo-sesenta -->
+# Artículo sesenta.
+
+Corresponde a la Junta de Extremadura, sin perjuicio de lo dispuesto en el artículo anterior y concordantes de este Estatuto:
+
+a) La elaboración y ejecución del Presupuesto de la Comunidad Autónoma, que se habrá de presentar a la Asamblea para su examen, enmienda, aprobación y control antes del 15 de octubre de cada año.
+
+Dicho Presupuesto será único, con carácter anual, e incluirá la totalidad de los gastos e ingresos de los organismos, instituciones y empresas dependientes de la Comunidad, y en él se consignará el importe de los beneficios fiscales que afecten a tributos cedidos a la Comunidad Autónoma. En el Presupuesto se incluirá el de la Asamblea de Extremadura, elaborado y aprobado autónomamente por su Mesa, cuyo crecimiento no podrá exceder de los criterios generales fijados para la elaboración de aquél.
+
+Si la Ley de Presupuestos no se aprobara antes del primer día del ejercicio económico correspondiente, se considerará prorrogado el Presupuesto del ejercicio anterior hasta la aprobación del nuevo.
+
+b) La conformidad para tramitar toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos presupuestarios.
+
+c) La aprobación y aplicación de los reglamentos generales de sus propios tributos.
+
+d) La promoción y realización, conjuntamente con el Estado, de proyectos concretos de inversión con la correspondiente aprobación, en cada caso, de la Asamblea de Extremadura, aun cuando los recursos financieros que se comprometan por la Comunidad provengan total o parcialmente de las transferencias del Fondo de Compensación, a que tuviera derecho con arreglo a la ley.
+
+e) La gestión, liquidación, recaudación e inspección de los tributos propios de la Comunidad Autónoma, así como las atribuciones necesarias para la ejecución y organización de dichas tareas, incluso el establecimiento de la adecuada colaboración con la Administración Tributaria del Estado.
+
+f) Asumir, por delegación del Estado, la gestión, liquidación, inspección y revisión, en su caso, de los tributos cedidos, así como el establecimiento de la adecuada colaboración con la Administración Tributaria del Estado.
+
+g) Realizar operaciones de crédito por plazo inferior a un año, con objeto de cubrir sus necesidades transitorias de tesorería, dando cuenta a la Asamblea de Extremadura.
+
+h) Cualesquiera otras facultades que, con la aceptación de la Junta de Extremadura, la Administración Tributaria del Estado delegue en la Comunidad Autónoma, en materia de gestión, liquidación, recaudación, inspección y revisión de los demás tributos del Estado recaudados en Extremadura.
+
+i) Proponer a la Asamblea de Extremadura para su tramitación, como proyecto de ley, la constitución de empresas públicas o institucionales que fomenten la plena ocupación y el desarrollo económico y social en el marco de sus competencias.
+
+j) Designar representantes de la Comunidad en los órganos económicos, institucionales, financieros y en las empresas públicas del Estado cuya competencia se extienda al territorio de Extremadura y que por su naturaleza no sea objeto de transferencia, de acuerdo con lo que establezcan las leyes del Estado y dando cuenta a la Asamblea de Extremadura.
+
+k) Designar los miembros correspondientes a la Comunidad Autónoma en la Comisión u otros organismos de carácter mixto, dando cuenta a la Asamblea.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo sesenta.
+
+A la Junta de Extremadura le corresponden todas las funciones y facultades necesarias para la administración y aplicación de los recursos de la Comunidad Autónoma, de acuerdo con la Constitución y las Leyes, salvo los poderes específicamente reservados a la Asamblea de Extremadura en el artículo anterior y demás concordantes de este Estatuto.
+
+<!-- ART:articulo-sesenta-y-uno -->
+# Artículo sesenta y uno.
+
+1. La Comunidad Autónoma, como poder público, mediante acuerdo de la Asamblea y a propuesta de la Junta de Extremadura, podrá hacer uso de las facultades previstas en el artículo 130 de la Constitución, presentando especial atención a las necesidades de la agricultura y la ganadería.
+
+2. Asimismo, de acuerdo con la legislación del Estado en la materia, podrá fomentar las sociedades cooperativas y hacer uso de las demás facultades previstas en el artículo 129.2 de la Constitución.
+
+3. Toda la riqueza de la región, en sus distintas formas y sea cualesquiera la titularidad, está subordinada a los intereses generales de la Comunidad.
+
+4. De acuerdo con lo establecido en el artículo 8, la Comunidad Autónoma podrá, mediante ley, planificar la actividad económica regional, en el marco de la planificación general del Estado.
+
+5. La Comunidad Autónoma, dentro de las normas generales del Estado, podrá adoptar medidas que posibiliten la captación y afirmación del ahorro regional.
+
+6. Se reconoce la iniciativa pública en la actividad económica, mediante ley, y la participación social en organismos e instituciones cuya función afecte a la calidad de vida.
+
+7. La Comunidad Autónoma podrá, a través de la ley correspondiente, constituir un órgano económico-administrativo que conozca y resuelva las reclamaciones interpuestas contra los actos dictados por la Administración tributaria de la Comunidad Autónoma cuando se trate de tributos propios de ésta, tanto si se sustancian cuestiones de hecho como de derecho.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo sesenta y uno.
+
+Corresponde a la Junta de Extremadura, sin perjuicio de lo dispuesto en el artículo anterior y concordantes de este Estatuto:
+
+a) La elaboración y ejecución del presupuesto de la Comunidad Autónoma, que se habrá de presentar a la Asamblea para su examen, enmienda, aprobación y control antes del último trimestre del año.
+
+Dicho presupuesto será único, con carácter anual, e incluirá la totalidad de los gastos e ingresos de los organismos, instituciones y empresas dependientes de la Comunidad, y en él se consignará el importe de los beneficios fiscales que afecten a tributos cedidos a la Comunidad Autónoma.
+
+Si la Ley del Presupuesto no se aprobara antes del primer día del ejercicio económico correspondiente, se considerará prorrogado el Presupuesto del ejercicio anterior hasta la aprobación del nuevo.
+
+b) La conformidad para tramitar toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos presupuestarios.
+
+c) La aprobación y aplicación de los reglamentos generales de sus propios tributos.
+
+d) La promoción y realización, conjuntamente con el Estado, de proyectos concretos de inversión con la correspondiente aprobación, en cada caso, de la Asamblea de Extremadura, aun cuando los recursos financieros que se comprometan por la Comunidad provengan total o parcialmente de las transferencias del Fondo de Compensación a que tuviera derecho con arreglo a la Ley.
+
+e) La gestión, liquidación, recaudación e inspección de los tributos propios de la Comunidad Autónoma, así como las atribuciones necesarias para la ejecución y organización de dichas tareas, incluso el establecimiento de la adecuada colaboración con la Administración Tributaria del Estado.
+
+f) Asumir, por delegación del Estado, la gestión, liquidación, inspección y revisión, en su caso, de los tributos cedidos, así como el establecimiento de la adecuada colaboración con la Administración Tributaria del Estado.
+
+g) Realizar operaciones de crédito por plazo inferior a un año, con objeto de cubrir sus necesidades transitorias de Tesorería, dando cuenta a la Asamblea de Extremadura.
+
+h) Cualesquiera otras facultades que, con la aceptación de la Junta de Extremadura, la Administración Tributaria del Estado delegue en la Comunidad Autónoma, en materia de gestión, liquidación recaudación, inspección y revisión de los demás tributos del Estado recaudados en Extremadura.
+
+i) Proponer a la Asamblea de Extremadura para su tramitación, como proyecto de Ley, la constitución de empresas públicas o instituciones que fomenten la plena ocupación y el desarrollo económico y social en el marco de sus competencias.
+
+j) 1. Designar representantes de la Comunidad en los órganos económicos, instituciones financieras y en las empresas públicas del Estado cuya competencia se extienda al territorio de Extremadura y que por su naturaleza no sean objeto de transferencia, de acuerdo con lo que establezcan las leyes del Estado y dando cuenta a la Asamblea de Extremadura.
+
+2. Designar los miembros correspondientes a la Comunidad Autónoma en la Comisión u otros organismos de carácter mixto, dando cuenta a la Asamblea.
+
+<!-- ART:articulo-sesenta-y-dos -->
+# Artículo sesenta y dos.
+
+La reforma del Estatuto se ajustará al procedimiento siguiente:
+
+1. La iniciativa de la reforma corresponderá:
+
+a) A la Junta de Extremadura.
+
+b) A la Asamblea de Extremadura, a propuesta de una tercera parte de sus miembros.
+
+c) A las Cortes Generales.
+
+2. La propuesta de reforma requerirá en todo caso la aprobación de la Asamblea de Extremadura por mayoría de dos tercios de sus miembros.
+
+3. La reforma del Estatuto requerirá la aprobación de las Cortes Generales mediante Ley Orgánica.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo sesenta y dos.
+
+1. La Comunidad Autónoma, como poder público, mediante acuerdo de la Asamblea y a propuesta de la Junta de Extremadura, podrá hacer uso de las facultades previstas en el artículo 130 de la Constitución, prestando especial atención a las necesidades de la agricultura y la ganadería.
+
+2. Asimismo, de acuerdo con la legislación del Estado en la materia, podrá fomentar las sociedades cooperativas y hacer uso de las demás facultades previstas en el artículo 129, 2, de la Constitución.
+
+3. Toda la riqueza de la región, en sus distintas formas y sea cualesquiera su titularidad, está subordinada a los intereses generales de la Comunidad.
+
+4. De acuerdo con lo establecido en el artículo 8.º, 4, la Comunidad Autónoma podrá mediante Ley planificar la actividad económica regional, en el marco de la planificación general del Estado.
+
+5. La Comunidad Autónoma, dentro de las normas generales del Estado, podrá adoptar medidas que posibiliten la captación y afirmación del ahorro regional.
+
+6. La Comunidad Autónoma podrá, a través de la Ley correspondiente, constituir un órgano económico-administrativo que conozca y resuelva las reclamaciones interpuestas contra los actos dictados por la Administración tributaria de la Comunidad Autónoma cuando se trate de tributos propios de ésta, tanto si se sustancian cuestiones de hecho como de derecho.
+
+<!-- ART:articulo-sesenta-y-tres -->
+# Artículo sesenta y tres.
+
+Si el proyecto de reforma no es aprobado por la Asamblea de Extremadura o por las Cortes Generales, no podrá presentarse nuevamente a debate y votación de la Asamblea hasta que haya transcurrido un año, sin perjuicio del plazo de cinco años previsto en el artículo 148, 2, de la Constitución, cuando la modificación del Estatuto implique la asunción de nuevas competencias.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo sesenta y tres.
+
+La reforma del Estatuto se ajustará al procedimiento siguiente:
+
+1. La iniciativa de la reforma corresponderá:
+
+a) A la Junta de Extremadura.
+
+b) A la Asamblea de Extremadura, a propuesta de una tercera parte de sus miembros.
+
+c) A las Cortes Generales.
+
+2. La propuesta de reforma requerirá en todo caso la aprobación de la Asamblea de Extremadura por mayoría de dos tercios de sus miembros.
+
+3. La reforma del Estatuto requerirá la aprobación de las Cortes Generales mediante Ley Orgánica.
+
+<!-- ART:articulo-sesenta-y-cuatro -->
+# Artículo sesenta y cuatro.
+
+(Sin contenido)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1999-05-08 — en vigor desde 1983-02-27 | redacción BOE-A-1983-6190)
+
+# Artículo sesenta y cuatro.
+
+Si el proyecto de reforma no es aprobado por la Asamblea de Extremadura o por las Cortes Generales, no podrá presentarse nuevamente a debate y votación de la Asamblea hasta que haya transcurrido un año, sin perjuicio del plazo de cinco años previsto en el artículo 148, 2, de la Constitución, cuando la modificación del Estatuto implique la asunción de nuevas competencias.

@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
+  ],
+  "mm2": [
+    [
+      "BOE-A-2016-11953",
+      "title1",
+      "art-9",
+      "Artículo 9. Defectos."
+    ]
   ]
 };

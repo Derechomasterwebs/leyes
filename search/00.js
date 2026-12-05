@@ -115,6 +115,24 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingresos procedentes de las subastas de der"
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title3",
+      "art-8",
+      "Artículo 8. Concesión de un suplemento de crédito desti"
+    ],
+    [
+      "BOE-A-2020-14368",
+      "title3",
+      "art-9",
+      "Artículo 9. Concesión de un crédito extraordinario dest"
     ]
   ]
 };

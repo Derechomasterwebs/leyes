@@ -74,5 +74,13 @@ window.BOE_SEARCH_SHARDS["gs"] = {
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
     ]
+  ],
+  "gstp": [
+    [
+      "BOE-A-2023-6082",
+      "title5",
+      "art-20",
+      "Artículo 20. La Dirección de Ciencia, Tecnología e Inno"
+    ]
   ]
 };

@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ovino": [
@@ -339,6 +345,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-262",
       "Artículo 262."
+    ],
+    [
+      "BOE-A-2014-6435",
+      "title2",
+      "art-7",
+      "Artículo 7. Derivados cárnicos pasteurizados."
     ]
   ],
   "ovalos": [
@@ -759,6 +771,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-54",
       "Artículo 54. Derogación total de disposiciones."
+    ],
+    [
+      "BOE-A-2019-6994",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias primas y otros ingredientes."
     ]
   ],
   "ovejas": [
@@ -841,6 +859,14 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-267",
       "Artículo 267."
+    ]
+  ],
+  "ovalada": [
+    [
+      "BOE-A-1996-4945",
+      "title6",
+      "art-66",
+      "Artículo 66."
     ]
   ]
 };

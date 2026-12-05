@@ -526,5 +526,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-18",
       "Artículo 18. Funciones de la persona titular de la Dire"
     ]
+  ],
+  "eip": [
+    [
+      "BOE-A-2024-15212",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ]
   ]
 };
