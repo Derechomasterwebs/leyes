@@ -448,8 +448,25 @@
   }
 
   // -------------------------------------------------------------------------
-  // Agrupación inteligente de artículos en Bloques / Títulos
+  // Agrupación inteligente de artículos en Bloques / Títulos (con Libro y rango)
   // -------------------------------------------------------------------------
+
+  function resumirRangoArticulos(articulos) {
+    if (!articulos || !articulos.length) return "";
+    const numerados = articulos.filter((a) => /^art-\d/i.test(a.id || ""));
+    if (numerados.length === 1) {
+      const n = numerados[0].id.replace(/^art-/i, "").replace(/-/g, " ");
+      return `Art. ${n}`;
+    }
+    if (numerados.length > 1) {
+      const primero = numerados[0].id.replace(/^art-/i, "").replace(/-/g, " ");
+      const ultimo = numerados[numerados.length - 1].id.replace(/^art-/i, "").replace(/-/g, " ");
+      return primero === ultimo
+        ? `Art. ${primero} (${articulos.length})`
+        : `Arts. ${primero} a ${ultimo} · ${articulos.length} arts.`;
+    }
+    return `${articulos.length} precepto${articulos.length === 1 ? "" : "s"}`;
+  }
 
   function agruparEnBloques(articulos) {
     const grupos = [];
@@ -474,12 +491,21 @@
         const bloque = {
           slug: `title${idx}`,
           nombre: etiqueta,
+          libro: (tieneTitulos && tieneLibros && art.libro && art.libro !== etiqueta) ? art.libro : "",
           articulos: [],
         };
         mapa.set(etiqueta, bloque);
         grupos.push(bloque);
       }
-      mapa.get(etiqueta).articulos.push(art);
+      const b = mapa.get(etiqueta);
+      if (!b.libro && tieneTitulos && tieneLibros && art.libro && art.libro !== etiqueta) {
+        b.libro = art.libro;
+      }
+      b.articulos.push(art);
+    }
+
+    for (const b of grupos) {
+      b.rangoTexto = resumirRangoArticulos(b.articulos);
     }
 
     return grupos;
@@ -885,6 +911,207 @@
   }
 
   // -------------------------------------------------------------------------
+  // Buscador propio de la norma en el sidebar (por número de art. o término)
+  // -------------------------------------------------------------------------
+
+  function mountSidebarLawSearch({
+    idBoe,
+    indice,
+    bloques,
+    bloqueActivo,
+    esCompleta,
+    fechaPubIso,
+    fechaBajaIso,
+    fechaVigInicioIso,
+    token,
+  }) {
+    const input = document.getElementById("sidebar-law-search-input");
+    const resultsBox = document.getElementById("sidebar-law-search-results");
+    if (!input || !resultsBox) return;
+
+    const artToBloque = new Map();
+    for (const b of bloques) {
+      for (const a of b.articulos) {
+        artToBloque.set(a.id, b);
+      }
+    }
+
+    let timer = null;
+    let searchSeq = 0;
+
+    function buildHrefForArt(art, queryTerm = "") {
+      const num = art.id.replace(/^art-/i, "");
+      const bloque = artToBloque.get(art.id) || bloqueActivo;
+      const qSuffix = queryTerm ? `&q=${encodeURIComponent(queryTerm)}` : "";
+      if (esCompleta) {
+        return `/l/${idBoe}/completa#art=${encodeURIComponent(num)}${qSuffix}`;
+      }
+      return `/l/${idBoe}/${bloque.slug}#art=${encodeURIComponent(num)}${qSuffix}`;
+    }
+
+    function jumpToArt(art, queryTerm = "") {
+      const bloque = artToBloque.get(art.id) || bloqueActivo;
+      const num = art.id.replace(/^art-/i, "");
+      const qSuffix = queryTerm ? `&q=${encodeURIComponent(queryTerm)}` : "";
+      const mismoBloque = esCompleta || bloque.slug === bloqueActivo.slug;
+      if (mismoBloque && !queryTerm) {
+        window.history.replaceState(null, "", `#art=${encodeURIComponent(num)}`);
+        if (!focusArticle(art.id)) {
+          navigate(buildHrefForArt(art, queryTerm), false);
+        }
+      } else {
+        navigate(buildHrefForArt(art, queryTerm), false);
+      }
+    }
+
+    function matchByNumberOrTitle(rawQ) {
+      const qTrim = rawQ.trim();
+      const qLower = qTrim.toLowerCase();
+      const sinPrefijo = qLower.replace(/^(?:art(?:[íi]culo|\.?)\s*)/i, "").trim();
+      const slugExacto = `art-${sinPrefijo.replace(/\s+/g, "-")}`;
+      const esSoloNumero = /^\d+(?:\s+[a-z]+)?$/i.test(sinPrefijo);
+
+      const exactos = [];
+      const parciales = [];
+
+      for (const art of indice.articulos) {
+        const idLow = (art.id || "").toLowerCase();
+        const titLow = (art.titulo || "").toLowerCase();
+        if (idLow === slugExacto || idLow === qLower) {
+          exactos.push(art);
+        } else if (sinPrefijo && idLow.startsWith(slugExacto)) {
+          parciales.push(art);
+        } else if (!esSoloNumero && qLower.length >= 2 && titLow.includes(qLower)) {
+          parciales.push(art);
+        }
+      }
+      return { exactos, parciales, esSoloNumero };
+    }
+
+    function renderResultItems(items, queryTerm = "", statusMsg = "") {
+      if (statusMsg) {
+        resultsBox.innerHTML = `<div style="font-size:0.76rem;color:var(--text-muted);padding:4px 2px;">${escapeHtml(statusMsg)}</div>`;
+        return;
+      }
+      if (!items.length) {
+        resultsBox.innerHTML = `<div style="font-size:0.76rem;color:var(--text-muted);padding:4px 2px;">Sin coincidencias en esta ley.</div>`;
+        return;
+      }
+      resultsBox.innerHTML = items.map(({ art, snippet }) => {
+        const b = artToBloque.get(art.id);
+        const href = buildHrefForArt(art, queryTerm);
+        return `
+          <a href="${href}" class="toc-link" data-link style="padding:6px 8px;border:1px solid var(--border);border-radius:6px;line-height:1.3;">
+            <div style="font-weight:600;font-size:0.8rem;${art.derogado && !STATE.caseDate ? "text-decoration:line-through;opacity:0.7;" : ""}">
+              ${escapeHtml(art.titulo)}
+            </div>
+            ${b ? `<div style="font-size:0.71rem;color:var(--text-muted);margin-top:2px;">${escapeHtml(b.nombre.slice(0, 56))}${b.nombre.length > 56 ? "…" : ""}</div>` : ""}
+            ${snippet ? `<div style="font-size:0.74rem;color:var(--text);margin-top:3px;opacity:0.9;">${snippet}</div>` : ""}
+          </a>
+        `;
+      }).join("");
+    }
+
+    async function runSearch(rawQ) {
+      const seq = ++searchSeq;
+      const q = rawQ.trim();
+      if (!q) {
+        resultsBox.innerHTML = "";
+        return;
+      }
+
+      const { exactos, parciales, esSoloNumero } = matchByNumberOrTitle(q);
+      const porTitulo = [...exactos, ...parciales];
+
+      if (esSoloNumero || q.length < 3) {
+        renderResultItems(
+          porTitulo.slice(0, 20).map((art) => ({ art, snippet: "" })),
+          ""
+        );
+        return;
+      }
+
+      // Mostramos primero coincidencias rápidas por título mientras cargamos bloques
+      if (porTitulo.length) {
+        renderResultItems(
+          porTitulo.slice(0, 12).map((art) => ({ art, snippet: "" })),
+          q
+        );
+      } else {
+        renderResultItems([], q, "Buscando en toda la ley…");
+      }
+
+      const archivosUnicos = [...new Set(indice.articulos.map((a) => a.archivo).filter(Boolean))];
+      await Promise.all(archivosUnicos.map((ruta) => ensureBloqueFileLoaded(ruta)));
+      if (token !== STATE.renderToken || seq !== searchSeq) return;
+
+      const qNorm = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+      const vistos = new Set();
+      const resultados = [];
+
+      for (const art of porTitulo) {
+        vistos.add(art.id);
+        resultados.push({ art, snippet: "" });
+        if (resultados.length >= 25) break;
+      }
+
+      if (resultados.length < 25) {
+        for (const art of indice.articulos) {
+          if (vistos.has(art.id)) continue;
+          const md = await fetchArticuloFromBloque(art.archivo, art.id);
+          if (!md || md === "__OFFLINE_NOT_CACHED__") continue;
+
+          const version = resolverVersionPorFecha(
+            md,
+            STATE.caseDate,
+            fechaPubIso,
+            fechaBajaIso,
+            fechaVigInicioIso
+          );
+          if (version.noExistiaEnFecha || version.esDerogado) continue;
+
+          const textoNorm = (version.vigenteMd || "")
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase();
+
+          if (textoNorm.includes(qNorm)) {
+            const snippet = extraerExtractoMd(md, [qNorm], fechaPubIso, fechaBajaIso, fechaVigInicioIso);
+            resultados.push({ art, snippet: snippet ? snippet.slice(0, 220) : "" });
+            vistos.add(art.id);
+            if (resultados.length >= 25) break;
+          }
+        }
+      }
+
+      if (token !== STATE.renderToken || seq !== searchSeq) return;
+      renderResultItems(resultados, q);
+    }
+
+    input.addEventListener("input", () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => runSearch(input.value), 220);
+    });
+
+    input.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        const { exactos, parciales } = matchByNumberOrTitle(input.value);
+        const primero = exactos[0] || parciales[0];
+        if (primero) {
+          jumpToArt(primero, "");
+        } else {
+          runSearch(input.value);
+        }
+      } else if (ev.key === "Escape") {
+        input.value = "";
+        resultsBox.innerHTML = "";
+        input.blur();
+      }
+    });
+  }
+
+  // -------------------------------------------------------------------------
   // Vista 2: Visor de Norma
   // -------------------------------------------------------------------------
 
@@ -974,6 +1201,24 @@
     });
 
     const articulosVista = esCompleta ? indice.articulos : bloqueActivo.articulos;
+
+    // Construimos el índice de Estructura agrupando por Libro cuando exista
+    let ultimoLibroSidebar = "";
+    const estructuraHtml = bloques.map((b) => {
+      let cabeceraLibro = "";
+      if (b.libro && b.libro !== ultimoLibroSidebar) {
+        ultimoLibroSidebar = b.libro;
+        cabeceraLibro = `<div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.03em;color:var(--primary);margin:12px 0 4px;padding:4px 6px;border-left:2px solid var(--primary);opacity:0.9;">${escapeHtml(b.libro)}</div>`;
+      }
+      return `
+        ${cabeceraLibro}
+        <a href="/l/${idBoe}/${b.slug}" class="toc-link ${!esCompleta && b.slug === bloqueActivo.slug ? "active" : ""}" data-link style="display:block;">
+          <div>${escapeHtml(b.nombre)}</div>
+          <div style="opacity:0.65;font-size:0.73rem;margin-top:2px;">${escapeHtml(b.rangoTexto)}</div>
+        </a>
+      `;
+    }).join("");
+
     const sidebar = document.getElementById("sidebar");
     sidebar.innerHTML = `
       <div class="sidebar-section-title">Modo de lectura</div>
@@ -984,22 +1229,27 @@
         📜 Ley completa deslizable (${indice.articulos.length})
       </a>
 
-      <div class="sidebar-section-title">Estructura (${bloques.length})</div>
-      ${bloques.map((b) => `
-        <a href="/l/${idBoe}/${b.slug}" class="toc-link ${!esCompleta && b.slug === bloqueActivo.slug ? "active" : ""}" data-link>
-          ${escapeHtml(b.nombre)} <span style="opacity:0.6;font-size:0.75rem;">(${b.articulos.length})</span>
-        </a>
-      `).join("")}
-
-      <div class="sidebar-section-title">Salto rápido (${articulosVista.length} arts.)</div>
-      <div class="toc-art-grid">
-        ${articulosVista.slice(0, 250).map((a) => `
-          <a href="#art=${encodeURIComponent(a.id.replace(/^art-/, ""))}"
-             class="toc-art-chip ${a.derogado && !STATE.caseDate ? "derogado" : ""}"
-             title="${escapeHtml(a.titulo)}">${escapeHtml(a.id.replace(/^art-/, ""))}</a>
-        `).join("")}
+      <div class="sidebar-section-title">Buscar en esta ley</div>
+      <div style="margin:6px 0 12px;">
+        <input type="search" id="sidebar-law-search-input" class="filter-input" style="width:100%;box-sizing:border-box;" placeholder="Nº art. (ej. 1902) o término..." autocomplete="off">
+        <div id="sidebar-law-search-results" style="margin-top:6px;max-height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:4px;"></div>
       </div>
+
+      <div class="sidebar-section-title">Estructura (${bloques.length})</div>
+      ${estructuraHtml}
     `;
+
+    mountSidebarLawSearch({
+      idBoe,
+      indice,
+      bloques,
+      bloqueActivo,
+      esCompleta,
+      fechaPubIso,
+      fechaBajaIso,
+      fechaVigInicioIso,
+      token,
+    });
 
     const estadoNorma = construirEtiquetaEstadoNorma(metaCombinada);
     const noExistiaNormaEnFecha = Boolean(STATE.caseDate && fechaPubIso && STATE.caseDate < fechaPubIso);
