@@ -2297,6 +2297,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-8",
+      "Artículo 8. Vehículos robados."
     ]
   ],
   "rodio": [
@@ -4937,6 +4943,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "romper": [
@@ -5273,6 +5285,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-8",
+      "Artículo 8. Vehículos robados."
     ]
   ],
   "roma": [
@@ -5745,6 +5763,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-aguas-canarias",
       "Artículo único. Aguas canarias."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerario de inserción sociolaboral realiz"
     ]
   ],
   "rombica": [
@@ -6235,6 +6259,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "roedores": [
@@ -7585,6 +7615,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-8",
+      "Artículo 8. Vehículos robados."
     ]
   ],
   "robustez": [

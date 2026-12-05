@@ -813,6 +813,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-60",
       "Artículo 60. Financiación de la rehabilitación de edifi"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-10",
+      "Artículo 10. Incentivos para facilitar la movilidad geo"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-9",
+      "Articulo 9. Subvenciones durante el proceso de búsqueda"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones para facilitar la movilidad g"
     ]
   ],
   "ipeem": [

@@ -22387,6 +22387,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Delegados de Prevención."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "designaran": [
@@ -34369,6 +34375,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "declaracion": [
@@ -68493,6 +68505,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "denegar": [
@@ -75483,6 +75501,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-49",
       "Artículo 49. Situación protegida."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-10",
+      "Artículo 10. Prescripciones generales sobre los represe"
     ]
   ],
   "derivarse": [
@@ -78575,6 +78599,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-42",
       "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-54",
+      "Artículo 54. Prohibición del abuso de derecho."
     ]
   ],
   "denominarse": [
@@ -78889,6 +78919,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva denominación del Museo Nacional de Ar"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva denominación del Museo Nacional Coleg"
     ]
   ],
   "defender": [
@@ -79575,6 +79617,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición y clasificación de reservistas."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-47",
+      "Artículo 47. Derecho a la tutela judicial efectiva y a "
     ]
   ],
   "denominadas": [
@@ -99345,6 +99393,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "deterioro": [
@@ -117551,6 +117605,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 43/2006, de 29 de di"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarias del Programa."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Programa de fomento del em"
+    ],
+    [
+      "BOE-A-2008-15278",
+      "title1",
+      "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
+      "Artículo único. Establecimiento de una modalidad de pag"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-9",
+      "Articulo 9. Subvenciones durante el proceso de búsqueda"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de concesión de las subvenci"
     ]
   ],
   "desarrollados": [
@@ -123607,6 +123697,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-13",
       "Artículo 13. Servicios Públicos de Empleo."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-8",
+      "Artículo 8. Habilitación al Gobierno."
     ]
   ],
   "destinada": [
@@ -124709,6 +124805,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-44",
       "Artículo 44. Personas obligadas a someterse a las prueb"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "desagregados": [
@@ -127555,6 +127657,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-16",
+      "Articulo 16. Prohibiciones, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación de las medidas adoptadas en el"
     ]
   ],
   "desarrolladas": [
@@ -134319,6 +134433,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "denominaciones": [
@@ -153343,6 +153463,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
     ]
   ],
   "deudoras": [
@@ -155229,6 +155355,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del estudio aeronáutico de segur"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas de protección."
     ]
   ],
   "descrita": [
@@ -163591,6 +163729,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. Resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-25",
+      "Artículo 25. Prelación de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-19",
+      "Artículo 19. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de concesión de las ayu"
     ]
   ],
   "definen": [
@@ -165245,6 +165401,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación e inversión de tendencias sig"
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de posgrado y líneas de investig"
     ]
   ],
   "denominados": [
@@ -166317,6 +166479,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho a la educación."
     ]
   ],
   "decida": [
@@ -169881,6 +170049,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-10",
+      "Artículo 10. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "definirse": [
@@ -170117,6 +170303,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-35",
+      "Artículo 35. Protección de la salud."
     ]
   ],
   "desee": [
@@ -173823,6 +174021,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-38",
       "Artículo 38. Suspensión del plazo de las actuaciones de"
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de evaluación de laboratorios"
     ]
   ],
   "denegando": [
@@ -174811,6 +175015,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-13",
       "Artículo 13. Resolución del procedimiento de abanderami"
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación y resolución."
     ]
   ],
   "derive": [
@@ -178895,6 +179105,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-80",
       "Artículo 80. Estado de cambios en el patrimonio neto co"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-42",
+      "Artículo 42. Reservas técnicas."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-4",
+      "Artículo 4. Registro de preasignación de retribución."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-8",
+      "Artículo 8. Coordinación."
     ]
   ],
   "demuestre": [
@@ -184797,6 +185031,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-48",
       "Artículo 48. Situaciones de pluriactividad."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia y Vicepresidencia."
     ]
   ],
   "dedicado": [
@@ -186211,6 +186457,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-47",
       "Artículo 47. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "desfavorables": [
@@ -188443,6 +188725,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Facultades del director de la demostración "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-39",
+      "Artículo 39. Continuidad de la cobertura de la garantía"
     ]
   ],
   "definitivas": [
@@ -198677,6 +198965,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Restitución material."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-2",
+      "Artículo 2. Supuestos de exclusión."
     ]
   ],
   "decaigan": [
@@ -199991,6 +200285,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "desaparezcan": [
@@ -202421,6 +202733,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "dejados": [
@@ -212741,6 +213059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-40",
+      "Artículo 40. Resolución de la admisión de inicio por pa"
     ]
   ],
   "denegaciones": [
@@ -220449,6 +220773,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia y Vicepresidencia."
     ]
   ],
   "desempenan": [
@@ -226421,6 +226751,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-5",
       "Artículo 5. Órganos de evaluación y sus funciones."
+    ],
+    [
+      "BOE-A-2008-15366",
+      "title1",
+      "art-7",
+      "Artículo 7. Departamento de Seguridad."
     ]
   ],
   "dependen": [
@@ -238003,6 +238339,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Comisión Permanente."
     ]
   ],
   "decisorio": [
@@ -239263,6 +239611,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Dispensa de la obligación de consolidar de "
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "definida": [
@@ -241953,6 +242307,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos para la aplicación de las medida"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del proyecto de reparación."
     ]
   ],
   "delictivas": [
@@ -242479,6 +242845,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-49",
+      "Artículo 49. Principios de legalidad y de proporcionali"
     ]
   ],
   "descritos": [
@@ -243823,6 +244195,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibición de la tortura y de las penas o "
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-19",
+      "Artículo 19. Protección en caso de devolución, expulsió"
     ]
   ],
   "decomisados": [
@@ -249573,6 +249957,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "delictivos": [
@@ -257687,6 +258083,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-1",
+      "Artículo 1. Cobertura de la responsabilidad civil nacid"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-2",
+      "Artículo 2. Supuestos de exclusión."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "deleguen": [
@@ -263587,6 +264001,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "demograficas": [
@@ -266827,6 +267247,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Libro de registro de explotación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-23",
+      "Artículo 23. Fichero Informativo de Vehículos Asegurado"
     ]
   ],
   "desamparados": [
@@ -267889,6 +268327,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-13",
+      "Artículo 13. Medición del contenido efectivo de los env"
     ]
   ],
   "delegarla": [
@@ -270189,6 +270645,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "demostrable": [
@@ -274115,6 +274577,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Gestión y Administración."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "derechohabientes": [
@@ -275869,6 +276337,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-10",
+      "Artículo 10. Prescripciones generales sobre los represe"
     ]
   ],
   "desviaciones": [
@@ -277605,6 +278079,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud y nacimiento del derecho a la pro"
+    ],
+    [
+      "BOE-A-2008-5987",
+      "title1",
+      "art-3",
+      "Artículo 3. Cómputo del tiempo trabajado."
     ]
   ],
   "depositarios": [
@@ -284107,6 +284587,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Financiación del déficit de tarifa."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la media del contenido efectivo"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
     ]
   ],
   "deficitaria": [
@@ -284713,6 +285205,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-20",
       "Artículo 20. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "devengada": [
@@ -287851,6 +288349,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Categorías."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la solicitud y de la proposic"
     ]
   ],
   "desglosados": [
@@ -288171,6 +288675,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-16",
       "Artículo 16. Convenios de colaboración con Comunidades "
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-7",
+      "Artículo 7. Comunicación al Ministerio de Agricultura, "
     ]
   ],
   "destinatario": [
@@ -291297,6 +291807,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-190",
       "Artículo 190. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "desembolsados": [
@@ -294643,6 +295165,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-50",
+      "Artículo 50. Costes del procedimiento."
     ]
   ],
   "dejando": [
@@ -297815,6 +298343,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "desestimado": [
@@ -299891,6 +300425,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos generales."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
     ]
   ],
   "dedicar": [
@@ -302569,6 +303109,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Métodos aplicables."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos para la aplicación de las medida"
     ]
   ],
   "desajustes": [
@@ -303801,6 +304347,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Depósito de cadáveres."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-9",
+      "Artículo 9. Aval."
     ]
   ],
   "decretarse": [
@@ -307881,6 +308433,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantía máxima de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantía máxima de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
     ]
   ],
   "decreciente": [
@@ -308147,6 +308729,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-18",
       "Artículo 18. Votación y atribución de puestos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "dejandose": [
@@ -309071,6 +309659,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "desglosen": [
@@ -310217,6 +310811,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
     ]
   ],
   "defiendan": [
@@ -311117,6 +311717,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "desproporcionadas": [
@@ -313927,6 +314533,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-50",
       "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "descompuestos": [
@@ -317167,6 +317785,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-4",
+      "Artículo 4. Registro de preasignación de retribución."
     ]
   ],
   "desistir": [
@@ -317751,6 +318375,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-11",
       "Artículo 11. Desistimiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-15",
+      "Artículo 15. Terminación por desistimiento del obligado"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
     ]
   ],
   "desistiera": [
@@ -318363,6 +318999,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "denegarse": [
@@ -320565,6 +321207,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-40",
       "Artículo 40. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "decidiese": [
@@ -321583,6 +322231,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de las medidas financieras."
     ]
   ],
   "detalla": [
@@ -322663,6 +323317,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Programa de fomento del em"
     ]
   ],
   "devengare": [
@@ -324791,6 +325451,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "depositante": [
@@ -325979,6 +326645,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "desnaturalizado": [
@@ -331113,6 +331791,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-6",
+      "Artículo 6. Recopilación de información."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "debian": [
@@ -334013,6 +334703,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "devoluciones": [
@@ -337369,6 +338065,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Libro de registro de explotación."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-8",
+      "Artículo 8. Cancelación de la inscripción en el Registr"
     ]
   ],
   "destrezas": [
@@ -340899,6 +341601,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "dejarlos": [
@@ -344323,6 +345031,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-14",
       "Artículo 14. Seguridad del sistema."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-40",
+      "Artículo 40. Resolución de la admisión de inicio por pa"
     ]
   ],
   "denegaran": [
@@ -344915,6 +345629,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23. Procedimiento para solicitar el canje de l"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-19",
+      "Artículo 19. Protección en caso de devolución, expulsió"
     ]
   ],
   "detenidas": [
@@ -345895,6 +346615,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-70",
       "Artículo 70. Regularización de la afectación."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "desplegara": [
@@ -346121,6 +346847,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2008-20392",
+      "title1",
+      "art-1",
+      "Artículo 1. Ingreso en el Tesoro Público."
     ]
   ],
   "descubierto": [
@@ -346931,6 +347663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-34",
+      "Artículo 34. Seguridad social y ayuda social."
     ]
   ],
   "desamparo": [
@@ -347477,6 +348215,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title15",
       "art-529-7",
       "Artículo 529 novodecies. Aprobación de la política de r"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-11",
+      "Artículo 11. Cuantificación del daño."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de emergencia para la alimentación ani"
     ]
   ],
   "denunciarse": [
@@ -348797,6 +349547,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-33",
       "Artículo 33. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "decretada": [
@@ -352021,6 +352783,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato. Composición."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración del mandato."
     ]
   ],
   "desestimarlas": [
@@ -353377,6 +354151,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza del sistema de registros de apoy"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estadística e I"
     ]
   ],
   "deducida": [
@@ -357075,6 +357855,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-159",
       "Artículo 159. Junta general."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "desestime": [
@@ -363131,6 +363917,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-65",
       "Artículo 65. Beneficiarios y cálculo del montante de ay"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-23",
+      "Artículo 23. Fichero Informativo de Vehículos Asegurado"
     ]
   ],
   "demostrativo": [
@@ -364521,6 +365313,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación de los resultados de la inspec"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de emergencia para la alimentación ani"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "decimocuarta": [
@@ -370895,6 +371699,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-29",
+      "Artículo 29. Generación de un estado de conservación su"
     ]
   ],
   "desconocido": [
@@ -375225,6 +376035,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-60",
       "Artículo 60"
+    ],
+    [
+      "BOE-A-2008-9291",
+      "title1",
+      "art-2",
+      "Articulo 2. Márgenes y deducciones correspondientes a l"
     ]
   ],
   "desvirtuar": [
@@ -375929,6 +376745,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-29",
       "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "desaparecieran": [
@@ -376659,6 +377481,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos para el otorgamiento de la lice"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de los proyectos."
     ]
   ],
   "decae": [
@@ -379671,6 +380505,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Comiso y enajenación cautelar."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-41",
+      "Artículo 41. Avales."
     ]
   ],
   "desburocratizacion": [
@@ -383627,6 +384467,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "degradacion": [
@@ -384109,6 +384955,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "deterioren": [
@@ -384899,6 +385751,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "deformidades": [
@@ -386435,6 +387293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-21",
       "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-4",
+      "Artículo 4. Activos del Fondo."
     ]
   ],
   "devengaron": [
@@ -386655,6 +387519,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. La oficina de recepción de denuncias."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "decimonovena": [
@@ -389321,6 +390191,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "desplazados": [
@@ -391289,6 +392165,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "destilado": [
@@ -392127,6 +393009,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "devolviendo": [
@@ -392499,6 +393387,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad del resultado del procedimiento "
     ]
   ],
   "designan": [
@@ -393695,6 +394589,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-14",
+      "Artículo 14. Responsabilidades."
     ]
   ],
   "denunciadas": [
@@ -398079,6 +398979,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title6",
+      "art-41",
+      "Artículo 41. Derecho a una buena administración."
     ]
   ],
   "desistieran": [
@@ -399555,6 +400461,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-20",
       "Artículo 20. Asignación de destinos en ausencia de peti"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "deseo": [
@@ -403147,6 +404059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-9",
       "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "deseadas": [
@@ -406369,6 +407287,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento de la responsabilidad antes "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-50",
+      "Artículo 50. Costes del procedimiento."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-9",
+      "Artículo 9. Aval."
     ]
   ],
   "desplazan": [
@@ -406457,6 +407387,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-15",
+      "Artículo 15. Evaluación de la significatividad del daño"
     ]
   ],
   "dentista": [
@@ -408185,6 +409121,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-6",
+      "Artículo 6. Devolución de pasaportes."
     ]
   ],
   "detectarse": [
@@ -409951,6 +410893,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-33",
       "Artículo 33. La zona de asistencia sanitaria, social y "
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración y asesoramiento."
     ]
   ],
   "demandarse": [
@@ -410359,6 +411307,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-92",
       "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas."
     ]
   ],
   "debilidades": [
@@ -412963,6 +413917,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-34",
       "Artículo 34. Declaración de nulidad o lesividad."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-4",
+      "Artículo 4. Importe financiable."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-6",
+      "Artículo 6. Adjudicaciones de las obras."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-7",
+      "Artículo 7. Justificación y última remesa de fondos."
     ]
   ],
   "desprecintado": [
@@ -413867,6 +414839,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-9",
+      "Artículo 9. Circunscripción electoral."
     ]
   ],
   "desarme": [
@@ -414313,6 +415291,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios específicos de priorización en l"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "delgada": [
@@ -415605,6 +416589,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "desembolsa": [
@@ -416811,6 +417801,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "defraudadas": [
@@ -417615,6 +418611,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "decimoctavade": [
@@ -418805,6 +419807,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desenvolveran": [
@@ -420417,6 +421425,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Informes de seguimiento."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "deficientes": [
@@ -420473,6 +421487,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-24",
       "Artículo 24. Transferencia de responsabilidad."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-11",
+      "Artículo 11. Control del contenido efectivo."
     ]
   ],
   "desembarcada": [
@@ -422763,6 +423783,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "designaron": [
@@ -423887,6 +424913,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "destilan": [
@@ -425289,6 +426327,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-11",
+      "Artículo 11. Del despacho de buques y del régimen sanci"
     ]
   ],
   "descargan": [
@@ -425787,6 +426831,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "defectuosas": [
@@ -427607,6 +428657,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "desagregando": [
@@ -428331,6 +429387,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-35",
       "Artículo 35. Gestión del Fondo de Reserva de los Riesgo"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "desvalidas": [
@@ -429151,6 +430213,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "desvincula": [
@@ -430271,6 +431339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y consecuencias del abono, acum"
     ]
   ],
   "desenganchada": [
@@ -433293,6 +434367,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-72",
       "Art. 72. Emergencias."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "densa": [
@@ -434077,6 +435157,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "destoconado": [
@@ -434917,6 +436021,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-75",
       "Artículo 75. Formalización."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "descansados": [
@@ -436459,6 +437575,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "deslizante": [
@@ -441977,6 +443099,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
     ]
   ],
   "delinquir": [
@@ -444819,6 +445947,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Prelación de indemnizaciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-29",
+      "Artículo 29. Generación de un estado de conservación su"
     ]
   ],
   "dedicatoria": [
@@ -445001,6 +446135,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8-3",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-10",
+      "Artículo 10. Modalidades en el control estadístico de l"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-11",
+      "Artículo 11. Control del contenido efectivo."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la media del contenido efectivo"
     ]
   ],
   "desmontaran": [
@@ -447215,6 +448373,54 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ]
+  ],
+  "depredar": [
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
+    ]
+  ],
+  "deslumbrante": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "desagradable": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "denegaron": [
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-50",
+      "Artículo 50. Costes del procedimiento."
+    ]
+  ],
+  "desvia": [
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
+    ]
+  ],
+  "determinas": [
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
     ]
   ]
 };

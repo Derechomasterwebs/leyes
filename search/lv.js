@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["lv"] = {
       "art-391",
       "Artículo 391."
     ]
+  ],
+  "lve": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

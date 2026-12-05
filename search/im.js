@@ -7763,6 +7763,60 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-37",
       "Artículo 37. Exhibiciones."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-7",
+      "Artículo 7. Legitimación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-18",
+      "Artículo 18. Normativa aplicable al inicio, desarrollo "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-19",
+      "Artículo 19. Normativa aplicable al inicio, desarrollo "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-22",
+      "Artículo 22. Normativa aplicable al inicio, desarrollo "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-37",
+      "Artículo 37. Legitimación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-38",
+      "Artículo 38. Plazo."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-41",
+      "Artículo 41. Desarrollo de las actuaciones."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-60",
+      "Artículo 60. Legitimación."
     ]
   ],
   "importacion": [
@@ -28161,6 +28215,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento administrativo de revisión de"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-10",
+      "Artículo 10. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
     ]
   ],
   "impugnacion": [
@@ -29847,6 +29919,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-6",
       "Artículo 6. El Secretario o Secretaria."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-11",
+      "Artículo 11. Subdirección General de Tecnologías de la "
     ]
   ],
   "importes": [
@@ -37161,6 +37239,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "impartido": [
@@ -37993,6 +38077,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-7",
       "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-7",
+      "Artículo 7. Legitimación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-18",
+      "Artículo 18. Normativa aplicable al inicio, desarrollo "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-19",
+      "Artículo 19. Normativa aplicable al inicio, desarrollo "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-22",
+      "Artículo 22. Normativa aplicable al inicio, desarrollo "
     ]
   ],
   "impulse": [
@@ -44069,6 +44183,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Avales para garantizar valores de renta fij"
     ]
   ],
   "implicando": [
@@ -44487,6 +44607,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Reintegros."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-10",
+      "Artículo 10. Reintegros."
     ]
   ],
   "impugnarla": [
@@ -51145,6 +51271,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-49",
       "Artículo 49. Aplicación de los haberes."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-12",
+      "Artículo 12. Consulta de la edición electrónica del «Bo"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
     ]
   ],
   "impugnable": [
@@ -62311,6 +62467,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title6",
+      "art-41",
+      "Artículo 41. Derecho a una buena administración."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-47",
+      "Artículo 47. Derecho a la tutela judicial efectiva y a "
     ]
   ],
   "implicacion": [
@@ -63033,6 +63201,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title15",
       "art-497",
       "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-13",
+      "Artículo 13. Difusión del Programa y de otras medidas p"
     ]
   ],
   "impulsando": [
@@ -68875,6 +69049,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación a las autoridades competentes "
     ]
   ],
   "imputada": [
@@ -71131,6 +71311,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-36",
       "Artículo 36. Condiciones de uso y gestión."
+    ],
+    [
+      "BOE-A-2008-14805",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y obligatoriedad del Plan."
     ]
   ],
   "imputados": [
@@ -74333,6 +74519,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Vigencia del permiso y de la licencia de c"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-23",
+      "Artículo 23. Igualdad entre mujeres y hombres."
     ]
   ],
   "impracticable": [
@@ -76845,6 +77037,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Inclusión de datos en el sistema."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectos de la publicación."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-5",
+      "Artículo 5. Edición impresa."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-12",
+      "Artículo 12. Consulta de la edición electrónica del «Bo"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia a los ciudadanos."
     ]
   ],
   "importaciones": [
@@ -80901,6 +81117,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-43",
+      "Artículo 43. Denegación de acceso a la comisión consult"
     ]
   ],
   "importarse": [
@@ -81847,6 +82069,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuación específica de los miembros de la"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-5",
+      "Artículo 5. Edición impresa."
     ]
   ],
   "importadores": [
@@ -86067,6 +86295,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "implantadas": [
@@ -87343,6 +87577,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto y acreditación de la pareja de hec"
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-4",
+      "Artículo 4. Pareja de hecho. Concepto. Acreditación."
     ]
   ],
   "impar": [
@@ -88537,6 +88777,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "imponerla": [
@@ -91603,6 +91849,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "implementado": [
@@ -93157,6 +93409,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-21",
       "Artículo 21. Evaluación."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title4",
+      "art-14",
+      "Articulo 14. Concesión de créditos extraordinarios."
     ]
   ],
   "impropio": [
@@ -94069,6 +94327,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas relativas a la ordenación del perso"
     ]
   ],
   "impertinentes": [
@@ -96493,6 +96757,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
     ]
   ],
   "implementando": [
@@ -100169,6 +100439,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-54",
       "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "importadora": [

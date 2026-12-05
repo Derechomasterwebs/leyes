@@ -11117,6 +11117,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejecución del acuerdo."
     ]
   ],
   "ejecuta": [
@@ -13407,6 +13413,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
     ]
   ],
   "ejecutiva": [
@@ -16811,6 +16829,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "ejercido": [
@@ -21141,6 +21165,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title15",
       "art-502",
       "Artículo 502. Cálculo del valor de nuevas acciones some"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-16",
+      "Articulo 16. Prohibiciones, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "ejercitarse": [
@@ -23155,6 +23191,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-35",
+      "Artículo 35. Protección de la salud."
     ]
   ],
   "ejecutivos": [
@@ -27769,6 +27817,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-202",
       "Artículo 202. Competencias."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los pagos fraccionados a c"
     ]
   ],
   "ejecutoriedad": [
@@ -36255,6 +36309,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-182-bis",
       "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "ejercerlo": [

@@ -2623,6 +2623,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-96",
       "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de emergencia para la alimentación ani"
     ]
   ],
   "pierda": [
@@ -5045,6 +5057,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-30",
       "Artículo 30. Informes preceptivos y verificación."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "piedras": [
@@ -7849,6 +7873,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "pie": [
@@ -8439,6 +8469,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
     ]
   ],
   "pilas": [

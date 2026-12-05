@@ -4007,6 +4007,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-136",
       "Artículo 136. Funciones."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "operen": [
@@ -10159,6 +10165,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "operador": [
@@ -11357,6 +11369,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-46",
       "Artículo 46. Gestión y pago de la prestación económica."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "operadores": [
@@ -13307,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "opciones": [
@@ -17793,6 +17817,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-12",
+      "Artículo 12. Ayudas adicionales."
     ]
   ],
   "optar": [
@@ -21005,6 +21041,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligación de consolidar."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-40",
+      "Artículo 40. Garantía financiera en caso de pluralidad "
     ]
   ],
   "opte": [
@@ -22743,6 +22785,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-21",
+      "Artículo 21. No discriminación."
     ]
   ],
   "oportunidad": [
@@ -26925,6 +26973,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22. Capacitación del personal que opera las in"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos."
     ]
   ],
   "operar": [
@@ -30177,6 +30231,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22. Capacitación del personal que opera las in"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-9",
+      "Artículo 9. La Subdirección General de Gestión Financie"
     ]
   ],
   "operarse": [
@@ -31945,6 +32005,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "opalo": [
@@ -33363,6 +33429,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Contrato de agencia de seguros."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "oponen": [
@@ -33842,6 +33914,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -34733,6 +34811,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-17",
       "Artículo 17. Gestión financiera del Fondo."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto."
     ]
   ],
   "operatividad": [
@@ -35295,6 +35379,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-59",
       "Artículo 59. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-11",
+      "Artículo 11. Objeto y régimen de ayudas."
     ]
   ],
   "operadoras": [
@@ -36915,6 +37005,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-29",
       "Artículo 29. Pactos reservados."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnización por daños en los bienes en l"
     ]
   ],
   "opusiera": [
@@ -38003,6 +38099,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "opcionales": [
@@ -38344,6 +38446,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -40451,6 +40559,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "opa": [

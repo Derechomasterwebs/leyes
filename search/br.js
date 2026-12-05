@@ -3909,6 +3909,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-1",
+      "Artículo 1. Derechos de los Brigadistas Internacionales"
     ]
   ],
   "brutos": [
@@ -4535,6 +4541,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía de las ayudas."
     ]
   ],
   "bruta": [
@@ -5149,6 +5161,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
     ]
   ],
   "brinda": [
@@ -5263,6 +5287,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "brechas": [
@@ -5899,6 +5929,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-33",
       "Artículo 33. Concesión de la nacionalidad española a lo"
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-1",
+      "Artículo 1. Derechos de los Brigadistas Internacionales"
     ]
   ],
   "brezales": [
@@ -7541,6 +7577,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ]
+  ],
+  "brigadista": [
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento especial."
     ]
   ]
 };

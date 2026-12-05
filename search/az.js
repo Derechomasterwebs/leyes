@@ -755,6 +755,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-10",
+      "Artículo 10. Modalidades en el control estadístico de l"
     ]
   ],
   "azucares": [

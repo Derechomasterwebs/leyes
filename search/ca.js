@@ -8113,6 +8113,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "canon": [
@@ -23539,6 +23551,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-49",
       "Artículo 49. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "canales": [
@@ -28343,6 +28367,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-12",
       "Artículo 12. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-11",
+      "Artículo 11. Del despacho de buques y del régimen sanci"
     ]
   ],
   "canal": [
@@ -35805,6 +35835,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-4",
+      "Artículo 4. Legitimación."
     ]
   ],
   "caracteristico": [
@@ -47599,6 +47635,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-94",
       "Artículo 94. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-19",
+      "Artículo 19. Concurrencia de daños y causantes."
     ]
   ],
   "canas": [
@@ -50201,6 +50249,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "cancelaran": [
@@ -52115,6 +52169,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-37",
       "Artículo 37. Centro de Integración de Datos."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de evaluación de laboratorios"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-4",
+      "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-11",
+      "Artículo 11. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-17",
+      "Artículo 17. Beneficiarios y requisitos."
     ]
   ],
   "cautelarmente": [
@@ -52573,6 +52663,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Períodos mínimos de cotización."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-63",
+      "Artículo 63. Efectos de la concesión o de la denegación"
     ]
   ],
   "cargan": [
@@ -56839,6 +56935,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-13",
+      "Artículo 13. Libertad de las artes y de las ciencias."
     ]
   ],
   "caracterizan": [
@@ -58899,6 +59001,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "calendario": [
@@ -73031,6 +73139,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
     ]
   ],
   "caducara": [
@@ -80567,6 +80681,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y régimen jurídico del Fondo p"
     ]
   ],
   "causara": [
@@ -85385,6 +85505,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-16",
       "Artículo 16. Propaganda y actos de campaña electoral."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-18",
+      "Artículo 18. Propaganda y actos de campaña electoral."
     ]
   ],
   "cajeros": [
@@ -87301,6 +87427,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "camara": [
@@ -90155,6 +90299,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "carreteras": [
@@ -92573,6 +92729,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "cajas": [
@@ -95815,6 +95977,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-21",
       "Artículo 21. Relaciones internacionales."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-6",
+      "Artículo 6. Recopilación de información."
     ]
   ],
   "calificarse": [
@@ -96255,6 +96423,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-66",
       "Artículo 66. Enajenación u otra forma de disposición de"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "capita": [
@@ -96997,6 +97171,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-7",
+      "Artículo 7. Convenios con las entidades de crédito."
     ]
   ],
   "catastral": [
@@ -102673,6 +102853,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-40",
       "Artículo 40. Condiciones de los solicitantes."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-9",
+      "Artículo 9. Aval."
     ]
   ],
   "calculen": [
@@ -103159,6 +103351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas relativas a la ordenación del perso"
     ]
   ],
   "canalice": [
@@ -109121,6 +109319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Viviendas protegidas para arrendamiento co"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "calificaran": [
@@ -109519,6 +109723,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-68",
       "Artículo 68. Calificación y vigencia de las pruebas de "
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-5",
+      "Artículo 5. Calificación energética de las instalacione"
     ]
   ],
   "cautelares": [
@@ -112093,6 +112303,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-33",
       "Artículo 33. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-8",
+      "Artículo 8. Tolerancias."
     ]
   ],
   "capitalizar": [
@@ -113739,6 +113955,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 11/1986, de 20 de m"
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento general."
     ]
   ],
   "caracterizacion": [
@@ -114521,6 +114743,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "capacitados": [
@@ -124005,6 +124251,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cama": [
@@ -124175,6 +124427,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "caritativo": [
@@ -125691,6 +125949,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-32",
       "Artículo 32. Anticuario."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas de protección."
     ]
   ],
   "calendarios": [
@@ -128627,6 +128903,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-128",
       "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "caldera": [
@@ -133427,6 +133709,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-2",
+      "Artículo 2. Constitución de un Fondo para la realizació"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "casados": [
@@ -134297,6 +134591,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2008-11108",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de las candidatas y candidatos."
     ]
   ],
   "capitalizable": [
@@ -138607,6 +138907,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-43",
+      "Artículo 43. Reposición de avales y reservas técnicas."
     ]
   ],
   "cabecera": [
@@ -138741,6 +139047,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a la edición electrónica."
     ]
   ],
   "cautelas": [
@@ -139171,6 +139489,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "caserios": [
@@ -139717,6 +140047,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cartografico": [
@@ -140615,6 +140951,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-112",
       "Artículo 112. Convocatoria."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-10",
+      "Artículo 10. Potencia de los proyectos."
     ]
   ],
   "carpeta": [
@@ -141641,6 +141983,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-1",
+      "Artículo 1. Cobertura de la responsabilidad civil nacid"
     ]
   ],
   "caudal": [
@@ -145551,6 +145899,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "canones": [
@@ -150277,6 +150631,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Abintestatos acaecidos fuera del territori"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-19",
+      "Artículo 19. Concurrencia de daños y causantes."
     ]
   ],
   "calculando": [
@@ -154415,6 +154775,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-13",
+      "Artículo 13. Difusión del Programa y de otras medidas p"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
     ]
   ],
   "calas": [
@@ -156035,6 +156407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "calentamiento": [
@@ -156713,6 +157091,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "calcularla": [
@@ -162299,6 +162683,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones relativas a la gestión del ISBN."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "catalogados": [
@@ -166235,6 +166625,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-49",
+      "Artículo 49. Principios de legalidad y de proporcionali"
     ]
   ],
   "cautividad": [
@@ -166667,6 +167063,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-22",
       "Artículo 22. Seguridad."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-4",
+      "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-8",
+      "Artículo 8. Actividades subvencionables."
     ]
   ],
   "canamo": [
@@ -166817,6 +167231,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-59",
       "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "cambiarias": [
@@ -167119,6 +167539,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-351",
       "Artículo 351. Causación culposa de la situación de peli"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
     ]
   ],
   "cabria": [
@@ -167995,6 +168421,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Adquisición de una sociedad dependiente qu"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "canada": [
@@ -168227,6 +168659,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-49",
+      "Artículo 49. Normas de funcionamiento."
     ]
   ],
   "capacitado": [
@@ -169555,6 +169993,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "canalizarse": [
@@ -174753,6 +175197,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-19",
       "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato. Composición."
     ]
   ],
   "caudillo": [
@@ -178659,6 +179115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Codificación de las máquinas agrícolas."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "cacheo": [
@@ -179435,6 +179897,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "cascaras": [
@@ -180467,6 +180935,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas de ayuda e inicio de las actuaciones"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-13",
+      "Artículo 13. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "cavidades": [
@@ -182969,6 +183479,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "caballones": [
@@ -186665,6 +187181,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cargadero": [
@@ -187139,6 +187661,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Sistema y unidades legales de medida."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cant": [
@@ -187667,6 +188195,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones básicas."
+    ]
+  ],
+  "caracterizarlo": [
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
+    ]
+  ],
+  "cavas": [
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "carnitina": [
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ]
 };

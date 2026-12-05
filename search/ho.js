@@ -891,6 +891,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-21",
+      "Artículo 21. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
     ]
   ],
   "homologaciones": [
@@ -16121,6 +16133,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de los importes de la cobertura"
     ]
   ],
   "hospitalizado": [
@@ -25057,6 +25075,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-10",
+      "Artículo 10. Incentivos para facilitar la movilidad geo"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones para facilitar la movilidad g"
     ]
   ],
   "homologables": [
@@ -29263,6 +29293,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homopolar": [
@@ -29515,6 +29551,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter de las distinciones."
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter de la Orden de las Artes y las Let"
     ]
   ],
   "horquillas": [

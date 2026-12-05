@@ -6917,6 +6917,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "abandono": [
@@ -18967,6 +18973,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Vigilantes."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-11",
+      "Artículo 11. Incentivos para compensar diferencias sala"
+    ],
+    [
+      "BOE-A-2008-5987",
+      "title1",
+      "art-3",
+      "Artículo 3. Cómputo del tiempo trabajado."
     ]
   ],
   "abuso": [
@@ -34311,6 +34329,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-50",
+      "Artículo 50. Derecho a no ser juzgado o condenado penal"
     ]
   ],
   "abdicado": [
@@ -35135,6 +35159,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "absolutoria": [
@@ -36521,6 +36557,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-196",
       "Artículo 196. Sanción de las infracciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "abstracta": [
@@ -36973,6 +37015,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-133",
       "Artículo 133. Liquidación de la suscripción y reembolso"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción, resolución y pago."
     ]
   ],
   "abarque": [
@@ -40417,6 +40465,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-12",
       "Artículo 12. Características y organización de las prue"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "abrazaderas": [
@@ -43439,6 +43493,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
     ]
   ],
   "abordan": [
@@ -45393,6 +45453,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abastecida": [
@@ -46703,6 +46769,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación requerida para el abanderami"
+    ]
+  ],
+  "abogan": [
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "abscisa": [
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
+    ]
+  ],
+  "abscisas": [
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
     ]
   ]
 };

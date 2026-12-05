@@ -8493,6 +8493,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-27",
+      "Artículo 27. Consulta del fichero."
     ]
   ],
   "utilizan": [
@@ -11273,6 +11279,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación de inicio de la actividad de g"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "utilizada": [
@@ -15591,6 +15603,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "utilizarlos": [
@@ -16723,6 +16747,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-10",
+      "Artículo 10. Incentivos para facilitar la movilidad geo"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones para facilitar la movilidad g"
     ]
   ],
   "utilizandolas": [
@@ -16785,6 +16821,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-129",
       "Artículo 129. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "utilizarlas": [

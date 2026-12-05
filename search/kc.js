@@ -13,6 +13,18 @@ window.BOE_SEARCH_SHARDS["kc"] = {
       "title6",
       "art-25",
       "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "kconsumidores": [

@@ -709,6 +709,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "blanqueo": [
@@ -2162,6 +2174,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura de la sección primera y sus apar"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -4863,6 +4887,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ]
+  ],
+  "blecidas": [
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ]
 };

@@ -11645,6 +11645,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones relativas a la gestión del ISBN."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title4",
+      "art-16",
+      "Artículo 16. Rectificación de errores."
     ]
   ],
   "edulcorantes": [
@@ -12573,6 +12579,72 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del real decreto."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-2",
+      "Artículo 2. Efectos de la publicación."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-5",
+      "Artículo 5. Edición impresa."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura de la edición electrónica del di"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-9",
+      "Artículo 9. Sede electrónica."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de la edición electrónica."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a la edición electrónica."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-12",
+      "Artículo 12. Consulta de la edición electrónica del «Bo"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia a los ciudadanos."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-15",
+      "Artículo 15. Normas de referencia."
     ]
   ],
   "ediciones": [
@@ -12749,6 +12821,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-14",
       "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos generales de la convocatoria de"
     ]
   ],
   "edictal": [
@@ -14501,6 +14579,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-6",
       "Artículo 6. El director."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-15",
+      "Artículo 15. Normas de referencia."
     ]
   ],
   "editarse": [
@@ -15603,6 +15687,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
     ]
   ],
   "editada": [
@@ -15887,6 +15977,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "educacional": [
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
     ]
   ]
 };

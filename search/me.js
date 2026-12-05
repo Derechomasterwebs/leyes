@@ -4445,6 +4445,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares."
     ]
   ],
   "medio": [
@@ -22543,6 +22549,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
     ]
   ],
   "mejor": [
@@ -41409,6 +41421,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-13",
       "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión técnica de prevención y reparación"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-35",
+      "Artículo 35. Análisis de riesgos medioambientales secto"
     ]
   ],
   "memorias": [
@@ -59189,6 +59213,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-14",
+      "Artículo 14. Responsabilidades."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-16",
+      "Articulo 16. Prohibiciones, infracciones y sanciones."
     ]
   ],
   "meteorologica": [
@@ -60469,6 +60505,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-13",
+      "Artículo 13. Medición del contenido efectivo de los env"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-14",
+      "Artículo 14. Responsabilidades."
     ]
   ],
   "metodologias": [
@@ -63887,6 +63935,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "menoscabar": [
@@ -65935,6 +65989,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios y requisitos."
     ]
   ],
   "mediadores": [
@@ -67651,6 +67711,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Facultades del personal actuario."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "metro": [
@@ -73317,6 +73383,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mentalmente": [
@@ -77351,6 +77423,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-44",
       "Artículo 44. Casos en que las Juntas extraordinarias se"
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-4",
+      "Artículo 4. Entrega de la Orden de las Artes y las Letr"
     ]
   ],
   "merecer": [
@@ -79975,6 +80053,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad de la reparación."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-14",
+      "Artículo 14. Incumplimiento y reintegro."
     ]
   ],
   "medibles": [
@@ -81847,6 +81949,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-5",
+      "Artículo 5. Limitaciones de uso de plaguicidas."
     ]
   ],
   "mezclado": [
@@ -82253,6 +82367,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-12",
+      "Artículo 12. Actividades subvencionables."
     ]
   ],
   "medien": [
@@ -86819,6 +86939,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de generador de aerosol."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "megavatio": [
@@ -90123,6 +90249,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-16",
+      "Articulo 16. Prohibiciones, infracciones y sanciones."
     ]
   ],
   "metrologica": [
@@ -91241,6 +91373,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Instrucción del procedimiento y confidencia"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-17",
+      "Artículo 17. Significatividad del daño por referencia a"
     ]
   ],
   "mermen": [
@@ -94063,6 +94201,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos para la importación de piensos c"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-6",
+      "Artículo 6. Beneficiarios."
     ]
   ],
   "metabolica": [
@@ -94433,6 +94577,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Responsabilidad de los autores de las obra"
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión."
     ]
   ],
   "mediatico": [
@@ -96317,6 +96467,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas de ayuda e inicio de las actuaciones"
     ]
   ],
   "medevac": [

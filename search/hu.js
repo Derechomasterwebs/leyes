@@ -9933,6 +9933,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-8",
       "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-28",
+      "Artículo 28. Derecho de negociación y de acción colecti"
     ]
   ],
   "huespedes": [
@@ -12161,6 +12167,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza jurídica de los incentivos para"
     ]
   ],
   "humanidad": [
@@ -14417,6 +14429,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimiento de requisitos técnicos y d"
     ]
   ],
   "hungria": [
@@ -16121,6 +16139,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-12",
       "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humanisticas": [
@@ -16513,6 +16537,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Reducción de los tiempos de descanso."
+    ]
+  ],
+  "humanizado": [
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ]
 };

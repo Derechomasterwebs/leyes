@@ -4503,6 +4503,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-6",
       "Artículo 6. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
     ]
   ],
   "ignorancia": [

@@ -24349,6 +24349,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-5",
       "Artículo 5. Fases preliminares de actuación al tratamie"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "notaria": [
@@ -26547,6 +26553,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos exigidos a los tripulantes y per"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "noventa": [
@@ -27703,6 +27715,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-6",
+      "Artículo 6. Resplandor luminoso nocturno, luz intrusa o"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "noche": [
@@ -30702,6 +30738,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title2",
       "art-2",
       "Artículo 2. Identificación."
@@ -34995,6 +35037,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-13",
+      "Artículo 13. La Subdirección General de Políticas Activ"
     ]
   ],
   "nombraran": [
@@ -35303,6 +35357,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-5",
       "Artículo 5. Órganos de evaluación y sus funciones."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-47",
+      "Artículo 47. Nombramientos por parte del organismo naci"
     ]
   ],
   "nominativas": [
@@ -36363,6 +36423,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación de los resultados de la inspec"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "normativos": [
@@ -42225,6 +42291,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones de los ope"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-40",
+      "Artículo 40. Resolución de la admisión de inicio por pa"
     ]
   ],
   "normalizados": [
@@ -43731,6 +43803,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-16",
       "Artículo 16. Elección de cargos."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
     ]
   ],
   "notoriamente": [
@@ -44173,6 +44251,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-49",
+      "Artículo 49. Normas de funcionamiento."
     ]
   ],
   "novar": [
@@ -44555,6 +44639,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Dispensa de la obligación de consolidar por"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-42",
+      "Artículo 42. Reservas técnicas."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-4",
+      "Artículo 4. Comercialización y libre circulación de det"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-6",
+      "Artículo 6. Envases múltiples formados por dos o más en"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "notificados": [
@@ -45693,6 +45819,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-49",
+      "Artículo 49. Normas de funcionamiento."
     ]
   ],
   "norte": [
@@ -47207,6 +47339,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
     ]
   ],
   "noniesdecies": [
@@ -48195,6 +48333,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones del centinela."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "notorias": [
@@ -48319,6 +48463,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-314",
       "Artículo 314. La escritura de ejecución del aumento."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "notoria": [
@@ -49597,6 +49747,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16",
       "Artículo 16. El Consejo del Circo."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
     ]
   ],
   "noticias": [
@@ -50995,6 +51151,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-265",
       "Artículo 265. Competencia para el nombramiento de audit"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "nombrarlos": [
@@ -51561,6 +51723,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "notificandolo": [
@@ -53005,6 +53173,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad de la reparación."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "notifica": [
@@ -54755,6 +54935,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "notifico": [
@@ -55455,6 +55641,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-17",
+      "Artículo 17. Beneficiarios y requisitos."
     ]
   ],
   "nocivo": [
@@ -56389,6 +56587,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Tiempo de actividad y descanso de los contr"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "novatorios": [

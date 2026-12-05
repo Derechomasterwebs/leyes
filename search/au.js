@@ -21711,6 +21711,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "autonomicos": [
@@ -26993,6 +26999,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Restitución material."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "autos": [
@@ -32059,6 +32071,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "audiovisual": [
@@ -33437,6 +33455,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-15-bis",
       "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
     ]
   ],
   "aulas": [
@@ -37125,6 +37149,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-76",
       "Artículo 76. El Registro de Conductores e Infractores."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-28",
+      "Artículo 28. Control de la obligación de asegurarse."
     ]
   ],
   "automaticamente": [
@@ -48771,6 +48801,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-21",
       "Artículo 21. Permisos válidos para conducir en España."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "aumentos": [
@@ -50199,6 +50241,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de repetición del explotador respon"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
     ]
   ],
   "autores": [
@@ -53937,6 +53985,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "autoturismos": [
@@ -55361,6 +55415,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-36",
       "Artículo 36. Condiciones de uso y gestión."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-12",
+      "Articulo 12. Distribución del Fondo."
     ]
   ],
   "autorizo": [
@@ -58031,6 +58091,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "autorizan": [
@@ -61719,6 +61785,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-11",
+      "Artículo 11. Delegados de las asociaciones profesionale"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
     ]
   ],
   "automaticidad": [
@@ -63811,6 +63889,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-311",
       "Artículo 311. Aumento incompleto en las sociedades anón"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "autenticos": [
@@ -64201,6 +64285,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-54",
       "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "aularios": [
@@ -64711,6 +64801,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-14",
       "Artículo 14. Tutoría."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de actuación."
     ]
   ],
   "autoaprendizaje": [
@@ -65195,6 +65291,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-76",
       "Artículo 76. El Registro de Conductores e Infractores."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-23",
+      "Artículo 23. Fichero Informativo de Vehículos Asegurado"
     ]
   ],
   "autocontratacion": [
@@ -65673,6 +65775,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-25",
       "Artículo 25. Subdirección General de Movilidad Oficial."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
     ]
   ],
   "autoinmunes": [
@@ -66271,6 +66379,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-80",
       "Artículo 80. Registro de usos del dominio público marít"
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación y resolución."
     ]
   ],
   "autoliquidado": [
@@ -66337,6 +66451,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-129",
       "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "aumentado": [
@@ -68301,6 +68421,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autopromocionada": [
@@ -69979,6 +70105,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Legitimación, forma y lugares de presentaci"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-10",
+      "Artículo 10. Prescripciones generales sobre los represe"
     ]
   ],
   "automovilisticos": [

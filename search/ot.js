@@ -9845,6 +9845,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-30",
+      "Artículo 30. Justificación del cumplimiento."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-25",
+      "Artículo 25. Justificación del cumplimiento."
     ]
   ],
   "otorgaron": [
@@ -10741,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-52",
       "Artículo 52. Responsabilidad de los otorgantes."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
     ]
   ],
   "otorgaran": [
@@ -12609,6 +12627,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-11",
       "Artículo 11. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-28",
+      "Artículo 28. Acumulación y compatibilidad de las ayudas"
     ]
   ],
   "otan": [
@@ -13219,6 +13243,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-14",
       "Artículo 14. Distribución del caudal hereditario."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerario de inserción sociolaboral realiz"
     ]
   ],
   "otorgaren": [
@@ -13947,6 +13977,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-22",
       "Artículo 22. Objeto y requisitos."
+    ]
+  ],
+  "otonales": [
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ]
 };

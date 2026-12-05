@@ -1131,6 +1131,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fletes": [
@@ -4849,6 +4855,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "flagrante": [
@@ -6861,6 +6873,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-11",
       "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura de la responsabilidad civil media"
     ]
   ],
   "fletamento": [
@@ -10797,6 +10815,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fluidificantes": [
@@ -11050,6 +11074,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"

@@ -21053,6 +21053,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ingredientes y criterios de pureza."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
     ]
   ],
   "puro": [
@@ -21735,6 +21741,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-7",
       "Artículo 7. Ingresos derivados de la actividad."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "publicara": [
@@ -27705,6 +27717,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-29",
       "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-47",
+      "Artículo 47. Derecho a la tutela judicial efectiva y a "
     ]
   ],
   "publicitaria": [
@@ -28423,6 +28441,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-72",
       "Artículo 72. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "puntual": [
@@ -30375,6 +30399,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-6",
       "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento para presentar candidaturas."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-15",
+      "Artículo 15. Proclamación de candidaturas. Recursos."
     ]
   ],
   "publicaciones": [
@@ -31399,6 +31435,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación de las medidas de reparació"
     ]
   ],
   "publicarlos": [
@@ -37577,6 +37619,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "publicitarios": [
@@ -38077,6 +38125,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter de las distinciones."
+    ],
+    [
+      "BOE-A-2008-9291",
+      "title1",
+      "art-4",
+      "Artículo 4. Descuentos de oficinas de farmacia en medic"
     ]
   ],
   "publicitario": [
@@ -39617,6 +39671,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación e inversión de tendencias sig"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-9",
+      "Artículo 9. Los Grupos de trabajo."
     ]
   ],
   "punible": [
@@ -42973,6 +43033,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Mecanismo de cobertura de los comercializad"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "publiciten": [
@@ -44079,6 +44145,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-25",
+      "Artículo 25. Prelación de las ayudas."
     ]
   ],
   "pusiese": [
@@ -44607,6 +44679,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-31",
       "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pusieren": [
@@ -45413,6 +45491,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "publicitarlos": [
@@ -45895,6 +46003,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Patronato del Museo Naciona"
     ]
   ],
   "pulpi": [
@@ -46331,6 +46445,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-10",
       "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pupilar": [
@@ -46935,6 +47055,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
     ]
   ],
   "punitivas": [
@@ -47037,6 +47163,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones básicas."
+    ]
+  ],
+  "pupila": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

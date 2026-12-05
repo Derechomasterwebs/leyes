@@ -175,6 +175,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividades subvencionables."
     ]
   ],
   "ceuta": [
@@ -13003,6 +13015,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-28",
       "Artículo 28. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "cerdas": [
@@ -14965,6 +14983,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "censo": [
@@ -19657,6 +19681,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-43",
       "Artículo 43. Consecuencias de la falta de asistencia a "
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-5",
+      "Artículo 5. Cupos de potencia."
     ]
   ],
   "cedidas": [
@@ -29997,6 +30027,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
     ]
   ],
   "cerrado": [
@@ -45171,6 +45207,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-216",
       "Artículo 216. Administradores suplentes."
+    ],
+    [
+      "BOE-A-2008-5987",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos del coeficiente reductor."
     ]
   ],
   "cerramientos": [
@@ -45446,6 +45488,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -47045,6 +47093,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos de las aeronaves."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "cesionarios": [
@@ -50097,6 +50151,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-37",
       "Artículo 37. Juntas extraordinarias."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
     ]
   ],
   "censal": [
@@ -52227,6 +52293,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-25",
+      "Artículo 25. Constitución del Consejo."
     ]
   ],
   "cesaron": [
@@ -53141,6 +53213,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-11",
       "Artículo 11. Publicación y reclamaciones."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-6",
+      "Artículo 6. Exposición y rectificación del censo. Acces"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "centrarse": [
@@ -54499,6 +54583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de cesión al Fondo de Tituliz"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-28",
+      "Artículo 28. Control de la obligación de asegurarse."
     ]
   ],
   "cercanas": [
@@ -56205,6 +56295,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
     ]
   ],
   "cercarlo": [
@@ -57527,6 +57623,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "certificat": [
@@ -58721,6 +58823,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Incapacidad Permanente."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-19",
+      "Artículo 19. Criterios objetivos de otorgamiento de la "
     ]
   ],
   "cederlas": [
@@ -59893,6 +60001,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Segregación de Colegios territoriales."
+    ],
+    [
+      "BOE-A-2008-9291",
+      "title1",
+      "art-2",
+      "Articulo 2. Márgenes y deducciones correspondientes a l"
     ]
   ],
   "cerqueros": [
@@ -62181,6 +62295,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "censadas": [
@@ -62645,6 +62765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades subvencionables."
     ]
   ],
   "cenira": [
@@ -63219,6 +63345,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title21",
       "art-13-11",
       "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cercenadas": [
@@ -65407,6 +65539,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2008-15366",
+      "title1",
+      "art-6",
+      "Artículo 6. Departamento de Protocolo."
     ]
   ],
   "censuales": [
@@ -66947,6 +67085,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "centilitro": [
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
+    ]
+  ],
+  "centilitros": [
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ]
 };

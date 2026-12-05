@@ -666,5 +666,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
     ]
+  ],
+  "csd": [
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría."
+    ]
   ]
 };

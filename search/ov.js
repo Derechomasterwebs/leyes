@@ -1251,6 +1251,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ovejas": [
@@ -1383,6 +1389,20 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Real Decreto-ley 7/2008, d"
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización para el otorgamiento de avales"
+    ]
+  ],
+  "ovoproducto": [
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

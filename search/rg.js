@@ -232,5 +232,13 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "art-56",
       "Artículo 56. Retribución máxima."
     ]
+  ],
+  "rgsa": [
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
+    ]
   ]
 };

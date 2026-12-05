@@ -6047,6 +6047,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-24",
+      "Artículo 24. Derechos del niño."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-33",
+      "Artículo 33. Vida familiar y vida profesional."
     ]
   ],
   "nivelacion": [
@@ -7265,6 +7277,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-19",
       "Artículo 19. Cancelación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "nie": [
@@ -10407,6 +10425,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de las líneas eléctricas."
     ]
   ],
   "nitrico": [
@@ -10511,6 +10535,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-28",
       "Artículo 28. Publicidad de los peligros y ayudas a la n"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "nieblas": [
@@ -10595,6 +10625,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
     ]
   ],
   "nitrogenadas": [
@@ -10955,6 +10991,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de los proyectos."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de las líneas eléctricas."
     ]
   ],
   "nigra": [
@@ -11203,6 +11251,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-52-bis",
       "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ]
+  ],
+  "nidifiquen": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de las líneas eléctricas."
     ]
   ]
 };

@@ -8269,6 +8269,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Seguimiento de los proyectos de investigaci"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de actuación."
     ]
   ],
   "llevan": [
@@ -9099,6 +9105,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
     ]
   ],
   "llamamiento": [
@@ -12747,6 +12759,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-16",
       "Artículo 16. Solicitud de inicio."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-31",
+      "Artículo 31. Constitución y funcionamiento de una comis"
     ]
   ],
   "llevanza": [
@@ -14541,6 +14559,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 30/1992, de 26 de no"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-42",
+      "Artículo 42. Solicitud de constitución de la comisión c"
     ]
   ],
   "llevaron": [
@@ -16989,6 +17013,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Concurrencia de derechos."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-24",
+      "Artículo 24. Derechos del niño."
     ]
   ],
   "llamados": [
@@ -21617,6 +21647,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llapices": [

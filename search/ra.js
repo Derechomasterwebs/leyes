@@ -13009,6 +13009,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-13",
+      "Artículo 13. Objeto."
     ]
   ],
   "razonada": [
@@ -20143,6 +20149,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-7",
+      "Artículo 7. El Pleno."
     ]
   ],
   "racional": [
@@ -22197,6 +22221,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Movimiento."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
     ]
   ],
   "ratificadas": [
@@ -24971,6 +25007,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-48",
       "Artículo 48. Objeto, requisitos y dotación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-11",
+      "Artículo 11. Admisión de inicio."
     ]
   ],
   "racionalizar": [
@@ -25701,6 +25743,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura de la responsabilidad civil media"
+    ],
+    [
+      "BOE-A-2008-14805",
+      "title1",
+      "art-4",
+      "Artículo 4. Contabilidad separada para el ramo de vida "
     ]
   ],
   "radiologicas": [
@@ -27519,6 +27573,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "rapido": [
@@ -28193,6 +28253,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Intercambio de información con las comunida"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
     ]
   ],
   "racionales": [
@@ -32241,6 +32307,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud."
     ]
   ],
   "racionalmente": [
@@ -34605,6 +34677,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "radiaciones": [
@@ -36067,6 +36145,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rastreo": [
@@ -36215,6 +36299,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "railes": [
@@ -37605,6 +37695,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Acceso a las técnicas, tecnologías y proced"
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento de concesión directa y razone"
     ]
   ],
   "radioavisos": [
@@ -44931,6 +45027,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-29",
       "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación a las autoridades competentes "
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-8",
+      "Artículo 8. Coordinación."
     ]
   ],
   "radicalismo": [
@@ -46625,6 +46733,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ]
+  ],
+  "radianes": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "rapaces": [
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-4",
+      "Artículo 4. Actividades subvencionables."
+    ]
+  ],
+  "racionalicen": [
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-11",
+      "Artículo 11. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-12",
+      "Artículo 12. Actividades subvencionables."
     ]
   ]
 };

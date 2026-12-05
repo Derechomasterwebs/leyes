@@ -25113,6 +25113,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de las convalidaciones o exen"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
     ]
   ],
   "marcadas": [
@@ -38475,6 +38487,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación de los resultados de la inspec"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "marca": [
@@ -43485,6 +43503,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones de los ope"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
     ]
   ],
   "mantendran": [
@@ -44589,6 +44613,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "manifestar": [
@@ -48853,6 +48883,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
     ]
   ],
   "masteres": [
@@ -52081,6 +52117,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Fuentes de la relación laboral."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "marcados": [
@@ -55029,6 +55071,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-26",
       "Artículo 26. Tramitación de los partes técnicos."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-32",
+      "Artículo 32. Cumplimiento de la ejecución del proyecto "
     ]
   ],
   "manana": [
@@ -70833,6 +70881,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-16",
       "Artículo 16. Certificación de los datos inscritos en el"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-32",
+      "Artículo 32. Cumplimiento de la ejecución del proyecto "
     ]
   ],
   "mantienen": [
@@ -72447,6 +72501,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-15",
       "Artículo 15. Acceso a los ciclos formativos de Formació"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
     ]
   ],
   "mandatos": [
@@ -74113,6 +74179,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento administrativo de revisión de"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para acogerse a la medida."
     ]
   ],
   "mantenidos": [
@@ -77143,6 +77215,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación del Fondo para la Adquisición "
     ]
   ],
   "malversacion": [
@@ -78037,6 +78115,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-42",
+      "Artículo 42. Reservas técnicas."
     ]
   ],
   "magnitud": [
@@ -83865,6 +83949,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-18",
       "Artículo 18. De los interesados en las actuaciones de i"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "mantenido": [
@@ -88013,6 +88103,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-24",
+      "Artículo 24. Derechos del niño."
     ]
   ],
   "marginacion": [
@@ -89051,6 +89147,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado específico de los preparados de "
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
     ]
   ],
   "manipulados": [
@@ -92811,6 +92937,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "mancomunen": [
@@ -95173,6 +95305,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-3",
+      "Artículo 3. Ordenación del personal del Cuerpo de Ayuda"
     ]
   ],
   "masculinos": [
@@ -98083,6 +98221,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-210",
       "Artículo 210. Modos de organizar la administración."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "materializaciones": [
@@ -98637,6 +98787,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-3",
+      "Artículo 3. Matrículas que no corresponden o han dejado"
     ]
   ],
   "marquesinas": [
@@ -99421,6 +99577,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "manifestando": [
@@ -99905,6 +100073,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "malta": [
@@ -103551,6 +103725,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Formadores."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "maestros": [
@@ -105047,6 +105227,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "marquista": [
@@ -107691,6 +107877,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "manuscritos": [
@@ -109573,6 +109765,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-38",
       "Artículo 38. Organización de los actos."
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos en que procede la expedición."
     ]
   ],
   "maximice": [
@@ -114209,6 +114407,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y titularidad de los centros."
     ]
   ],
   "masia": [
@@ -114385,6 +114589,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-15",
       "Artículo 15. Justificación de la realización del proyec"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-10",
+      "Artículo 10. Modalidades en el control estadístico de l"
     ]
   ],
   "masculino": [
@@ -115757,6 +115967,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-42",
       "Artículo 42. Obligaciones de los responsables de las in"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "mangueras": [
@@ -119205,6 +119421,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Atención sanitaria en escenarios operativos"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "mapama": [
@@ -119881,6 +120103,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades subvencionables."
     ]
   ],
   "maderables": [
@@ -122271,6 +122499,40 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ]
+  ],
+  "map": [
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de recursos del Fondo."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-6",
+      "Artículo 6. Adjudicaciones de las obras."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-7",
+      "Artículo 7. Justificación y última remesa de fondos."
+    ]
+  ],
+  "maternizado": [
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ]
 };

@@ -36777,6 +36777,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las autoridades competentes"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "fijan": [
@@ -48705,6 +48711,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-173",
       "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-13",
+      "Artículo 13. Listas de candidatos."
     ]
   ],
   "firmado": [
@@ -57021,6 +57033,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-44",
       "Artículo 44. Suscripción y desembolso de acciones."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-40",
+      "Artículo 40. Resolución de la admisión de inicio por pa"
     ]
   ],
   "firmas": [
@@ -57815,6 +57833,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Inclusión de datos en el sistema."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento para presentar candidaturas."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
     ]
   ],
   "finaliza": [
@@ -58183,6 +58213,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Descanso adicional por efecto de las difere"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-39",
+      "Artículo 39. Continuidad de la cobertura de la garantía"
     ]
   ],
   "fijando": [
@@ -62175,6 +62211,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Partes técnicos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento para presentar candidaturas."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "fiscalizacion": [
@@ -63609,6 +63657,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-18",
       "Artículo 18. Tipos de gastos corrientes financiables."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-9",
+      "Articulo 9. Especialidades en la contratación a realiza"
     ]
   ],
   "financie": [
@@ -64705,6 +64765,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-33",
       "Artículo 33. Las Secciones."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho a la educación."
     ]
   ],
   "fiscalidad": [
@@ -65669,6 +65735,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Delegados de Prevención."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación del cumplimiento."
     ]
   ],
   "fiscalia": [
@@ -71781,6 +71859,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Duración del contrato."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "financiado": [
@@ -72515,6 +72599,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-7",
+      "Artículo 7. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-8",
+      "Artículo 8. Verificación de la aplicación de los recurs"
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación."
     ]
   ],
   "figurando": [
@@ -75553,6 +75655,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-175",
       "Artículo 175. Lugar de celebración."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "filial": [
@@ -78287,6 +78395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Reintegros."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-9",
+      "Artículo 9. La Subdirección General de Gestión Financie"
     ]
   ],
   "finca": [
@@ -80207,6 +80321,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "fiscalmente": [
@@ -84385,6 +84511,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento general."
     ]
   ],
   "ficticios": [
@@ -85863,6 +85995,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. Convenios de colaboración con Comunidades "
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
     ]
   ],
   "figueres": [
@@ -88269,6 +88407,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "fina": [
@@ -93381,6 +93525,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fideicomisaria": [
@@ -94237,6 +94387,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Importe financiable."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-4",
+      "Artículo 4. Importe financiable."
     ]
   ],
   "fieles": [

@@ -1803,6 +1803,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la integridad de la persona."
     ]
   ],
   "psicologos": [
@@ -2469,6 +2475,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-32",
+      "Artículo 32. Prohibición del trabajo infantil y protecc"
     ]
   ],
   "psiquicamente": [

@@ -13325,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras marcas."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-5",
+      "Artículo 5. Generadores aerosoles."
     ]
   ],
   "aeepp": [

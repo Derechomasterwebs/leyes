@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-16484 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-16484"] = {
+  "idBoe": "BOE-A-2008-16484",
+  "titulo": "Real Decreto-ley 6/2008, de 10 de octubre, por el que se crea el Fondo para la Adquisición de Activos Financieros.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20081010",
+  "fechaPublicacion": "20081014",
+  "fechaVigencia": "20081015",
+  "fechaActualizacionBoe": "20251219T114619Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2008/10/10/6",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Constitución y régimen jurídico del Fondo para la Adquisición de Activos Financieros.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-16484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Financiación del Fondo para la Adquisición de Activos Financieros.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-16484/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Órganos de gobierno.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-16484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Activos del Fondo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-16484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Control de la Intervención General de la Administración del Estado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-16484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Control parlamentario.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-16484/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

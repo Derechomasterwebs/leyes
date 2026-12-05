@@ -8983,6 +8983,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento de la responsabilidad antes "
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-24",
+      "Artículo 24. Primera remisión de datos y su actualizaci"
     ]
   ],
   "fraccionarse": [
@@ -9195,6 +9201,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de las obras y otras inversione"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
     ]
   ],
   "frecuentes": [
@@ -12167,6 +12185,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
     ]
   ],
   "frutas": [
@@ -14337,6 +14361,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-21",
       "Artículo 21. Relaciones internacionales."
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-11",
+      "Artículo 11. Libertad de expresión y de información."
     ]
   ],
   "fronterizo": [
@@ -16135,6 +16171,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-6",
       "Artículo 6. Supresión de la deducción por nacimiento o "
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción, resolución y pago."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los pagos fraccionados a c"
     ]
   ],
   "frustrado": [
@@ -16697,6 +16757,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazo para efectuar el pago fraccionado del"
     ]
   ],
   "franjas": [
@@ -18205,6 +18277,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-47",
       "Artículo 47. Ejecución de la sanción."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "fraccionamientos": [

@@ -6721,6 +6721,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-11",
       "Artículo 11. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad de la reparación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-29",
+      "Artículo 29. Generación de un estado de conservación su"
     ]
   ],
   "dato": [
@@ -15843,6 +15879,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del proyecto de reparación."
     ]
   ],
   "damasquinados": [

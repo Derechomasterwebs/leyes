@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-13",
       "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
     ]
   ],
   "rural": [

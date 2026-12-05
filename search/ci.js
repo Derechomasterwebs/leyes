@@ -4757,6 +4757,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13. Habilitación para la reinversión en activo"
+    ],
+    [
+      "BOE-A-2008-20149",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de crédito."
     ]
   ],
   "ciudadano": [
@@ -22325,6 +22331,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de los Académicos de Número."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-12",
+      "Artículo 12. Actividades subvencionables."
     ]
   ],
   "citara": [
@@ -24483,6 +24495,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-17",
       "Artículo 17. Secretaría."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría."
     ]
   ],
   "ciencia": [
@@ -27739,6 +27757,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "cigarritos": [
@@ -29585,6 +29609,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-12",
+      "Artículo 12. Libertad de reunión y de asociación."
     ]
   ],
   "civica": [
@@ -34255,6 +34285,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Participación y representación."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación a las autoridades competentes "
     ]
   ],
   "cinematograficas": [
@@ -35383,6 +35425,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-29",
       "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de emergencia para la alimentación ani"
     ]
   ],
   "cigarrillos": [
@@ -40323,6 +40377,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-58",
       "Artículo 58. Lugar de realización de las pruebas de con"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunstanciada": [
@@ -41025,6 +41085,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cifrada": [
@@ -41293,6 +41359,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "cinematografia": [
@@ -42197,6 +42269,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "circunscribiran": [
@@ -42933,6 +43011,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-7",
+      "Artículo 7. Depósito o precinto, público o domiciliario"
     ]
   ],
   "circenses": [
@@ -44691,6 +44775,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-45",
       "Artículo 45. Modificación de la Ley 44/2003, de 21 de n"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora."
     ]
   ],
   "cite": [
@@ -45041,6 +45131,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-28",
+      "Artículo 28. Acumulación y compatibilidad de las ayudas"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-23",
+      "Artículo 23. Acumulación y compatibilidad de las ayudas"
     ]
   ],
   "circula": [
@@ -46533,6 +46635,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "cin": [
@@ -47359,6 +47467,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "circunscrito": [
@@ -47415,6 +47529,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Contenido de los estatutos sociales de las"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "cil": [

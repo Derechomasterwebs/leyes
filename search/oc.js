@@ -3357,6 +3357,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros criterios para la determinación de l"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "octubre": [
@@ -4789,6 +4801,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Concurrencia de derechos."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas."
     ]
   ],
   "ocasion": [
@@ -6829,6 +6847,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría."
     ]
   ],
   "ocasione": [
@@ -7611,6 +7635,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos de inversión y actuaciones financ"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-8",
+      "Artículo 8. Plazo."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-26",
+      "Artículo 26 Plazo."
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación del Fondo para la Adquisición "
     ]
   ],
   "ocupabilidad": [
@@ -7751,6 +7793,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-16",
       "Artículo 16. Adaptación de la legislación de Seguridad "
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalización de prestaciones por desemple"
     ]
   ],
   "ocupacional": [
@@ -8101,6 +8149,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Formadores."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estadística e I"
     ]
   ],
   "ocupaciones": [
@@ -18537,6 +18591,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-8",
+      "Artículo 8. Plazo."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-26",
+      "Artículo 26 Plazo."
     ]
   ],
   "ocurridas": [
@@ -22613,6 +22679,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
     ]
   ],
   "ocultas": [
@@ -26009,6 +26081,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ayudas por daños personales, por daños mate"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "ocean": [
@@ -26731,6 +26809,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-86",
       "Artículo 86. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para acogerse a la medida."
     ]
   ],
   "octanaje": [
@@ -29019,6 +29103,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la evaluación de las apt"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-14",
+      "Artículo 14. Escala temporal del daño."
     ]
   ],
   "oct": [

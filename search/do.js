@@ -13915,6 +13915,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-9",
+      "Artículo 9. Sede electrónica."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de la edición electrónica."
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación del Fondo para la Adquisición "
     ]
   ],
   "dotaran": [
@@ -16113,6 +16131,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de posgrado y líneas de investig"
     ]
   ],
   "doctora": [
@@ -22025,6 +22049,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
     ]
   ],
   "domingo": [
@@ -22407,6 +22437,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-58",
       "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-7",
+      "Artículo 7. Depósito o precinto, público o domiciliario"
     ]
   ],
   "dotados": [
@@ -24117,6 +24153,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-107",
       "Artículo 107. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
     ]
   ],
   "dotada": [
@@ -27329,6 +27371,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-70",
       "Artículo 70. Financiación."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos rectores."
     ]
   ],
   "documentar": [
@@ -27865,6 +27913,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines del Museo Nacional de Arqueología Sub"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "domiciliado": [
@@ -28913,6 +28973,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-12",
       "Artículo 12. Creación del Registro."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "dolencia": [
@@ -34017,6 +34083,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-53",
       "Artículo 53. Suspensión de la incorporación de reservis"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title4",
+      "art-16",
+      "Artículo 16. Rectificación de errores."
     ]
   ],
   "dolosa": [
@@ -36643,6 +36715,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-41",
       "Artículo 41. Adquisición a título gratuito de bienes mu"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-11",
+      "Artículo 11. Donaciones."
     ]
   ],
   "domestica": [
@@ -39435,6 +39513,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2008-15366",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. El Consejo Superior de Deportes."
     ]
   ],
   "dominical": [
@@ -49813,6 +49897,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "dominancia": [
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ]
 };

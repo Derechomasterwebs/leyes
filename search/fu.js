@@ -2639,6 +2639,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "fuera": [
@@ -32053,6 +32071,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
     ]
   ],
   "fumando": [
@@ -33307,6 +33331,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-10",
       "Artículo 10. Acreditación de los centros de reconocimie"
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title3",
+      "art-9",
+      "Artículo 9. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-13",
+      "Artículo 13. Normas de funcionamiento."
     ]
   ],
   "fuesen": [
@@ -34409,6 +34451,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
     ]
   ],
   "funciona": [
@@ -35399,6 +35447,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho a contraer matrimonio y derecho a f"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-12",
+      "Artículo 12. Libertad de reunión y de asociación."
     ]
   ],
   "funcionaria": [
@@ -36241,6 +36301,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "funerario": [
@@ -42135,6 +42201,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "fundamentadas": [
@@ -44661,6 +44733,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitraje del Consejo Superior de Deportes."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-7",
+      "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "fungibles": [
@@ -46335,6 +46419,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
     ]
   ],
   "funerarios": [
@@ -46439,6 +46529,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
     ]
   ],
   "fuertes": [
@@ -48329,6 +48425,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-24",
       "Artículo 24. Transferencia de responsabilidad."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fuerte": [
@@ -50355,6 +50457,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-14",
       "Artículo 14. Gastos deducibles."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de los importes de la cobertura"
     ]
   ],
   "fumador": [
@@ -50611,6 +50719,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
       "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "fueseis": [
@@ -51003,6 +51117,28 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ]
+  ],
+  "fusible": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "fuste": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ]
 };

@@ -14151,6 +14151,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-11",
+      "Artículo 11. Cuantificación del daño."
     ]
   ],
   "evaluaciones": [
@@ -15679,6 +15685,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-31",
+      "Artículo 31. Constitución y funcionamiento de una comis"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "evaluada": [
@@ -16083,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evita": [
@@ -16201,6 +16231,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evaluen": [
@@ -17803,6 +17839,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Calificación de las lesiones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
     ]
   ],
   "evacuara": [
@@ -20021,6 +20063,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "evitarse": [
@@ -22121,6 +22175,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-6",
+      "Artículo 6. Recopilación de información."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-27",
+      "Artículo 27. Proyectos que deban ser sometidos a evalua"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
     ]
   ],
   "evacuen": [
@@ -25631,6 +25703,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-50",
       "Artículo 50. Transporte en la fábrica."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "evaporaciones": [

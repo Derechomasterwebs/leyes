@@ -725,6 +725,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-16",
       "Artículo 16. Desembolso de los fondos."
+    ],
+    [
+      "BOE-A-2008-20149",
+      "title1",
+      "art-4",
+      "Artículo 4. Crédito extraordinario."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-7",
+      "Artículo 7. Convenios con las entidades de crédito."
     ]
   ],
   "icom": [

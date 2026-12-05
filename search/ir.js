@@ -4889,6 +4889,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "irrevocable": [
@@ -7653,6 +7659,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-segundo-aprobacion-de-las-instrucciones-tecnicas-co",
       "Artículo segundo. Aprobación de las Instrucciones técni"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-4",
+      "Artículo 4. Modo de ejercer el sufragio activo."
     ]
   ],
   "irradiar": [

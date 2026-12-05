@@ -16779,6 +16779,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "planteadas": [
@@ -17609,6 +17615,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-52",
       "Artículo 52. Forma de realizar las pruebas de control d"
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de emergencia para la alimentación ani"
     ]
   ],
   "plurianuales": [
@@ -19439,6 +19463,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones de los ope"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora."
     ]
   ],
   "planteara": [
@@ -25051,6 +25081,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-11",
+      "Artículo 11. Libertad de expresión y de información."
     ]
   ],
   "plen": [
@@ -28269,6 +28305,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-111",
       "Artículo 111. Procedimiento abierto."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-11",
+      "Artículo 11. Admisión de inicio."
     ]
   ],
   "planos": [
@@ -31619,6 +31661,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-5",
+      "Artículo 5. Limitaciones de uso de plaguicidas."
     ]
   ],
   "plantacion": [
@@ -36495,6 +36543,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter de las distinciones."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-3",
+      "Artículo 3. Matrículas que no corresponden o han dejado"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-14",
+      "Artículo 14. Acreditación del seguro obligatorio."
     ]
   ],
   "pleito": [
@@ -39291,6 +39351,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-7",
+      "Artículo 7. Comunicación al Ministerio de Agricultura, "
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
     ]
   ],
   "plasmara": [
@@ -40323,6 +40425,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-48",
       "Artículo 48. Situaciones de pluriactividad."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "platano": [
@@ -42947,6 +43055,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones para las aplicaciones aéreas d"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-7",
+      "Artículo 7. Comunicación al Ministerio de Agricultura, "
     ]
   ],
   "plasmen": [
@@ -43315,6 +43435,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "planear": [
@@ -43747,6 +43873,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-18",
       "Artículo 18. Expedición de certificados de inscripción "
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plurianualmente": [
@@ -44917,6 +45049,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-56",
       "Artículo 56. El Pleno de Consejeros. Competencias y com"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-15",
+      "Artículo 15. Coordinadores Territoriales."
     ]
   ],
   "plantara": [

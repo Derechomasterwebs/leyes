@@ -5125,6 +5125,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "erratica": [
@@ -5241,6 +5247,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "eresma": [
@@ -5445,6 +5457,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-427",
       "Artículo 427. Subsanación de errores en la publicación."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title4",
+      "art-16",
+      "Artículo 16. Rectificación de errores."
     ]
   ],
   "errp": [

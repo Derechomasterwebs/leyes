@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title2",
       "art-4",
       "Artículo 4. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title4",
+      "art-14",
+      "Articulo 14. Concesión de créditos extraordinarios."
     ]
   ]
 };

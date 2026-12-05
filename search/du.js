@@ -2983,6 +2983,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-17",
       "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación de los recursos naturales y"
     ]
   ],
   "duplicidades": [
@@ -4581,6 +4587,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-85",
       "Artículo 85. Responsabilidad en la transmisión de accio"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-17",
+      "Artículo 17. Disposiciones generales sobre la campaña e"
     ]
   ],
   "duradero": [
@@ -6375,6 +6387,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-30-2007-de-30-de-oct",
       "Artículo tercero. Modificación de la Ley 30/2007, de 30"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora."
     ]
   ],
   "duren": [
@@ -6509,6 +6527,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-7",
+      "Artículo 7. Administración electoral. Funciones de la J"
     ]
   ],
   "dueno": [
@@ -9203,6 +9227,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title15",
       "art-529-bis",
       "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "duplicadas": [
@@ -13049,6 +13079,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ]
+  ],
+  "duzca": [
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ]
 };

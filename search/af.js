@@ -16173,6 +16173,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización del servicio penitenciario."
     ]
   ],
   "afiliados": [
@@ -16811,6 +16817,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-13",
+      "Artículo 13. Listas de candidatos."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "afectarles": [
@@ -19771,6 +19789,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "afirmada": [
@@ -20401,6 +20425,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa formativo específico para favorece"
     ]
   ],
   "afirmativos": [
@@ -21221,6 +21251,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-7",
+      "Artículo 7. El Pleno."
     ]
   ],
   "aficion": [
@@ -21321,6 +21357,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-39",
       "Artículo 39. Composición."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-12",
+      "Artículo 12. Libertad de reunión y de asociación."
     ]
   ],
   "afrontarse": [
@@ -25311,6 +25353,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Información que se publicará a través de la"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "afiliar": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-11108 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-11108"] = {
+  "idBoe": "BOE-A-2008-11108",
+  "titulo": "Real Decreto 989/2008, de 13 de junio, por el que se regula la contratación excepcional de profesores colaboradores.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20080613",
+  "fechaPublicacion": "20080701",
+  "fechaVigencia": "20080702",
+  "fechaActualizacionBoe": "20251219T114547Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2008/06/13/989",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11108/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Contratación de Profesoras y Profesores Colaboradores.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11108/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Condiciones para la contratación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11108/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Régimen de las convocatorias.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11108/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Requisitos de las candidatas y candidatos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11108/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Plazos para la contratación de profesorado colaborador.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11108/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

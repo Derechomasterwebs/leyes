@@ -2827,6 +2827,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "facilitando": [
@@ -8601,6 +8607,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-9",
       "Artículo 9. Facultades del personal actuario."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "facultada": [
@@ -28325,6 +28337,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "facilitado": [
@@ -31917,6 +31935,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. Bajas."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title1",
+      "art-2",
+      "Artículo 2. Representación por Escalas."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho de sufragio activo y pasivo."
     ]
   ],
   "facultadas": [
@@ -34373,6 +34403,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Duplicados."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-3",
+      "Artículo 3. Matrículas que no corresponden o han dejado"
     ]
   ],
   "falseados": [
@@ -43065,6 +43101,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-24",
+      "Artículo 24. Primera remisión de datos y su actualizaci"
     ]
   ],
   "favoritismo": [
@@ -48857,6 +48899,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "factoring": [
@@ -50143,6 +50191,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "fachada": [
@@ -59603,6 +59669,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los solicitantes y benefici"
     ]
   ],
   "facilitador": [
@@ -60361,6 +60433,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "facilitarlo": [
@@ -63899,6 +63977,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-50",
       "Artículo 50. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Avales para garantizar valores de renta fij"
     ]
   ],
   "falso": [
@@ -70961,6 +71045,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-12",
       "Artículo 12. Características y organización de las prue"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "factibilidad": [
@@ -71701,6 +71791,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-49",
+      "Artículo 49. Normas de funcionamiento."
     ]
   ],
   "factica": [
@@ -73029,6 +73125,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones de los ope"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "favorecieren": [

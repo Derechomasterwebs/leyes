@@ -93,6 +93,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas de protección."
     ]
   ],
   "zec": [

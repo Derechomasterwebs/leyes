@@ -435,6 +435,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites de cobertura de la responsabilidad "
     ]
   ],
   "girar": [
@@ -1645,6 +1651,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-31",
       "Artículo 31. El permiso internacional para conducir."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho de asilo."
     ]
   ],
   "ginecologicas": [

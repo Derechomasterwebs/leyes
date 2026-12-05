@@ -15175,6 +15175,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-88",
       "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "tipicidad": [
@@ -16115,6 +16121,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tiendan": [
@@ -16871,6 +16883,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-65",
       "Artículo 65. Requisitos para acceder a la financiación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-35",
+      "Artículo 35. Análisis de riesgos medioambientales secto"
     ]
   ],
   "tipologia": [
@@ -17835,6 +17853,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la media del contenido efectivo"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
     ]
   ],
   "titulizaciones": [
@@ -19397,6 +19427,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-4",
+      "Artículo 4. Activos del Fondo."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Avales para garantizar valores de renta fij"
     ]
   ],
   "timbrados": [
@@ -22741,6 +22783,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-22",
       "Artículo 22. Capacitación del personal que opera las in"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-17",
+      "Artículo 17. Beneficiarios y requisitos."
     ]
   ],
   "ticket": [
@@ -23769,6 +23835,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "titanio": [
@@ -24365,6 +24437,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-50",
       "Artículo 50. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Avales para garantizar valores de renta fij"
     ]
   ],
   "tintes": [
@@ -24999,6 +25077,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title32",
       "art-702",
       "Artículo 702."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-8",
+      "Artículo 8. Cancelación de la inscripción en el Registr"
     ]
   ],
   "tinentes": [

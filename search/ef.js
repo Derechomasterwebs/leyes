@@ -23531,6 +23531,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-7",
       "Artículo 7. Los facultativos."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "eficientes": [
@@ -24597,6 +24603,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-9",
+      "Artículo 9. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
     ]
   ],
   "efectuarlas": [
@@ -24799,6 +24823,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "efectuo": [
@@ -25624,6 +25660,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"

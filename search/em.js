@@ -8265,6 +8265,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-16",
       "Artículo 16. Certificación de los datos inscritos en el"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-39",
+      "Artículo 39. Continuidad de la cobertura de la garantía"
     ]
   ],
   "emitir": [
@@ -10755,6 +10761,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-4",
       "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia y Vicepresidencia."
     ]
   ],
   "emergencias": [
@@ -17397,6 +17409,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-43",
       "Artículo 43. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empleados": [
@@ -20881,6 +20899,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-88",
       "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-28",
+      "Artículo 28. Derecho de negociación y de acción colecti"
     ]
   ],
   "empleabilidad": [
@@ -22295,6 +22319,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title4",
+      "art-14",
+      "Artículo 14. Convalidaciones y exenciones."
     ]
   ],
   "emprendedoras": [
@@ -23693,6 +23723,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Bonificación en la cotización empresarial a"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Programa de fomento del em"
     ]
   ],
   "empresarios": [
@@ -26295,6 +26331,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "empleadas": [
@@ -32945,6 +32987,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Artículo 47. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
     ]
   ],
   "empleando": [
@@ -33595,6 +33643,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios de las ayudas y requisitos."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-14",
+      "Artículo 14. Responsabilidades."
     ]
   ],
   "emitio": [
@@ -37027,6 +37081,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
     ]
   ],
   "embriaguez": [
@@ -39899,6 +39965,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-30",
       "Artículo 30. Guardia de honor."
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos en que procede la expedición."
     ]
   ],
   "embarcados": [
@@ -43788,6 +43860,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -53849,6 +53927,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-40",
       "Artículo 40. Subsanación en las actas y dictámenes con "
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-3",
+      "Artículo 3. Cumplimiento de los compromisos asumidos po"
     ]
   ],
   "emitiendose": [
@@ -55049,6 +55133,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "emancipadas": [
@@ -58729,6 +58819,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "embotelladas": [
@@ -60867,6 +60963,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-18",
       "Artículo 18. Comunicaciones."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "empezaran": [
@@ -61365,6 +61473,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
     ]
   ],
   "ema": [
@@ -61637,6 +61751,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2008-15366",
+      "title1",
+      "art-9",
+      "Artículo 9. Alto Representante para la Presidencia Espa"
+    ],
+    [
+      "BOE-A-2008-6997",
+      "title1",
+      "art-4",
+      "Artículo 4. Alto Representante para la Presidencia Espa"
     ]
   ],
   "empatia": [
@@ -61795,6 +61921,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-358",
       "Artículo 358. Concepto."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
     ]
   ],
   "empresariado": [
@@ -64159,6 +64291,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. Información y cooperación de los fabricant"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
     ]
   ],
   "embriotoxicidad": [
@@ -64767,6 +64905,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección Adjunta del Gabinete del Presiden"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empapados": [
@@ -64808,6 +64952,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16386",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -64998,6 +65148,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -65301,6 +65457,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-19",
+      "Artículo 19. Criterios objetivos de otorgamiento de la "
     ]
   ],
   "emir": [
@@ -65879,6 +66041,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-108",
       "Artículo 108. Subasta con proposición económica en sobr"
+    ]
+  ],
+  "emin": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-72",
       "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "ferroviarias": [
@@ -6331,6 +6337,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "fenomenos": [
@@ -11989,6 +12013,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fedatarios": [
@@ -14421,6 +14451,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-3",
+      "Artículo 3. Ordenación del personal del Cuerpo de Ayuda"
     ]
   ],
   "fedatario": [
@@ -14741,6 +14777,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-26",
       "Artículo 26. Secretaría."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
     ]
   ],
   "federal": [
@@ -15409,6 +15451,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fermentada": [
@@ -17985,6 +18033,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ferreas": [
@@ -20525,6 +20579,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-9",
       "Artículo 9. Autorización de nuevas explotaciones, ampli"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
     ]
   ],
   "feaga": [
@@ -20933,6 +20999,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-20",
       "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "fein": [
@@ -21105,6 +21177,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "ferreteria": [
@@ -23507,6 +23585,26 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocales."
+    ]
+  ],
+  "fermentaciones": [
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ]
 };

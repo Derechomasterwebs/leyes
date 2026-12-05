@@ -1097,6 +1097,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "ambiente": [
@@ -8165,6 +8177,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-26",
       "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "ambientales": [
@@ -10775,6 +10793,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-30",
       "Artículo 30. Forma, contenido y fecha de celebración de"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ampliar": [
@@ -13031,6 +13055,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-11",
       "Artículo 11. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-10",
+      "Artículo 10. Reclamaciones de indemnización de daños de"
     ]
   ],
   "ampliaciones": [
@@ -14355,6 +14385,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-54",
       "Artículo 54. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "amarillo": [
@@ -15663,6 +15705,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-42",
       "Artículo 42. Préstamos convenidos a los adquirentes."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-12",
+      "Artículo 12. Desarrollo de las actuaciones."
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazo de validez."
     ]
   ],
   "amortizacion": [
@@ -19809,6 +19863,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-27",
       "Artículo 27. La zona de obtención de datos «ante mortem"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
     ]
   ],
   "amparandose": [
@@ -20677,6 +20737,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-17",
       "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "amplie": [
@@ -21901,6 +21973,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-29",
       "Artículo 29. Inicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-19",
+      "Artículo 19. Concurrencia de daños y causantes."
     ]
   ],
   "amparara": [
@@ -23049,6 +23127,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-60",
       "Artículo 60. Financiación de la rehabilitación de edifi"
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación del Fondo para la Adquisición "
     ]
   ],
   "amenazados": [
@@ -23841,6 +23925,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del real decreto."
     ]
   ],
   "amparen": [
@@ -26145,6 +26235,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-procedimientos-a",
+      "Artículo único. Aprobación del Reglamento de procedimie"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-2",
+      "Artículo 2. Autoridad competente."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-5",
+      "Artículo 5. Relación entre los distintos procedimientos"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
     ]
   ],
   "amistoso": [
@@ -26231,6 +26351,102 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-287",
       "Artículo 287. Concepto."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de comunicar la admisión de inic"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-5",
+      "Artículo 5. Relación entre los distintos procedimientos"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-11",
+      "Artículo 11. Admisión de inicio."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-12",
+      "Artículo 12. Desarrollo de las actuaciones."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-14",
+      "Artículo 14. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejecución del acuerdo."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación de la fecha de inicio del cóm"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-23",
+      "Artículo 23. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-28",
+      "Artículo 28. Admisión de inicio."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-40",
+      "Artículo 40. Resolución de la admisión de inicio por pa"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-52",
+      "Artículo 52. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-53",
+      "Artículo 53. Desistimiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-54",
+      "Artículo 54. Acuerdo entre las autoridades competentes."
     ]
   ],
   "ambulantes": [
@@ -28005,6 +28221,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-4",
+      "Artículo 4. Zonas de protección."
     ]
   ],
   "america": [
@@ -28483,6 +28711,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-54",
+      "Artículo 54. Prohibición del abuso de derecho."
     ]
   ],
   "amistosas": [
@@ -29645,6 +29879,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-27",
+      "Artículo 27. Solicitud."
     ]
   ],
   "amigable": [
@@ -30339,6 +30579,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones."
     ]
   ],
   "amplificacion": [
@@ -30949,6 +31195,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Entorno, instalaciones y condiciones para "
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
     ]
   ],
   "amenacen": [
@@ -31473,6 +31725,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
     ]
   ],
   "amarradas": [
@@ -32165,6 +32423,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-27",
+      "Artículo 27. Consulta del fichero."
     ]
   ],
   "amputaciones": [
@@ -32573,6 +32837,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ]
+  ],
+  "amamantar": [
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
     ]
   ]
 };

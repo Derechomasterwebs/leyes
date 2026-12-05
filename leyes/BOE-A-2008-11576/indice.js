@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-11576 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-11576"] = {
+  "idBoe": "BOE-A-2008-11576",
+  "titulo": "Real Decreto 1123/2008, de 4 de julio, sobre pasaportes diplomáticos.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20080704",
+  "fechaPublicacion": "20080709",
+  "fechaVigencia": "20080710",
+  "fechaActualizacionBoe": "20251219T114550Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2008/07/04/1123",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Pasaporte diplomático.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11576/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Competencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11576/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Supuestos en que procede la expedición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11576/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Pareja de hecho. Concepto. Acreditación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11576/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Plazo de validez.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11576/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Devolución de pasaportes.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11576/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

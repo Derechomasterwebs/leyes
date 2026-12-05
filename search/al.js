@@ -13025,6 +13025,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Contratos para la formación y el aprendizaj"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
     ]
   ],
   "alcanzar": [
@@ -14915,6 +14921,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-11",
+      "Artículo 11. Donaciones."
     ]
   ],
   "albaranes": [
@@ -25335,6 +25347,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones y niveles de cualificación"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alternativos": [
@@ -26977,6 +26995,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-28",
       "Artículo 28. Obligaciones de los Servicios y Unidades T"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-14",
+      "Artículo 14. Responsabilidades."
     ]
   ],
   "alegada": [
@@ -28219,6 +28243,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-50",
       "Artículo 50. Derechos de terceros."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-52",
+      "Artículo 52. Alcance e interpretación de los derechos y"
     ]
   ],
   "alegacion": [
@@ -31169,6 +31199,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-18",
       "Artículo 18. Constitución de los órganos."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-54",
+      "Artículo 54. Acuerdo entre las autoridades competentes."
     ]
   ],
   "alterara": [
@@ -32705,6 +32741,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-3",
+      "Artículo 3. Matrículas que no corresponden o han dejado"
     ]
   ],
   "alzada": [
@@ -43401,6 +43443,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "altera": [
@@ -43945,6 +43993,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "alentara": [
@@ -47585,6 +47639,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-5",
+      "Artículo 5. Cupos de potencia."
     ]
   ],
   "alzado": [
@@ -49265,6 +49325,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-27",
       "Artículo 27. Participación de socios externos."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alimentario": [
@@ -52041,6 +52107,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-17",
+      "Artículo 17. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-6",
+      "Artículo 6. Modalidades de ayuda."
     ]
   ],
   "alojamiento": [
@@ -53453,6 +53531,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-40",
       "Artículo 40. Modificación del Texto Refundido de Tasas "
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "alcohol": [
@@ -56739,6 +56823,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión consultiva."
     ]
   ],
   "aliviar": [
@@ -61451,6 +61547,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-36",
       "Artículo 36. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del proyecto de reparación."
     ]
   ],
   "alegando": [
@@ -64735,6 +64837,84 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-y-sus-instrucciones",
+      "Artículo único. Aprobación del Reglamento y sus instruc"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-4",
+      "Artículo 4. Eficiencia energética."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-5",
+      "Artículo 5. Calificación energética de las instalacione"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-6",
+      "Artículo 6. Resplandor luminoso nocturno, luz intrusa o"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de iluminación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-9",
+      "Artículo 9. Documentación de las instalaciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-10",
+      "Artículo 10. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "alcantarillado": [
@@ -65073,6 +65253,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "alzar": [
@@ -72103,6 +72289,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-109",
       "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "alquitran": [
@@ -73213,6 +73417,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
     ]
   ],
   "alineacion": [
@@ -73299,6 +73515,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "aledanos": [
@@ -74349,6 +74577,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la media del contenido efectivo"
     ]
   ],
   "alineamiento": [
@@ -76339,6 +76573,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-25",
       "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-8",
+      "Artículo 8. Estructura de la sección segunda."
     ]
   ],
   "albacea": [
@@ -80387,6 +80627,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "alternar": [
@@ -84753,6 +85005,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "alternarse": [
@@ -84971,6 +85229,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Control oficial, coordinación y régimen san"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "almidones": [
@@ -85205,6 +85469,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejecución del acuerdo."
     ]
   ],
   "aliviaderos": [
@@ -89703,6 +89973,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ]
+  ],
+  "alargadera": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
+    ]
+  ],
+  "alargaderas": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
+    ]
+  ],
+  "alternadamente": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ]
 };

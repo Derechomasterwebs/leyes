@@ -14785,6 +14785,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Intercambio de información con las comunida"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-10",
+      "Artículo 10. Potencia de los proyectos."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-24",
+      "Artículo 24. Primera remisión de datos y su actualizaci"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "sustituido": [
@@ -21884,6 +21902,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2009-19149",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -29231,6 +29255,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines del Museo Nacional de Arqueología Sub"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato. Composición."
     ]
   ],
   "suma": [
@@ -31313,6 +31355,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-13",
       "Artículo 13. Cuenta general del abintestato."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-7",
+      "Artículo 7. Justificación y última remesa de fondos."
     ]
   ],
   "suspension": [
@@ -34777,6 +34825,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14805",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación supletoria."
     ]
   ],
   "subasta": [
@@ -36389,6 +36443,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "suministrada": [
@@ -43925,6 +43985,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
     ]
   ],
   "subditos": [
@@ -46583,6 +46649,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento administrativo de determinaci"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title6",
+      "art-41",
+      "Artículo 41. Derecho a una buena administración."
     ]
   ],
   "subsanar": [
@@ -49837,6 +49909,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-6",
+      "Artículo 6. Modalidades de ayuda."
     ]
   ],
   "suscripcion": [
@@ -51197,6 +51275,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-9",
+      "Artículo 9. Distribución territorial de las ayudas."
     ]
   ],
   "sufrido": [
@@ -54397,6 +54481,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "suplementario": [
@@ -65263,6 +65353,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "suspender": [
@@ -66713,6 +66809,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Validez del permiso de conducción en Españ"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "subjetivas": [
@@ -66883,6 +66985,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación de las condiciones subjetivas."
     ]
   ],
   "superarse": [
@@ -67665,6 +67773,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-56",
       "Artículo 56. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-11",
+      "Artículo 11. Delegados de las asociaciones profesionale"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-24",
+      "Artículo 24. Cuantía de las ayudas."
     ]
   ],
   "suplemento": [
@@ -69136,6 +69256,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de las medidas financieras."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -70943,6 +71075,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación de las medidas adoptadas en el"
     ]
   ],
   "subsanada": [
@@ -77949,6 +78087,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-39",
+      "Artículo 39. Continuidad de la cobertura de la garantía"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-8",
+      "Artículo 8. La Subdirección General de Relaciones Insti"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-9",
+      "Artículo 9. La Subdirección General de Gestión Financie"
     ]
   ],
   "suscribirse": [
@@ -81415,6 +81571,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato. Composición."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Patronato del Museo Naciona"
     ]
   ],
   "subrogara": [
@@ -82313,6 +82481,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-6",
+      "Artículo 6. Devolución de pasaportes."
     ]
   ],
   "sustenta": [
@@ -82989,6 +83169,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-308",
       "Artículo 308. Exclusión del derecho de preferencia."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-31",
+      "Artículo 31. Constitución y funcionamiento de una comis"
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y titularidad de los centros."
     ]
   ],
   "sucesivamente": [
@@ -85533,6 +85725,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-55",
+      "Artículo 55. Publicación del acuerdo."
     ]
   ],
   "sustituible": [
@@ -87919,6 +88117,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. De los interesados en las actuaciones de i"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-9",
+      "Articulo 9. Especialidades en la contratación a realiza"
     ]
   ],
   "subcontraten": [
@@ -88247,6 +88451,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-17",
       "Artículo 17. Especialidades en la contratación a realiz"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-9",
+      "Articulo 9. Especialidades en la contratación a realiza"
     ]
   ],
   "subrogado": [
@@ -89915,6 +90125,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-104",
       "Artículo 104. Libro registro de socios."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "subsistira": [
@@ -98081,6 +98297,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y acreditación de los ingreso"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantía máxima de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantía máxima de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuantía máxima de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-18",
+      "Artículo 18. Cuantía máxima de las ayudas."
     ]
   ],
   "suspendida": [
@@ -105409,6 +105649,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia y Vicepresidencia."
     ]
   ],
   "sufran": [
@@ -109607,6 +109853,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos en que procede la expedición."
     ]
   ],
   "subsecretario": [
@@ -110667,6 +110919,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-17-bis",
       "Artículo 17 bis. Régimen de los subdirectores y directo"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-6",
+      "Artículo 6. La Dirección General."
     ]
   ],
   "subdirector": [
@@ -114237,6 +114495,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estadística e I"
     ]
   ],
   "susciten": [
@@ -117035,6 +117299,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de recursos del Fondo."
     ]
   ],
   "supervisaran": [
@@ -122029,6 +122299,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarias del Programa."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "suscribirla": [
@@ -126333,6 +126621,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
     ]
   ],
   "subsiguientes": [
@@ -126715,6 +127009,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-15",
       "Artículo 15. Disposiciones generales sobre la campaña e"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-17",
+      "Artículo 17. Disposiciones generales sobre la campaña e"
     ]
   ],
   "suprema": [
@@ -130917,6 +131217,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-43",
       "Artículo 43. Subsidiación de préstamos convenidos a los"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-5",
+      "Artículo 5. Limitaciones de uso de plaguicidas."
     ]
   ],
   "sustitutos": [
@@ -131815,6 +132127,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
     ]
   ],
   "supraterritorial": [
@@ -132235,6 +132553,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificación del Reglamento para el desarr"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "suplementarios": [
@@ -132393,6 +132717,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas."
     ]
   ],
   "sucesivo": [
@@ -135483,6 +135813,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "subplan": [
@@ -136121,6 +136475,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-10",
       "Artículo 10. Traslado de cadáveres y restos humanos al "
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
     ]
   ],
   "supraempresarial": [
@@ -141345,6 +141705,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-114",
       "Artículo 114. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
     ]
   ],
   "sustitutorios": [
@@ -141675,6 +142041,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantía máxima de las ayudas."
     ]
   ],
   "superavit": [
@@ -144117,6 +144495,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-65",
       "Artículo 65. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2008-14805",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y obligatoriedad del Plan."
     ]
   ],
   "supeditado": [
@@ -152045,6 +152429,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2008-14805",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y obligatoriedad del Plan."
     ]
   ],
   "subcontratadas": [
@@ -153005,6 +153395,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-50",
+      "Artículo 50. Costes del procedimiento."
     ]
   ],
   "suscripciones": [
@@ -154905,6 +155301,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-373",
       "Artículo 373. Intervención del Gobierno en las sociedad"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "sustraer": [
@@ -158121,6 +158523,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento para presentar candidaturas."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura de la responsabilidad civil media"
     ]
   ],
   "subsanables": [
@@ -158809,6 +159223,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-21",
       "Artículo 21. Conservación de los números telefónicos po"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-19",
+      "Artículo 19. Recursos económicos del Servicio Público d"
     ]
   ],
   "sucedan": [
@@ -159537,6 +159963,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-4",
+      "Artículo 4. Registro de preasignación de retribución."
     ]
   ],
   "suministradores": [
@@ -160903,6 +161335,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
       "Artículo noveno. Bonificación en el Impuesto sobre las "
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-19",
+      "Artículo 19. Concurrencia de daños y causantes."
     ]
   ],
   "sucesores": [
@@ -161891,6 +162329,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-106-quater",
       "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "suministrador": [
@@ -163533,6 +163977,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-74",
       "Artículo 74. Formación impartida por las Escuelas ofici"
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-6",
+      "Artículo 6. Modalidades de ayuda."
     ]
   ],
   "sufrira": [
@@ -164989,6 +165439,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-40",
       "Artículo 40. Subsanación en las actas y dictámenes con "
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de evaluación de laboratorios"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de alerta rápida para los piensos."
     ]
   ],
   "subhipotecados": [
@@ -165053,6 +165515,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "subsistentes": [
@@ -167569,6 +168037,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Imaginaria."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-11",
+      "Artículo 11. Incentivos para compensar diferencias sala"
     ]
   ],
   "suscriptores": [
@@ -168967,6 +169441,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "subjetivos": [
@@ -175215,6 +175695,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-198",
       "Artículo 198. Sanciones."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora."
     ]
   ],
   "subsumibles": [
@@ -175551,6 +176037,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2008-15278",
+      "title1",
+      "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
+      "Artículo único. Establecimiento de una modalidad de pag"
     ]
   ],
   "sumados": [
@@ -180295,6 +180787,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-7",
+      "Artículo 7. Administración electoral. Funciones de la J"
     ]
   ],
   "suscribiran": [
@@ -181369,6 +181873,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-23",
       "Artículo 23. Cancelación de las inscripciones de rebeld"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-11",
+      "Artículo 11. Admisión de inicio."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-63",
+      "Artículo 63. Efectos de la concesión o de la denegación"
     ]
   ],
   "sustituyendose": [
@@ -181723,6 +182239,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-40",
       "Artículo 40. Subsanación en las actas y dictámenes con "
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de evaluación de laboratorios"
     ]
   ],
   "sustanciar": [
@@ -183371,6 +183893,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-8",
       "Artículo 8. Ampliación transitoria de las subvenciones "
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
     ]
   ],
   "suprimidos": [
@@ -184235,6 +184769,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de acceso a los servicios de i"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
     ]
   ],
   "suprima": [
@@ -184683,6 +185223,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración del régimen de protección de las v"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
     ]
   ],
   "sustitutoria": [
@@ -186613,6 +187159,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción, resolución y pago."
     ]
   ],
   "subsistiran": [
@@ -189703,6 +190255,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado específico de los preparados de "
     ]
   ],
   "sumideros": [
@@ -190521,6 +191079,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-37",
       "Artículo 37. Centro de Integración de Datos."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-39",
+      "Artículo 39. Continuidad de la cobertura de la garantía"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-1",
+      "Artículo 1. Cobertura de la responsabilidad civil nacid"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "suyas": [
@@ -190945,6 +191527,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-11",
       "Artículo 11. Supervisión y coordinación de los Comités "
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-10",
+      "Artículo 10. Beneficiarios de las ayudas."
     ]
   ],
   "subgobernador": [
@@ -193257,6 +193845,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "subida": [
@@ -195515,6 +196109,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa formativo específico para favorece"
     ]
   ],
   "suministrando": [
@@ -197481,6 +198081,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-19",
       "Artículo 19. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-39",
+      "Artículo 39. Continuidad de la cobertura de la garantía"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-19",
+      "Artículo 19. Voto por correspondencia."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
     ]
   ],
   "subrogasen": [
@@ -197821,6 +198439,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "superviviente": [
@@ -199813,6 +200437,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title4",
+      "art-14",
+      "Articulo 14. Concesión de créditos extraordinarios."
     ]
   ],
   "subordinara": [
@@ -200371,6 +201001,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-14",
       "Artículo 14. Trámite de audiencia y resolución del proc"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
     ]
   ],
   "supuestas": [
@@ -200827,6 +201463,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-10",
       "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
     ]
   ],
   "suprimiendo": [
@@ -202155,6 +202797,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-37",
+      "Artículo 37. Operadores exentos de constituir garantía "
     ]
   ],
   "supuesta": [
@@ -203675,6 +204323,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-21",
       "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "subrogan": [
@@ -204591,6 +205245,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-10",
+      "Artículo 10. Potencia de los proyectos."
     ]
   ],
   "subterraneo": [
@@ -206883,6 +207543,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-36",
+      "Artículo 36. Cálculo de la garantía financiera mediante"
     ]
   ],
   "subsistiesen": [
@@ -211225,6 +211891,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-39",
       "Artículo 39. Flexibilidad presupuestaria entre medidas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantía máxima de las ayudas."
     ]
   ],
   "subastarse": [
@@ -212621,6 +213293,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-39",
       "Artículo 39. Comunicación de una violación de la seguri"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "suposicion": [
@@ -213543,6 +214221,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen jurídico de «Aena, S.A.»."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnización por daños en los bienes en l"
     ]
   ],
   "sujete": [
@@ -213675,6 +214359,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-62",
       "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de la solicitud."
     ]
   ],
   "suscitados": [
@@ -214549,6 +215245,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-43",
+      "Artículo 43. Denegación de acceso a la comisión consult"
     ]
   ],
   "subedificacion": [
@@ -216243,6 +216945,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-22",
       "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines del Museo Nacional de Arqueología Sub"
     ]
   ],
   "subastada": [
@@ -219289,6 +219997,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
     ]
   ],
   "subalterna": [
@@ -219743,6 +220463,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades que comprenden los controles de"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-62",
+      "Artículo 62. Garantías de la suspensión."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-63",
+      "Artículo 63. Efectos de la concesión o de la denegación"
     ]
   ],
   "suplantada": [
@@ -220317,6 +221049,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-5",
+      "Artículo 5. Cupos de potencia."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title3",
+      "art-11",
+      "Artículo 11. Tarifas."
     ]
   ],
   "subportadoras": [
@@ -221923,6 +222667,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "supervivientes": [
@@ -226143,6 +226893,54 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva denominación del Museo Nacional de Ar"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines del Museo Nacional de Arqueología Sub"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-5",
+      "Artículo 5. Colección."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos rectores."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato. Composición."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "sucederse": [
@@ -226431,6 +227229,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "subfiador": [
@@ -228177,6 +228981,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Tramitación, resolución, pago y control de "
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-26",
+      "Artículo 26. Solicitudes, tramitación, resolución y pag"
     ]
   ],
   "sublimadores": [
@@ -230289,6 +231099,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de inclusión de productos die"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-5",
+      "Artículo 5. Cupos de potencia."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "subagrupaciones": [
@@ -230495,6 +231323,22 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-43",
       "Artículo 43. Subsidiación de préstamos convenidos a los"
+    ]
+  ],
+  "subparrafos": [
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-10",
+      "Artículo 10. Reclamaciones de indemnización de daños de"
+    ]
+  ],
+  "subscribirse": [
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-8",
+      "Artículo 8. Principio de colaboración."
     ]
   ]
 };

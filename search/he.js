@@ -5185,6 +5185,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-48",
       "Artículo 48. Caudales de la Academia."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Pleno."
     ]
   ],
   "helipuertos": [
@@ -16537,6 +16549,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ]
+  ],
+  "hemisferico": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

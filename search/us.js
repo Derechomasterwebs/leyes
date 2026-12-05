@@ -8235,6 +8235,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-19",
       "Artículo 19. Servicios y procedimientos de aeródromo."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a la propiedad."
     ]
   ],
   "usaran": [
@@ -9947,6 +9953,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "usufructos": [
@@ -10385,6 +10397,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usual": [
@@ -11091,6 +11109,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-6",
       "Artículo 6. Documentación a aportar junto con la solici"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-9",
+      "Artículo 9. Sede electrónica."
     ]
   ],
   "usada": [

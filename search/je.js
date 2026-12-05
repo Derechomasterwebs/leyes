@@ -2761,6 +2761,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-8",
       "Artículo 8. Designación del personal para el ejercicio "
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "jerarquico": [
@@ -5661,6 +5667,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Integración de la actividad preventiva. Pla"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "jefa": [
@@ -6289,6 +6301,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación y competencias."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-7",
+      "Artículo 7. Depósito o precinto, público o domiciliario"
     ]
   ],
   "jerez": [

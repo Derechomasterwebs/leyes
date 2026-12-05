@@ -3647,6 +3647,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-1",
       "Artículo 1. Inembargabilidad de ingresos mínimos famili"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "jornal": [

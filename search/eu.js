@@ -2851,6 +2851,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-13",
+      "Artículo 13. La Subdirección General de Políticas Activ"
     ]
   ],
   "europeos": [
@@ -5705,6 +5711,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización para el otorgamiento de avales"
     ]
   ],
   "europa": [
@@ -8079,6 +8091,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ]
+  ],
+  "eugenesicas": [
+    [
+      "BOE-A-2008-13033",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la integridad de la persona."
     ]
   ]
 };

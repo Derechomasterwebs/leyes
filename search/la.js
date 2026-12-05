@@ -5877,6 +5877,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laboratorios": [
@@ -8839,6 +8845,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-50",
       "Artículo 50. Prestación económica."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado específico de los preparados de "
     ]
   ],
   "laborables": [
@@ -10979,6 +10991,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-39",
+      "Artículo 39. Continuidad de la cobertura de la garantía"
     ]
   ],
   "laboratorio": [
@@ -12221,6 +12239,78 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-5",
+      "Artículo 5. Limitaciones de uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-11",
+      "Artículo 11. Donaciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-12",
+      "Artículo 12. Distribución y comercialización."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-13",
+      "Artículo 13. Información sobre comercialización de los "
     ]
   ],
   "laser": [
@@ -12345,6 +12435,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laminas": [
@@ -14555,6 +14651,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lapso": [
@@ -15053,6 +15155,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-59",
       "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "lacteos": [
@@ -16591,6 +16699,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades suscriptoras."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-5",
+      "Artículo 5. Cobertura de la responsabilidad civil media"
     ]
   ],
   "largado": [
@@ -17491,6 +17605,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
       "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de los proyectos."
     ]
   ],
   "labajos": [
@@ -17671,6 +17797,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-11",
+      "Artículo 11. Información a los titulares de la instalac"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "lavarse": [
@@ -19319,6 +19463,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
       "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ]
+  ],
+  "lampara": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

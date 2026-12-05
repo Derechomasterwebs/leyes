@@ -6731,6 +6731,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estadística e I"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-11",
+      "Artículo 11. Subdirección General de Tecnologías de la "
     ]
   ],
   "elaboracion": [
@@ -19543,6 +19555,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Discrepancias, sugerencias u observaciones."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-52",
+      "Artículo 52. Alcance e interpretación de los derechos y"
     ]
   ],
   "elaborada": [
@@ -20403,6 +20421,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-25",
       "Artículo 25. Partes técnicos."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-17",
+      "Artículo 17. Beneficiarios y requisitos."
     ]
   ],
   "electronicas": [
@@ -25605,6 +25647,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-36",
+      "Artículo 36. Cálculo de la garantía financiera mediante"
     ]
   ],
   "elegir": [
@@ -27399,6 +27447,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "electorales": [
@@ -28669,6 +28729,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-35",
+      "Artículo 35. Análisis de riesgos medioambientales secto"
     ]
   ],
   "electoral": [
@@ -32741,6 +32807,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-31",
       "Artículo 31. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-4",
+      "Artículo 4. Modo de ejercer el sufragio activo."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-5",
+      "Artículo 5. Inscripción y datos a incluir en el censo e"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-6",
+      "Artículo 6. Exposición y rectificación del censo. Acces"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-11",
+      "Artículo 11. Delegados de las asociaciones profesionale"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento para presentar candidaturas."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-21",
+      "Artículo 21. Disposiciones generales sobre votaciones."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-22",
+      "Artículo 22. Votación."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "elige": [
@@ -33501,6 +33615,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-44",
       "Artículo 44. Casos en que las Juntas extraordinarias se"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-7",
+      "Artículo 7. Administración electoral. Funciones de la J"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-25",
+      "Artículo 25. Constitución del Consejo."
     ]
   ],
   "electronicamente": [
@@ -36679,6 +36811,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "els": [
@@ -43795,6 +43933,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación del agente causante del daño"
     ]
   ],
   "eludan": [
@@ -44141,6 +44285,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Ámbitos territoriales de precio máximo sup"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuantía de las ayudas."
     ]
   ],
   "elegidas": [
@@ -44515,6 +44665,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Vocalías y Secretaría."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "elevados": [
@@ -48011,6 +48167,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad de la reparación."
     ]
   ],
   "eliminando": [
@@ -49731,6 +49893,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "electroliticos": [
@@ -50055,6 +50223,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
       "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-10",
+      "Artículo 10. Ejecución y puesta en servicio de las inst"
     ]
   ],
   "electrodependencia": [
@@ -53159,6 +53339,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-5",
+      "Artículo 5. Prescripciones técnicas para las líneas elé"
     ]
   ],
   "elenco": [
@@ -54033,6 +54219,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de los proyectos."
     ]
   ],
   "eleva": [
@@ -55019,6 +55229,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "eludidas": [
@@ -55123,6 +55339,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares iniciales de los derechos de cobr"
+    ]
+  ],
+  "electrocuciones": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ]
 };

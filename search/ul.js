@@ -5561,6 +5561,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-34",
       "Artículo 34. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "ultimaran": [
@@ -7369,6 +7375,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ultimandose": [
@@ -7875,6 +7887,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-20",
       "Artículo 20. Informes interrumpidos por inactividad del"
+    ]
+  ],
+  "ulorinst": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

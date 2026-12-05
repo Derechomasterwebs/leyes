@@ -2663,6 +2663,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos y deberes del obligado tributario."
     ]
   ],
   "oidas": [

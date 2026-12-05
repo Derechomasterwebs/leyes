@@ -7737,6 +7737,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Restitución material."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación del estado básico."
     ]
   ],
   "historicos": [
@@ -17353,6 +17359,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-3",
+      "Artículo 3. Préstamos hipotecarios."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para acogerse a la medida."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-6",
+      "Artículo 6. Acreditación de las condiciones subjetivas."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-7",
+      "Artículo 7. Convenios con las entidades de crédito."
     ]
   ],
   "hidrologicos": [
@@ -18179,6 +18209,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-237",
       "Artículo 237. Carácter solidario de la responsabilidad."
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento especial."
     ]
   ],
   "hipotecaria": [
@@ -20621,6 +20657,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "hipotecados": [
@@ -26293,6 +26335,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title4",
+      "art-16",
+      "Artículo 16. Rectificación de errores."
     ]
   ],
   "higienicas": [
@@ -26487,6 +26535,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Sede e instalaciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-12",
+      "Artículo 12. Ayudas adicionales."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de las ayudas."
     ]
   ],
   "hidrologico": [
@@ -33611,6 +33677,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-95",
       "Artículo 95. Zona de afección."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "hidratados": [
@@ -34149,6 +34221,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "art-24-2",
       "Artículo 24. Reparaciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "hidratacion": [
@@ -36443,6 +36521,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
     ]
   ],
   "histidina": [
@@ -36591,6 +36675,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
     ]
   ],
   "hiperenlaces": [
@@ -36733,6 +36823,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-25",
+      "Artículo 25. Prelación de las ayudas."
     ]
   ],
   "hiperbaricos": [

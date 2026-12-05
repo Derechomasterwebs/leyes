@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-13531 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-13531"] = {
+  "idBoe": "BOE-A-2008-13531",
+  "titulo": "Real Decreto 1320/2008, de 24 de julio, por el que se crea la Orden de las Artes y las Letras de España.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20080724",
+  "fechaPublicacion": "20080807",
+  "fechaVigencia": "20080808",
+  "fechaActualizacionBoe": "20251219T114559Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2008/07/24/1320",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13531/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Requisitos de los beneficiarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13531/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Concesión.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13531/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Entrega de la Orden de las Artes y las Letras de España.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13531/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Carácter de la Orden de las Artes y las Letras de España.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13531/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Seguimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13531/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

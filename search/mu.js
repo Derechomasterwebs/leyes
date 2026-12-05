@@ -8997,6 +8997,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-4",
+      "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-12",
+      "Artículo 12. Actividades subvencionables."
     ]
   ],
   "muladares": [
@@ -9041,6 +9059,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-384",
       "Artículo 384."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-4",
+      "Artículo 4. Actividades subvencionables."
     ]
   ],
   "muerto": [
@@ -9187,6 +9211,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-12",
+      "Artículo 12. Actividades subvencionables."
     ]
   ],
   "muestreo": [
@@ -16183,6 +16219,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-6",
+      "Artículo 6. Envases múltiples formados por dos o más en"
     ]
   ],
   "muerte": [
@@ -26923,6 +26965,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-19",
+      "Artículo 19. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones."
     ]
   ],
   "multiplex": [
@@ -29985,6 +30051,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-21",
       "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "mutilacion": [
@@ -38591,6 +38663,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. El Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Pleno."
     ]
   ],
   "museologicos": [
@@ -38697,6 +38781,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Patronato del Museo Naciona"
     ]
   ],
   "museal": [
@@ -38867,6 +38957,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Colección."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-5",
+      "Artículo 5. Colección."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "museistico": [
@@ -40692,6 +40794,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -45001,6 +45109,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mucha": [

@@ -13073,6 +13073,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "voluntariado": [
@@ -17519,6 +17525,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-43",
       "Artículo 43. Consecuencias de la falta de asistencia a "
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-4",
+      "Artículo 4. Modo de ejercer el sufragio activo."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-5",
+      "Artículo 5. Inscripción y datos a incluir en el censo e"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-19",
+      "Artículo 19. Voto por correspondencia."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-21",
+      "Artículo 21. Disposiciones generales sobre votaciones."
     ]
   ],
   "votarse": [
@@ -18107,6 +18137,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-25",
       "Artículo 25. Remisión."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "volantes": [
@@ -20769,6 +20811,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-87",
       "Artículo 87. Regularización del tipo de retención."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "volviera": [
@@ -20825,6 +20873,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-10",
       "Artículo 10. Residencia en territorio español."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title3",
+      "art-11",
+      "Artículo 11. Tarifas."
     ]
   ],
   "volanta": [

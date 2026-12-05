@@ -13663,6 +13663,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Iniciación del procedimiento. Solicitud de "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "tuviesen": [
@@ -14445,6 +14457,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-89",
       "Artículo 89. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2008-15278",
+      "title1",
+      "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
+      "Artículo único. Establecimiento de una modalidad de pag"
     ]
   ],
   "tutelado": [
@@ -14681,6 +14699,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Acceso a las técnicas, tecnologías y proced"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerario de inserción sociolaboral realiz"
     ]
   ],
   "tudela": [
@@ -15939,6 +15963,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "turisticas": [
@@ -17659,6 +17689,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-26",
       "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "tuberia": [
@@ -18827,6 +18863,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "tutelante": [
@@ -20807,6 +20849,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-27",
       "Artículo 27. Gastos por desplazamiento, alojamiento y m"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-10",
+      "Artículo 10. Incentivos para facilitar la movilidad geo"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones para facilitar la movilidad g"
     ]
   ],
   "turia": [
@@ -21717,6 +21771,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "tutorizadas": [
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-9",
+      "Articulo 9. Subvenciones durante el proceso de búsqueda"
     ]
   ]
 };

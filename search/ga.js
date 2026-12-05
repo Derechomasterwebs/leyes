@@ -6875,6 +6875,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho a contraer matrimonio y derecho a f"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-34",
+      "Artículo 34. Seguridad social y ayuda social."
     ]
   ],
   "garantizara": [
@@ -25527,6 +25539,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-407",
       "Artículo 407. Escritura pública."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificaciones de la cobertura durante la v"
     ]
   ],
   "garantes": [
@@ -30595,6 +30613,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-12",
       "Artículo 12. Continuidad del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
     ]
   ],
   "garantizarlo": [
@@ -35071,6 +35095,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-91",
       "Artículo 91. Requisitos de los envases."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-4",
+      "Artículo 4. Comercialización y libre circulación de det"
     ]
   ],
   "gastronomica": [

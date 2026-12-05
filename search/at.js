@@ -11133,6 +11133,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-169",
       "Artículo 169. Competencia para la convocatoria."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-12",
+      "Artículo 12. Convenios con empresas para facilitar la c"
     ]
   ],
   "atiendan": [
@@ -11471,6 +11477,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerario de inserción sociolaboral realiz"
     ]
   ],
   "atribucion": [
@@ -14585,6 +14597,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-102",
       "Artículo 102. Otros derechos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-18",
+      "Artículo 18. Propaganda y actos de campaña electoral."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "atribuira": [
@@ -16415,6 +16439,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-341",
       "Artículo 341. Bonos de disfrute."
+    ],
+    [
+      "BOE-A-2008-10709",
+      "title1",
+      "articulo-unico-creacion-de-la-oficina-del-fondo-de-cooperaci",
+      "Artículo único. Creación de la Oficina del Fondo de Coo"
     ]
   ],
   "atendera": [
@@ -22617,6 +22647,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de reexpedición."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
     ]
   ],
   "atenuantes": [
@@ -24177,6 +24213,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos de inversión y actuaciones financ"
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación del Fondo para la Adquisición "
     ]
   ],
   "atribuyendola": [
@@ -25947,6 +25989,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-36",
       "Artículo 36. Condiciones de uso y gestión."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "atribuyese": [
@@ -26987,6 +27035,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-109",
       "Artículo 109. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
     ]
   ],
   "atribuyendoles": [
@@ -27658,6 +27712,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -32093,6 +32153,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
     ]
   ],
   "aterrizaje": [
@@ -32609,6 +32675,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
     ]
   ],
   "atuneros": [
@@ -35753,6 +35825,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atomos": [
@@ -36903,6 +36981,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Régimen de exención de las entidades de pa"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-44",
+      "Artículo 44. Información, pruebas y comparecencias."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-55",
+      "Artículo 55. Publicación del acuerdo."
     ]
   ],
   "atpl": [
@@ -37069,6 +37159,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-18",
       "Artículo 18. Tipos de declaraciones adicionales o suple"
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento general."
     ]
   ],
   "atentamente": [
@@ -37361,6 +37457,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-43",
       "Artículo 43. Subsidiación de préstamos convenidos a los"
+    ]
+  ],
+  "atirantado": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ]
 };

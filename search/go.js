@@ -3839,6 +3839,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-24",
       "Artículo 24. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-3",
+      "Artículo 3. Concesión."
     ]
   ],
   "goce": [
@@ -4369,6 +4381,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "gozara": [
@@ -5091,6 +5115,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos y deberes derivados de la inscripc"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-23",
+      "Artículo 23. Fichero Informativo de Vehículos Asegurado"
     ]
   ],
   "gozan": [
@@ -8025,6 +8055,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-55",
       "Artículo 55. Director General del Fondo de Reestructura"
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos en que procede la expedición."
     ]
   ],
   "goma": [

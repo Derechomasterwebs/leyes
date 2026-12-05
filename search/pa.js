@@ -15279,6 +15279,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-10",
+      "Artículo 10. Incentivos para facilitar la movilidad geo"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones para facilitar la movilidad g"
     ]
   ],
   "pabellon": [
@@ -32001,6 +32013,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 30/1984, de 2 de ago"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-24",
+      "Artículo 24. Derechos del niño."
     ]
   ],
   "parcela": [
@@ -32813,6 +32831,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-10",
+      "Artículo 10. Potencia de los proyectos."
     ]
   ],
   "paletas": [
@@ -40597,6 +40627,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-12",
       "Artículo 12. Préstamos convenidos: Características."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "pasara": [
@@ -55071,6 +55107,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-13",
+      "Artículo 13. Comisión consultiva."
     ]
   ],
   "pagas": [
@@ -60633,6 +60675,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-33",
+      "Artículo 33. Vida familiar y vida profesional."
+    ],
+    [
+      "BOE-A-2008-5987",
+      "title1",
+      "art-3",
+      "Artículo 3. Cómputo del tiempo trabajado."
     ]
   ],
   "paso": [
@@ -62087,6 +62141,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-20",
       "Artículo 20. De las votaciones y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-7",
+      "Artículo 7. Administración electoral. Funciones de la J"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "paralizada": [
@@ -79389,6 +79455,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-6",
+      "Artículo 6. Control parlamentario."
     ]
   ],
   "paliativo": [
@@ -81007,6 +81079,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-6",
+      "Artículo 6. Control parlamentario."
     ]
   ],
   "parcelaria": [
@@ -81989,6 +82067,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación de los animales."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "participativas": [
@@ -82069,6 +82153,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para la adquisición de títulos"
     ]
   ],
   "pasan": [
@@ -86181,6 +86271,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "pagares": [
@@ -86471,6 +86567,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
       "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización para el otorgamiento de avales"
     ]
   ],
   "paginas": [
@@ -88541,6 +88643,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-398",
       "Artículo 398. Límites generales."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-2",
+      "Artículo 2. Supuestos de exclusión."
     ]
   ],
   "pagadero": [
@@ -88695,6 +88803,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-103",
       "Artículo 103. Procedencia y límites."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-35",
+      "Artículo 35. Análisis de riesgos medioambientales secto"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-40",
+      "Artículo 40. Garantía financiera en caso de pluralidad "
     ]
   ],
   "patentes": [
@@ -93629,6 +93749,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
     ]
   ],
   "paliar": [
@@ -95205,6 +95331,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "pasaportes": [
@@ -95501,6 +95645,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-85",
       "Artículo 85. Afectación de la recaudación de las tasas "
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia."
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazo de validez."
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-6",
+      "Artículo 6. Devolución de pasaportes."
     ]
   ],
   "padecen": [
@@ -99025,6 +99187,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "participase": [
@@ -107605,6 +107773,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación del agente causante del daño"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "patologias": [
@@ -110471,6 +110651,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-37",
       "Artículo 37. Centro de Integración de Datos."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "pagara": [
@@ -111023,6 +111209,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "palomillas": [
@@ -111303,6 +111495,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-23",
       "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "patroneados": [
@@ -112577,6 +112775,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Superficies admisibles, variedades, prácti"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "pagaran": [
@@ -113301,6 +113505,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Control de calidad y remisión a los intere"
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-1",
+      "Artículo 1. Derechos de los Brigadistas Internacionales"
     ]
   ],
   "pasada": [
@@ -115937,6 +116147,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "paralelepipedo": [
@@ -116955,6 +117171,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
     ]
   ],
   "paja": [
@@ -117571,6 +117799,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-27",
       "Artículo 27. Espectáculos y actividades recreativas."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-12",
+      "Artículo 12. Libertad de reunión y de asociación."
     ]
   ],
   "pacificamente": [
@@ -118681,6 +118915,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y acreditación de los ingreso"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
     ]
   ],
   "palancas": [
@@ -120465,6 +120705,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-16",
       "Artículo 16. Pago de la deuda."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "pasto": [
@@ -121005,6 +121251,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "pararrayos": [
@@ -124157,6 +124409,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-25",
       "Artículo 25. Remisión."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "paperia": [
@@ -124403,6 +124661,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-6",
+      "Artículo 6. Recopilación de información."
     ]
   ],
   "paulatino": [
@@ -125449,6 +125713,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-267",
       "Artículo 267."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "pasatiempo": [
@@ -126289,6 +126559,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del real decreto."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad de procedimiento."
     ]
   ],
   "padecimientos": [
@@ -126513,6 +126795,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
     ]
   ],
   "patrocinadoras": [
@@ -131009,6 +131297,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ]
+  ],
+  "pallas": [
+    [
+      "BOE-A-2008-6244",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

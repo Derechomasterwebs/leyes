@@ -48383,6 +48383,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "actuar": [
@@ -57495,6 +57501,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-22",
       "Artículo 22. Mecanismo transitorio de financiación del "
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "actue": [
@@ -64605,6 +64617,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-63",
       "Artículo 63. Almacenes."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "acorde": [
@@ -71869,6 +71893,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "accesibles": [
@@ -79805,6 +79841,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-23",
       "Artículo 23. Verificación por los órganos competentes d"
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aceptada": [
@@ -89717,6 +89759,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-17",
+      "Artículo 17. Significatividad del daño por referencia a"
     ]
   ],
   "acompanarla": [
@@ -93843,6 +93891,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-28",
       "Artículo 28. Obligaciones de los Servicios y Unidades T"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-5",
+      "Artículo 5. Cupos de potencia."
+    ],
+    [
+      "BOE-A-2008-15278",
+      "title1",
+      "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
+      "Artículo único. Establecimiento de una modalidad de pag"
     ]
   ],
   "acogido": [
@@ -97889,6 +97955,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones del Registro."
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-4",
+      "Artículo 4. Entrega de la Orden de las Artes y las Letr"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación del cumplimiento."
     ]
   ],
   "acusar": [
@@ -100227,6 +100305,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-178",
       "Artículo 178. Junta universal."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
     ]
   ],
   "accederse": [
@@ -104069,6 +104153,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la media del contenido efectivo"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-5",
+      "Artículo 5. Entidades aseguradoras."
     ]
   ],
   "acuicultura": [
@@ -108143,6 +108239,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento para la autorización de la f"
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de la solicitud."
     ]
   ],
   "actuariales": [
@@ -110405,6 +110507,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-40",
+      "Artículo 40. Garantía financiera en caso de pluralidad "
     ]
   ],
   "acomodara": [
@@ -114553,6 +114661,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title11",
       "art-367",
       "Artículo 367. Responsabilidad solidaria por las deudas "
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acreditables": [
@@ -118421,6 +118535,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-28",
       "Artículo 28. Valor de la documentación."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-5",
+      "Artículo 5. Limitaciones de uso de plaguicidas."
     ]
   ],
   "acumulaciones": [
@@ -121839,6 +121971,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-73",
       "Artículo 73. Competencia."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-3",
+      "Artículo 3. Préstamos hipotecarios."
     ]
   ],
   "aclaraciones": [
@@ -122585,6 +122723,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 42/1997, de 14 de no"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación de las medidas adoptadas en el"
     ]
   ],
   "acaezcan": [
@@ -123153,6 +123303,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-27-ter",
       "Artículo 27 ter. Asignación de destinos a las víctimas "
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-11",
+      "Artículo 11. Delegados de las asociaciones profesionale"
     ]
   ],
   "acreditarselo": [
@@ -123259,6 +123415,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3-10",
       "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-21",
+      "Artículo 21. Identificación de las medidas de reparació"
     ]
   ],
   "acometida": [
@@ -125225,6 +125387,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la solicitud y de la proposició"
     ]
   ],
   "acuda": [
@@ -125329,6 +125497,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-36",
+      "Artículo 36. Cálculo de la garantía financiera mediante"
     ]
   ],
   "aclaracion": [
@@ -126507,6 +126681,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-35",
+      "Artículo 35. Análisis de riesgos medioambientales secto"
     ]
   ],
   "acopio": [
@@ -127339,6 +127525,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-3",
+      "Artículo 3. Préstamos hipotecarios."
     ]
   ],
   "acogidas": [
@@ -128669,6 +128861,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-20",
+      "Artículo 20. Indemnización por el Consorcio de Compensa"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "acampamento": [
@@ -129337,6 +129541,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "accesorios": [
@@ -131589,6 +131811,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-9291",
+      "title1",
+      "art-1",
+      "Artículo 1. Márgenes correspondientes a la distribución"
+    ],
+    [
+      "BOE-A-2008-9291",
+      "title1",
+      "art-2",
+      "Articulo 2. Márgenes y deducciones correspondientes a l"
     ]
   ],
   "actualidad": [
@@ -132131,6 +132365,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-5",
+      "Artículo 5. Colección."
     ]
   ],
   "aceites": [
@@ -132751,6 +132991,72 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfil profesional del título."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso a otros estudios."
     ]
   ],
   "aceitunas": [
@@ -133037,6 +133343,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-11",
+      "Artículo 11. Delegados de las asociaciones profesionale"
     ]
   ],
   "acoge": [
@@ -134013,6 +134325,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-11",
+      "Artículo 11. Control del contenido efectivo."
     ]
   ],
   "aceptandose": [
@@ -137627,6 +137945,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Subvención especial."
+    ],
+    [
+      "BOE-A-2008-9291",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización anual de los márgenes."
     ]
   ],
   "activaran": [
@@ -138201,6 +138525,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-48",
+      "Artículo 48. Presunción de inocencia y derechos de la d"
     ]
   ],
   "accediere": [
@@ -140419,6 +140749,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-22",
       "Artículo 22. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "accedieran": [
@@ -140951,6 +141287,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "acumule": [
@@ -141525,6 +141867,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-10",
+      "Artículo 10. Modalidades en el control estadístico de l"
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones."
     ]
   ],
   "academia": [
@@ -143005,6 +143359,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-82",
       "Artículo 82. Empresas de primera transformación de taba"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-54",
+      "Artículo 54. Acuerdo entre las autoridades competentes."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-5",
+      "Artículo 5. Entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-16",
+      "Artículo 16. Oferta motivada de indemnización."
     ]
   ],
   "acentuarse": [
@@ -143893,6 +144271,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
     ]
   ],
   "aclaratorias": [
@@ -144399,6 +144783,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación de las medidas de reparació"
     ]
   ],
   "actuante": [
@@ -146415,6 +146805,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-37",
+      "Artículo 37. Operadores exentos de constituir garantía "
     ]
   ],
   "actualizarlo": [
@@ -150065,6 +150461,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-19",
       "Artículo 19. Presencia del inspeccionado en las actuaci"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-47",
+      "Artículo 47. Derecho a la tutela judicial efectiva y a "
     ]
   ],
   "acertada": [
@@ -150539,6 +150941,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuación de los organismos notificados en"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "accidentalmente": [
@@ -152641,6 +153055,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-20",
       "Artículo 20 Concepto de entidad inviable."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-43",
+      "Artículo 43. Reposición de avales y reservas técnicas."
     ]
   ],
   "accesoriamente": [
@@ -154553,6 +154973,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-5",
+      "Artículo 5. Concurrencia de normas aplicables."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
     ]
   ],
   "acometidas": [
@@ -155337,6 +155781,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-42",
       "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "acometerse": [
@@ -155907,6 +156357,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-54",
+      "Artículo 54. Acuerdo entre las autoridades competentes."
     ]
   ],
   "aceite": [
@@ -156353,6 +156809,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "acumuladores": [
@@ -156705,6 +157173,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-12",
       "Artículo 12. Presentación, tramitación y acuerdo de que"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud."
     ]
   ],
   "accionariales": [
@@ -157197,6 +157671,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-21",
       "Artículo 21. Comunicación telemática del expediente de "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-37",
+      "Artículo 37. Operadores exentos de constituir garantía "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-38",
+      "Artículo 38. Actualización de la cuantía mínima de la g"
     ]
   ],
   "acreditable": [
@@ -158545,6 +159031,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
     ]
   ],
   "aceptabilidad": [
@@ -159469,6 +159961,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-20",
       "Artículo 20. Requisitos para la incorporación."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
     ]
   ],
   "acompanaren": [
@@ -159947,6 +160445,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "aclareo": [
@@ -161197,6 +161701,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-4",
+      "Artículo 4. Eficiencia energética."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
     ]
   ],
   "acaben": [
@@ -163205,6 +163727,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-4",
+      "Artículo 4. Pareja de hecho. Concepto. Acreditación."
     ]
   ],
   "acotandolo": [
@@ -164741,6 +165269,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-18",
+      "Artículo 18. Propaganda y actos de campaña electoral."
     ]
   ],
   "actualizador": [
@@ -167325,6 +167859,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-272",
       "Artículo 272. Supuestos generales de extinción."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acimo": [

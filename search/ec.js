@@ -8481,6 +8481,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-21",
+      "Artículo 21. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
     ]
   ],
   "ecologicos": [
@@ -10419,6 +10431,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-15",
+      "Artículo 15. Evaluación de la significatividad del daño"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-29",
+      "Artículo 29. Generación de un estado de conservación su"
     ]
   ],
   "economizando": [
@@ -10703,6 +10733,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "ecodiseno": [
@@ -11929,6 +11965,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación de los recursos naturales y"
     ]
   ],
   "ecr": [
@@ -13627,6 +13669,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-21",
+      "Artículo 21. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "ecuestres": [
@@ -13773,6 +13839,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
     ]
   ],
   "echarle": [
@@ -14193,6 +14271,22 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ]
+  ],
+  "ecotoxicologico": [
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ecotoxicologicas": [
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ]
 };

@@ -799,6 +799,42 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title3",
       "art-21",
       "Artículo 21. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de recursos del Fondo."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-6",
+      "Artículo 6. Adjudicaciones de las obras."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-7",
+      "Artículo 7. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-6",
+      "Artículo 6. Lugar y medios de presentación de la solici"
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud."
     ]
   ],
   "wwwx": [

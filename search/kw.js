@@ -379,6 +379,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title3",
+      "art-11",
+      "Artículo 11. Tarifas."
     ]
   ]
 };

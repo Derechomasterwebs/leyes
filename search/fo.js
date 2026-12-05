@@ -14051,6 +14051,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-8",
+      "Artículo 8. Cancelación de la inscripción en el Registr"
     ]
   ],
   "formativas": [
@@ -26851,6 +26863,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-67",
       "Artículo 67. Forma de realizar las pruebas."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-6",
+      "Artículo 6. Envases múltiples formados por dos o más en"
     ]
   ],
   "foro": [
@@ -27621,6 +27639,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "fomentaran": [
@@ -39115,6 +39139,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-65",
       "Artículo 65. Requisitos para acceder a la financiación."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-62",
+      "Artículo 62. Garantías de la suspensión."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-63",
+      "Artículo 63. Efectos de la concesión o de la denegación"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "formalizarse": [
@@ -44427,6 +44487,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-34",
       "Artículo 34. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-13",
+      "Artículo 13. Listas de candidatos."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "formal": [
@@ -45793,6 +45871,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-46",
       "Artículo 46. Gestión y pago de la prestación económica."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "formularan": [
@@ -47547,6 +47631,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-20",
       "Artículo 20. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "foral": [
@@ -51103,6 +51193,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-37",
       "Artículo 37. Centro de Integración de Datos."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-5",
+      "Artículo 5. Reuniones de la Comisión Nacional para el u"
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión técnica permanente."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de evaluación de laboratorios"
     ]
   ],
   "foros": [
@@ -55375,6 +55507,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Inscripción registral del régimen de protec"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-11",
+      "Artículo 11. Incentivos para compensar diferencias sala"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "formalizaran": [
@@ -55869,6 +56013,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-18",
       "Artículo 18. Convenios de colaboración con las entidade"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Programa de fomento del em"
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "formulasen": [
@@ -57383,6 +57539,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "fortuitas": [
@@ -61075,6 +61237,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "forzado": [
@@ -61167,6 +61335,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de la esclavitud y del trabajo "
     ]
   ],
   "fotografia": [
@@ -62785,6 +62959,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-37",
       "Artículo 37. Centro de Integración de Datos."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión técnica permanente."
     ]
   ],
   "formasen": [
@@ -63977,6 +64163,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-11",
       "Artículo 11. Seguimiento, control y calidad de las actu"
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de los beneficiarios."
     ]
   ],
   "formulo": [
@@ -64425,6 +64617,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-20",
       "Artículo 20. Representación voluntaria."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "fortalecimiento": [
@@ -65867,6 +66065,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title4",
+      "art-13",
+      "Artículo 13. Establecimiento de requisitos técnicos y d"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "fotovoltaico": [
@@ -65979,6 +66195,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-4",
+      "Artículo 4. Registro de preasignación de retribución."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-10",
+      "Artículo 10. Potencia de los proyectos."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "fortuita": [
@@ -68185,6 +68431,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-17",
+      "Artículo 17. Significatividad del daño por referencia a"
     ]
   ],
   "foco": [
@@ -68535,6 +68787,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-6",
       "Artículo 6. Alcance de la autorización ambiental integr"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-6",
+      "Artículo 6. Recopilación de información."
     ]
   ],
   "fortaleciendo": [
@@ -71615,6 +71873,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "fotogramas": [

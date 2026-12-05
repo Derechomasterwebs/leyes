@@ -30617,6 +30617,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-9",
       "Artículo 9. Supuestos de inadmisión."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-63",
+      "Artículo 63. Efectos de la concesión o de la denegación"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "obrantes": [
@@ -42819,6 +42831,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-19",
       "Artículo 19. Control de Calidad."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title4",
+      "art-16",
+      "Artículo 16. Rectificación de errores."
     ]
   ],
   "obren": [
@@ -44161,6 +44179,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-19",
       "Artículo 19. Licitación y adjudicación."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-10",
+      "Artículo 10. Libertad de pensamiento, de conciencia y d"
     ]
   ],
   "obligarse": [
@@ -46257,6 +46281,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-66",
       "Artículo 66. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-25",
+      "Artículo 25. Prelación de las ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-19",
+      "Artículo 19. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de concesión de las ayu"
     ]
   ],
   "obtenerla": [
@@ -47433,6 +47481,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-66",
       "Artículo 66. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "observara": [
@@ -48409,6 +48463,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obli": [
@@ -49899,6 +49959,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-47",
       "Artículo 47. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de la solicitud."
     ]
   ],
   "obstara": [
@@ -50021,6 +50087,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-52",
+      "Artículo 52. Alcance e interpretación de los derechos y"
     ]
   ],
   "observadas": [
@@ -52929,6 +53001,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-32",
       "Artículo 32. Concepto."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
     ]
   ],
   "obligandose": [
@@ -54403,6 +54481,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title6",
+      "art-61",
+      "Artículo 61. Solicitud de suspensión."
     ]
   ],
   "obedecieren": [
@@ -54587,6 +54671,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-174",
       "Artículo 174. Deber de obediencia a los buques de Estad"
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento general."
     ]
   ],
   "obtuviere": [
@@ -58393,6 +58483,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
     ]
   ],
   "obstruir": [
@@ -58915,6 +59011,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estadística e I"
     ]
   ],
   "obteniendose": [
@@ -60447,6 +60549,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Órganos competentes para el seguimiento del"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obligatario": [

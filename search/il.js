@@ -433,6 +433,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-4",
+      "Artículo 4. Eficiencia energética."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de iluminación."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
     ]
   ],
   "ilicitas": [
@@ -6541,6 +6565,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-15",
       "Art. 15."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ilevadas": [
@@ -6613,6 +6643,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-101",
       "Artículo 101. Alumbrado de corto alcance o de cruce."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ildefonso": [
@@ -6667,6 +6703,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
     ]
   ],
   "ilustrados": [
@@ -6813,6 +6855,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-6",
       "Artículo 6. Capítulo."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
     ]
   ],
   "ilustrar": [
@@ -6987,6 +7035,28 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-18",
       "Artículo 18. Canje del certificado de registro español "
+    ]
+  ],
+  "iluminancias": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "iluminancia": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de iluminación."
     ]
   ]
 };

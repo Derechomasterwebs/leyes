@@ -14913,6 +14913,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-21",
       "Artículo 21. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "violencia": [
@@ -33501,6 +33513,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones."
     ]
   ],
   "violacion": [
@@ -37455,6 +37473,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-28",
       "Artículo 28. Tesorería."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia y Vicepresidencia."
     ]
   ],
   "vinculo": [
@@ -42803,6 +42827,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento de concesión directa y razone"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-11",
+      "Artículo 11. Control del contenido efectivo."
     ]
   ],
   "vial": [
@@ -48377,6 +48419,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Reglas básicas procedimentales."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la solicitud y de la proposició"
     ]
   ],
   "viniendo": [
@@ -51915,6 +51963,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Reducción del rendimiento neto de actividad"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "viables": [
@@ -52367,6 +52421,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2008-20149",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de crédito."
     ]
   ],
   "vincular": [
@@ -52885,6 +52945,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
     ]
   ],
   "visitas": [
@@ -55095,6 +55161,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-7",
+      "Artículo 7. Convenios con las entidades de crédito."
     ]
   ],
   "vivas": [
@@ -56675,6 +56747,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "viajero": [
@@ -57495,6 +57573,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfil profesional del título."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso a otros estudios."
     ]
   ],
   "vino": [
@@ -59091,6 +59223,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "vistos": [
@@ -61725,6 +61863,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3-10",
       "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "viven": [
@@ -66083,6 +66227,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
     ]
   ],
   "viario": [
@@ -66935,6 +67091,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vicesecretaria": [
@@ -67315,6 +67477,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-27",
       "Artículo 27. Vicesecretaría."
+    ],
+    [
+      "BOE-A-2008-15366",
+      "title1",
+      "art-4",
+      "Artículo 4. Departamentos."
+    ],
+    [
+      "BOE-A-2008-15366",
+      "title1",
+      "art-5",
+      "Artículo 5. Vicesecretaría General."
+    ],
+    [
+      "BOE-A-2008-6997",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General de la Presidencia del Go"
     ]
   ],
   "vitales": [
@@ -68683,6 +68863,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2008-15366",
+      "title1",
+      "art-6",
+      "Artículo 6. Departamento de Protocolo."
     ]
   ],
   "vicerrectoras": [
@@ -71537,6 +71723,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado específico de los preparados de "
     ]
   ],
   "vitalizantes": [
@@ -76319,6 +76517,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones en los casos de incumplimiento"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "vinas": [
@@ -77547,6 +77751,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-95",
       "Artículo 95. Compraventa de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
     ]
   ],
   "vigilada": [
@@ -79777,6 +79987,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
     ]
   ],
   "vinar": [
@@ -83135,6 +83351,44 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-25",
       "Artículo 25. Vicedirección."
+    ]
+  ],
+  "vinicas": [
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "vinificaciones": [
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "violados": [
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-47",
+      "Artículo 47. Derecho a la tutela judicial efectiva y a "
+    ]
+  ],
+  "vitamina": [
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ]
 };

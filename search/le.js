@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección de datos de carácter personal."
     ]
   ],
   "lecho": [
@@ -12227,6 +12233,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "legitimo": [
@@ -15605,6 +15623,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-11",
+      "Artículo 11. Admisión de inicio."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-19",
+      "Artículo 19. Normativa aplicable al inicio, desarrollo "
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-28",
+      "Artículo 28. Admisión de inicio."
     ]
   ],
   "lesiona": [
@@ -20481,6 +20517,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
       "Artículo primero. Modificación de la Ley Orgánica 2/197"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title4",
+      "art-34",
+      "Artículo 34. Normativa aplicable al inicio, desarrollo "
     ]
   ],
   "legitima": [
@@ -23399,6 +23441,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo segundo. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-52",
+      "Artículo 52. Alcance e interpretación de los derechos y"
     ]
   ],
   "legislador": [
@@ -28983,6 +29031,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 23/1992, de 30 de j"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title3",
+      "art-16",
+      "Artículo 16. Terminación mediante acuerdo entre las aut"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-16",
+      "Artículo 16. Libertad de empresa."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-27",
+      "Artículo 27. Derecho a la información y consulta de los"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-28",
+      "Artículo 28. Derecho de negociación y de acción colecti"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-30",
+      "Artículo 30. Protección en caso de despido injustificad"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-34",
+      "Artículo 34. Seguridad social y ayuda social."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-35",
+      "Artículo 35. Protección de la salud."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-36",
+      "Artículo 36. Acceso a los servicios de interés económic"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-52",
+      "Artículo 52. Alcance e interpretación de los derechos y"
     ]
   ],
   "leve": [
@@ -31335,6 +31443,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-5",
       "Artículo 5. Remuneraciones en las entidades que reciban"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "levantandose": [
@@ -38321,6 +38435,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Currículo mixto."
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa formativo específico para favorece"
     ]
   ],
   "lesionan": [
@@ -39001,6 +39121,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-76",
       "Artículo 76. Resolución."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "legatarios": [
@@ -42355,6 +42481,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-315",
       "Artículo 315. Interrogatorio en casos especiales."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "lecturas": [
@@ -45953,6 +46085,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title8",
+      "art-53",
+      "Artículo 53. Nivel de protección."
     ]
   ],
   "leonardo": [
@@ -48205,6 +48343,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-6",
+      "Artículo 6. La Dirección General."
     ]
   ],
   "legarlo": [
@@ -48229,6 +48373,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-179",
       "Artículo 179. Derecho de asistencia."
+    ]
+  ],
+  "legarlos": [
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a la propiedad."
     ]
   ]
 };

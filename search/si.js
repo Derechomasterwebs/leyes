@@ -16795,6 +16795,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "signos": [
@@ -18777,6 +18783,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-unidades-de-medida",
       "Artículo único. Unidades de medida."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-13",
+      "Artículo 13. Listas de candidatos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento para presentar candidaturas."
     ]
   ],
   "situarse": [
@@ -22413,6 +22431,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Especies amenazadas."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros criterios para la determinación de l"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de las líneas eléctricas."
     ]
   ],
   "silencio": [
@@ -25865,6 +25901,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-13",
+      "Artículo 13. Listas de candidatos."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento para presentar candidaturas."
     ]
   ],
   "simultanea": [
@@ -32371,6 +32419,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title12",
       "art-433",
       "Artículo 433. Cancelación de garantías."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
     ]
   ],
   "sindicacion": [
@@ -32969,6 +33023,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-44",
+      "Artículo 44. Información, pruebas y comparecencias."
     ]
   ],
   "simultanearse": [
@@ -35281,6 +35341,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-13",
+      "Artículo 13. Información sobre comercialización de los "
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "siniestralidad": [
@@ -35673,6 +35745,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "significativas": [
@@ -37977,6 +38055,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simplicidad": [
@@ -40877,6 +40961,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Vocalías."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento de concesión directa y razone"
     ]
   ],
   "sirva": [
@@ -44501,6 +44591,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "simple": [
@@ -45951,6 +46053,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Módulo Básico Estatal."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simbolico": [
@@ -46007,6 +46115,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
     ]
   ],
   "siglos": [
@@ -46021,6 +46135,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "silvicolas": [
@@ -51449,6 +51569,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Módulo Básico Estatal."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-12",
+      "Artículo 12. Actividades subvencionables."
     ]
   ],
   "sistematica": [
@@ -56329,6 +56461,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del tipo superreducido del Impu"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
     ]
   ],
   "silla": [
@@ -57461,6 +57599,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras marcas."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la solicitud y de la proposic"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-14",
+      "Artículo 14. Acreditación del seguro obligatorio."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-27",
+      "Artículo 27. Consulta del fichero."
     ]
   ],
   "signifique": [
@@ -60951,6 +61113,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-52-bis",
       "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
     ]
   ],
   "simplificara": [
@@ -61385,6 +61553,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "sitges": [
@@ -64309,6 +64483,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-tercero-funciones",
       "Artículo tercero. Funciones."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-7",
+      "Artículo 7. La Subdirección General de Recursos y Organ"
     ]
   ],
   "sistematicas": [
@@ -64851,6 +65031,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-7",
+      "Artículo 7. Determinación del daño medioambiental."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-15",
+      "Artículo 15. Evaluación de la significatividad del daño"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-17",
+      "Artículo 17. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros criterios para la determinación de l"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "singularizadas": [
@@ -67181,6 +67397,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "siente": [
@@ -70609,6 +70831,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-17",
       "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-8",
+      "Artículo 8. Coordinación."
     ]
   ],
   "siguiendosele": [
@@ -70677,6 +70905,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-148",
       "Artículo 148. Sistemas comunes de información para el c"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificación de antecedentes siniestrales."
     ]
   ],
   "sibi": [
@@ -71651,6 +71885,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "sistematizara": [
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-4",
+      "Artículo 4. Recopilación y difusión de información rele"
     ]
   ]
 };

@@ -4347,6 +4347,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-47",
+      "Artículo 47. Derecho a la tutela judicial efectiva y a "
     ]
   ],
   "equivalencia": [
@@ -6741,6 +6747,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-348-bis",
       "Artículo 348 bis. Derecho de separación en caso de falt"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-50",
+      "Artículo 50. Costes del procedimiento."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "eqar": [
@@ -9241,6 +9259,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-6",
       "Artículo 6. El Comité Ejecutivo del Fondo de Cooperació"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "equipajes": [
@@ -13755,6 +13779,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de concesión de las ayu"
     ]
   ],
   "equiparable": [
@@ -14656,6 +14686,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -16561,6 +16603,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de trabajo justas y equitativa"
     ]
   ],
   "equivaldria": [
@@ -16889,6 +16937,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "equilibrios": [
@@ -17115,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-157",
       "Artículo 157. Resoluciones de decomiso."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "equinoccial": [
@@ -17939,6 +18011,66 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-16",
       "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas de ayuda e inicio de las actuaciones"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "equidistribucion": [
@@ -18153,6 +18285,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-17",
       "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title6",
+      "art-41",
+      "Artículo 41. Derecho a una buena administración."
     ]
   ],
   "equitacion": [
@@ -18275,6 +18413,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-18",
+      "Artículo 18. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-25",
+      "Artículo 25. Prelación de las ayudas."
     ]
   ],
   "equipa": [
@@ -18423,6 +18579,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equinas": [
@@ -18503,6 +18665,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas de ayuda e inicio de las actuaciones"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades subvencionables."
     ]
   ],
   "equina": [
@@ -18631,6 +18823,66 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Actualización de datos de la tarjeta de mov"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-10",
+      "Artículo 10. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-12",
+      "Artículo 12. Ayudas adicionales."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-23",
+      "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-25",
+      "Artículo 25. Prelación de las ayudas."
     ]
   ],
   "equidae": [

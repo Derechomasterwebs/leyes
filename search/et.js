@@ -6373,6 +6373,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title8",
       "art-26",
       "Artículo 26. Investigaciones clínicas."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-7",
+      "Artículo 7. El Pleno."
     ]
   ],
   "etiquetas": [
@@ -9521,6 +9533,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "etnia": [
@@ -9747,6 +9765,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-21",
+      "Artículo 21. No discriminación."
     ]
   ],
   "etarias": [
@@ -10353,6 +10377,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "etu": [

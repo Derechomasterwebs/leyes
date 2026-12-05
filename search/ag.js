@@ -13625,6 +13625,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-19",
       "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-19",
+      "Artículo 19. Criterios objetivos de otorgamiento de la "
     ]
   ],
   "agricola": [
@@ -15601,6 +15625,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Creación del Registro."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
     ]
   ],
   "agoten": [
@@ -18665,6 +18695,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-40",
+      "Artículo 40. Resolución de la admisión de inicio por pa"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "agota": [
@@ -19051,6 +19093,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "agrupadas": [
@@ -21853,6 +21901,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y acreditación de los ingreso"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura de la sección primera y sus apar"
     ]
   ],
   "agiles": [
@@ -22365,6 +22419,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Ventanilla única."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "agenda": [
@@ -25523,6 +25583,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
     ]
   ],
   "agricultores": [
@@ -26523,6 +26589,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-51",
       "Artículo 51. Organización y regulación de las pruebas d"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-40",
+      "Artículo 40. Garantía financiera en caso de pluralidad "
     ]
   ],
   "agraviado": [
@@ -27455,6 +27527,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-50",
       "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-7",
+      "Artículo 7. Avales para garantizar valores de renta fij"
     ]
   ],
   "agotados": [
@@ -29575,6 +29653,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-50",
       "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y consecuencias del abono, acum"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
+    ],
+    [
+      "BOE-A-2008-15278",
+      "title1",
+      "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
+      "Artículo único. Establecimiento de una modalidad de pag"
     ]
   ],
   "agrarios": [
@@ -33571,6 +33667,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "agronomica": [
@@ -35459,6 +35561,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "aguada": [
@@ -36447,6 +36555,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipología de las instalaciones."
     ]
   ],
   "agresivas": [
@@ -36681,6 +36795,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agotaron": [
@@ -36929,6 +37049,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "aguilar": [
@@ -37145,6 +37271,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "agoncillo": [

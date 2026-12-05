@@ -317,6 +317,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-1",
       "Artículo 1. Reducción del precio de los medicamentos ge"
+    ],
+    [
+      "BOE-A-2008-9291",
+      "title1",
+      "art-2",
+      "Articulo 2. Márgenes y deducciones correspondientes a l"
     ]
   ],
   "pvb": [

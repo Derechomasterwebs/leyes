@@ -1144,5 +1144,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "student": [
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la media del contenido efectivo"
+    ]
   ]
 };

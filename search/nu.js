@@ -4565,6 +4565,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-17",
       "Artículo 17. Objeto, régimen jurídico y ámbito territor"
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "numeracion": [
@@ -7075,6 +7081,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado específico de los preparados de "
     ]
   ],
   "nulo": [
@@ -7821,6 +7839,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-236",
       "Artículo 236. Presupuestos y extensión subjetiva de la "
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "nula": [
@@ -9043,6 +9067,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-22",
       "Artículo 22. Inmediación."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "nulos": [
@@ -16243,6 +16273,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "nucleares": [
@@ -17809,6 +17851,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "number": [
@@ -19219,6 +19267,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-49",
       "Artículo 49. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2008-13531",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de los beneficiarios."
     ]
   ],
   "nube": [
@@ -19663,6 +19717,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "numera": [
@@ -21021,6 +21081,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
     ]
   ],
   "nutritivas": [
@@ -21065,6 +21149,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado específico."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nutriran": [
@@ -21457,6 +21547,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
     ]
   ],
   "nuliparas": [

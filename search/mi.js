@@ -15503,6 +15503,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
     ]
   ],
   "migratorios": [
@@ -15691,6 +15697,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estadística e I"
     ]
   ],
   "micromodulos": [
@@ -25101,6 +25113,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-37",
+      "Artículo 37. Operadores exentos de constituir garantía "
     ]
   ],
   "mixtos": [
@@ -29695,6 +29713,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-37",
+      "Artículo 37. Operadores exentos de constituir garantía "
     ]
   ],
   "minusvalia": [
@@ -30117,6 +30141,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-21",
       "Artículo 21. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "minorias": [
@@ -30539,6 +30569,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11. Intercambio intracomunitario de las aguas "
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "minoraciones": [
@@ -32921,6 +32963,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-12",
+      "Artículo 12. Distribución y comercialización."
     ]
   ],
   "milesima": [
@@ -34963,6 +35011,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title15",
       "art-539",
       "Artículo 539. Instrumentos especiales de información."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-21",
+      "Artículo 21. No discriminación."
     ]
   ],
   "miras": [
@@ -36489,6 +36543,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los pagos fraccionados a c"
     ]
   ],
   "miento": [
@@ -38783,6 +38843,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "microbuses": [
@@ -39017,6 +39083,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-8",
+      "Artículo 8. Tolerancias."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "miles": [
@@ -40233,6 +40317,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "mililitro": [
@@ -40271,6 +40361,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-8",
+      "Artículo 8. Tolerancias."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "miligramos": [
@@ -40967,6 +41069,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-60",
       "Artículo 60. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "miercoles": [
@@ -41869,6 +41977,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Mediciones de ozono y de las sustancias pr"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-14",
+      "Artículo 14. Responsabilidades."
     ]
   ],
   "miden": [
@@ -42453,6 +42567,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de las líneas eléctricas."
     ]
   ],
   "mimeticas": [
@@ -44351,6 +44471,78 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-19",
+      "Artículo 19. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-28",
+      "Artículo 28. Acumulación y compatibilidad de las ayudas"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-11",
+      "Artículo 11. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-15",
+      "Artículo 15. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-17",
+      "Artículo 17. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-23",
+      "Artículo 23. Acumulación y compatibilidad de las ayudas"
     ]
   ],
   "mibgas": [
@@ -44927,6 +45119,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Manipulaciones prohibidas."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-8",
+      "Artículo 8. Identificación del agente causante del daño"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-20",
+      "Artículo 20. Finalidad de la reparación."
     ]
   ],
   "migas": [
@@ -45629,6 +45839,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
       "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-5",
+      "Artículo 5. Generadores aerosoles."
     ]
   ],
   "miel": [
@@ -47887,6 +48103,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ]
+  ],
+  "mirat": [
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión técnica de prevención y reparación"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-35",
+      "Artículo 35. Análisis de riesgos medioambientales secto"
+    ]
+  ],
+  "microtus": [
+    [
+      "BOE-A-2008-6244",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "microtinos": [
+    [
+      "BOE-A-2008-6244",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
     ]
   ]
 };

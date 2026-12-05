@@ -4513,6 +4513,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización del servicio penitenciario."
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-3",
+      "Artículo 3. Ordenación del personal del Cuerpo de Ayuda"
     ]
   ],
   "ayudarse": [

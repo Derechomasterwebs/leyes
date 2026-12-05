@@ -301,6 +301,24 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-7",
+      "Artículo 7. El Pleno."
     ]
   ],
   "xenofobos": [
@@ -373,6 +391,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-6",
       "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "xerostomia": [

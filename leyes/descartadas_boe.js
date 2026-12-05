@@ -2091,5 +2091,69 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2009-654": {
     "fechaAct": "20251219T120301Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-20801": {
+    "fechaAct": "20251219T114648Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-19731": {
+    "fechaAct": "20251219T114640Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-19661": {
+    "fechaAct": "20251219T114639Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-19349": {
+    "fechaAct": "20251219T114638Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-17084": {
+    "fechaAct": "20251219T114623Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-12387": {
+    "fechaAct": "20251219T114554Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-11987": {
+    "fechaAct": "20251219T114553Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-12144": {
+    "fechaAct": "20251219T114553Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-11514": {
+    "fechaAct": "20251219T114550Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-11580": {
+    "fechaAct": "20251219T114550Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-11583": {
+    "fechaAct": "20251219T114550Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-11705": {
+    "fechaAct": "20251219T114550Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-9855": {
+    "fechaAct": "20251219T114542Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-9156": {
+    "fechaAct": "20251219T114538Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-9288": {
+    "fechaAct": "20251219T114538Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-9043": {
+    "fechaAct": "20251219T114536Z",
+    "motivo": "sin fecha informada"
   }
 };

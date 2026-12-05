@@ -159,6 +159,12 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-9",
       "Artículo 9. Autorización de nuevas explotaciones, ampli"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de concesión de las ayu"
     ]
   ],
   "ugms": [

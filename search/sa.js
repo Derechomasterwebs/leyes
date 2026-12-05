@@ -13061,6 +13061,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-10",
+      "Artículo 10. Reclamaciones de indemnización de daños de"
     ]
   ],
   "salido": [
@@ -30729,6 +30735,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del intercambio de energía e"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-23",
+      "Artículo 23. Fichero Informativo de Vehículos Asegurado"
     ]
   ],
   "satisfaga": [
@@ -31517,6 +31529,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de la cobertura del seguro o de la"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnización por daños en los bienes en l"
     ]
   ],
   "satisfechas": [
@@ -37085,6 +37109,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones."
     ]
   ],
   "sancionada": [
@@ -42879,6 +42909,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-10",
+      "Artículo 10. Modalidades en el control estadístico de l"
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-17",
+      "Artículo 17. Indemnización por daños en los bienes en l"
     ]
   ],
   "satisfagan": [
@@ -44127,6 +44175,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sanatorios": [
@@ -45563,6 +45617,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-34",
       "Artículo 34. Cumplimiento de trámites por los inspeccio"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title6",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "satisfara": [
@@ -45805,6 +45865,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-13",
       "Artículo 13. Ayudas financieras del Plan."
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización para el otorgamiento de avales"
     ]
   ],
   "sano": [
@@ -47133,6 +47199,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y titularidad de los centros."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva denominación del Museo Nacional Coleg"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Patronato del Museo Nacional Colegio de San"
     ]
   ],
   "sancionar": [
@@ -48121,6 +48211,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
     ]
   ],
   "sancione": [
@@ -48557,6 +48653,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación de unidad en casos de cambio de p"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-25",
+      "Artículo 25. Constitución del Consejo."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salientes": [
@@ -49371,6 +49479,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-138",
       "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-8",
+      "Artículo 8. La Subdirección General de Relaciones Insti"
     ]
   ],
   "salubridad": [
@@ -49631,6 +49745,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "salvaguardarse": [
@@ -51273,6 +51399,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Ayuda de la Unión para medidas educativas d"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
     ]
   ],
   "sancionen": [
@@ -53915,6 +54053,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y limitaciones generales."
     ]
   ],
   "sanas": [
@@ -61617,6 +61767,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-26",
       "Artículo 26. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-11",
+      "Artículo 11. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title4",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title5",
+      "art-17",
+      "Artículo 17. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-19",
+      "Artículo 19. Criterios objetivos de otorgamiento de la "
     ]
   ],
   "salchicherias": [
@@ -61813,6 +61999,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-8",
+      "Artículo 8. Contenido de los proyectos."
     ]
   ],
   "sah": [

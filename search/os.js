@@ -4173,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-73",
       "Artículo 73. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-3",
+      "Artículo 3. Cumplimiento de los compromisos asumidos po"
     ]
   ],
   "ostentada": [

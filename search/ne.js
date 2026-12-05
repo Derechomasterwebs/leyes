@@ -11475,6 +11475,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-126",
       "Artículo 126. Prohibiciones a la venta."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-44",
+      "Artículo 44. Información, pruebas y comparecencias."
     ]
   ],
   "negra": [
@@ -12703,6 +12709,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title2",
+      "art-4",
+      "Artículo 4. Actividades subvencionables."
     ]
   ],
   "necesitara": [
@@ -13209,6 +13221,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-154",
       "Artículo 154. Autorización de tránsito de origen comuni"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-51",
+      "Artículo 51. Dictamen de la comisión."
     ]
   ],
   "negociados": [
@@ -17205,6 +17223,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-47",
       "Artículo 47. Personal empleado y dependiente."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-9",
+      "Articulo 9. Especialidades en la contratación a realiza"
+    ],
+    [
+      "BOE-A-2008-14805",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y obligatoriedad del Plan."
     ]
   ],
   "negociar": [
@@ -21695,6 +21725,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-17",
       "Artículo 17. Especialidades en la contratación a realiz"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-3",
+      "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-9",
+      "Articulo 9. Especialidades en la contratación a realiza"
     ]
   ],
   "negociaran": [
@@ -25101,6 +25143,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para la adquisición de títulos"
     ]
   ],
   "netos": [
@@ -31299,6 +31347,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-21",
+      "Artículo 21. Identificación de las medidas de reparació"
     ]
   ],
   "negandoles": [

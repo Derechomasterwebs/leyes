@@ -1589,6 +1589,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la colocación del marcado"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "xiphias": [
@@ -1755,6 +1761,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "xinzo": [

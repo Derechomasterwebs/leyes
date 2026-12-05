@@ -21745,6 +21745,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-58",
       "Artículo 58. Anotación en el expediente personal."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "grava": [
@@ -23477,6 +23483,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-8",
+      "Artículo 8. Tolerancias."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "gratuitamente": [
@@ -25633,6 +25657,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-6",
+      "Artículo 6. Etiquetado común."
     ]
   ],
   "grano": [
@@ -29507,6 +29537,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-8",
+      "Artículo 8. Tolerancias."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-9",
+      "Artículo 9. Inscripciones y marcado."
     ]
   ],
   "gravosa": [
@@ -30161,6 +30203,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
     ]
   ],
   "grande": [
@@ -30265,6 +30313,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-57",
+      "Artículo 57. Disposiciones especiales."
     ]
   ],
   "graneles": [
@@ -32429,6 +32483,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-20",
       "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios objetivos de concesión de las ayu"
     ]
   ],
   "grifos": [
@@ -34119,6 +34179,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva denominación del Museo Nacional Coleg"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Patronato del Museo Nacional Colegio de San"
     ]
   ],
   "gradaciones": [
@@ -34135,6 +34213,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ]
+  ],
+  "grapa": [
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

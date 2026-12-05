@@ -5659,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-37",
       "Artículo 37. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerario de inserción sociolaboral realiz"
     ]
   ],
   "bellas": [
@@ -6033,6 +6039,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-135",
       "Artículo 135. Composición."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato. Composición."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Patronato del Museo Naciona"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
     ]
   ],
   "beneficas": [
@@ -7985,6 +8015,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "bebidas": [
@@ -11917,6 +11953,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Umbrales de referencia."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
     ]
   ],
   "beneficos": [
@@ -12683,6 +12725,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios de las prácticas no laborales"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa formativo específico para favorece"
     ]
   ],
   "becarios": [
@@ -13603,6 +13651,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
     ]
   ],
   "belenes": [
@@ -14837,6 +14891,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de la ayuda."
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "betancourt": [

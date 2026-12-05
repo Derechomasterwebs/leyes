@@ -10215,6 +10215,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cria": [
@@ -11599,6 +11605,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Información sobre la cadena alimentaria. [A"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "criticos": [
@@ -12117,6 +12129,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-15",
+      "Artículo 15. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "creadas": [
@@ -17075,6 +17105,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Real Decreto-ley 7/2008, d"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16485",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización para el otorgamiento de avales"
     ]
   ],
   "creados": [
@@ -23583,6 +23625,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-15",
       "Artículo 15. Acreditación del reconocimiento y efectos."
+    ],
+    [
+      "BOE-A-2008-11108",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de las candidatas y candidatos."
     ]
   ],
   "crmf": [
@@ -24685,6 +24733,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-16",
       "Artículo 16. Registro."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "creaciones": [
@@ -25322,6 +25376,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -26033,6 +26093,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "crecidas": [
@@ -26741,6 +26807,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Secretario General."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
     ]
   ],
   "cruzado": [
@@ -26853,6 +26925,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-115",
       "Artículo 115. Necesidad de autorización."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "criticidad": [
@@ -28315,6 +28399,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la crianza de los pollos."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de las líneas eléctricas."
     ]
   ],
   "criminalizacion": [
@@ -29881,6 +29971,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "cronograma": [
@@ -30385,6 +30487,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho a la protección."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cristalizacion": [
@@ -30835,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. Alcance de la pérdida de notorio arraigo."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad de procedimiento."
     ]
   ],
   "criador": [
@@ -31691,6 +31805,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title22",
       "art-38-3",
       "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title4",
+      "art-15",
+      "Artículo 15. Tratamiento de los datos objeto de publica"
     ]
   ],
   "crevillente": [
@@ -32063,6 +32183,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cristianas": [
@@ -32949,6 +33075,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "cruentos": [

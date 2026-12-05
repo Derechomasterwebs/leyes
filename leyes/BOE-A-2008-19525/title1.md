@@ -1,0 +1,117 @@
+<!-- ART:art-1 -->
+# Artículo 1. Creación y adscripción.
+
+1. Se crea la Comisión Interministerial para la Juventud, configurándose como el órgano específico de programas en materia de juventud de la Administración General del Estado, con las funciones, composición y funcionamiento que se establece en el presente real decreto.
+
+2. El órgano colegiado queda adscrito al Ministerio de Juventud e Infancia.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-08-02 — en vigor desde 2008-12-05 | redacción BOE-A-2008-19525)
+
+# Artículo 1. Creación y adscripción.
+
+1. Se crea la Comisión Interministerial para la Juventud, configurándose como el órgano específico de programas en materia de juventud de la Administración General del Estado, con las funciones, composición y funcionamiento que se establece en el presente real decreto.
+
+2. El órgano colegiado queda adscrito al Ministerio de Igualdad.
+
+<!-- ART:art-2 -->
+# Artículo 2. Funciones.
+
+La Comisión Interministerial para la Juventud desarrollará las funciones siguientes:
+
+a) La propuesta al Gobierno de programas de política para la juventud que articulen los factores económicos, sociales, políticos, culturales y de formación que inciden en el proceso de inserción de los jóvenes en la vida social activa.
+
+b) El estudio de los problemas de la juventud y la propuesta de programas y medidas que contribuyan a resolverlos.
+
+c) La coordinación de las actuaciones de los distintos Departamentos ministeriales relacionados específicamente con la juventud.
+
+d) La especial atención a los planteamientos e iniciativas formulados por el Consejo de la Juventud de España.
+
+e) La ejecución de iniciativas conducentes al mejor cumplimiento de las funciones que se le atribuyen en la presente disposición.
+
+f) Cuantas otras tareas le sean encomendadas por el Gobierno de la Nación.
+
+<!-- ART:art-3 -->
+# Artículo 3. Composición.
+
+La Comisión Interministerial para la Juventud estará compuesta por los siguientes miembros:
+
+1. Presidencia: La persona titular del Ministerio de Juventud e Infancia.
+
+2. Vicepresidencia primera: La persona titular de la Secretaría de Estado de Juventud e Infancia.
+
+3. Vicepresidencia segunda: la persona titular de la Dirección General del Instituto de la Juventud.
+
+4. Vocales: un representante con categoría de Director General, de cada uno de los Departamentos ministeriales de la Administración General del Estado, y la persona que ostente la Presidencia del Consejo de la Juventud de España.
+
+5. Secretaría: la Secretaría de la Comisión será desempeñada por un funcionario o funcionaria del Instituto de la Juventud nombrado a propuesta de su Director General, por el Presidente de la Comisión.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-08-02 — en vigor desde 2008-12-05 | redacción BOE-A-2008-19525)
+
+# Artículo 3. Composición.
+
+La Comisión Interministerial para la Juventud estará compuesta por los siguientes miembros:
+
+1. Presidencia: la persona titular del Ministerio de Igualdad.
+
+2. Vicepresidencia primera: la persona titular de la Secretaría de Estado de Política Social, Familias y Atención a la Dependencia y a la Discapacidad
+
+3. Vicepresidencia segunda: la persona titular de la Dirección General del Instituto de la Juventud.
+
+4. Vocales: un representante con categoría de Director General, de cada uno de los Departamentos ministeriales de la Administración General del Estado, y la persona que ostente la Presidencia del Consejo de la Juventud de España.
+
+5. Secretaría: la Secretaría de la Comisión será desempeñada por un funcionario o funcionaria del Instituto de la Juventud nombrado a propuesta de su Director General, por el Presidente de la Comisión.
+
+<!-- ART:art-4 -->
+# Artículo 4. Secretaría General.
+
+La Comisión Interministerial dispondrá de una Secretaría General, a cargo del Secretario de la Comisión, como unidad administrativa de apoyo a esta última.
+
+<!-- ART:art-5 -->
+# Artículo 5. Funcionamiento.
+
+1. La Comisión Interministerial para la Juventud funcionará en Pleno y en Comisión Permanente.
+
+2. El Pleno lo constituyen los miembros relacionados en el artículo 3. El Pleno se reunirá se reunirá, al menos, dos veces al año y, en todo caso, cuando lo estime necesario su Presidente.
+
+3. La Comisión Permanente estará constituida por los Vicepresidentes primero y segundo, y cuatro vocales designados por el Pleno. La Comisión Permanente se reunirá, como mínimo, una vez cada tres meses, actuando como Secretario el de la Comisión Interministerial.
+
+4. Serán funciones de la Comisión Permanente:
+
+a) Velar por el cumplimiento de los acuerdos del Pleno y por las actuaciones en curso derivadas de los mismos.
+
+b) Atender las tareas de coordinación interdepartamental.
+
+c) Atender las cuestiones de urgencia planteadas a la Comisión, dando cuenta al Pleno de las actuaciones llevadas a cabo.
+
+d) Proponer asuntos y medidas resolutivas al Pleno del órgano colegiado.
+
+e) Cuantos otros cometidos le sean asignados por el Pleno de la Comisión Interministerial.
+
+5. La Comisión Interministerial, en su funcionamiento, estará asistida por el Instituto de la Juventud, que prestará apoyo y asesoramiento en el desarrollo y puesta en marcha de las funciones establecidas en el artículo 2.
+
+<!-- ART:art-6 -->
+# Artículo 6. Régimen jurídico.
+
+El régimen de funcionamiento, tanto del Pleno, como de la Comisión Permanente, se ajustará a lo establecido en el capítulo II, título II, de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+
+<!-- ART:art-7 -->
+# Artículo 7. Grupos de trabajo.
+
+1. Para el mejor desempeño de sus funciones, la Comisión Interministerial podrá acordar la constitución de grupos de trabajo.
+
+2. Los grupos de trabajo se formarán con los funcionarios especializados que designen al efecto los respectivos Ministerios. Su constitución y funcionamiento se regulará por la Comisión Interministerial.
+
+<!-- ART:art-8 -->
+# Artículo 8. Financiación.
+
+1. El funcionamiento del órgano colegiado que se regula con el presente real decreto no supondrá incremento del gasto público. Su gestión será asumida con los recursos humanos y medios materiales existentes en el Departamento y en el Instituto de la Juventud. Las necesidades que se deriven de sus actuaciones se cubrirán con las consignaciones presupuestarias vigentes.
+
+2. Corresponde al Pleno de la Comisión proponer los recursos para atender a los gastos derivados de los planes de actuaciones aprobadas.

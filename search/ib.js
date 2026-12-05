@@ -633,6 +633,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-5",
       "Artículo 5. Verificación de la aplicación de los recurs"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-8",
+      "Artículo 8. Verificación de la aplicación de los recurs"
     ]
   ],
   "ibiza": [

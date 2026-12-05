@@ -3933,6 +3933,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa formativo específico para favorece"
     ]
   ],
   "ofrecer": [
@@ -9817,6 +9823,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-124",
       "Artículo 124. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
     ]
   ],
   "ofertados": [
@@ -12079,6 +12097,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-23",
+      "Artículo 23. Escrutinio general y actas de escrutinio y"
     ]
   ],
   "ofertan": [
@@ -15781,6 +15805,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-104",
       "Artículo 104. Subasta al alza."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-16",
+      "Artículo 16. Oferta motivada de indemnización."
     ]
   ],
   "ofrecen": [
@@ -16509,6 +16539,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "oferentes": [
@@ -17191,6 +17227,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-35",
       "Artículo 35. Descuentos y precios especiales a los usua"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia a los ciudadanos."
     ]
   ],
   "ofertado": [
@@ -18617,6 +18659,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-18",
       "Artículo 18. Adaptación de la legislación sobre infracc"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la solicitud y de la proposic"
     ]
   ],
   "oficinales": [
@@ -21501,6 +21549,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-144",
       "Artículo 144. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "oficiaran": [
@@ -21989,6 +22049,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "oficioso": [

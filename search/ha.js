@@ -27807,6 +27807,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-48",
       "Artículo 48. Activación e incorporación de reservistas "
+    ],
+    [
+      "BOE-A-2008-14805",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y obligatoriedad del Plan."
     ]
   ],
   "hardware": [
@@ -33359,6 +33365,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Aplicación prevista en la disposición adic"
+    ],
+    [
+      "BOE-A-2008-8665",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "hacersele": [
@@ -33699,6 +33711,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-11576",
+      "title1",
+      "art-4",
+      "Artículo 4. Pareja de hecho. Concepto. Acreditación."
     ]
   ],
   "habituales": [
@@ -46855,6 +46873,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación del estado básico."
     ]
   ],
   "habida": [
@@ -48601,6 +48625,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "habiendolos": [
@@ -49669,6 +49699,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-33",
       "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "habitante": [
@@ -50779,6 +50815,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros criterios para la determinación de l"
     ]
   ],
   "habilitando": [
@@ -50859,6 +50901,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-21",
       "Artículo 21. Bienes y servicios de carácter educativo."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-9",
+      "Artículo 9. La Subdirección General de Gestión Financie"
     ]
   ],
   "habilitaran": [
@@ -51317,6 +51365,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Acreditación del personal actuario frente "
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-18",
+      "Artículo 18. Propaganda y actos de campaña electoral."
     ]
   ],
   "habilitaba": [
@@ -53749,6 +53803,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad en el ingreso de las cotiza"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
     ]
   ],
   "haberlas": [
@@ -54639,6 +54699,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-35",
       "Artículo 35. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación del estado básico."
     ]
   ],
   "hallarsele": [
@@ -55209,6 +55275,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-358",
       "Artículo 358. Concepto."
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-5",
+      "Artículo 5. Otras comunicaciones."
     ]
   ],
   "hablen": [
@@ -56223,6 +56295,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-18",
+      "Artículo 18. Otros criterios para la determinación de l"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
     ]
   ],
   "habitarlas": [
@@ -56761,6 +56863,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hayase": [

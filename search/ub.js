@@ -3915,6 +3915,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-46",
       "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-10",
+      "Artículo 10. Potencia de los proyectos."
     ]
   ],
   "ubicaciones": [
@@ -5077,6 +5083,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-28",
       "Artículo 28. Financiación de la promoción de viviendas "
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-10",
+      "Artículo 10. Potencia de los proyectos."
     ]
   ],
   "ubica": [
@@ -5565,6 +5577,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-32",
       "Artículo 32. Viviendas protegidas para venta."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración del análisis de riesgos medioa"
     ]
   ],
   "ubicada": [

@@ -6599,6 +6599,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-5",
+      "Artículo 5. Prescripciones técnicas para las líneas elé"
     ]
   ],
   "ajusta": [
@@ -7423,6 +7429,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-19",
       "Artículo 19. Procedimiento para el acceso a medicamento"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-13",
+      "Artículo 13. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-17",
+      "Artículo 17. Objeto."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-21",
+      "Artículo 21. Objeto."
     ]
   ],
   "ajustes": [
@@ -11375,6 +11411,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title12",
       "art-421",
       "Artículo 421. Comisario."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "ajusten": [
@@ -14695,6 +14737,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-39",
       "Artículo 39. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
     ]
   ],
   "ajuar": [

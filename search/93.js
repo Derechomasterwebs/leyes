@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["93"] = {
       "title2",
       "art-10",
       "Artículo 10. Creación de la «Línea para la reestructura"
+    ],
+    [
+      "BOE-A-2008-20149",
+      "title1",
+      "art-4",
+      "Artículo 4. Crédito extraordinario."
     ]
   ],
   "93mm": [

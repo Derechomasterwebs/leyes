@@ -619,6 +619,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "articulo-segundo-seguimiento-de-la-evolucion-de-la-morosidad",
       "Artículo segundo. Seguimiento de la evolución de la mor"
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "pymes": [
@@ -1107,6 +1119,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title3",
+      "art-25",
+      "Artículo 25. Prelación de las ayudas."
     ]
   ],
   "pygmaeus": [

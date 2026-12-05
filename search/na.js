@@ -10257,6 +10257,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-1",
+      "Artículo 1. Cobertura de la responsabilidad civil nacid"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites de cobertura de la responsabilidad "
     ]
   ],
   "naufragados": [
@@ -13895,6 +13913,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Eliminación del periodo de espera para ser "
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
+      "Artículo segundo. Modificación del Reglamento general s"
     ]
   ],
   "navidad": [
@@ -16013,6 +16037,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato. Composición."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Patronato del Museo Naciona"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento."
     ]
   ],
   "nauticos": [
@@ -19023,6 +19065,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title2",
+      "art-4",
+      "Artículo 4. Modo de ejercer el sufragio activo."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Derecho a la vida."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibición de la tortura y de las penas o "
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de la esclavitud y del trabajo "
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a la propiedad."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-19",
+      "Artículo 19. Protección en caso de devolución, expulsió"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-49",
+      "Artículo 49. Principios de legalidad y de proporcionali"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-50",
+      "Artículo 50. Derecho a no ser juzgado o condenado penal"
     ]
   ],
   "nace": [
@@ -19313,6 +19403,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "navegado": [
@@ -19925,6 +20021,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-31",
       "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nacidos": [
@@ -20753,6 +20855,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-197",
       "Artículo 197. Obligación del arrendatario de mantener i"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "nacionalizacion": [
@@ -23813,6 +23921,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ]
+  ],
+  "navideno": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "navidenos": [
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

@@ -24573,6 +24573,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-48",
+      "Artículo 48. Presunción de inocencia y derechos de la d"
     ]
   ],
   "cuantitativa": [
@@ -27967,6 +27973,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-27",
       "Artículo 27. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades subvencionables."
     ]
   ],
   "cubierto": [
@@ -44229,6 +44241,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-15278",
+      "title1",
+      "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
+      "Artículo único. Establecimiento de una modalidad de pag"
     ]
   ],
   "cursadas": [
@@ -45693,6 +45711,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "cultural": [
@@ -47041,6 +47065,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones relativas a la gestión del ISBN."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title3",
+      "art-11",
+      "Artículo 11. Tarifas."
     ]
   ],
   "cursar": [
@@ -48239,6 +48275,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-5",
+      "Artículo 5. Cupos de potencia."
     ]
   ],
   "culminara": [
@@ -48869,6 +48911,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2008-11879",
+      "title6",
+      "art-20",
+      "Artículo 20. Presentación de solicitudes."
     ]
   ],
   "cumplimentacion": [
@@ -51313,6 +51361,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
     ]
   ],
   "cuantificables": [
@@ -52813,6 +52867,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado específico de los preparados de "
     ]
   ],
   "cumpliran": [
@@ -58131,6 +58197,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-42",
+      "Artículo 42. Reservas técnicas."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-44",
+      "Artículo 44. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-4",
+      "Artículo 4. Importe financiable."
     ]
   ],
   "cualificados": [
@@ -65615,6 +65699,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-32",
       "Artículo 32. Anticuario."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de la edición electrónica."
     ]
   ],
   "cuadros": [
@@ -66091,6 +66181,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-48",
       "Artículo 48. Activación e incorporación de reservistas "
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-12",
+      "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de la media del contenido efectivo"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
     ]
   ],
   "cuantitativos": [
@@ -69419,6 +69527,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-59",
       "Artículo 59. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "custodiara": [
@@ -70305,6 +70425,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-80",
       "Artículo 80. Entregas de tabaco."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-4",
+      "Artículo 4. Recopilación y difusión de información rele"
     ]
   ],
   "culmina": [
@@ -72481,6 +72607,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Restitución material."
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-5",
+      "Artículo 5. Edición impresa."
     ]
   ],
   "cuestionar": [
@@ -74465,6 +74597,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-11",
+      "Artículo 11. Cuantificación del daño."
     ]
   ],
   "cubran": [
@@ -75163,6 +75301,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
       "Artículo noveno. Bonificación en el Impuesto sobre las "
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-23",
+      "Artículo 23. Fichero Informativo de Vehículos Asegurado"
     ]
   ],
   "cuantifique": [
@@ -75707,6 +75857,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-115",
       "Artículo 115. Renuncia o incumplimiento."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
     ]
   ],
   "cumplirlos": [
@@ -76957,6 +77113,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles a efectuar por los servicios de "
     ]
   ],
   "cursara": [
@@ -79311,6 +79473,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Prestaciones causadas por las y los profesi"
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title3",
+      "art-11",
+      "Artículo 11. Tarifas."
     ]
   ],
   "cursado": [
@@ -80329,6 +80497,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-31",
       "Artículo 31. Bibliotecario."
+    ],
+    [
+      "BOE-A-2008-16489",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Comisión Permanente."
     ]
   ],
   "cumpliera": [
@@ -81921,6 +82101,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-7",
       "Artículo 7. Ingresos derivados de la actividad."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-15",
+      "Artículo 15. Evaluación de la significatividad del daño"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
     ]
   ],
   "cuerdas": [
@@ -82353,6 +82545,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-11",
+      "Artículo 11. Cuantificación del daño."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-18",
+      "Artículo 18. Respuesta motivada de indemnización."
     ]
   ],
   "cuadernos": [
@@ -83785,6 +83989,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "cursaran": [
@@ -84967,6 +85177,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Exención de la materia de Educación Física "
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "cuidador": [
@@ -85517,6 +85733,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-10",
+      "Artículo 10. Libertad de pensamiento, de conciencia y d"
     ]
   ],
   "cumplidamente": [
@@ -86279,6 +86501,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title15",
       "art-529-7",
       "Artículo 529 novodecies. Aprobación de la política de r"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de las medidas financieras."
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación."
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites de cobertura de la responsabilidad "
     ]
   ],
   "cubre": [
@@ -87243,6 +87483,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-18",
       "Artículo 18. El Cuartel General."
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
     ]
   ],
   "culminen": [
@@ -88379,6 +88625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Universidades."
+    ],
+    [
+      "BOE-A-2008-8999",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "cuaderno": [
@@ -89423,6 +89675,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de integración."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-18",
+      "Artículo 18. Respuesta motivada de indemnización."
     ]
   ],
   "cubicos": [
@@ -91601,6 +91859,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-16",
       "Artículo 16. Dispensación y facturación de las recetas "
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-9",
+      "Artículo 9. Presentación y publicidad."
     ]
   ],
   "culpas": [
@@ -91645,6 +91909,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-19",
+      "Artículo 19. Concurrencia de daños y causantes."
     ]
   ],
   "cumplimentarla": [
@@ -93173,6 +93443,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-64",
       "Artículo 64. Condiciones de las actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cuantificable": [
@@ -94183,6 +94459,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Director del Museo."
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional de Escultura."
     ]
   ],
   "cursarla": [
@@ -94366,6 +94648,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -94987,6 +95275,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la participación sin pérdi"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title4",
+      "art-33",
+      "Artículo 33. Garantía financiera obligatoria y comunica"
     ]
   ],
   "cuidarla": [
@@ -100109,6 +100403,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-6",
+      "Artículo 6. Control parlamentario."
     ]
   ],
   "cuero": [
@@ -101352,6 +101658,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2009-20386",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción."
+    ],
+    [
+      "BOE-A-2008-18496",
       "title1",
       "art-3",
       "Artículo 3. Adscripción."

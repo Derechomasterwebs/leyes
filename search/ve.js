@@ -13033,6 +13033,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento para la autorización de la f"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de recursos del Fondo."
     ]
   ],
   "verificacion": [
@@ -27015,6 +27021,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de los períodos de actividad de v"
+    ],
+    [
+      "BOE-A-2008-19918",
+      "title2",
+      "art-11",
+      "Artículo 11. Incentivos para compensar diferencias sala"
     ]
   ],
   "ventas": [
@@ -28495,6 +28507,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-17",
       "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2008-20149",
+      "title1",
+      "art-3",
+      "Artículo 3. Límite presupuestario de endeudamiento del "
     ]
   ],
   "veintidos": [
@@ -34721,6 +34739,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-5",
+      "Artículo 5. Generadores aerosoles."
     ]
   ],
   "veintisiete": [
@@ -42895,6 +42919,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title2",
+      "art-8",
+      "Artículo 8. Cancelación de la inscripción en el Registr"
     ]
   ],
   "verdadera": [
@@ -43661,6 +43691,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-413",
       "Artículo 413. Título de la obligación."
+    ],
+    [
+      "BOE-A-2008-16484",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos de gobierno."
     ]
   ],
   "veran": [
@@ -43969,6 +44005,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-3",
+      "Artículo 3. Cumplimiento de los compromisos asumidos po"
     ]
   ],
   "venido": [
@@ -47491,6 +47533,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-142",
       "Artículo 142. Intereses económicos generales."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title4",
+      "art-23",
+      "Artículo 23. Igualdad entre mujeres y hombres."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-34",
+      "Artículo 34. Seguridad social y ayuda social."
+    ],
+    [
+      "BOE-A-2008-9289",
+      "title1",
+      "art-10",
+      "Artículo 10. Información."
     ]
   ],
   "vertical": [
@@ -48123,6 +48183,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Extensión de los períodos de actividad de v"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "verbalmente": [
@@ -50637,6 +50703,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Protección por desempleo y reducción de jor"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "velarse": [
@@ -55689,6 +55761,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-6",
+      "Artículo 6. Envases múltiples formados por dos o más en"
     ]
   ],
   "veterinario": [
@@ -64087,6 +64171,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title15",
       "art-529-3",
       "Artículo 529 quindecies. Comisión de nombramientos y re"
+    ],
+    [
+      "BOE-A-2008-15042",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación a las autoridades competentes "
     ]
   ],
   "verdadero": [
@@ -64508,6 +64598,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-18993",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -66235,6 +66331,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-34",
+      "Artículo 34. Seguridad social y ayuda social."
     ]
   ],
   "veda": [
@@ -66675,6 +66777,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-24",
+      "Artículo 24. Lugar de reparación."
     ]
   ],
   "verdaderos": [
@@ -75023,6 +75131,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "vejatorios": [
@@ -75925,6 +76039,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-72",
       "Artículo 72. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "verso": [
@@ -77117,6 +77237,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vertiendo": [

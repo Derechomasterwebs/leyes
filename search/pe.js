@@ -4449,6 +4449,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "perjudique": [
@@ -12245,6 +12251,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-18",
+      "Artículo 18. Propaganda y actos de campaña electoral."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title5",
+      "art-24",
+      "Artículo 24. Proclamación de electos y acta de proclama"
     ]
   ],
   "personalidad": [
@@ -23807,6 +23825,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-135",
       "Artículo 135. Composición."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-11",
+      "Artículo 11. Subdirección General de Tecnologías de la "
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-14",
+      "Artículo 14. Estructura orgánica básica periférica."
     ]
   ],
   "periodos": [
@@ -30687,6 +30717,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Información sobre la cadena alimentaria. [A"
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades subvencionables."
     ]
   ],
   "perjudicar": [
@@ -44355,6 +44391,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Módulo Básico Estatal."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos rectores."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-7",
+      "Artículo 7. La Subdirección General de Recursos y Organ"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-14",
+      "Artículo 14. Estructura orgánica básica periférica."
     ]
   ],
   "peculiaridades": [
@@ -46689,6 +46743,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-9",
+      "Articulo 9. Subvenciones durante el proceso de búsqueda"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title2",
+      "art-12",
+      "Artículo 12. Órganos gestores."
     ]
   ],
   "personalizados": [
@@ -48779,6 +48851,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-52",
       "Artículo 52. Protección de los lugares de memoria democ"
+    ],
+    [
+      "BOE-A-2008-19826",
+      "title1",
+      "art-5",
+      "Artículo 5. Edición impresa."
     ]
   ],
   "periodicamente": [
@@ -50667,6 +50745,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2008-15595",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección de las instalaciones fotovoltai"
     ]
   ],
   "pequenas": [
@@ -57789,6 +57873,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-10",
+      "Artículo 10. Libertad de pensamiento, de conciencia y d"
     ]
   ],
   "persiguen": [
@@ -57971,6 +58061,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 30/1992, de 26 de no"
+    ],
+    [
+      "BOE-A-2008-6244",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "permitiendose": [
@@ -61889,6 +61985,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-28",
       "Artículo 28. Cancelación de inscripciones de sentencias"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
     ]
   ],
   "penitenciarias": [
@@ -62341,6 +62443,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización del servicio penitenciario."
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-3",
+      "Artículo 3. Ordenación del personal del Cuerpo de Ayuda"
     ]
   ],
   "pescadores": [
@@ -65145,6 +65265,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-32",
+      "Artículo 32. Prohibición del trabajo infantil y protecc"
     ]
   ],
   "percibido": [
@@ -81421,6 +81547,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-4",
       "Artículo 4. Normas generales."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
     ]
   ],
   "persistente": [
@@ -88607,6 +88739,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-9",
       "Artículo 9. Supuestos de inadmisión."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-9",
+      "Artículo 9. Caracterización del agente causante del dañ"
     ]
   ],
   "perfeccionan": [
@@ -90989,6 +91127,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva denominación del Museo Nacional Coleg"
     ]
   ],
   "permanecen": [
@@ -92667,6 +92817,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title7",
+      "art-50",
+      "Artículo 50. Derecho a no ser juzgado o condenado penal"
     ]
   ],
   "penas": [
@@ -95277,6 +95433,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-19992",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de evaluación de laboratorios"
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del real decreto."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad de procedimiento."
+    ],
+    [
+      "BOE-A-2008-18494",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de la solicitud."
     ]
   ],
   "pena": [
@@ -96763,6 +96949,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-73",
       "Artículo 73. Autorización de un depósito de productos t"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-7",
+      "Artículo 7. Niveles de iluminación."
     ]
   ],
   "pediatrica": [
@@ -97433,6 +97625,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title3",
+      "art-11",
+      "Articulo 11. Dotación y finalidad del Fondo."
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización del servicio penitenciario."
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas relativas a la ordenación del perso"
     ]
   ],
   "personificaciones": [
@@ -98043,6 +98253,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas."
     ]
   ],
   "pesas": [
@@ -103007,6 +103223,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-12",
       "Artículo 12. Horario y presencia de los facultativos."
+    ],
+    [
+      "BOE-A-2008-18701",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización del servicio penitenciario."
     ]
   ],
   "perecederas": [
@@ -112277,6 +112499,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-65",
       "Artículo 65. Requisitos para acceder a la financiación."
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
     ]
   ],
   "perteneciente": [
@@ -118263,6 +118491,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas de ayuda e inicio de las actuaciones"
     ]
   ],
   "perfeccione": [
@@ -118713,6 +118947,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-13",
+      "Artículo 13. Medición del contenido efectivo de los env"
     ]
   ],
   "perduracion": [
@@ -118807,6 +119047,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos de la solicitud y de la proposició"
     ]
   ],
   "penalizables": [
@@ -120611,6 +120857,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión técnica de prevención y reparación"
     ]
   ],
   "perforacion": [
@@ -129199,6 +129451,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-59",
       "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2008-14915",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficina Española de Aseguradores de Automó"
     ]
   ],
   "perturbaren": [
@@ -130947,6 +131205,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento general s"
     ]
   ],
   "perseguida": [
@@ -134529,6 +134799,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2008-19437",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-18149",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y pago."
     ]
   ],
   "permitieran": [
@@ -136709,6 +136991,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-57",
       "Artículo 57. Interrupción de las pruebas."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-9",
+      "Artículo 9. Mantenimiento de las líneas eléctricas."
     ]
   ],
   "pecuniario": [
@@ -140683,6 +140971,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2008-18546",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de la cobertura del seguro o de la"
     ]
   ],
   "pedagogico": [
@@ -141357,6 +141651,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Reglamento General para De"
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-7",
+      "Artículo 7. La Subdirección General de Recursos y Organ"
     ]
   ],
   "permeabilidad": [
@@ -144765,6 +145065,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos para la aplicación de las medida"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-28",
+      "Artículo 28. Ejecución del proyecto de reparación."
     ]
   ],
   "perceptible": [
@@ -144833,6 +145145,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2008-17629",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "penalizan": [
@@ -147377,6 +147695,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pedirla": [
@@ -150003,6 +150327,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho a la educación."
     ]
   ],
   "pedagogicos": [
@@ -155691,6 +156021,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Número de concesiones."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-45",
+      "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-46",
+      "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-47",
+      "Artículo 47. Nombramientos por parte del organismo naci"
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-49",
+      "Artículo 49. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-18544",
+      "title5",
+      "art-50",
+      "Artículo 50. Costes del procedimiento."
     ]
   ],
   "pelagicas": [
@@ -156003,6 +156363,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "peces": [
@@ -159413,6 +159779,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2008-18634",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "peaton": [
@@ -160763,6 +161135,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-65",
       "Artículo 65. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades subvencionables."
     ]
   ],
   "peag": [

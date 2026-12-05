@@ -501,6 +501,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-32",
       "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
     ]
   ],
   "ria": [
@@ -4329,6 +4335,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de los períodos de actividad de v"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-25",
+      "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-11284",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción, resolución y pago."
     ]
   ],
   "rigen": [
@@ -8611,6 +8629,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de integración."
+    ],
+    [
+      "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rigiendo": [
@@ -8697,6 +8721,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen jurídico de «Aena, S.A.»."
+    ],
+    [
+      "BOE-A-2008-19273",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición de la Junta Electoral."
     ]
   ],
   "rigurosa": [
@@ -9501,6 +9531,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-20680",
+      "title3",
+      "art-16",
+      "Artículo 16. Significatividad del daño por referencia a"
     ]
   ],
   "rio": [
@@ -11249,6 +11285,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-295",
       "Art. 295."
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title3",
+      "art-10",
+      "Artículo 10. Libertad de pensamiento, de conciencia y d"
     ]
   ],
   "riia": [
@@ -13035,6 +13077,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-10",
       "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2008-14914",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de prevención contra la electrocuci"
     ]
   ],
   "rigidas": [

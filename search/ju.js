@@ -30317,6 +30317,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Verificación de la aplicación de los recurs"
+    ],
+    [
+      "BOE-A-2008-19432",
+      "title2",
+      "art-8",
+      "Artículo 8. Verificación de la aplicación de los recurs"
+    ],
+    [
+      "BOE-A-2008-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento de concesión directa y razone"
     ]
   ],
   "juntas": [
@@ -33791,6 +33803,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2008-13033",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de trabajo justas y equitativa"
     ]
   ],
   "justificando": [
@@ -34474,6 +34492,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
     ],
     [
       "BOE-A-2009-18476",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-18993",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -41131,6 +41155,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-19525",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y adscripción."
     ]
   ],
   "juristas": [
@@ -47517,6 +47547,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-36",
       "Artículo 36. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2008-14096",
+      "title1",
+      "art-9",
+      "Artículo 9. La Subdirección General de Gestión Financie"
     ]
   ],
   "justificase": [
@@ -53351,6 +53387,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-18993",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "jubilada": [
@@ -54733,6 +54775,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2008-18495",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento general."
     ]
   ],
   "juantegui": [

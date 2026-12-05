@@ -799,6 +799,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-6994",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "jazz": [
@@ -1629,6 +1635,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2008-18496",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y titularidad de los centros."
     ]
   ],
   "jable": [

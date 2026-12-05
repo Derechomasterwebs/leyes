@@ -119,6 +119,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title3",
       "art-84",
       "Artículo 84. Ejercicios de tiro."
+    ],
+    [
+      "BOE-A-2008-14777",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
+      "Artículo cuarto. Modificación del Reglamento sobre cola"
     ]
   ],
   "yecla": [
