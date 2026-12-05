@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
 Paso 8 (opcional y autónomo): Enriquecedor diario de alias/abreviaciones
-jurídicas mediante Groq API.
+jurídicas mediante Groq API, procesando de 1 en 1 con razonamiento bajo
+y JSON Schema estricto.
 - Se autocontrola para ejecutarse como máximo 1 vez cada 24 horas.
-- Procesa normas relevantes (relevancia >= 3) en lotes de 15.
+- Procesa normas relevantes (relevancia >= 3) de 1 en 1 (máx. 100 por día).
 - Guarda `0` cuando una ley no tiene siglas conocidas para no reconsultarla.
-- Ante cualquier error de API/cuota, no marca el lote fallido y aplaza.
+- Ante error de cuota (429) o fallos repetidos, no marca las fallidas y aplaza a mañana.
 """
 
 from __future__ import annotations
@@ -29,16 +30,15 @@ ALIAS_IA_FILE = core.LEYES_DIR / "alias_ia.js"
 GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
 DEFAULT_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b").strip() or "openai/gpt-oss-120b"
 HORAS_ENTRE_EJECUCIONES = 24
-TAMANO_LOTE_DEFECTO = 15
-MAX_LOTES_POR_DIA = 30  # 30 x 15 = máx. 450 normas al día
+MAX_NORMAS_POR_DIA = 100
+PAUSA_ENTRE_PETICIONES_SEG = 2.2  # Mantiene <30 RPM en plan gratuito
 
 
 def normalizar_alias(texto: str) -> str:
     sin_tildes = "".join(
         c for c in unicodedata.normalize("NFKD", str(texto or "")) if not unicodedata.combining(c)
     )
-    limpio = re.sub(r"\s+", " ", sin_tildes.strip().lower())
-    return limpio
+    return re.sub(r"\s+", " ", sin_tildes.strip().lower())
 
 
 def cargar_estado_alias_ia() -> dict:
@@ -71,94 +71,8 @@ def han_pasado_24h(ultima_iso: str, ahora: datetime) -> bool:
         return True
 
 
-def extraer_json_desde_texto(texto: str) -> dict | None:
-    if not texto:
-        return None
-    limpio = texto.strip()
-    limpio = re.sub(r"^```(?:json)?\s*", "", limpio, flags=re.IGNORECASE)
-    limpio = re.sub(r"\s*```$", "", limpio)
-
-    try:
-        obj = json.loads(limpio)
-        return obj if isinstance(obj, dict) else None
-    except json.JSONDecodeError:
-        pass
-
-    inicio = limpio.find("{")
-    fin = limpio.rfind("}")
-    if inicio != -1 and fin > inicio:
-        try:
-            obj = json.loads(limpio[inicio : fin + 1])
-            return obj if isinstance(obj, dict) else None
-        except json.JSONDecodeError:
-            return None
-    return None
-
-
-def consultar_lote_groq(api_key: str, modelo: str, lote: list[tuple[str, str]]) -> dict:
-    """
-    Envía un lote de (idBoe, titulo) a Groq y devuelve un dict {idBoe: list[str] | 0}.
-    Lanza excepción si la API falla o devuelve una respuesta inválida.
-    """
-    lista_entrada = [{"id": id_boe, "titulo": titulo[:220]} for id_boe, titulo in lote]
-
-    system_prompt = (
-        "Eres un jurista español experto en legislación del BOE. "
-        "Para cada norma de la lista, devuelve SOLO las abreviaciones o siglas "
-        "realmente usadas en la práctica jurídica española (ej. 'lgt', 'lau', 'lph', 'lsc', "
-        "'trlgss', 'lprl', 'loreg', 'lecrim'). "
-        "REGLAS ESTRICTAS:\n"
-        "1. NO inventes siglas juntando iniciales si esa sigla no se usa habitualmente en España.\n"
-        "2. Si una norma no tiene abreviación o sigla consolidada en la práctica, devuelve exactamente 0.\n"
-        "3. Máximo 3 alias por norma, en minúsculas y sin el número de ley.\n"
-        "4. Responde ÚNICAMENTE con un objeto JSON válido donde cada clave sea el 'id' BOE y el valor sea "
-        "una lista de strings (ej. [\"lau\"]) o el número 0. Sin explicaciones adicionales."
-    )
-
-    payload: dict = {
-        "model": modelo,
-        "temperature": 0,
-        "max_completion_tokens": 1024,
-        "response_format": {"type": "json_object"},
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": json.dumps(lista_entrada, ensure_ascii=False)},
-        ],
-    }
-
-    req = urllib.request.Request(
-        GROQ_ENDPOINT,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "CodigoJuridicoBOE/1.0",
-        },
-        method="POST",
-    )
-
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        raw_body = resp.read().decode("utf-8")
-
-    data = json.loads(raw_body)
-    choices = data.get("choices") or []
-    if not choices:
-        raise RuntimeError("Respuesta de Groq sin 'choices'.")
-
-    content = (choices[0].get("message") or {}).get("content") or ""
-    parsed = extraer_json_desde_texto(content)
-    if parsed is None:
-        raise RuntimeError(f"Groq no devolvió JSON parseable: {content[:180]}")
-
-    return parsed
-
-
-def sanear_valor_alias(valor: object) -> list[str] | int:
-    if valor == 0 or valor is None or valor == [] or valor == "":
-        return 0
-    if isinstance(valor, str):
-        valor = [valor]
-    if not isinstance(valor, list):
+def sanear_lista_alias(valor: object) -> list[str] | int:
+    if not isinstance(valor, list) or not valor:
         return 0
 
     limpios: list[str] = []
@@ -176,10 +90,83 @@ def sanear_valor_alias(valor: object) -> list[str] | int:
     return limpios if limpios else 0
 
 
+def consultar_norma_groq(api_key: str, modelo: str, id_boe: str, titulo: str) -> list[str] | int:
+    """
+    Consulta una sola norma a Groq con razonamiento mínimo y JSON Schema estricto.
+    Devuelve list[str] con siglas consolidadas o 0 si no tiene.
+    """
+    system_prompt = (
+        "Eres un jurista español experto en legislación del BOE. "
+        "Dada una norma española, devuelve SOLO las siglas o abreviaciones "
+        "realmente usadas en la práctica jurídica española (ej. 'lgt', 'lau', 'lph', 'lsc', 'lprl', 'loreg'). "
+        "REGLAS:\n"
+        "- NO inventes siglas juntando iniciales si esa abreviación no se usa habitualmente en España.\n"
+        "- Si la norma no tiene sigla consolidada en la práctica, devuelve {\"alias\": []}.\n"
+        "- Máximo 3 alias en minúsculas y sin el número de ley."
+    )
+
+    payload: dict = {
+        "model": modelo,
+        "temperature": 0,
+        "max_completion_tokens": 512,
+        "response_format": {
+            "type": "json_schema",
+            "json_schema": {
+                "name": "alias_norma_boe",
+                "strict": True,
+                "schema": {
+                    "type": "object",
+                    "properties": {
+                        "alias": {
+                            "type": "array",
+                            "items": {"type": "string"},
+                        }
+                    },
+                    "required": ["alias"],
+                    "additionalProperties": False,
+                },
+            },
+        },
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": f"Norma ({id_boe}): {titulo[:260]}"},
+        ],
+    }
+
+    if "gpt-oss" in modelo.lower():
+        payload["reasoning_effort"] = "low"
+        payload["include_reasoning"] = False
+
+    req = urllib.request.Request(
+        GROQ_ENDPOINT,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+            "User-Agent": "CodigoJuridicoBOE/1.0",
+        },
+        method="POST",
+    )
+
+    with urllib.request.urlopen(req, timeout=45) as resp:
+        raw_body = resp.read().decode("utf-8")
+
+    data = json.loads(raw_body)
+    choices = data.get("choices") or []
+    if not choices:
+        raise RuntimeError("Respuesta sin 'choices'.")
+
+    content = (choices[0].get("message") or {}).get("content") or ""
+    parsed = json.loads(content)
+    if not isinstance(parsed, dict) or "alias" not in parsed:
+        raise RuntimeError(f"JSON inesperado: {content[:140]}")
+
+    return sanear_lista_alias(parsed["alias"])
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Enriquecedor diario de alias jurídicos vía Groq")
-    parser.add_argument("--tamano-lote", type=int, default=TAMANO_LOTE_DEFECTO)
-    parser.add_argument("--max-lotes", type=int, default=MAX_LOTES_POR_DIA)
+    parser = argparse.ArgumentParser(description="Enriquecedor diario de alias jurídicos vía Groq (1 a 1)")
+    parser.add_argument("--limite", type=int, default=MAX_NORMAS_POR_DIA)
     parser.add_argument("--forzar", action="store_true", help="Ignora el bloqueo de 24 horas")
     args = parser.parse_args()
 
@@ -218,63 +205,67 @@ def main() -> int:
         print("Alias Groq: todas las normas relevantes ya están revisadas (0 pendientes).")
         return 0
 
+    objetivo = pendientes[: args.limite]
     print(
         f"Alias Groq: {len(pendientes)} normas relevantes pendientes | "
-        f"modelo={DEFAULT_MODEL} | lotes de {args.tamano_lote} (máx. {args.max_lotes} lotes hoy)."
+        f"modelo={DEFAULT_MODEL} (reasoning=low) | procesando hasta {len(objetivo)} hoy (1 a 1)."
     )
 
-    lotes_ok = 0
-    normas_actualizadas = 0
+    procesadas = 0
     con_siglas = 0
     sin_siglas = 0
+    errores_seguidos = 0
     detenido_por_cuota = False
 
-    for num_lote in range(args.max_lotes):
-        ini = num_lote * args.tamano_lote
-        lote = pendientes[ini : ini + args.tamano_lote]
-        if not lote:
-            break
-
+    for idx, (id_boe, titulo) in enumerate(objetivo, start=1):
         try:
-            respuesta = consultar_lote_groq(api_key, DEFAULT_MODEL, lote)
+            resultado = consultar_norma_groq(api_key, DEFAULT_MODEL, id_boe, titulo)
+            ya_consultadas[id_boe] = resultado
+            estado["modelo"] = DEFAULT_MODEL
+            guardar_estado_alias_ia(estado)
+
+            procesadas += 1
+            errores_seguidos = 0
+            if resultado == 0:
+                sin_siglas += 1
+            else:
+                con_siglas += 1
+                print(f"   [{idx}/{len(objetivo)}] {id_boe} -> {resultado}")
+
         except urllib.error.HTTPError as exc:
             cuerpo_err = ""
             try:
                 cuerpo_err = exc.read().decode("utf-8", errors="ignore")[:220]
             except Exception:
                 pass
-            print(f"[AVISO] Lote {num_lote + 1} detenido por HTTP {exc.code}: {cuerpo_err}")
-            if exc.code == 429:
+            print(f"   [AVISO] {id_boe} HTTP {exc.code}: {cuerpo_err}")
+            if exc.code in (401, 403, 429):
                 detenido_por_cuota = True
-            break
+                print("   -> Cuota o acceso detenido por API. Mañana sigo.")
+                break
+            errores_seguidos += 1
+            if errores_seguidos >= 3:
+                print("   -> 3 errores HTTP consecutivos. Mañana sigo.")
+                break
+
         except Exception as exc:
-            print(f"[AVISO] Lote {num_lote + 1} detenido por error de API/modelo ({exc}).")
-            break
+            print(f"   [AVISO] {id_boe} error: {exc}")
+            errores_seguidos += 1
+            if errores_seguidos >= 3:
+                print("   -> 3 errores consecutivos. Mañana sigo.")
+                break
 
-        for id_boe, _ in lote:
-            if id_boe not in respuesta:
-                continue
-            val = sanear_valor_alias(respuesta[id_boe])
-            ya_consultadas[id_boe] = val
-            normas_actualizadas += 1
-            if val == 0:
-                sin_siglas += 1
-            else:
-                con_siglas += 1
+        if idx < len(objetivo):
+            time.sleep(PAUSA_ENTRE_PETICIONES_SEG)
 
-        lotes_ok += 1
-        estado["modelo"] = DEFAULT_MODEL
-        guardar_estado_alias_ia(estado)
-        print(f"   -> Lote {num_lote + 1} OK ({len(lote)} normas procesadas).")
-        time.sleep(2.0)
-
-    if lotes_ok > 0 or detenido_por_cuota:
+    if procesadas > 0 or detenido_por_cuota:
         estado["ultimaEjecucionUtc"] = ahora.isoformat()
         guardar_estado_alias_ia(estado)
 
     print(
-        f"Alias Groq finalizado: {lotes_ok} lote(s) OK | {normas_actualizadas} normas registradas "
-        f"({con_siglas} con alias, {sin_siglas} marcadas como 0)."
+        f"Alias Groq finalizado: {procesadas} normas registradas "
+        f"({con_siglas} con alias, {sin_siglas} marcadas como 0) | "
+        f"Pendientes aprox.: {max(0, len(pendientes) - procesadas)}."
     )
     return 0
 
