@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title4",
       "art-66",
       "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
     ]
   ],
   "scheme": [
@@ -345,6 +351,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-5",
       "Artículo 5. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "scb": [

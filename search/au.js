@@ -21199,6 +21199,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-68",
       "Artículo 68. Coordinación de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
     ]
   ],
   "autoempleo": [
@@ -22851,6 +22863,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-15",
+      "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "auditoria": [
@@ -25763,6 +25793,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-67",
       "Artículo 67. Legitimación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "autos": [
@@ -29391,6 +29433,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Comunicaciones comerciales a través de cor"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-10",
+      "Artículo 10. Información y asistencia sobre juego segur"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-26",
+      "Artículo 26. Interacción específica con la persona incu"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-33",
+      "Artículo 33. Restricciones a las comunicaciones comerci"
     ]
   ],
   "auditorias": [
@@ -30469,6 +30547,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-24",
       "Artículo 24. Canon por utilización de los andenes y ter"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-11",
+      "Artículo 11. Servicios de transporte."
     ]
   ],
   "audiovisual": [
@@ -31589,6 +31673,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-20",
+      "Artículo 20. Exclusiones específicas relativas a los co"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-93",
+      "Artículo 93. Identificación y autenticación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-98",
+      "Artículo 98. Identificación y autenticación."
     ]
   ],
   "aulas": [
@@ -31735,6 +31843,78 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-5",
+      "Artículo 5. Modalidad de educación a distancia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-7",
+      "Artículo 7. Simbología."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-36",
+      "Artículo 36. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-81",
+      "Artículo 81. Definición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-84",
+      "Artículo 84. Aulas UNED en el exterior."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-87",
+      "Artículo 87. Órganos de los centros y aulas UNED en el "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-98",
+      "Artículo 98. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-161",
+      "Artículo 161. Órganos de las aulas UNED en el exterior."
     ]
   ],
   "audiovisuales": [
@@ -32747,6 +32927,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-84",
+      "Artículo 84. Aulas UNED en el exterior."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-161",
+      "Artículo 161. Órganos de las aulas UNED en el exterior."
     ]
   ],
   "automaticas": [
@@ -33687,6 +33879,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-53",
+      "Artículo 53. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-109",
+      "Artículo 109. Supresión de tasas y exacciones parafisca"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
     ]
   ],
   "ausencias": [
@@ -34191,6 +34413,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-97",
+      "Artículo 97. Subastas electrónicas."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-56",
+      "Artículo 56. Tratamiento de datos en distintos soportes"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-88",
+      "Artículo 88. El documento de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-94",
+      "Artículo 94. Copias de respaldo y recuperación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-105",
+      "Artículo 105. Obligaciones comunes."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-111",
+      "Artículo 111. Almacenamiento de la información."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-26",
+      "Artículo 26. Interacción específica con la persona incu"
     ]
   ],
   "automaticamente": [
@@ -35241,6 +35511,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-15",
       "Artículo 15. Régimen de funcionamiento del Consejo Rect"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión de Coordinación de Lucha contra e"
     ]
   ],
   "autenticidad": [
@@ -36457,6 +36733,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-12",
+      "Artículo 12. Características del REOCE."
     ]
   ],
   "auditadas": [
@@ -36927,6 +37215,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-366",
       "Artículo 366. Documentos a depositar."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title5",
+      "art-46",
+      "Artículo 46. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title8",
+      "art-32",
+      "Artículo 32. Contabilidad."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title8",
+      "art-47",
+      "Artículo 47. Cuentas anuales."
     ]
   ],
   "autoricen": [
@@ -37475,6 +37787,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-45",
+      "Artículo 45. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-68",
+      "Artículo 68. Admisión de variantes."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title5",
+      "art-44",
+      "Artículo 44. Presupuestos."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title8",
+      "art-30",
+      "Artículo 30. Recursos económicos."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "autorice": [
@@ -38609,6 +38951,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "autentico": [
@@ -38707,6 +39085,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "articulo-treinta-y-seis",
       "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-80",
+      "Artículo 80. Criterios y modalidades de publicación de "
     ]
   ],
   "autentican": [
@@ -39477,6 +39861,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los inscritos."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-27",
+      "Artículo 27. Acuerdo Previo de Transferencia de Materia"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-21",
+      "Artículo 21. Declaración."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "autogobierno": [
@@ -40251,6 +40665,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-34",
+      "Artículo 34. Intervención en el procedimiento de solici"
     ]
   ],
   "autorizante": [
@@ -40571,6 +40997,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-189",
       "Artículo 189. Aportaciones dinerarias."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-147",
+      "Artículo 147. Inscripción y registro interno de agentes"
     ]
   ],
   "auditados": [
@@ -41541,6 +41973,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-de-circ",
+      "Artículo primero. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "auditor": [
@@ -43083,6 +43539,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "aumentos": [
@@ -43253,6 +43721,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-388",
       "Artículo 388. Datos relativos a actos posteriores de so"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title7",
+      "art-56",
+      "Artículo 56. Convenios urbanísticos y patrimoniales."
     ]
   ],
   "auditores": [
@@ -44753,6 +45233,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "articulo-noventa-y-tres",
       "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-41",
+      "Artículo 41. Consultas preliminares del mercado."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "auxilie": [
@@ -45221,6 +45713,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-76",
+      "Artículo 76. Otras operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-de-circ",
+      "Artículo primero. Modificación del Reglamento General d"
     ]
   ],
   "autoconsumo": [
@@ -47257,6 +47761,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-71",
       "Artículo 71. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "autorizase": [
@@ -48055,6 +48565,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-11",
+      "Artículo 11. Servicios de transporte."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "autotutela": [
@@ -48543,6 +49113,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-28",
       "Artículo 28. Cooperación entre las autoridades sanitari"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-106",
+      "Artículo 106. Composición."
     ]
   ],
   "ausente": [
@@ -48767,6 +49343,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-14",
+      "Artículo 14. Funcionamiento del Pleno y de la Comisión "
     ]
   ],
   "autorizare": [
@@ -48803,6 +49391,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-226",
       "Artículo 226. De los Delegados Especiales del Estado y "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-139",
+      "Artículo 139. Secretaría de facultad o escuela."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-141",
+      "Artículo 141. Secretaría de Escuela de Doctorado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-148",
+      "Artículo 148. Definición y nombramiento."
     ]
   ],
   "autoadministre": [
@@ -49207,6 +49813,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-75",
       "Artículo 75. Presupuesto de Universidades de competenci"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-68",
+      "Artículo 68. Admisión de variantes."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
     ]
   ],
   "auditada": [
@@ -49949,6 +50579,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-10",
+      "Artículo 10. Información y asistencia sobre juego segur"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-16",
+      "Artículo 16. Mensajes específicos de autoevaluación."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
     ]
   ],
   "autosuficiencia": [
@@ -50721,6 +51375,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "auna": [
@@ -50879,6 +51539,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-22",
+      "Artículo 22. Mensaje reforzado a nuevos participantes j"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
     ]
   ],
   "autoliquidar": [
@@ -50953,6 +51625,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-116-bis",
       "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-108",
+      "Artículo 108. Tasa sobre el juego."
     ]
   ],
   "aumentarse": [
@@ -51345,6 +52023,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-28",
       "Artículo 28. Matriculación de los vehículos."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "autocaravanas": [
@@ -51909,6 +52593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-37",
       "Artículo 37. Inspección del cumplimiento de los requisi"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-40",
+      "Artículo 40. Notificación de inclusión."
     ]
   ],
   "autogenerada": [
@@ -52411,6 +53101,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-19",
+      "Artículo 19. Mensaje específico para participantes con "
     ]
   ],
   "autogestion": [
@@ -52601,6 +53297,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14-bis",
       "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
     ]
   ],
   "autoestima": [
@@ -52829,6 +53531,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-26",
       "Artículo 26. Notificación e inscripción registral."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-34",
+      "Artículo 34. Derecho de oposición."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-36",
+      "Artículo 36. Derecho de oposición a las decisiones basa"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-56",
+      "Artículo 56. Tratamiento de datos en distintos soportes"
     ]
   ],
   "autocontratacion": [
@@ -53039,6 +53765,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-22",
       "Artículo 22. Medios de comunicación social y publicidad"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "autoctonos": [
@@ -53145,6 +53877,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
     ]
   ],
   "autoinmunes": [
@@ -53289,6 +54033,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-66",
       "Artículo 66. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-24",
+      "Artículo 24. Contratos con empresas asociadas y con emp"
     ]
   ],
   "automatizadas": [
@@ -53387,6 +54137,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-58",
       "Artículo 58. Requisitos comunes de las actuaciones auto"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Tráfico."
     ]
   ],
   "autolesion": [
@@ -53443,6 +54199,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "articulo-ciento-noventa-y-siete-mocion-de-censura-del-alcald",
       "Artículo ciento noventa y siete. Moción de censura del "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
     ]
   ],
   "autoliquidado": [
@@ -53547,6 +54309,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title32",
       "art-1652",
       "Artículo 1652."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "autoliquidando": [
@@ -53555,6 +54323,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-99",
       "Artículo 99. Obligación de practicar pagos a cuenta."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title7",
+      "art-38",
+      "Artículo 38. Entidades con presencia en territorio espa"
     ]
   ],
   "autorizadora": [
@@ -53673,6 +54447,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
     ]
   ],
   "autoadministrara": [
@@ -53751,6 +54537,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Método de cálculo de los peajes."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "auditables": [
@@ -53827,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones de personas destinatarias."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
     ]
   ],
   "aurita": [
@@ -54019,6 +54817,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-28",
       "Artículo 28. Derechos de los expendedores."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-135",
+      "Artículo 135. Vicedecanatos y subdirecciones de escuela"
     ]
   ],
   "auxiliarlas": [
@@ -54289,6 +55093,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-126-ter",
       "Artículo 126 ter. Criterios de diseño y conservación pa"
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-de-circ",
+      "Artículo primero. Modificación del Reglamento General d"
     ]
   ],
   "autopromocion": [
@@ -55361,6 +56171,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-10",
+      "Artículo 10. Información y asistencia sobre juego segur"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-26",
+      "Artículo 26. Interacción específica con la persona incu"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-31",
+      "Artículo 31. Suspensión de cuentas de juego por autopro"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-33",
+      "Artículo 33. Restricciones a las comunicaciones comerci"
     ]
   ],
   "autoprohibidas": [
@@ -55389,6 +56241,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Comunicaciones comerciales a través de cor"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-33",
+      "Artículo 33. Restricciones a las comunicaciones comerci"
     ]
   ],
   "automedicacion": [
@@ -55939,6 +56797,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-147",
+      "Artículo 147. Inscripción y registro interno de agentes"
     ]
   ],
   "autosuficientes": [
@@ -55987,6 +56851,38 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "articulo-ochenta-y-cuatro",
       "Artículo ochenta y cuatro."
+    ]
+  ],
+  "autoequilibrado": [
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
+    ]
+  ],
+  "autolimitacion": [
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-36",
+      "Artículo 36. Límites a los depósitos."
+    ]
+  ],
+  "autoexcluirse": [
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ]
+  ],
+  "autoras": [
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ]
 };

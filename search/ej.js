@@ -3313,6 +3313,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-41",
       "Artículo 41. Órganos correspondientes de las Comunidade"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-129",
+      "Artículo 129. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-14-bis",
+      "Artículo 14 bis. Reglas y criterios para el reparto de "
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title4",
+      "art-7",
+      "Artículo 7. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title6",
+      "art-21",
+      "Artículo 21. Bienes propios."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades de los Presidentes del Pleno y "
     ]
   ],
   "ejercera": [
@@ -7867,6 +7921,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades sujetas a este real decreto-ley e"
     ]
   ],
   "ejerzan": [
@@ -8879,6 +8939,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title16",
       "art-239",
       "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-43",
+      "Artículo 43. Forma de constitución de las garantías."
     ]
   ],
   "ejercitar": [
@@ -10951,6 +11017,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-28",
       "Artículo 28. Instrumentos Financieros."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-118",
+      "Artículo 118. Definición."
     ]
   ],
   "ejecutar": [
@@ -12023,6 +12095,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-65",
       "Artículo 65. Carácter recurrible de las resoluciones so"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-45",
+      "Artículo 45. Vigencia, cancelación, retención y ejecuci"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
     ]
   ],
   "ejes": [
@@ -12199,6 +12289,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-69",
+      "Artículo 69. Aportación económica de la Universidad."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-119",
+      "Artículo 119. Competencias."
     ]
   ],
   "eje": [
@@ -12393,6 +12495,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "ejecutiva": [
@@ -14107,6 +14227,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-108",
       "Artículo 108. Personas facultadas para la elevación a i"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios de selección cualitativa de cand"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "ejecutivo": [
@@ -15521,6 +15659,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-109",
+      "Artículo 109. Supresión de tasas y exacciones parafisca"
     ]
   ],
   "ejercido": [
@@ -18023,6 +18167,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de retención sobre las rentas"
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de propiedad y publicidad de los e"
     ]
   ],
   "ejerciendo": [
@@ -18751,6 +18913,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-19",
+      "Artículo 19. Exclusiones en los ámbitos del agua y la e"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección de la Agencia Estatal Comisió"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
     ]
   ],
   "ejercitado": [
@@ -19161,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-30",
+      "Artículo 30. Denegación del acceso."
     ]
   ],
   "ejercitarse": [
@@ -19895,6 +20081,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-46",
       "Artículo 46. Exenciones del Impuesto sobre Transmisione"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-23",
+      "Artículo 23. Carácter personalísimo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-45",
+      "Artículo 45. Datos susceptibles de tratamiento e inform"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho de oposición."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-54",
+      "Artículo 54. Contenido de la disposición o acuerdo."
     ]
   ],
   "ejercita": [
@@ -20111,6 +20321,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-67",
       "Artículo 67. Derechos de autor en caso de venta en sald"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-190",
+      "Artículo 190. Cancelación de la inscripción del registr"
     ]
   ],
   "ejecutarse": [
@@ -20509,6 +20725,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-57",
+      "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-93",
+      "Artículo 93. Delimitación."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
     ]
   ],
   "ejecutivos": [
@@ -21153,6 +21387,102 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-8",
       "Artículo 8. Órganos de gobierno y ejecutivos."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-quinto-organos-de-gobierno-ejecutivos-consultivos-y",
+      "Artículo quinto. Órganos de gobierno, ejecutivos, consu"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno, ejecutivos y consultiv"
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title4",
+      "art-4",
+      "Artículo 4. Órganos de gobierno y ejecutivos."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de gobierno y ejecutivos."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de la AESAN OA."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-13",
+      "Artículo 13. Órganos de la Agencia."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-12",
+      "Artículo 12. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-11",
+      "Artículo 11. Órganos de gobierno y ejecutivos."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta",
+      "Artículo sesenta"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete"
     ]
   ],
   "ejercicios": [
@@ -22459,6 +22789,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejercicio del derecho de oposición."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-44",
+      "Artículo 44. Ejercicio de los derechos de acceso, recti"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno"
     ]
   ],
   "ejemplo": [
@@ -22995,6 +23355,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-46",
+      "Artículo 46. Etiquetas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-50",
+      "Artículo 50. Definiciones de las prescripciones técnica"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-16",
+      "Artículo 16. Mensajes específicos de autoevaluación."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-24",
+      "Artículo 24. Detección de comportamientos de riesgo de "
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimientos para el cese y la revocació"
     ]
   ],
   "ejemplares": [
@@ -23723,6 +24119,66 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimientos y tramitación."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "ejercitara": [
@@ -23923,6 +24379,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-124",
       "Artículo 124. Administración y representación de la soc"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejercicio del derecho de oposición."
     ]
   ],
   "ejecutoriedad": [
@@ -24125,6 +24587,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
     ]
   ],
   "ejercerse": [
@@ -24601,6 +25069,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-149",
       "Artículo 149. Inscripción de la delegación de facultade"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-116",
+      "Artículo 116. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-136",
+      "Artículo 136. Obligaciones generales y prohibiciones ap"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-112",
+      "Artículo 112. Nombramiento y mandato."
     ]
   ],
   "ejecuten": [
@@ -25137,6 +25623,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-27",
+      "Artículo 27. Principios de la contratación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-88",
+      "Artículo 88. Actividades de compra centralizada y centr"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Política Interior."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "ejecutado": [
@@ -26539,6 +27055,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-57",
       "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-60",
+      "Artículo 60. Beneficiarios."
     ]
   ],
   "ejecutara": [
@@ -26939,6 +27473,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-149",
       "Artículo 149. Nulidad."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-noventa-y-dos",
+      "Artículo noventa y dos"
     ]
   ],
   "ejecutando": [
@@ -27025,6 +27571,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-112",
       "Artículo 112. Modificación y adaptación de las solicitu"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-25",
+      "Artículo 25. Encargos a medios propios personificados."
     ]
   ],
   "ejecutase": [
@@ -27051,6 +27603,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title27",
       "art-1311",
       "Artículo 1311."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-109",
+      "Artículo 109. Supuestos de modificación."
     ]
   ],
   "ejecutaran": [
@@ -27891,6 +28449,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-31",
       "Artículo 31. Formación de los empleados públicos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-65",
+      "Artículo 65. Contratos reservados."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-24",
+      "Artículo 24. Garantía de calidad."
     ]
   ],
   "ejerciendolos": [
@@ -28243,6 +28813,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-165",
       "Artículo 165. Inscripción de la modificación del capita"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías de la financiación reembolsable "
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-15",
+      "Artículo 15. Definición del valor del contrato comercia"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-21",
+      "Artículo 21. Financiación no reembolsable."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco"
     ]
   ],
   "ejercitadas": [
@@ -28971,6 +29565,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title3",
+      "art-10",
+      "Artículo 10. Representantes."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-13",
+      "Artículo 13. Rentas obtenidas en territorio español."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "ejercerlo": [
@@ -29265,6 +29877,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-23",
+      "Artículo 23. Carácter personalísimo."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
     ]
   ],
   "ejemplaridad": [
@@ -29297,6 +29921,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "ejercientes": [
@@ -29613,6 +30243,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-128",
       "Artículo 128. Realización de trabajos de auditoría sin "
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno"
     ]
   ],
   "ejercitando": [
@@ -29707,6 +30343,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-28",
       "Artículo 28. Acumulación de procesos seguidos ante el m"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-26",
+      "Artículo 26. Ejercicio de los derechos ante un encargad"
     ]
   ],
   "ejercitarlo": [
@@ -29801,6 +30443,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-47",
       "Artículo 47. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-50",
+      "Artículo 50. Derechos de acceso, rectificación y cancel"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho de oposición."
     ]
   ],
   "ejercitaran": [
@@ -29917,6 +30571,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-102",
       "Artículo 102. Modalidades procesales."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-23",
+      "Artículo 23. Carácter personalísimo."
     ]
   ],
   "ejecutoriados": [
@@ -30787,6 +31447,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-157",
       "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-26",
+      "Artículo 26. Declaración de independencia, transparenci"
     ]
   ],
   "ejercitados": [
@@ -31281,6 +31947,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-69",
       "Artículo 69. Archivo de auditoría y documentación del t"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-100",
+      "Artículo 100. Registro de incidencias."
     ]
   ],
   "ejercitarla": [
@@ -31387,6 +32059,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Inembargabilidad de los recursos del Fondo"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los adjudicatarios."
     ]
   ],
   "ejecutaron": [
@@ -31693,6 +32371,66 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-4",
+      "Artículo 4. Exportación de bienes y/o servicios."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-3",
+      "Artículo 3. Exención de autorización."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-4",
+      "Artículo 4. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-14",
+      "Artículo 14. Funcionamiento del Pleno y de la Comisión "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-16",
+      "Artículo 16. Director Gerente."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-18",
+      "Artículo 18. Calificación de las viviendas."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-31",
+      "Artículo 31. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-32",
+      "Artículo 32. Viviendas militares no enajenables vincula"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-58",
+      "Artículo 58. Definición de localidad y área geográfica."
     ]
   ],
   "ejercieren": [
@@ -31857,6 +32595,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Adjudicación de proyectos y programas."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios de valoración de las operaciones"
     ]
   ],
   "ejercito": [
@@ -32363,6 +33107,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-43",
+      "Artículo 43. Enajenación de viviendas desocupadas."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-62",
+      "Artículo 62. Cuantía y naturaleza."
     ]
   ],
   "ejido": [
@@ -32465,6 +33233,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-182",
       "Artículo 182."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title4",
+      "art-41",
+      "Artículo 41. Reagrupación familiar."
     ]
   ],
   "ejercieran": [
@@ -32501,6 +33275,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Derechos de los extranjeros e interpretació"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones generales para el ejercicio de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho de oposición."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres"
     ]
   ],
   "ejeme": [

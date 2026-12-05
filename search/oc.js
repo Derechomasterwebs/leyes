@@ -1221,6 +1221,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-20",
+      "Artículo 20. Comité de selección."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title7",
+      "art-28",
+      "Artículo 28. Personal directivo."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-dieciseis",
+      "Artículo dieciséis"
     ]
   ],
   "oceanografia": [
@@ -2179,6 +2197,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-segundo-bis-funciones",
+      "Artículo segundo bis. Funciones."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ocasionado": [
@@ -5039,6 +5087,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "ocupada": [
@@ -5347,6 +5401,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "ocasione": [
@@ -5799,6 +5859,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "articulo-cincuenta-y-ocho",
       "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-24",
+      "Artículo 24. Plazo y vacantes."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
     ]
   ],
   "ocupabilidad": [
@@ -5989,6 +6061,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayudas, becas y otras percepciones económi"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos de la concesión del derecho de asi"
     ]
   ],
   "ocupaciones": [
@@ -6995,6 +7073,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias del Pleno y de la Comisión Pe"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-32",
+      "Artículo 32. Viviendas militares no enajenables vincula"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "octies": [
@@ -7677,6 +7785,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-23",
       "Artículo 23. Formación profesional."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title7",
+      "art-27",
+      "Artículo 27. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title7",
+      "art-28",
+      "Artículo 28. Personal directivo."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-186",
+      "Artículo 186."
     ]
   ],
   "ocasional": [
@@ -8803,6 +8935,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-232",
+      "Artículo 232. Servicio de Inspección."
     ]
   ],
   "ocupe": [
@@ -9543,6 +9681,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-285",
+      "Artículo 285. Suplentes."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-4",
+      "Artículo 4. La Presidencia de la Biblioteca Nacional de"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-10",
+      "Artículo 10. Dirección de la Biblioteca Nacional de Esp"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-59",
+      "Artículo 59. Destinos."
     ]
   ],
   "ocasionales": [
@@ -9809,6 +9977,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-7",
       "Artículo 7. Descuentos, reducciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorización excepcional para la comercial"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "ochenta": [
@@ -10863,6 +11049,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-294",
       "Artículo 294. Notas de referencia."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "ocurra": [
@@ -10967,6 +11159,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Fin de aplicación de los beneficios y espec"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Plazos de las evaluaciones."
     ]
   ],
   "octavo": [
@@ -11375,6 +11573,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
     [
       "BOE-A-1943-7181",
       "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-octavo-funciones-de-la-comision-general",
+      "Artículo octavo. Funciones de la Comisión General."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title3",
       "articulo-octavo",
       "Artículo octavo."
     ]
@@ -12147,6 +12375,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-16",
       "Artículo 16. Retribuciones de los funcionarios eventual"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-35",
+      "Artículo 35. Retribuciones de los funcionarios interino"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición de la Comisión Institucional."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglas especiales de la residencia en dete"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-31",
+      "Artículo 31. Pérdida del derecho de uso."
     ]
   ],
   "ocupar": [
@@ -12983,6 +13253,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-134",
+      "Artículo 134. Competencias."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglas especiales de la residencia en dete"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title9",
+      "articulo-cien",
+      "Artículo cien"
     ]
   ],
   "ocupaban": [
@@ -13479,6 +13773,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-15",
       "Artículo 15. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-39",
+      "Artículo 39. Subasta al alza y con proposición económic"
     ]
   ],
   "ocurridas": [
@@ -13739,6 +14039,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido de la inscripción."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "ocupando": [
@@ -13933,6 +14251,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-30",
+      "Artículo 30. Adjudicación."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title9",
+      "art-64",
+      "Artículo 64. Régimen general."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title9",
+      "art-65",
+      "Artículo 65. Titulares de viviendas militares enajenabl"
     ]
   ],
   "oculten": [
@@ -13953,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-193",
       "Artículo 193. Estimación indirecta de bases o cuotas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "ocultarlos": [
@@ -15141,6 +15489,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Financiación de las acciones formativas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-139",
+      "Artículo 139. Requisitos de los empleados de entidades "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-147",
+      "Artículo 147. Inscripción y registro interno de agentes"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-149",
+      "Artículo 149. Inscripción y requisitos de los agentes d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-152",
+      "Artículo 152. Requisitos de los operadores de banca-seg"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-157",
+      "Artículo 157. Requisitos de los corredores de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-162",
+      "Artículo 162. Concepto de corredores de reaseguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ochocientos": [
@@ -15197,6 +15593,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title14",
       "art-235",
       "Artículo 235. Imposición de costas y convenio transacci"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "occitana": [
@@ -15367,6 +15787,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Normas relativas a ciclomotores y motocicl"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de uso de vivienda militar."
     ]
   ],
   "ocde": [
@@ -15549,6 +15975,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Adjudicación de proyectos y programas."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los adjudicatarios."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-15",
+      "Artículo 15. Definición del valor del contrato comercia"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-17",
+      "Artículo 17. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones financieras de la financiación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-19",
+      "Artículo 19. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones financieras de la financiación"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimientos y tramitación."
     ]
   ],
   "ocurrencia": [
@@ -16133,6 +16601,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-32",
       "Artículo 32. Acceso para personas mayores de 40 años."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "ocasionan": [
@@ -16185,6 +16665,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title16",
       "art-285",
       "Artículo 285. Lanzamiento del trabajador de la vivienda"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-30",
+      "Artículo 30. Adjudicación."
     ]
   ],
   "ocupasen": [
@@ -16333,6 +16819,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-121",
+      "Artículo 121. Mandato y sustitución."
     ]
   ],
   "ocuparen": [
@@ -16655,6 +17147,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-47",
       "Artículo 47. Cinturón, casco y restantes elementos de s"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de uso de vivienda militar."
     ]
   ],
   "ocasionadas": [
@@ -16863,6 +17361,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ocultando": [
@@ -16945,6 +17449,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-15",
       "Artículo 15. Tratamiento de la información que pueda co"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-33",
+      "Artículo 33. Reducción o retirada de las condiciones de"
     ]
   ],
   "ocurrira": [
@@ -17253,6 +17763,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-129",
       "Artículo 129. Fianzas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "ocupaba": [
@@ -17297,6 +17813,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-47",
       "Artículo 47. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-43",
+      "Artículo 43. Enajenación de viviendas desocupadas."
     ]
   ],
   "ocurrido": [
@@ -18047,6 +18569,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Inteligencia Económic"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-24",
+      "Artículo 24. Composición del Comité del FIEM."
     ]
   ],
   "ocelote": [
@@ -18703,6 +19231,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
     ]
   ],
   "ocurrieran": [
@@ -18753,6 +19287,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-23",
       "Artículo 23. Incremento retributivo adicional del perso"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title1",
+      "articulo-unico-creacion-de-la-agencia-estatal-de-seguridad-f",
+      "Artículo único. Creación de la Agencia Estatal de Segur"
     ]
   ],
   "oceanicas": [
@@ -18879,6 +19419,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
     ]
   ],
   "occurring": [
@@ -19055,6 +19601,22 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ]
+  ],
+  "occ": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
+    ]
+  ],
+  "ocupandola": [
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
     ]
   ]
 };

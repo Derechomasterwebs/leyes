@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "articulo-sexto",
       "Artículo sexto."
     ]
+  ],
+  "aquejados": [
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-133",
+      "Artículo 133."
+    ]
   ]
 };

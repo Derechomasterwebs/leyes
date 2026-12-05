@@ -715,6 +715,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-37",
       "Artículo 37. Descripción de la práctica de siembra dire"
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-septimo-la-comision-general",
+      "Artículo séptimo. La Comisión General."
     ]
   ],
   "roles": [
@@ -927,6 +933,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-10",
       "Artículo 10. La Subcomisión Sectorial para la Calidad d"
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-septimo-la-comision-general",
+      "Artículo séptimo. La Comisión General."
     ]
   ],
   "robos": [
@@ -969,6 +981,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-6",
       "Artículo 6. Composición del Real Patronato del Museo Na"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato."
     ]
   ],
   "robo": [
@@ -1097,6 +1115,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
     ]
   ],
   "rodio": [
@@ -2047,6 +2077,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones en materia de protección al co"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-222",
+      "Artículo 222."
     ]
   ],
   "rodadura": [
@@ -2255,6 +2297,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-139",
       "Artículo 139. Actividad de supervisión e inspección de "
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto de la Agencia Estatal de Seguridad F"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-13",
+      "Artículo 13. Órganos de la Agencia."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-26",
+      "Artículo 26. Órganos operativos."
     ]
   ],
   "rodado": [
@@ -2365,6 +2425,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "rotulo": [
@@ -2457,6 +2523,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-90",
       "Artículo 90. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "rotaciones": [
@@ -2541,6 +2613,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-121",
       "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
     ]
   ],
   "romanos": [
@@ -3701,6 +3779,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-23-2",
       "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "romanas": [

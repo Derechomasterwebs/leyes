@@ -541,6 +541,54 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-22",
+      "Artículo 22. Licencia Individual de Transferencia de Ma"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-23",
+      "Artículo 23. Licencia Global de Transferencia de Materi"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-31",
+      "Artículo 31. Modelos de documentos de control aplicable"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-53",
+      "Artículo 53. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-29",
+      "Artículo 29. Oferta."
     ]
   ],
   "pieza": [
@@ -1259,6 +1307,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de establecimientos de product"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title6",
+      "art-29",
+      "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
     ]
   ],
   "pienso": [
@@ -1533,6 +1587,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-23",
       "Artículo 23. Finalización de la situación de servicios "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
     ]
   ],
   "pierdan": [
@@ -1673,6 +1739,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "piden": [
@@ -2323,6 +2395,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "pinacotecas": [
@@ -3001,6 +3079,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco"
     ]
   ],
   "pidieren": [
@@ -3773,6 +3863,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-106",
+      "Artículo 106. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "piloto": [
@@ -4123,6 +4219,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-15",
+      "Artículo 15. Efectos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-17",
+      "Artículo 17. Actualización y revisión de las evaluacion"
     ]
   ],
   "pie": [
@@ -4485,6 +4599,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "pilas": [
@@ -5327,6 +5447,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "pipa": [
@@ -6425,6 +6551,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-22-bis",
       "Artículo 22 bis. Presencia de los recursos preventivos."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
     ]
   ],
   "piscicidas": [
@@ -8161,6 +8299,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "piu": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ]
+  ],
+  "pilotados": [
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Detección de tecnologías emergentes."
     ]
   ]
 };

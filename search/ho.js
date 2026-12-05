@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "horizonte": [
@@ -701,6 +707,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Cumplimiento reglamentario."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencia Global de Proyecto de Transferenc"
     ]
   ],
   "homologacion": [
@@ -2043,6 +2061,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-17",
+      "Artículo 17. Departamento de Control del Dopaje."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "hospital": [
@@ -4457,6 +4493,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-73",
+      "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "homogeneo": [
@@ -4603,6 +4651,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-120",
       "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-3",
+      "Artículo 3. Procedimiento de análisis de mercado."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "homogeneidad": [
@@ -4995,6 +5061,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-12",
       "Artículo 12. Aumento de retribuciones del personal al s"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-28",
+      "Artículo 28. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-72",
+      "Artículo 72. Reglamento de organización y funcionamient"
     ]
   ],
   "hombre": [
@@ -5255,6 +5333,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
     ]
   ],
   "homologado": [
@@ -5641,6 +5725,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-347",
       "Artículo 347. Autorización."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "homologara": [
@@ -6221,6 +6317,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Currículo."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "hoja": [
@@ -8821,6 +8971,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-92",
+      "Artículo 92. Composición y duración del mandato."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato de la Biblioteca Nacional"
     ]
   ],
   "horario": [
@@ -10397,6 +10559,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-41",
       "Artículo 41. De la pluriactividad, pluriempleo y opción"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-165",
+      "Artículo 165. Dedicación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "hospitalizacion": [
@@ -10865,6 +11039,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Instituto Soci"
     ]
   ],
   "hospitalizado": [
@@ -11139,6 +11319,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-57",
       "Artículo 57. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-17",
+      "Artículo 17. Exclusión de actividades sometidas directa"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-13",
+      "Artículo 13. Base para el cálculo de la obligación de r"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Mercados de referencia."
     ]
   ],
   "homogenea": [
@@ -11503,6 +11701,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-54",
       "Artículo 54. Elaboración de pliegos-tipo de contratació"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-132",
+      "Artículo 132. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "hoteles": [
@@ -11625,6 +11841,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-176",
+      "Artículo 176."
     ]
   ],
   "hostales": [
@@ -12709,6 +12931,126 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-206",
       "Artículo 206. Sociedades de cartera de seguros. Socieda"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-137",
+      "Artículo 137. Colaboradores externos de los mediadores "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-139",
+      "Artículo 139. Requisitos de los empleados de entidades "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-147",
+      "Artículo 147. Inscripción y registro interno de agentes"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-149",
+      "Artículo 149. Inscripción y requisitos de los agentes d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-152",
+      "Artículo 152. Requisitos de los operadores de banca-seg"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-157",
+      "Artículo 157. Requisitos de los corredores de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-160",
+      "Artículo 160. Vínculos estrechos y régimen de participa"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-189",
+      "Artículo 189. Deber de colaboración con otras autoridad"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-204",
+      "Artículo 204. Otras normas de protección de datos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-210",
+      "Artículo 210."
     ]
   ],
   "hospitalario": [
@@ -13567,6 +13909,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-333",
       "Artículo 333. Presentación de hojas encuadernadas."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones y potestades."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "hospitales": [
@@ -13941,6 +14325,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Aumento de las retribuciones en casos espe"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-44",
+      "Artículo 44. Retribuciones de los funcionarios de Cuerp"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title6",
+      "articulo-veinte",
+      "Artículo veinte."
     ]
   ],
   "horizontal": [
@@ -14519,6 +14915,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen de personal y política de recursos"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimientos y calendarios de ventas"
     ]
   ],
   "honorarios": [
@@ -15325,6 +15739,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-156",
+      "Artículo 156. Relaciones con las entidades aseguradoras"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-173",
+      "Artículo 173. Información general previa a proporcionar"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
     ]
   ],
   "homologadas": [
@@ -15363,6 +15813,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "homologada": [
@@ -15479,6 +15935,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-326-quater",
       "Artículo 326 quáter. Normas sobre toma de muestras."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
     ]
   ],
   "hotelera": [
@@ -16259,6 +16721,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. Costes subvencionables e importe máximo de"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "horta": [
@@ -16951,6 +17419,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-24",
       "Artículo 24. Secretaría General."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-29",
+      "Artículo 29. La Secretaría General de la Agencia Españo"
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-12",
+      "Artículo 12. Otros órganos."
     ]
   ],
   "honorario": [
@@ -16977,6 +17457,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-173",
+      "Artículo 173. Información general previa a proporcionar"
     ]
   ],
   "homologas": [
@@ -17051,6 +17543,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-7",
       "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Apoyo a Víctimas del "
     ]
   ],
   "hoc": [
@@ -17143,6 +17641,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-66",
       "Artículo 66. Recursos ordinarios del Instituto."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-30",
+      "Artículo 30. Comité interno de coordinación y Unidad de"
     ]
   ],
   "homologuen": [
@@ -17181,6 +17685,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-252-bis",
       "Artículo 252 bis. Control efectivo de los caudales vert"
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "hospitalarios": [
@@ -17411,6 +17921,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. Tipo impositivo aplicable del Impuesto sobr"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title6",
+      "articulo-veintitres",
+      "Artículo veintitrés."
     ]
   ],
   "hospederia": [
@@ -17599,6 +18115,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14",
       "Artículo 14. De los Consejos Superiores del Ejército de"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-178",
+      "Artículo 178. Profesorado emérito."
     ]
   ],
   "homologo": [
@@ -18089,6 +18611,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias y funciones del Pleno del Real"
     ]
   ],
   "honorifico": [
@@ -18153,6 +18687,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-85",
       "Artículo 85. Variación mínima de cotización."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-201",
+      "Artículo 201."
     ]
   ],
   "honorarias": [
@@ -18223,6 +18763,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-26",
       "Artículo 26. Colaboración con otros organismos e instit"
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
     ]
   ],
   "homofobico": [
@@ -18289,6 +18841,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-40",
       "Artículo 40. Condición de prisionero o desaparecido."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
     ]
   ],
   "hormonal": [
@@ -18569,6 +19127,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Escepticismo y juicio profesionales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-172",
+      "Artículo 172. Principio general."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligaciones del participante."
     ]
   ],
   "hollin": [
@@ -19391,6 +19967,38 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ]
+  ],
+  "honoris": [
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-46",
+      "Artículo 46. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-52",
+      "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-119",
+      "Artículo 119. Competencias."
     ]
   ]
 };

@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title3",
       "art-34",
       "Artículo 34. Residencia de apátridas, indocumentados y "
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho de asilo."
     ]
   ],
   "yodada": [

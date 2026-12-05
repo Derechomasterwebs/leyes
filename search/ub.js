@@ -1485,6 +1485,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-16",
       "Artículo 16. Registro Nacional de Bancos de Germoplasma"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "ubicados": [
@@ -2321,6 +2333,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-125",
+      "Artículo 125. Actuaciones presenciales."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title5",
+      "art-20",
+      "Artículo 20. Gravamen Especial sobre Bienes Inmuebles d"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-32",
+      "Artículo 32. Viviendas militares no enajenables vincula"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title5",
+      "art-49",
+      "Artículo 49. Cesión gratuita."
     ]
   ],
   "ubicacion": [
@@ -3423,6 +3471,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-19",
       "Artículo 19. Promoción turística."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "ubicaciones": [
@@ -3985,6 +4039,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-117",
       "Artículo 117. Publicación y cesión de datos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "ubica": [
@@ -4347,6 +4419,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
     ]
   ],
   "ubicada": [
@@ -4733,6 +4817,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglas especiales de la residencia en dete"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-31",
+      "Artículo 31. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-63",
+      "Artículo 63. Ayudas para la adquisición de vivienda."
     ]
   ],
   "ubicarla": [
@@ -5153,6 +5255,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito territorial de aplicación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-55",
+      "Artículo 55. Notificación de ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-60",
+      "Artículo 60. Inscripción de los ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-69",
+      "Artículo 69. Suspensión temporal de las transferencias."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-14",
+      "Artículo 14. Retención o ingreso a cuenta en la adquisi"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title5",
+      "art-20",
+      "Artículo 20. Gravamen Especial sobre Bienes Inmuebles d"
     ]
   ],
   "ubicaran": [

@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-94",
       "Artículo 94. Patrón Profesional de Instalaciones y Dárs"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "dara": [
@@ -4151,6 +4157,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-8",
       "Artículo 8. Transporte público terrestre."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "datos": [
@@ -7739,6 +7751,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-65",
       "Artículo 65. Normas para el pago y el control de la ges"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-17",
+      "Artículo 17. Exclusión de actividades sometidas directa"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-9",
+      "Artículo 9. Aplicación del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligación de actualización de datos."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-10",
+      "Artículo 10. Daños graves."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "darse": [
@@ -8545,6 +8593,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-62",
+      "Artículo 62. Participación previa de candidatos o licit"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-5",
+      "Artículo 5. Extinción de licencias y autorizaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-54",
+      "Artículo 54. Contenido de la disposición o acuerdo."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la dirección ejecutiva."
     ]
   ],
   "dado": [
@@ -10815,6 +10887,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-220",
       "Artículo 220."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-98",
+      "Artículo 98. Catálogos electrónicos."
     ]
   ],
   "danoso": [
@@ -11147,6 +11225,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-27",
       "Artículo 27. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-68",
+      "Artículo 68. Admisión de variantes."
     ]
   ],
   "dandoles": [
@@ -11233,6 +11317,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title13",
       "art-225-bis",
       "Artículo 225 bis. Suspensión de recursos de casación pe"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-31",
+      "Artículo 31. Agrupaciones de empresarios."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-69",
+      "Artículo 69. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Plazos de las evaluaciones."
     ]
   ],
   "dandosele": [
@@ -11719,6 +11821,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-30",
       "Artículo 30. Tratamientos con fines de publicidad y de "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho de oposición."
     ]
   ],
   "darles": [
@@ -12485,6 +12593,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-47",
       "Artículo 47. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "dandoseles": [
@@ -13597,6 +13711,22 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-nueve-otras-modificaciones-presupuestarias",
       "Artículo nueve. Otras modificaciones presupuestarias."
+    ]
+  ],
+  "dakar": [
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios periféricos del Instituto Social"
+    ]
+  ],
+  "dactilares": [
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de los solicitante"
     ]
   ]
 };

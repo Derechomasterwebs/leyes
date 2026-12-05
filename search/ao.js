@@ -65,6 +65,12 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title1",
       "art-12",
       "Artículo 12. Recursos del FIEM."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y Naturaleza del Fondo para la Inter"
     ]
   ],
   "aotds": [

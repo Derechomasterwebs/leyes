@@ -7,6 +7,78 @@ window.BOE_SEARCH_SHARDS["ji"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría de Estado de Comercio."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos de control."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-10",
+      "Artículo 10. Tránsitos."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-13",
+      "Artículo 13. Exigencia de inscripción y exenciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimientos y tramitación."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-16",
+      "Artículo 16. Regulación de la Junta Interministerial Re"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorización de corretaje."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-31",
+      "Artículo 31. Modelos de documentos de control aplicable"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-32",
+      "Artículo 32. Tramitación."
     ]
   ],
   "jibiera": [

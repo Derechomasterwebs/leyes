@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "art-18",
       "Artículo 18. Incentivo a la inversión por reducción del"
     ]
+  ],
+  "cvf": [
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-181",
+      "Artículo 181."
+    ]
   ]
 };

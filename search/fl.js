@@ -457,6 +457,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-73-bis",
       "Artículo 73 bis. Requisitos y límites."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-15",
+      "Artículo 15. Definición del valor del contrato comercia"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-8",
+      "Artículo 8. La Subdirección General de Seguridad Social"
     ]
   ],
   "flotante": [
@@ -853,6 +865,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-259-quater",
       "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-8",
+      "Artículo 8. La Subdirección General de Seguridad Social"
     ]
   ],
   "flote": [
@@ -1481,6 +1499,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-14",
       "Artículo 14. Gestión, valorización, reciclaje y descont"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-28",
+      "Artículo 28. La Subdirección General de Promoción y Aut"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Protección Internacio"
     ]
   ],
   "flexibilizar": [
@@ -1869,6 +1917,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-20",
       "Artículo 20. Incentivos económicos regionales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-9",
+      "Artículo 9. Política educativa."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-225",
+      "Artículo 225. Normas de convivencia."
     ]
   ],
   "flexible": [
@@ -2207,6 +2267,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones y procedimientos."
     ]
   ],
   "flora": [
@@ -3083,6 +3149,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-109",
+      "Artículo 109. Supresión de tasas y exacciones parafisca"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "flujo": [
@@ -3879,6 +3957,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-244-quater",
       "Artículo 244 quáter. Protección de las reservas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-12",
+      "Artículo 12. Puertos y aeropuertos."
     ]
   ],
   "fletamento": [
@@ -4179,6 +4263,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-82",
       "Artículo 82. Obligados al pago."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-15",
+      "Artículo 15. Definición del valor del contrato comercia"
     ]
   ],
   "flexibilidades": [
@@ -4223,6 +4313,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones financieras de la financiación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones financieras de la financiación"
     ]
   ],
   "flexibilizacion": [
@@ -4767,6 +4869,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-98",
       "Artículo 98. Información relacionada con las instalacio"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación, reparaciones y gastos reperc"
     ]
   ],
   "flexibilizarse": [
@@ -5187,6 +5295,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "articulo-cuarenta-limite-y-clase-de-la-autorizacion",
       "Artículo cuarenta. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
     ]
   ],
   "fluctuacion": [
@@ -5403,6 +5517,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "flamenco": [
@@ -5471,6 +5591,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-26",
       "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-221",
+      "Artículo 221. Deberes de la representación del estudian"
     ]
   ],
   "flexibilizada": [

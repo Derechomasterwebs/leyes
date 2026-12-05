@@ -5335,6 +5335,132 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-198",
       "Artículo 198. Escritura de aumento de capital social."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación del Plan nacional de numeración "
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-15",
+      "Artículo 15. Selección de operador llamada a llamada."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-26",
+      "Artículo 26. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-27",
+      "Artículo 27. Competencias del Ministerio de Industria, "
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencias de la Comisión del Mercado de"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-29",
+      "Artículo 29. Titularidad de los recursos públicos de nu"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-30",
+      "Artículo 30. Obligaciones de las partes."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento de llamadas telefónicas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-32",
+      "Artículo 32. Aprobación y desarrollo de los planes naci"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-33",
+      "Artículo 33. Criterios aplicables en el desarrollo de l"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-34",
+      "Artículo 34. Condiciones de prestación de los servicios"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-35",
+      "Artículo 35. Plan nacional de numeración telefónica."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de gestión."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-37",
+      "Artículo 37. Criterios generales a aplicar en la asigna"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de uso de los recurs"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-39",
+      "Artículo 39. Transparencia en la gestión de los recurso"
     ]
   ],
   "nucleos": [
@@ -6039,6 +6165,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "numericos": [
@@ -6089,6 +6245,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-85",
       "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-27",
+      "Artículo 27. Competencias del Ministerio de Industria, "
     ]
   ],
   "numerica": [
@@ -6355,6 +6517,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-265",
       "Artículo 265. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "nulo": [
@@ -6891,6 +7059,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-136",
+      "Artículo 136. Obligaciones generales y prohibiciones ap"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios generales."
     ]
   ],
   "nula": [
@@ -8103,6 +8283,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title7",
+      "art-115",
+      "Artículo 115. Causas de nulidad derivadas del derecho a"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco"
     ]
   ],
   "numerosa": [
@@ -8285,6 +8483,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-62",
       "Artículo 62. Deducciones por familia numerosa o persona"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de consumidor vulnerable."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-9",
+      "Artículo 9. Aplicación del bono social."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-29",
+      "Artículo 29. Oferta."
     ]
   ],
   "nuclear": [
@@ -9783,6 +10017,72 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-35-quinquies",
       "Artículo 35 quinquies. Criterios de aplicación del Plan"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-95",
+      "Artículo 95. Incorporación de empresas al sistema."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-14",
+      "Artículo 14. Forma de recabar el consentimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-117",
+      "Artículo 117. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-28",
+      "Artículo 28. Seguimiento y evaluación de los proyectos "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-219",
+      "Artículo 219. Representación."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta",
+      "Artículo setenta"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-9",
+      "Artículo 9. Aspectos específicos de la evaluación clíni"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-10",
+      "Artículo 10. Aspectos específicos de la evaluación clín"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-11",
+      "Artículo 11. Aspectos específicos de la evaluación clín"
     ]
   ],
   "numerosas": [
@@ -9995,6 +10295,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-9",
+      "Artículo 9. Aplicación del bono social."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "nucleo": [
@@ -10435,6 +10765,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "numerados": [
@@ -10733,6 +11069,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-53",
+      "Artículo 53. Normas sobre retención, transmisión y obli"
     ]
   ],
   "nueces": [
@@ -11253,6 +11595,126 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-74",
       "Artículo 74. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-4",
+      "Artículo 4. Exportación de bienes y/o servicios."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-17",
+      "Artículo 17. Departamento de Control del Dopaje."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-del-organismo-autonom",
+      "Artículo único. Aprobación del Estatuto del organismo a"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción orgánica."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de la AESAN OA."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-7",
+      "Artículo 7. Funciones de la persona titular de la presi"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la dirección ejecutiva."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Institucional."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Consultivo."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité Científico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title8",
+      "art-33",
+      "Artículo 33. Relaciones con otras autoridades en cuesti"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title11",
+      "art-39",
+      "Artículo 39. Patrimonio."
     ]
   ],
   "numerador": [
@@ -11321,6 +11783,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title6",
+      "art-22",
+      "Artículo 22. Contenido del régimen."
     ]
   ],
   "numeradas": [
@@ -11491,6 +11959,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-26",
       "Artículo 26. Libros de inscripciones."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones formales."
     ]
   ],
   "numericas": [
@@ -11917,6 +12391,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-57",
       "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-42",
+      "Artículo 42. Cese del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-43",
+      "Artículo 43. Cese de la protección subsidiaria."
     ]
   ],
   "nucleares": [
@@ -12345,6 +12831,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-25",
+      "Artículo 25. Autorizaciones Generales de Exportación de"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
     ]
   ],
   "numerico": [
@@ -12693,6 +13197,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-15",
       "Artículo 15. Traslado de valores negociables y regla de"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
     ]
   ],
   "nutrira": [
@@ -12815,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-13",
       "Artículo 13. Registro General de establecimientos y dis"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-133",
+      "Artículo 133. Registro administrativo de distribuidores"
     ]
   ],
   "nuda": [
@@ -14665,6 +15181,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
     ]
   ],
   "nutrir": [
@@ -14721,6 +15243,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis."
+    ]
+  ],
+  "numeraciontelefonica": [
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento de llamadas telefónicas."
     ]
   ]
 };

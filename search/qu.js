@@ -8377,6 +8377,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-53",
       "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title1",
+      "art-3",
+      "Artículo 3. La condición de refugiado."
     ]
   ],
   "quality": [
@@ -8617,6 +8623,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-decimo",
       "Artículo décimo."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "quorum": [
@@ -8895,6 +8913,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de sesiones del Consejo."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-18",
+      "Artículo 18. Convocatoria y quórum del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-89",
+      "Artículo 89. Quorum."
     ]
   ],
   "quejas": [
@@ -9599,6 +9635,114 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-130",
+      "Artículo 130. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-149",
+      "Artículo 149. Inscripción y requisitos de los agentes d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-152",
+      "Artículo 152. Requisitos de los operadores de banca-seg"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-157",
+      "Artículo 157. Requisitos de los corredores de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-166",
+      "Artículo 166. Obligación de atender y resolver quejas y"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-167",
+      "Artículo 167. Defensor del cliente."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-168",
+      "Artículo 168. Protección administrativa del cliente de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-173",
+      "Artículo 173. Información general previa a proporcionar"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-174",
+      "Artículo 174. Información general previa a proporcionar"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-75",
+      "Artículo 75. Garantías del cumplimiento de los códigos "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-78",
+      "Artículo 78. Obligaciones posteriores a la inscripción "
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-28",
+      "Artículo 28. La Subdirección General de Promoción y Aut"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Instituciones Peniten"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-229",
+      "Artículo 229. Elección y funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-247",
+      "Artículo 247. Centro de Atención al Estudiantado."
     ]
   ],
   "quater": [
@@ -11265,6 +11409,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-308-quinquies",
       "Artículo 308 quinquies. Información societaria europea."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco-quinquies",
+      "Artículo setenta y cinco quinquies"
     ]
   ],
   "quimicas": [
@@ -11735,6 +11891,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3",
       "Artículo 3. Supuestos obligatorios de lavado, desgasifi"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-25",
+      "Artículo 25. Autorizaciones Generales de Exportación de"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-31",
+      "Artículo 31. Modelos de documentos de control aplicable"
     ]
   ],
   "quioscos": [
@@ -11901,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Pleno."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
     ]
   ],
   "queja": [
@@ -12191,6 +12377,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-168",
+      "Artículo 168. Protección administrativa del cliente de "
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-26",
+      "Artículo 26. Interacción específica con la persona incu"
     ]
   ],
   "quinto": [
@@ -13217,6 +13415,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-23",
       "Artículo 23. Tasas exigibles por los servicios y activi"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title2",
+      "art-9",
+      "Artículo 9. Programación."
     ]
   ],
   "quintos": [
@@ -13767,6 +13971,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Alumnado con estudios universitarios."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-13",
+      "Artículo 13. Agentes de persecución o causantes de daño"
     ]
   ],
   "quebrantos": [
@@ -13835,6 +14045,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuantía y destino de los mismos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-71",
+      "Artículo 71. Sociedad Mixta de Segundo Aval."
     ]
   ],
   "quebrados": [
@@ -14855,6 +15071,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-73",
+      "Artículo 73. Perfección y formalización de los contrato"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-126",
+      "Artículo 126. Gobernanza."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title11",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 20/2015, de 14 de "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-197",
+      "Artículo 197. Convocatoria de plazas vacantes."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "quincuagesima": [
@@ -15007,6 +15265,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-8",
       "Artículo 8. Comisión de control y seguimiento del cumpl"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "quedo": [
@@ -15729,6 +15999,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-251",
       "Artículo 251. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-31",
+      "Artículo 31. Modelos de documentos de control aplicable"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirecciones generales."
     ]
   ],
   "quesos": [
@@ -16575,6 +16857,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14",
       "Artículo 14. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-149",
+      "Artículo 149. Inscripción y requisitos de los agentes d"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-27",
+      "Artículo 27. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de información para la protecc"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud del bono social."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías de la financiación reembolsable "
     ]
   ],
   "quisiera": [
@@ -17013,6 +17325,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-197",
+      "Artículo 197. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "quebrantado": [
@@ -17217,6 +17547,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "quimica": [
@@ -17555,6 +17891,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias específicas de la modalidad de Ci"
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-12",
+      "Artículo 12. Otros órganos."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title4",
+      "articulo-once",
+      "Artículo once."
     ]
   ],
   "quimico": [
@@ -18577,6 +18931,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-61",
       "Artículo 61. Objeto y régimen jurídico de la prestación"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quirurgicas": [
@@ -18805,6 +19165,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "querosenos": [
@@ -19311,6 +19677,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title25",
       "art-821",
       "Artículo 821."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title1",
+      "art-4",
+      "Artículo 4. La protección subsidiaria."
     ]
   ],
   "quemador": [
@@ -19397,6 +19769,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "quedaria": [
@@ -19651,6 +20029,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-118",
+      "Artículo 118. Participación de las Comunidades Autónoma"
     ]
   ],
   "quedasen": [
@@ -20065,6 +20449,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
     ]
   ],
   "quimiquero": [

@@ -2069,6 +2069,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios de valoración de las operaciones"
     ]
   ],
   "uniformes": [
@@ -2221,6 +2233,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
     ]
   ],
   "unicamente": [
@@ -4141,6 +4165,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-35",
       "Artículo 35. Actuación coordinada y homogénea por el Se"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "universal": [
@@ -6421,6 +6451,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. De los estados de gastos e ingresos del Sec"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-2",
+      "Artículo 2. De los Estados de Gastos e Ingresos de los "
     ]
   ],
   "unidades": [
@@ -13081,6 +13117,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
     ]
   ],
   "unilaterales": [
@@ -13637,6 +13685,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-31",
+      "Artículo 31. Agrupaciones de empresarios."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "unanimemente": [
@@ -13941,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-116",
+      "Artículo 116. Asunción por los Ayuntamientos de la reca"
     ]
   ],
   "universalmente": [
@@ -14155,6 +14227,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-35-bis",
       "Artículo 35 bis. Contingencia migratoria extraordinaria"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-150",
+      "Artículo 150. Junta Rectora."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta",
+      "Artículo cincuenta"
     ]
   ],
   "unidas": [
@@ -14757,6 +14841,72 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de consumidor vulnerable."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-8",
+      "Artículo 8. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimientos para el cese y la revocació"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "undecima": [
@@ -15023,6 +15173,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-aprobacion-del-estatuto-de-la-autoridad-indep",
       "Artículo único. Aprobación del Estatuto de la Autoridad"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "universalidad": [
@@ -15369,6 +15525,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-108",
       "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
     ]
   ],
   "unitario": [
@@ -16097,6 +16265,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-126",
       "Artículo 126. Mecanismo complementario de distribución "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-53",
+      "Artículo 53. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-14-bis",
+      "Artículo 14 bis. Reglas y criterios para el reparto de "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-15",
+      "Artículo 15. Método de cálculo de las cuantías de repar"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de liquidación de las cantid"
     ]
   ],
   "unesco": [
@@ -16189,6 +16387,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-21",
       "Artículo 21. Dirección de Relaciones Culturales y Cient"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-31",
+      "Artículo 31. Estrategia de internacionalización."
     ]
   ],
   "univocamente": [
@@ -16799,6 +17003,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-8",
+      "Artículo 8. Comprobación de los requisitos para la apli"
     ]
   ],
   "unitaria": [
@@ -17125,6 +17335,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-59",
       "Artículo 59. Naturaleza y caracteres de la calificación"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-193",
+      "Artículo 193. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-205",
+      "Artículo 205. Órganos de representación del personal de"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-206",
+      "Artículo 206. Órganos de negociación."
     ]
   ],
   "unida": [
@@ -17301,6 +17529,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-42",
       "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado de los zumos de frutas concentra"
     ]
   ],
   "unido": [
@@ -17513,6 +17747,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "unipersonales": [
@@ -17731,6 +17983,126 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición y régimen del Consejo General."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-72",
+      "Artículo 72. Reglamento de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-85",
+      "Artículo 85. Órganos de la Universidad."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-86",
+      "Artículo 86. Órganos de los centros asociados de la UNE"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-87",
+      "Artículo 87. Órganos de los centros y aulas UNED en el "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-112",
+      "Artículo 112. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-113",
+      "Artículo 113. Cese."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-114",
+      "Artículo 114. Ejercicio en funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-115",
+      "Artículo 115. Régimen de suplencia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-117",
+      "Artículo 117. Dispensa de obligaciones académicas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-119",
+      "Artículo 119. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-120",
+      "Artículo 120. Candidaturas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-155",
+      "Artículo 155. Secretarías y coordinaciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-157",
+      "Artículo 157. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-265",
+      "Artículo 265. Auditoría Interna."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato de la Biblioteca Nacional"
     ]
   ],
   "unspsc": [
@@ -18569,6 +18941,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-8",
       "Artículo 8. Cálculo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-110",
+      "Artículo 110. Modificaciones previstas en el pliego de "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-9",
+      "Artículo 9. Aplicación del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-15",
+      "Artículo 15. Método de cálculo de las cuantías de repar"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-200",
+      "Artículo 200. Movilidad del personal técnico, de gestió"
     ]
   ],
   "uniformidad": [
@@ -18679,6 +19075,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-60",
       "Artículo 60. Uniformidad de la calificación."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
     ]
   ],
   "univoca": [
@@ -18845,6 +19247,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-undecimo-regimen-de-personal-economico-y-financiero",
+      "Artículo undécimo. Régimen de personal, económico y fin"
     ]
   ],
   "unifamiliares": [
@@ -18931,6 +19345,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-29",
+      "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "unir": [
@@ -19307,6 +19733,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "articulo-sesenta-y-ocho-modulo-economico-de-distribucion-de-",
       "Artículo sesenta y ocho. Módulo económico de distribuci"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "unit": [
@@ -19359,6 +19791,726 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-de-la-universidad",
+      "Artículo único. Aprobación de los Estatutos de la Unive"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición de la Universidad Nacional de Ed"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-5",
+      "Artículo 5. Modalidad de educación a distancia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-7",
+      "Artículo 7. Simbología."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-8",
+      "Artículo 8. Función docente."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-9",
+      "Artículo 9. Política educativa."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación e implantación de las enseñanzas "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-14",
+      "Artículo 14. Enseñanzas propias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-16",
+      "Artículo 16. Admisión."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-17",
+      "Artículo 17. Normas de inscripción y matrícula."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-19",
+      "Artículo 19. Apoyo al estudiantado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de validación de estudios y"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-22",
+      "Artículo 22. Fundamento, ejercicio y garantía de la inv"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-23",
+      "Artículo 23. Apoyo, impulso y orientación de la investi"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-24",
+      "Artículo 24. Fomento de la ciencia abierta y la ciencia"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-30",
+      "Artículo 30. Fomento de la internacionalización."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-31",
+      "Artículo 31. Estrategia de internacionalización."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-32",
+      "Artículo 32. Alianzas interuniversitarias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-33",
+      "Artículo 33. Títulos y programas conjuntos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-34",
+      "Artículo 34. Movilidad de la comunidad universitaria."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-35",
+      "Artículo 35. Atracción de talento."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-36",
+      "Artículo 36. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-56",
+      "Artículo 56. Tipología de institutos universitarios de "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-62",
+      "Artículo 62. Institutos universitarios de investigación"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-63",
+      "Artículo 63. Institutos universitarios de investigación"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-64",
+      "Artículo 64. Institutos interuniversitarios de investig"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-65",
+      "Artículo 65. Institutos universitarios de investigación"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-68",
+      "Artículo 68. Forma jurídica y control económico y finan"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-73",
+      "Artículo 73. Movilidad del personal."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-74",
+      "Artículo 74. Campus territoriales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-75",
+      "Artículo 75. Centros institucionales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-76",
+      "Artículo 76. Definición y normativa aplicable."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-78",
+      "Artículo 78. Convenio de adscripción."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-81",
+      "Artículo 81. Definición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-82",
+      "Artículo 82. Funciones de los centros UNED en el exteri"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-83",
+      "Artículo 83. Creación y supresión de los centros UNED e"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-84",
+      "Artículo 84. Aulas UNED en el exterior."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-86",
+      "Artículo 86. Órganos de los centros asociados de la UNE"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-87",
+      "Artículo 87. Órganos de los centros y aulas UNED en el "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-92",
+      "Artículo 92. Composición y duración del mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-95",
+      "Artículo 95. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-98",
+      "Artículo 98. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-101",
+      "Artículo 101. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-106",
+      "Artículo 106. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-119",
+      "Artículo 119. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-120",
+      "Artículo 120. Candidaturas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-122",
+      "Artículo 122. Vicerrectorados."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-133",
+      "Artículo 133. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-143",
+      "Artículo 143. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-150",
+      "Artículo 150. Junta Rectora."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-153",
+      "Artículo 153. Dirección del centro asociado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-154",
+      "Artículo 154. Representación de direcciones de centros "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-155",
+      "Artículo 155. Secretarías y coordinaciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-156",
+      "Artículo 156. Gerencia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-157",
+      "Artículo 157. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-158",
+      "Artículo 158. Órganos de los centros UNED en el exterio"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-159",
+      "Artículo 159. Dirección del centro."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-160",
+      "Artículo 160. Secretaría del centro."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-161",
+      "Artículo 161. Órganos de las aulas UNED en el exterior."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-162",
+      "Artículo 162. Personal docente e investigador de la UNE"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-163",
+      "Artículo 163. Personal investigador de la UNED."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-167",
+      "Artículo 167. Desplazamientos del personal docente e in"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-170",
+      "Artículo 170. Libertad de cátedra."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-174",
+      "Artículo 174. Profesorado ayudante doctor."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-178",
+      "Artículo 178. Profesorado emérito."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-179",
+      "Artículo 179. Profesorado sustituto."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-183",
+      "Artículo 183. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-192",
+      "Artículo 192. Composición y funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-194",
+      "Artículo 194. Escalas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-200",
+      "Artículo 200. Movilidad del personal técnico, de gestió"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-202",
+      "Artículo 202. Licencias especiales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-203",
+      "Artículo 203. Derechos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-205",
+      "Artículo 205. Órganos de representación del personal de"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-206",
+      "Artículo 206. Órganos de negociación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-208",
+      "Artículo 208. Reconocimiento de la función tutorial."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-209",
+      "Artículo 209. Nombramientos y concesión de venia docend"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-211",
+      "Artículo 211. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-212",
+      "Artículo 212. Representación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-213",
+      "Artículo 213. Estudiantes de la UNED."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-215",
+      "Artículo 215. Derechos relativos a la formación académi"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-219",
+      "Artículo 219. Representación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-220",
+      "Artículo 220. Derechos de la representación del estudia"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-222",
+      "Artículo 222. Convivencia universitaria."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-223",
+      "Artículo 223. Unidades de la convivencia universitaria."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-225",
+      "Artículo 225. Normas de convivencia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-226",
+      "Artículo 226. Comisión de Convivencia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-227",
+      "Artículo 227. Funciones y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-230",
+      "Artículo 230. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-231",
+      "Artículo 231. Dirección, composición y funcionamiento d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-233",
+      "Artículo 233. Definición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-236",
+      "Artículo 236. Biblioteca."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-237",
+      "Artículo 237. Archivo General."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-238",
+      "Artículo 238. Editorial."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-239",
+      "Artículo 239. UNED Media."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-241",
+      "Artículo 241. Centro de Tecnología de la UNED."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-243",
+      "Artículo 243. Servicio de información a la comunidad un"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-245",
+      "Artículo 245. Servicios de salud, orientación y acompañ"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-246",
+      "Artículo 246. Servicios para la promoción de las activi"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-247",
+      "Artículo 247. Centro de Atención al Estudiantado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-248",
+      "Artículo 248. Centro de Orientación y Empleo."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-249",
+      "Artículo 249. Unidad de atención al estudiantado con di"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-250",
+      "Artículo 250. Unidad de estudiantes en centros penitenc"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-251",
+      "Artículo 251. Unidad de apoyo a estudiantes en el exter"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-252",
+      "Artículo 252. Autonomía económica y financiera."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-253",
+      "Artículo 253. Patrimonio."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-254",
+      "Artículo 254. Recursos económicos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-255",
+      "Artículo 255. Beneficios."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-256",
+      "Artículo 256. Presupuesto."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-257",
+      "Artículo 257. Estructura."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-260",
+      "Artículo 260. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-265",
+      "Artículo 265. Auditoría Interna."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-267",
+      "Artículo 267. Control de la Intervención General de la "
     ]
   ],
   "universales": [
@@ -20305,6 +21457,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "unificar": [
@@ -20941,6 +22105,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-76",
+      "Artículo 76. Otras operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "unificadas": [
@@ -21251,6 +22427,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-112",
+      "Artículo 112. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-113",
+      "Artículo 113. Cese."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-146",
+      "Artículo 146. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-12",
+      "Artículo 12. Estructura orgánica."
     ]
   ],
   "unifican": [
@@ -21417,6 +22617,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Devolución y destrucción de sustancias estu"
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "unitarias": [
@@ -21569,6 +22775,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-259-quater",
       "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Instituto Soci"
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "unifilar": [
@@ -21833,6 +23051,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-8",
       "Artículo 8. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "unidireccionales": [
@@ -22049,6 +23273,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title12",
       "articulo-noventa-y-cinco",
       "Artículo noventa y cinco."
+    ]
+  ],
+  "unificandose": [
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ]
+  ],
+  "uneci": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ]
+  ],
+  "universalismo": [
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ]
 };

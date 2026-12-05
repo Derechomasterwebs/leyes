@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title4",
       "art-259",
       "Artículo 259. Comercio de cabotaje y asimilado."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "ifop": [

@@ -3911,6 +3911,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "articulo-veintinueve-normas-limitativas-del-senalamiento-ini",
       "Artículo veintinueve. Normas limitativas del señalamien"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
     ]
   ],
   "igualitario": [
@@ -4887,6 +4893,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-15",
       "Artículo 15. Socios. Evaluación de la adquisición de pa"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-160",
+      "Artículo 160. Vínculos estrechos y régimen de participa"
     ]
   ],
   "igd": [

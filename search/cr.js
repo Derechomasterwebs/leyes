@@ -1509,6 +1509,72 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-39",
       "Artículo 39. Exenciones."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-40",
+      "Artículo 40. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-30",
+      "Artículo 30. Capacidad de los operadores económicos y d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-40",
+      "Artículo 40. Convocatoria de licitación por medio de un"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-126",
+      "Artículo 126. Gobernanza."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-55",
+      "Artículo 55. Notificación de ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-60",
+      "Artículo 60. Inscripción de los ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-63",
+      "Artículo 63. Inscripción de oficio de ficheros de titul"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-77",
+      "Artículo 77. Depósito y publicidad de los códigos tipo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-87",
+      "Artículo 87. Ficheros temporales o copias de trabajo de"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-8",
+      "Artículo 8. Comprobación de los requisitos para la apli"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Naturaleza y adscripción."
     ]
   ],
   "criterios": [
@@ -2965,6 +3031,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-226",
+      "Artículo 226. Comisión de Convivencia."
     ]
   ],
   "creacion": [
@@ -4367,6 +4445,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "articulo-sesenta",
       "Artículo sesenta."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-48",
+      "Artículo 48. Integración de Cuerpos, Escalas y Plazas d"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de liquidación de las cantid"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías de la financiación reembolsable "
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
     ]
   ],
   "creditos": [
@@ -6533,6 +6653,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-59",
       "Artículo 59. Participación de las Diputaciones Provinci"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-37",
+      "Artículo 37. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "crean": [
@@ -6967,6 +7093,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-50",
       "Artículo 50. Tasas aplicables a las entidades de la Zon"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría del Interior."
     ]
   ],
   "crudo": [
@@ -7131,6 +7263,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "cruzados": [
@@ -7791,6 +7929,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Las retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-30",
+      "Artículo 30. Trienios y recompensas de los altos cargos"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimientos de seguimiento y detección "
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
     ]
   ],
   "cria": [
@@ -8725,6 +8881,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "criticos": [
@@ -8817,6 +8979,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "creadas": [
@@ -9395,6 +9563,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "articulo-sesenta-y-nueve-supresion-y-refundicion-de-organism",
       "Artículo sesenta y nueve. Supresión y refundición de Or"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title8",
+      "art-125",
+      "Artículo 125. Reordenación de Organismos Autónomos y En"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-15",
+      "Artículo 15. Necesidades de protección internacional su"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-194",
+      "Artículo 194. Escalas."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco-quinquies",
+      "Artículo setenta y cinco quinquies"
     ]
   ],
   "crediticia": [
@@ -9937,6 +10135,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen aplicable."
     ]
   ],
   "criterio": [
@@ -11063,6 +11267,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "articulo-veintiseis",
       "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-67",
+      "Artículo 67. Creación y supresión."
     ]
   ],
   "crearse": [
@@ -11461,6 +11677,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "articulo-quince",
       "Artículo quince."
+    ],
+    [
+      "BOE-A-2025-17185",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-84",
+      "Artículo 84. Aulas UNED en el exterior."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "creen": [
@@ -11793,6 +12027,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "articulo-treinta",
       "Artículo treinta."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité Científico."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-36",
+      "Artículo 36. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento del Pleno, de la Comisión Pe"
     ]
   ],
   "cree": [
@@ -11999,6 +12251,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "articulo-veintiseis",
       "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-21",
+      "Artículo 21. Contratos y concurso de proyectos relacion"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "creados": [
@@ -12535,6 +12799,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-50",
       "Artículo 50. Tasas aplicables a las entidades de la Zon"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title8",
+      "art-125",
+      "Artículo 125. Reordenación de Organismos Autónomos y En"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title8",
+      "art-126",
+      "Artículo 126. Reordenación de órganos colegiados."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-46",
+      "Artículo 46. Registros del sector del juego."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-57",
+      "Artículo 57. Ficheros en los que exista más de un respo"
     ]
   ],
   "criminal": [
@@ -13125,6 +13431,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-8",
+      "Artículo 8. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de exclusión."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-veintiseis",
+      "Artículo veintiséis"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
     ]
   ],
   "crueles": [
@@ -13145,6 +13493,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-20",
+      "Artículo 20. No admisión de solicitudes presentadas den"
     ]
   ],
   "criminalmente": [
@@ -13513,6 +13873,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Datos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-81",
+      "Artículo 81. Aplicación de los niveles de seguridad."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
     ]
   ],
   "creatividad": [
@@ -13695,6 +14067,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas sobre financiación del Patrimonio H"
     ]
   ],
   "crimen": [
@@ -13715,6 +14093,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
     ]
   ],
   "crecimiento": [
@@ -14787,6 +15171,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías de la financiación reembolsable "
     ]
   ],
   "criticas": [
@@ -14921,6 +15311,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios de selección cualitativa de cand"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "criados": [
@@ -15997,6 +16411,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Programas de formación sectoriales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-7",
+      "Artículo 7. Funciones de la persona titular de la presi"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Consultivo."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title6",
+      "art-29",
+      "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento general de actuación en situ"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "credencial": [
@@ -16153,6 +16609,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title8",
+      "art-129",
+      "Artículo 129. Minas de Almadén y Arrayanes."
     ]
   ],
   "cruzar": [
@@ -16505,6 +16967,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "credenciales": [
@@ -17047,6 +17515,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-81",
       "Artículo 81. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de separación de cuentas."
     ]
   ],
   "creadores": [
@@ -17297,6 +17771,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "crecidas": [
@@ -17869,6 +18349,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-102",
       "Artículo 102. Deslumbramiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-47",
+      "Artículo 47. Depuración de datos personales."
     ]
   ],
   "crucetas": [
@@ -18197,6 +18683,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-28",
+      "Artículo 28. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
     ]
   ],
   "crecimientoyalamejora": [
@@ -18267,6 +18765,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-19",
       "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "creativa": [
@@ -18353,6 +18857,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Derechos Culturales."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "criticamente": [
@@ -18567,6 +19077,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title20",
       "art-178",
       "Artículo 178. Función social y desarrollo de la oferta "
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "cruzamientos": [
@@ -19967,6 +20483,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
     ]
   ],
   "cristal": [
@@ -20173,6 +20695,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title43",
       "art-1950",
       "Artículo 1950."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
     ]
   ],
   "criador": [
@@ -20665,6 +21193,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-32",
       "Artículo 32. Rotulación y etiquetado."
+    ],
+    [
+      "BOE-A-2003-13473",
+      "title1",
+      "articulo-unico-aprobacion",
+      "Artículo único. Aprobación."
     ]
   ],
   "cremacion": [
@@ -21207,6 +21741,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-12",
       "Artículo 12. Requisitos zootécnicos y de trazabilidad d"
+    ]
+  ],
+  "crearlos": [
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-55",
+      "Artículo 55. Notificación de ficheros."
+    ]
+  ],
+  "criminalistica": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ]
+  ],
+  "cruel": [
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-47",
+      "Artículo 47. Menores."
     ]
   ]
 };

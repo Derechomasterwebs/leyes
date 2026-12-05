@@ -39,6 +39,18 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-2",
+      "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
     ]
   ],
   "cdgae": [

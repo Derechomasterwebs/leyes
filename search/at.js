@@ -6781,6 +6781,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-113",
       "Artículo 113. Derechos morales."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Apoyo a Víctimas del "
     ]
   ],
   "ateniendose": [
@@ -6903,6 +6909,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-175",
+      "Artículo 175. Información y asesoramiento previos que d"
     ]
   ],
   "atribuciones": [
@@ -10021,6 +10033,78 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Articulo 4. Vinculaciones de los créditos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-9",
+      "Artículo 9. Tratamiento con fines estadísticos, históri"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-22",
+      "Artículo 22. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-sexto-bis-consejo-rector",
+      "Artículo sexto bis. Consejo Rector."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Consejo Rector."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
     ]
   ],
   "atienden": [
@@ -10131,6 +10215,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "atiendan": [
@@ -10361,6 +10457,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-75",
+      "Artículo 75. Centros institucionales."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "atribucion": [
@@ -11655,6 +11769,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "atenuar": [
@@ -12169,6 +12295,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-185",
       "Artículo 185. Administración y representación de la soc"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-191",
+      "Artículo 191. Sujetos infractores."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-diez",
+      "Artículo diez"
     ]
   ],
   "atribuyendose": [
@@ -12317,6 +12455,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title3",
+      "art-7",
+      "Artículo 7. Atribución de rentas."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "atribuira": [
@@ -12565,6 +12715,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-48",
       "Artículo 48. Cesión en exclusiva."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-150",
+      "Artículo 150. Junta Rectora."
     ]
   ],
   "atribuyen": [
@@ -13407,6 +13569,54 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-84",
+      "Artículo 84. Delegación de autorizaciones."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección de la Agencia Estatal Comisió"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría del Interior."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-13",
+      "Artículo 13. Presidencia."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo"
     ]
   ],
   "atribuirse": [
@@ -13589,6 +13799,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-228",
       "Artículo 228. Contenido del acuerdo de fusión."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-diez",
+      "Artículo diez"
     ]
   ],
   "atendera": [
@@ -15731,6 +15953,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-63",
+      "Artículo 63. Entidades o sistemas de previsión social d"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title5",
+      "art-44",
+      "Artículo 44. Presupuestos."
     ]
   ],
   "atribuirle": [
@@ -15757,6 +15991,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-35",
       "Artículo 35. Reglas generales para la provisión de expe"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "atendidas": [
@@ -16443,6 +16683,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-29",
       "Artículo 29. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-36",
+      "Artículo 36. Límites a los depósitos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-111",
+      "Artículo 111. Almacenamiento de la información."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-36",
+      "Artículo 36. Disposiciones comunes a los concursos y la"
     ]
   ],
   "atente": [
@@ -16529,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-37",
       "Artículo 37. Subvenciones públicas y contratación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-121",
+      "Artículo 121. Inmovilización de ficheros."
     ]
   ],
   "atmosferico": [
@@ -17041,6 +17323,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
     ]
   ],
   "atendido": [
@@ -17523,6 +17811,54 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-55",
       "Artículo 55. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-121",
+      "Artículo 121. Inmovilización de ficheros."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-4",
+      "Artículo 4. Consumidor en riesgo de exclusión social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-20",
+      "Artículo 20. No suspensión del suministro de electricid"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-31",
+      "Artículo 31. Acogida de los solicitantes de protección "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "atengan": [
@@ -17567,6 +17903,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones de las personas facultadas pa"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones sobre control de precios y co"
     ]
   ],
   "atiende": [
@@ -17933,6 +18281,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-196",
+      "Artículo 196. Criterios de graduación de las sanciones."
     ]
   ],
   "atribuible": [
@@ -18199,6 +18553,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-18",
+      "Artículo 18. Obligación de practicar pagos fraccionados"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title7",
+      "art-36",
+      "Artículo 36. Entidades que no realizan una actividad ec"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title7",
+      "art-38",
+      "Artículo 38. Entidades con presencia en territorio espa"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title7",
+      "art-39",
+      "Artículo 39. Entidades sin presencia en territorio espa"
     ]
   ],
   "atribuyera": [
@@ -18467,6 +18851,54 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. Objeto y características."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-167",
+      "Artículo 167. Defensor del cliente."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho de oposición."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "atraido": [
@@ -18475,6 +18907,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-205",
       "Artículo 205. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-60",
+      "Artículo 60. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
     ]
   ],
   "atenderse": [
@@ -18639,6 +19083,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-41",
       "Artículo 41. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "atribuyendola": [
@@ -18913,6 +19369,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Modulaciones en vehículos pesados."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
     ]
   ],
   "athos": [
@@ -18927,6 +19389,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
     ]
   ],
   "atlantico": [
@@ -19043,6 +19511,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "atomica": [
@@ -19829,6 +20303,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-27",
       "Artículo 27. Derecho del alumnado a una evaluación obje"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-166",
+      "Artículo 166. Obligación de atender y resolver quejas y"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title4",
+      "art-12",
+      "Artículo 12. Financiación del coste del suministro de e"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
     ]
   ],
   "atribuyendoles": [
@@ -20255,6 +20747,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen de personal y política de recursos"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-35",
+      "Artículo 35. Atracción de talento."
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de la oferta."
     ]
   ],
   "atlas": [
@@ -20339,6 +20843,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-13",
       "Artículo 13. Funciones de la OADIS."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "atmosferas": [
@@ -20793,6 +21303,90 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-30",
+      "Artículo 30. Comité interno de coordinación y Unidad de"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de propiedad y publicidad de los e"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "atentar": [
@@ -21031,6 +21625,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-15",
       "Artículo 15. Deber de información y seguimiento de indi"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-207",
+      "Artículo 207. Reparto de competencias entre Estados mie"
     ]
   ],
   "atraviesen": [
@@ -21593,6 +22193,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title13",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
     ]
   ],
   "atendiere": [
@@ -21817,6 +22423,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Art. 5."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
     ]
   ],
   "atenderlo": [
@@ -21825,6 +22437,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento de declaración de equivalenc"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
     ]
   ],
   "atractivo": [
@@ -22029,6 +22647,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-21",
       "Artículo 21. Departamento de Seguimiento y Régimen sanc"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-196",
+      "Artículo 196. Criterios de graduación de las sanciones."
     ]
   ],
   "atenderlas": [
@@ -22085,6 +22709,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-36",
       "Artículo 36. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Instituciones Peniten"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "atraiga": [
@@ -22519,6 +23161,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "atacar": [
@@ -22577,6 +23225,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "atuneros": [
@@ -23333,6 +23987,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-21",
       "Artículo 21. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-46",
+      "Artículo 46. Prohibición de ingresos atípicos."
     ]
   ],
   "atentados": [
@@ -23407,6 +24067,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-78",
       "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Apoyo a Víctimas del "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "atractivos": [
@@ -24589,6 +25261,22 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Las retribuciones de los altos cargos."
+    ]
+  ],
+  "atestigue": [
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimientos y tramitación."
+    ]
+  ],
+  "ateas": [
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
     ]
   ]
 };

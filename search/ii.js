@@ -1539,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de inclusión de una sustanci"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "iia": [

@@ -2111,6 +2111,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-307",
       "Artículo 307. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title6",
+      "art-24",
+      "Artículo 24. Base imponible."
     ]
   ],
   "lugares": [
@@ -3991,6 +3997,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de las tasas del Boletín Ofic"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lucrativos": [
@@ -4479,6 +4491,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorización excepcional para la comercial"
     ]
   ],
   "luchar": [
@@ -4613,6 +4631,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-21",
       "Artículo 21. Creación de empleo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-29",
+      "Artículo 29. Conflictos de intereses."
     ]
   ],
   "lugano": [
@@ -4627,6 +4651,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
     ]
   ],
   "lucrativa": [
@@ -4913,6 +4943,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "lubrificantes": [
@@ -5369,6 +5405,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-22",
+      "Artículo 22. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
     ]
   ],
   "lucrativas": [
@@ -5485,6 +5533,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-31",
+      "Artículo 31. Acogida de los solicitantes de protección "
     ]
   ],
   "luminica": [
@@ -5785,6 +5839,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-28",
       "Artículo 28. Señalizaciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "lucernarios": [
@@ -5951,6 +6011,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title18",
       "art-455",
       "Artículo 455."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "luchando": [
@@ -6419,6 +6485,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipos impositivos."
+    ]
+  ],
+  "lupulo": [
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ]
 };

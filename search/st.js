@@ -652,5 +652,21 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
+  ],
+  "standard": [
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ]
+  ],
+  "state": [
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ]
   ]
 };

@@ -8707,6 +8707,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-8",
+      "Artículo 8. Función docente."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-22",
+      "Artículo 22. Fundamento, ejercicio y garantía de la inv"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-26",
+      "Artículo 26. Contratos de investigación y transferencia"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-242",
+      "Artículo 242. Oficina de Transferencia del Conocimiento"
     ]
   ],
   "huelga": [
@@ -8937,6 +8973,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "huespedes": [
@@ -9099,6 +9141,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title41",
       "art-1908",
       "Artículo 1908."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación, reparaciones y gastos reperc"
     ]
   ],
   "humanitaria": [
@@ -9627,6 +9675,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-31",
       "Artículo 31. Situación de residencia temporal."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-3",
+      "Artículo 3. Exención de autorización."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-37",
+      "Artículo 37. Efectos de las resoluciones denegatorias."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-46",
+      "Artículo 46. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
     ]
   ],
   "huevos": [
@@ -10085,6 +10157,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-17",
       "Artículo 17. Familiares reagrupables."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "humanidad": [
@@ -10171,6 +10249,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-110",
       "Artículo 110. Trato a los prisioneros o detenidos."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-8",
+      "Artículo 8. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de exclusión."
     ]
   ],
   "humillen": [
@@ -10777,6 +10867,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-13",
       "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-165",
+      "Artículo 165. Dedicación."
     ]
   ],
   "humanistica": [
@@ -10809,6 +10911,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-25",
       "Artículo 25. Formación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-24",
+      "Artículo 24. Fomento de la ciencia abierta y la ciencia"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-39",
+      "Artículo 39. Institutos universitarios de investigación"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-60",
+      "Artículo 60. Denominación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-180",
+      "Artículo 180. Profesorado distinguido."
     ]
   ],
   "humedas": [
@@ -11307,6 +11439,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-112",
       "Artículo 112. Contenido de la certificación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos para la inclusión de los datos."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
     ]
   ],
   "huecos": [
@@ -11537,6 +11681,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-2",
+      "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
     ]
   ],
   "huella": [
@@ -11659,6 +11815,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-29",
       "Artículo 29. Estudios previos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
     ]
   ],
   "hurtados": [
@@ -12021,6 +12183,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-47",
       "Artículo 47. Acreditación de la condición de víctima de"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
     ]
   ],
   "huracanes": [

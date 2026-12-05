@@ -224,5 +224,13 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "art-45",
       "Artículo 45. Concesión directa de subvenciones para est"
     ]
+  ],
+  "hta": [
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ]
   ]
 };

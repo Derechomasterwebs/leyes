@@ -1689,6 +1689,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-85",
+      "Artículo 85. Procedimiento negociado sin publicidad."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-176",
+      "Artículo 176. Deber general de información previa sobre"
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-214",
+      "Artículo 214."
     ]
   ],
   "brasil": [
@@ -2317,6 +2341,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-37",
       "Artículo 37. Situación de reserva."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
     ]
   ],
   "brigadas": [
@@ -2621,6 +2657,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-43",
       "Articulo 43. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-3",
+      "Artículo 3. Títulos habilitantes y operadores de juego."
     ]
   ],
   "bruta": [
@@ -2905,6 +2947,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-12",
       "Artículo 12. Aumento de retribuciones del personal al s"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-28",
+      "Artículo 28. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title4",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title4",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "brinda": [
@@ -3093,6 +3159,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-31",
+      "Artículo 31. División de Innovación Tecnológica."
     ]
   ],
   "brinden": [
@@ -3313,6 +3385,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-87",
+      "Artículo 87. Obligación de declarar."
     ]
   ],
   "brazoladas": [

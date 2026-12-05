@@ -589,6 +589,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-7",
       "Artículo 7. Datos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ],
   "etiquetado": [
@@ -2345,6 +2357,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-15",
       "Artículo 15. Evaluación de diagnóstico."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-87",
+      "Artículo 87. Asociación para la innovación."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-15",
+      "Artículo 15. Selección de operador llamada a llamada."
     ]
   ],
   "etiqueta": [
@@ -2809,6 +2839,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-9",
       "Artículo 9. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-46",
+      "Artículo 46. Etiquetas."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado de los zumos de frutas concentra"
     ]
   ],
   "etapas": [
@@ -3543,6 +3603,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-27",
+      "Artículo 27. Principios de la contratación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-87",
+      "Artículo 87. Asociación para la innovación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-124",
+      "Artículo 124. Información sobre los contratos."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-7",
+      "Artículo 7. Contribuciones a organismos internacionales"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "etiquetada": [
@@ -4539,6 +4629,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes de los miembros."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los adjudicatarios."
     ]
   ],
   "etnologico": [
@@ -5011,6 +5107,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-98",
+      "Artículo 98. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación de los aspectos no clínicos."
     ]
   ],
   "etiquetas": [
@@ -5433,6 +5559,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-46",
+      "Artículo 46. Etiquetas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "etico": [
@@ -5843,6 +5993,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-28",
       "Artículo 28. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title4",
+      "art-39",
+      "Artículo 39. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
     ]
   ],
   "etnicas": [
@@ -6363,6 +6531,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-7",
       "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Instituciones Peniten"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "etiquetados": [
@@ -6493,6 +6685,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-36",
       "Artículo 36. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
     ]
   ],
   "etnicidad": [
@@ -6593,6 +6791,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-51",
       "Artículo 51. Escrutinio. Proclamación de los resultados"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "etanol": [
@@ -6671,6 +6875,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones en las importaciones de produ"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "etnia": [
@@ -6753,6 +6963,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "etarias": [
@@ -6969,6 +7185,114 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema para la evaluación de las tecnol"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. Consejo de Gobernanza."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-13",
+      "Artículo 13. Evaluación y protección de datos personale"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-17",
+      "Artículo 17. Actualización y revisión de las evaluacion"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de información, uso de datos y da"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-19",
+      "Artículo 19. Consultas científicas."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Detección de tecnologías emergentes."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucciones normativas y directrices met"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de las entidades desarrollado"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-24",
+      "Artículo 24. Garantía de calidad."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantías de participación de pacientes, c"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-26",
+      "Artículo 26. Garantías de transparencia y conflicto de "
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-27",
+      "Artículo 27. Financiación del Sistema para la evaluació"
     ]
   ],
   "etologicas": [
@@ -7211,6 +7535,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. De los estados de gastos e ingresos del Sec"
+    ]
+  ],
+  "etd": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencia Global de Proyecto de Transferenc"
     ]
   ]
 };

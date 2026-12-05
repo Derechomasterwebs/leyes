@@ -157,6 +157,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Consentimiento del afectado."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-33",
+      "Artículo 33. Reducción o retirada de las condiciones de"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "vulnerar": [
@@ -267,6 +291,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-41",
+      "Artículo 41. Consultas preliminares del mercado."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "vulnerado": [
@@ -347,6 +383,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-14",
       "Artículo 14. Ámbito de actuación de la OADIS."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-69",
+      "Artículo 69. Suspensión temporal de las transferencias."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
     ]
   ],
   "vuelva": [
@@ -493,6 +541,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-47",
       "Artículo 47. Condiciones fiscales de las Entidades Loca"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglas especiales de la residencia en dete"
     ]
   ],
   "vulnera": [
@@ -531,6 +585,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-15",
       "Artículo 15. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de la Presidencia."
     ]
   ],
   "vulneracion": [
@@ -1019,6 +1079,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-24",
       "Artículo 24. Aplicabilidad del procedimiento sumario."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-137",
+      "Artículo 137. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco-quinquies",
+      "Artículo setenta y cinco quinquies"
     ]
   ],
   "vulneraciones": [
@@ -1057,6 +1141,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-28",
       "Artículo 28. Tutela judicial del derecho a la igualdad "
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-tercero-modificacion-de-los-articulos-127-1-y-129-1",
+      "Artículo tercero. Modificación de los artículos 127.1 y"
     ]
   ],
   "vulnerables": [
@@ -2177,6 +2267,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Rentas exentas."
     ]
   ],
   "vuelo": [
@@ -2623,6 +2725,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vulneran": [
@@ -2643,6 +2757,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-99",
       "Artículo 99. Emisiones que perjudican o vulneran los pl"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-69",
+      "Artículo 69. Ofertas anormalmente bajas."
     ]
   ],
   "vuelta": [
@@ -2843,6 +2963,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-288",
+      "Artículo 288. Ponderación del voto."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "vulnerabilidad": [
@@ -4015,6 +4147,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-88",
       "Artículo 88. Superación de los límites en la cantidad d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-98",
+      "Artículo 98. Catálogos electrónicos."
     ]
   ],
   "vuelen": [
@@ -4277,6 +4415,72 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de consumidor vulnerable."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-4",
+      "Artículo 4. Consumidor en riesgo de exclusión social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de información para la protecc"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-6",
+      "Artículo 6. Bono social de aplicación al consumidor vul"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-8",
+      "Artículo 8. Comprobación de los requisitos para la apli"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligación de actualización de datos."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title4",
+      "art-12",
+      "Artículo 12. Financiación del coste del suministro de e"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-20",
+      "Artículo 20. No suspensión del suministro de electricid"
     ]
   ],
   "vui": [
@@ -4331,6 +4535,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-117",
+      "Artículo 117. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres"
     ]
   ],
   "vulnerabilidades": [
@@ -4405,6 +4621,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-15",
       "Artículo 15. Códigos de conducta de autorregulación y c"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "vulnerando": [
@@ -4431,11 +4653,23 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-124",
       "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-69",
+      "Artículo 69. Suspensión temporal de las transferencias."
     ]
   ],
   "vuelto": [
     [
       "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."

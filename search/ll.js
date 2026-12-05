@@ -547,6 +547,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-14",
       "Artículo 14. Pago del canon."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-5",
+      "Artículo 5. El Consejo General."
     ]
   ],
   "llevara": [
@@ -3181,6 +3193,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "llevaran": [
@@ -4517,6 +4547,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto del Registro Mercantil."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-16",
+      "Artículo 16. Publicación de las evaluaciones."
     ]
   ],
   "llevarse": [
@@ -6761,6 +6803,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-108",
       "Artículo 108. Modificación del Real Decreto-ley 7/2000,"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones aplicables."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento de llamadas telefónicas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-45",
+      "Artículo 45. Contraprestaciones económicas."
     ]
   ],
   "llevando": [
@@ -7027,6 +7099,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "llevan": [
@@ -7655,6 +7739,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "llegue": [
@@ -8059,6 +8149,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-36",
+      "Artículo 36. Derecho de oposición a las decisiones basa"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-219",
+      "Artículo 219. Representación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres"
     ]
   ],
   "llevadas": [
@@ -8799,6 +8919,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-19",
       "Artículo 19. Organización administrativa de ANECA, O.A."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-89",
+      "Artículo 89. Contratación conjunta esporádica."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-123",
+      "Artículo 123. Personal competente para la realización d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "llevado": [
@@ -9605,6 +9743,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title7",
+      "art-115",
+      "Artículo 115. Causas de nulidad derivadas del derecho a"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-125",
+      "Artículo 125. Actuaciones presenciales."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de la Presidencia."
     ]
   ],
   "llevarla": [
@@ -9811,6 +9967,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-170",
       "Artículo 170. Escritura de reducción del capital social"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de información para la protecc"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones sobre control de precios y co"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "llegasen": [
@@ -10649,6 +10823,60 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-187",
+      "Artículo 187. Obligaciones contables y deber de informa"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-88",
+      "Artículo 88. El documento de seguridad."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "llega": [
@@ -11175,6 +11403,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-134",
       "Artículo 134. Desembolsos pendientes."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "llevaron": [
@@ -11569,6 +11809,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-41",
       "Artículo 41. Aplicación de medidas de salvaguarda."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-26",
+      "Artículo 26. Garantías de transparencia y conflicto de "
     ]
   ],
   "llegaren": [
@@ -11781,6 +12027,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-66",
       "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "llamada": [
@@ -12119,6 +12377,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-14",
+      "Artículo 14. Forma de recabar el consentimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-17",
+      "Artículo 17. Revocación del consentimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho de oposición."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones aplicables."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-15",
+      "Artículo 15. Selección de operador llamada a llamada."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-33",
+      "Artículo 33. Criterios aplicables en el desarrollo de l"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-43",
+      "Artículo 43. Soluciones técnicas y administrativas."
     ]
   ],
   "llamamientos": [
@@ -12477,6 +12783,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-72",
+      "Artículo 72. Iniciativa y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title3",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "llamados": [
@@ -13275,6 +13593,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-18",
       "Artículo 18. Decisión conjunta sobre el acuerdo de ayud"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema para la evaluación de las tecnol"
     ]
   ],
   "llevarlos": [
@@ -13313,6 +13637,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "llenado": [
@@ -13459,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-12",
       "Artículo 12. Requisitos zootécnicos y de trazabilidad d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "llull": [
@@ -13547,6 +13883,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title19",
       "art-517",
       "Artículo 517."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title5",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
     ]
   ],
   "llevandose": [
@@ -13597,6 +13939,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "articulo-cincuenta-y-ocho-opcion-para-asumir-los-ayuntamient",
       "Artículo cincuenta y ocho. Opción para asumir los Ayunt"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "llenadores": [
@@ -13801,6 +14149,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-81",
       "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-111",
+      "Artículo 111. Almacenamiento de la información."
     ]
   ],
   "llaves": [
@@ -14231,6 +14585,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-74",
       "Artículo 74. Comunicaciones de emergencia y número de e"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-33",
+      "Artículo 33. Criterios aplicables en el desarrollo de l"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-43",
+      "Artículo 43. Soluciones técnicas y administrativas."
     ]
   ],
   "lluvias": [
@@ -14419,6 +14785,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Atención Humanitaria y"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-183",
+      "Artículo 183."
     ]
   ],
   "lleida": [
@@ -14727,6 +15099,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "llanos": [
@@ -15057,6 +15435,28 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-48",
       "Artículo 48. Cuerpos estadísticos."
+    ]
+  ],
+  "llamantes": [
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-43",
+      "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-51",
+      "Artículo 51. Tramitación de solicitudes."
+    ]
+  ],
+  "llevandola": [
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ]
 };

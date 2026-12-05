@@ -55,6 +55,54 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title3",
       "art-12",
       "Artículo 12. Facturación de peajes, cargos y energía."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de consumidor vulnerable."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de información para la protecc"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-6",
+      "Artículo 6. Bono social de aplicación al consumidor vul"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-9",
+      "Artículo 9. Aplicación del bono social."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title4",
+      "art-12",
+      "Artículo 12. Financiación del coste del suministro de e"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-18",
+      "Artículo 18. Período de pago de la factura eléctrica."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-19",
+      "Artículo 19. Plazos para la solicitud de la suspensión "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-20",
+      "Artículo 20. No suspensión del suministro de electricid"
     ]
   ],
   "pvc": [

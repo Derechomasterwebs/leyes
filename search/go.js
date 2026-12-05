@@ -2489,6 +2489,72 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-126",
+      "Artículo 126. Gobernanza."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-185",
+      "Artículo 185. Requisitos en el diseño, aprobación y con"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Tráfico."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-85",
+      "Artículo 85. Órganos de la Universidad."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-86",
+      "Artículo 86. Órganos de los centros asociados de la UNE"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Coordinación e Invest"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-3",
+      "Artículo 3. El Sistema para la evaluación de las tecnol"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. Consejo de Gobernanza."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de información, uso de datos y da"
     ]
   ],
   "gozando": [
@@ -2757,6 +2823,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "gobiernos": [
@@ -3077,6 +3149,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos de control."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
     ]
   ],
   "goce": [
@@ -3409,6 +3499,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Libro primero del real decreto-l"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-18",
+      "Artículo 18. Contratos excluidos por razón de su finali"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-22",
+      "Artículo 22. Contratos de servicios adjudicados sobre l"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title5",
+      "art-20",
+      "Artículo 20. Gravamen Especial sobre Bienes Inmuebles d"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title8",
+      "art-40",
+      "Artículo 40. Sujeción."
     ]
   ],
   "gozara": [
@@ -3843,6 +3963,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "articulo-treinta-y-nueve",
       "Articulo treinta y nueve."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-101",
+      "Artículo 101. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-255",
+      "Artículo 255. Beneficios."
     ]
   ],
   "gozan": [
@@ -4429,6 +4561,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-16",
       "Artículo 16. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos especiales o exclusivos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
     ]
   ],
   "gocen": [
@@ -4821,6 +4977,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "gob": [
@@ -5343,6 +5505,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "goma": [
@@ -5545,6 +5713,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-31",
       "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "gondola": [
@@ -5791,6 +5965,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "gobernadores": [
@@ -5937,6 +6129,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "gorgojo": [

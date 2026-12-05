@@ -7645,6 +7645,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones del titular de una "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "ecologicas": [
@@ -7791,6 +7797,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-46",
+      "Artículo 46. Etiquetas."
     ]
   ],
   "ecologicos": [
@@ -8555,6 +8567,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-5",
       "Artículo 5. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
     ]
   ],
   "economatos": [
@@ -10639,6 +10657,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "ecoturismo": [
@@ -10857,6 +10881,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-6",
       "Artículo 6. Excepciones a la aplicación de la franquici"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-32",
+      "Artículo 32. Tramitación."
     ]
   ],
   "ecoturisticas": [

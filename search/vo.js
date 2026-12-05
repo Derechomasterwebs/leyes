@@ -4413,6 +4413,66 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-24",
+      "Artículo 24. Plazo y vacantes."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-septimo-la-comision-general",
+      "Artículo séptimo. La Comisión General."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-5-ter",
+      "Artículo 5 ter. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisiones Provinciales y de Ceuta y Melil"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
     ]
   ],
   "vocales": [
@@ -9495,6 +9555,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-9",
+      "Artículo 9. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title8",
+      "art-30",
+      "Artículo 30. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-10",
+      "Artículo 10. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title7",
+      "art-41",
+      "Artículo 41. Financiación."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-24",
+      "Artículo 24. Recursos económicos."
     ]
   ],
   "votacion": [
@@ -10753,6 +10849,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-102",
       "Artículo 102. Contenido específico del acta notarial."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "voten": [
@@ -10791,6 +10899,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "volviendo": [
@@ -11311,6 +11425,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-242",
       "Artículo 242. Reactivación de la sociedad disuelta."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-195",
+      "Artículo 195. Responsabilidad de quienes ejercen cargos"
     ]
   ],
   "vote": [
@@ -11893,6 +12013,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-17",
       "Artículo 17. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-38",
+      "Artículo 38. Retribuciones del Voluntariado Especial de"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-39",
+      "Artículo 39. Retribuciones de las Clases de Tropa y Mar"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-246",
+      "Artículo 246. Servicios para la promoción de las activi"
     ]
   ],
   "vocalias": [
@@ -12573,6 +12717,60 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-10",
       "Artículo 10. La Subcomisión Sectorial para la Calidad d"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-24",
+      "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-decimo-comision-de-coordinacion-con-las-administrac",
+      "Artículo décimo. Comisión de Coordinación con las Admin"
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-5",
+      "Artículo 5. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-6",
+      "Artículo 6. De la Dirección."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición de la Comisión Institucional."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. Consejo de Gobernanza."
     ]
   ],
   "vocabulario": [
@@ -12611,6 +12809,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-89",
       "Artículo 89. Tripulantes con funciones de asistencia al"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-3",
+      "Artículo 3. Nomenclatura."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "vocacion": [
@@ -12697,6 +12907,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-26",
+      "Artículo 26. Convenios."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ],
   "volcanicas": [
@@ -12801,6 +13023,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-52",
       "Artículo 52. Medidas de actuación y fomento en el ámbit"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "voluntariedad": [
@@ -12881,6 +13109,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-225",
+      "Artículo 225. Normas de convivencia."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ],
   "volado": [
@@ -13163,6 +13403,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-125",
       "Artículo 125. Mecanismo de aprovechamiento de fondos."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-19",
+      "Artículo 19. Plazos para la solicitud de la suspensión "
     ]
   ],
   "voluntarios": [
@@ -13681,6 +13927,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-6",
+      "Artículo 6. Bono social de aplicación al consumidor vul"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "volante": [
@@ -15569,6 +15833,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-10",
       "Artículo 10. La Subcomisión Sectorial para la Calidad d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-231",
+      "Artículo 231. Dirección, composición y funcionamiento d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-280",
+      "Artículo 280. Comisión Electoral Central."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. Consejo de Gobernanza."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantías de participación de pacientes, c"
     ]
   ],
   "voluminosos": [
@@ -15647,6 +15941,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-17",
       "Artículo 17. Apoyo para la actividad profesional."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-19",
+      "Artículo 19. Apoyo al estudiantado."
     ]
   ],
   "volatiles": [
@@ -15945,6 +16245,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "volantillas": [
@@ -16273,6 +16579,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "articulo-quince-retribuciones-del-personal-de-las-fuerzas-ar",
       "Artículo quince. Retribuciones del personal de las Fuer"
+    ]
+  ],
+  "votadas": [
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-142",
+      "Artículo 142. Definición y mandato."
     ]
   ]
 };

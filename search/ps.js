@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Distribución de muestras gratuitas."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
     ]
   ],
   "psicologicos": [
@@ -617,6 +623,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-46",
+      "Artículo 46. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-47",
+      "Artículo 47. Menores."
     ]
   ],
   "psiquiatricos": [
@@ -891,6 +915,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-55",
       "Artículo 55. Completa recuperación y garantías de no re"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos de persecución."
     ]
   ],
   "psicologos": [
@@ -1093,6 +1129,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-90",
       "Artículo 90. Preparación y admisibilidad de los medios "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-245",
+      "Artículo 245. Servicios de salud, orientación y acompañ"
     ]
   ],
   "psiquico": [
@@ -1685,6 +1727,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-24",
       "Artículo 24. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-217",
+      "Artículo 217. Otros derechos."
     ]
   ],
   "psicofisica": [
@@ -1807,6 +1855,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-3",
       "Artículo 3. Tiempo de servicio y tiempo de servicios ef"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Tráfico."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "psicofisicas": [
@@ -2001,6 +2061,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la Ley 16/1979, de 2 de oc"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Tráfico."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección específica en determinados supu"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-60",
+      "Artículo 60. Beneficiarios."
     ]
   ],
   "psiquiatrico": [
@@ -2133,6 +2211,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Reconocimientos psicofísicos."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "psicoactivas": [
@@ -2403,6 +2487,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-45",
       "Artículo 45. Acceso de los funcionarios del Cuerpo de M"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "psicofarmacos": [
@@ -2481,6 +2571,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-68",
       "Artículo 68. Contenido de la asistencia sanitaria por e"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
     ]
   ],
   "psiquiatria": [
@@ -2675,6 +2771,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ]
+  ],
+  "psicotecnia": [
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ]
 };

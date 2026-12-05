@@ -2451,6 +2451,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
     ]
   ],
   "totalmente": [
@@ -4467,6 +4473,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Derechos Culturales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos de investigación."
     ]
   ],
   "torax": [
@@ -4923,6 +4935,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Integración de los inmigrantes."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-225",
+      "Artículo 225. Normas de convivencia."
     ]
   ],
   "totalizara": [
@@ -6015,6 +6045,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-71",
       "Artículo 71. Alzada ante la Dirección General de los Re"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
     ]
   ],
   "tomo": [
@@ -6169,6 +6205,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-54",
       "Artículo 54. Despido disciplinario."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
     ]
   ],
   "toma": [
@@ -8383,6 +8431,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-32",
       "Artículo 32. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-57",
+      "Artículo 57. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title13",
+      "art-217",
+      "Artículo 217. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-diecisiete",
+      "Artículo diecisiete"
     ]
   ],
   "tomaran": [
@@ -9803,6 +9869,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-103",
       "Artículo 103. Cierre del acta notarial."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-64",
+      "Artículo 64. Información a los candidatos y licitadores"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-26",
+      "Artículo 26. Funcionamiento."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "toxinas": [
@@ -9817,6 +9901,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-74",
       "Art. 74. Clasificación."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
     ]
   ],
   "toxinicas": [
@@ -9825,6 +9915,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
     ]
   ],
   "tortura": [
@@ -9863,6 +9959,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-110",
       "Artículo 110. Trato a los prisioneros o detenidos."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-10",
+      "Artículo 10. Daños graves."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-20",
+      "Artículo 20. No admisión de solicitudes presentadas den"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-44",
+      "Artículo 44. Revocación."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-47",
+      "Artículo 47. Menores."
     ]
   ],
   "totalitarismos": [
@@ -10101,6 +10233,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
     ]
   ],
   "toponimos": [
@@ -10441,6 +10579,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-266",
       "Artículo 266. Admisión, separación y exclusión de socio"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-23",
+      "Artículo 23. Contratos en los ámbitos de la defensa y d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "toman": [
@@ -10497,6 +10647,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "tomadora": [
@@ -11137,6 +11293,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-143",
       "Artículo 143. Provisión del seguro de enfermedad."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-146",
+      "Artículo 146. Régimen de comunicaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-155",
+      "Artículo 155. Concepto de corredor de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-156",
+      "Artículo 156. Relaciones con las entidades aseguradoras"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-157",
+      "Artículo 157. Requisitos de los corredores de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
     ]
   ],
   "tomadores": [
@@ -11511,6 +11703,60 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-223",
       "Artículo 223. Cesión de oficio de la cartera de seguros"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-127",
+      "Artículo 127. Objeto."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-129",
+      "Artículo 129. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-141",
+      "Artículo 141. Contrato de agencia de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-145",
+      "Artículo 145. Incompatibilidades de los agentes de segu"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-154",
+      "Artículo 154. Incompatibilidades de los operadores de b"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-157",
+      "Artículo 157. Requisitos de los corredores de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-159",
+      "Artículo 159. Incompatibilidades de los corredores de s"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-168",
+      "Artículo 168. Protección administrativa del cliente de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
     ]
   ],
   "tome": [
@@ -11861,6 +12107,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
     ]
   ],
   "tomen": [
@@ -12121,6 +12373,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los adjudicatarios."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-dieciseis",
+      "Artículo dieciséis"
     ]
   ],
   "toxicomanos": [
@@ -12141,6 +12405,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "articulo-treinta-y-siete",
       "Artículo treinta y siete"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
     ]
   ],
   "tocador": [
@@ -12607,6 +12889,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "torturas": [
@@ -12627,6 +12945,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-20",
+      "Artículo 20. No admisión de solicitudes presentadas den"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-46",
+      "Artículo 46. Régimen general de protección."
     ]
   ],
   "toga": [
@@ -13219,6 +13549,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "toponimia": [
@@ -13335,6 +13671,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
     ]
   ],
   "tomandose": [
@@ -15291,6 +15633,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "tortugas": [
@@ -15409,6 +15757,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Rentas exentas."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuota tributaria."
     ]
   ],
   "tocado": [
@@ -16699,6 +17059,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ]
+  ],
+  "tornaran": [
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-114",
+      "Artículo 114. Participación de los Ayuntamientos en los"
+    ]
+  ],
+  "torneos": [
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-3",
+      "Artículo 3. Títulos habilitantes y operadores de juego."
     ]
   ]
 };

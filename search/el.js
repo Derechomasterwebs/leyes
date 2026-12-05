@@ -6497,6 +6497,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
     ]
   ],
   "elaboracion": [
@@ -8145,6 +8163,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4-quater",
+      "Artículo 4 quater. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title10",
+      "art-38",
+      "Artículo 38. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-14",
+      "Artículo 14. Secretaría General."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "ellas": [
@@ -9987,6 +10053,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-34",
       "Artículo 34. Competencias del Ministro del Interior."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-105",
+      "Artículo 105. Definición y competencias."
     ]
   ],
   "elaboraran": [
@@ -16387,6 +16459,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
     ]
   ],
   "eliminar": [
@@ -17157,6 +17235,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
     ]
   ],
   "elaborado": [
@@ -18487,6 +18571,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
     ]
   ],
   "elaborada": [
@@ -18897,6 +18993,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-166",
       "Artículo 166. Escritura de aumento del capital social."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-50",
+      "Artículo 50. Definiciones de las prescripciones técnica"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-68",
+      "Artículo 68. Admisión de variantes."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title7",
+      "art-27",
+      "Artículo 27. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-20",
+      "Artículo 20. No admisión de solicitudes presentadas den"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title4",
+      "articulo-trece",
+      "Artículo trece."
     ]
   ],
   "electronicas": [
@@ -21387,6 +21525,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-413",
       "Artículo 413. Obligatoriedad de la certificación negati"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-68",
+      "Artículo 68. Admisión de variantes."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-70",
+      "Artículo 70. Preferencia de ofertas comunitarias en los"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-80",
+      "Artículo 80. Criterios y modalidades de publicación de "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-99",
+      "Artículo 99. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-133",
+      "Artículo 133. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-142",
+      "Artículo 142. Definición y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-146",
+      "Artículo 146. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-221",
+      "Artículo 221. Deberes de la representación del estudian"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-229",
+      "Artículo 229. Elección y funciones."
     ]
   ],
   "elegido": [
@@ -23529,6 +23721,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-70",
       "Artículo 70. Contratación en el ámbito de la Seguridad "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-10",
+      "Artículo 10. Contratación en el ámbito de la Seguridad "
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-13",
+      "Artículo 13. Evaluación y protección de datos personale"
     ]
   ],
   "elegir": [
@@ -24673,6 +24877,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-52",
+      "Artículo 52. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-90",
+      "Artículo 90. Contratación con intervención de entidades"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
     ]
   ],
   "elegiran": [
@@ -24909,6 +25131,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición y régimen del Consejo General."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-33",
+      "Artículo 33. Pabellones de cargo."
     ]
   ],
   "electorales": [
@@ -26023,6 +26269,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-16",
       "Artículo 16. Distribución de muestras gratuitas."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-88",
+      "Artículo 88. El documento de seguridad."
     ]
   ],
   "electoral": [
@@ -29313,6 +29565,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-20",
       "Artículo 20. Incentivos económicos regionales."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-10",
+      "Artículo 10. Duración del mandato de los miembros del C"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-283",
+      "Artículo 283. Sistema de votación."
     ]
   ],
   "elector": [
@@ -29621,6 +29891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "elige": [
@@ -29695,6 +29971,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-171",
       "Artículo 171. Revisión por la Oficina Española de Paten"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno"
     ]
   ],
   "electos": [
@@ -30075,6 +30357,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-112",
+      "Artículo 112. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-113",
+      "Artículo 113. Cese."
     ]
   ],
   "electronicamente": [
@@ -30839,6 +31133,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Aplicación y justificación de las bonifica"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-182",
+      "Artículo 182. Modalidad de transmisión de información g"
     ]
   ],
   "eleve": [
@@ -31233,6 +31533,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-17",
+      "Artículo 17. Servicios Provinciales y Servicios de Ceut"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría del Interior."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-6",
+      "Artículo 6. Banco de datos."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-diez",
+      "Artículo diez"
     ]
   ],
   "elevada": [
@@ -31715,6 +32045,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-21-bis",
       "Artículo 21 bis. Fomento de la integración social."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-sexto-presidencia",
+      "Artículo sexto. Presidencia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-83",
+      "Artículo 83. Creación y supresión de los centros UNED e"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-27",
+      "Artículo 27. Financiación del Sistema para la evaluació"
     ]
   ],
   "elegira": [
@@ -32089,6 +32449,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Materias específicas de la modalidad de Hu"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-130",
+      "Artículo 130. Elección."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-133",
+      "Artículo 133. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-142",
+      "Artículo 142. Definición y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-154",
+      "Artículo 154. Representación de direcciones de centros "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-292",
+      "Artículo 292. Tramitación de la iniciativa de reforma e"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno"
     ]
   ],
   "els": [
@@ -32171,6 +32573,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-49",
       "Artículo 49. Comunicaciones electrónicas en el ámbito d"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "eligen": [
@@ -33413,6 +33827,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-10",
+      "Artículo 10. La División de Administración y Análisis P"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
     ]
   ],
   "eleven": [
@@ -33523,6 +33955,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-56",
+      "Artículo 56. Limitación del señalamiento inicial de pen"
     ]
   ],
   "elegible": [
@@ -33777,6 +34215,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-102",
       "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "elevaran": [
@@ -34073,6 +34517,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias del Consejo General."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento general de actuación en situ"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-91",
+      "Artículo 91. Definición y competencias."
     ]
   ],
   "elevado": [
@@ -34771,6 +35257,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-24-bis",
       "Artículo 24 bis. Fomento del empleo."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "elegirse": [
@@ -34827,6 +35325,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-283",
+      "Artículo 283. Sistema de votación."
     ]
   ],
   "elija": [
@@ -35233,6 +35737,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "art-29",
+      "Artículo segundo. Modificación del párrafo h) del artíc"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-112",
+      "Artículo 112. Nombramiento y mandato."
     ]
   ],
   "elaborarlo": [
@@ -35279,6 +35801,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-55",
       "Artículo 55. Reintroducción de especies silvestres autó"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-87",
+      "Artículo 87. Asociación para la innovación."
     ]
   ],
   "elementales": [
@@ -35377,6 +35905,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "electrica": [
@@ -36959,6 +37493,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-17",
+      "Artículo 17. Suministro del conjunto mínimo de líneas s"
     ]
   ],
   "electromagneticos": [
@@ -37021,6 +37567,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eludan": [
@@ -37205,6 +37757,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-53",
       "Artículo 53. Operaciones sujetas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de gestión de créditos de inversion"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la dirección ejecutiva."
     ]
   ],
   "elegidas": [
@@ -37381,6 +37945,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-28",
       "Artículo 28. Prueba de acceso a la universidad para per"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición de la Comisión Institucional."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-51",
+      "Artículo 51. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-154",
+      "Artículo 154. Representación de direcciones de centros "
     ]
   ],
   "elevados": [
@@ -37641,6 +38223,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-56",
+      "Artículo 56. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de la deuda FIEM."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-noveno-grupos-de-trabajo",
+      "Artículo noveno. Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Departamento de Tecnologías de la Info"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-16",
+      "Artículo 16. Departamento de Banco de Datos."
     ]
   ],
   "elevando": [
@@ -37721,6 +38339,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-decimo-comision-de-coordinacion-con-las-administrac",
+      "Artículo décimo. Comisión de Coordinación con las Admin"
     ]
   ],
   "electas": [
@@ -37869,6 +38499,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Consideración de candidato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-285",
+      "Artículo 285. Suplentes."
     ]
   ],
   "eliminatorias": [
@@ -39755,6 +40391,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Gestión, valorización, reciclaje y descont"
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "eliminaran": [
@@ -39879,6 +40521,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-42",
       "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos de matrícula de los Centros Cultu"
     ]
   ],
   "eliminen": [
@@ -40057,6 +40705,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-65",
       "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-26",
+      "Artículo 26. Garantías de transparencia y conflicto de "
     ]
   ],
   "elegibilidad": [
@@ -40299,6 +40953,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-99",
       "Artículo 99. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantías de participación de pacientes, c"
     ]
   ],
   "elusion": [
@@ -40615,6 +41275,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. La Sección de Calidad de la Arquitectura."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-4",
+      "Artículo 4. Imposición, mantenimiento, modificación y s"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-91",
+      "Artículo 91. Definición y competencias."
     ]
   ],
   "eliminarse": [
@@ -40919,6 +41597,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-53",
       "Artículo 53. Imposibilidad de corte a los suministros d"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de consumidor vulnerable."
     ]
   ],
   "elevarlo": [
@@ -40975,6 +41659,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-18",
       "Artículo 18. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-41",
+      "Artículo 41. Atribuciones y obligaciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-46",
+      "Artículo 46. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-102",
+      "Artículo 102. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-105",
+      "Artículo 105. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-108",
+      "Artículo 108. Definición y competencias."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades de los Presidentes del Pleno y "
     ]
   ],
   "elevarla": [
@@ -41001,6 +41727,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-13",
+      "Artículo 13. Presidencia."
     ]
   ],
   "elevarlas": [
@@ -41129,6 +41861,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "eliminado": [
@@ -41551,6 +42289,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-102",
+      "Artículo 102. Licencias Fiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-103",
+      "Artículo 103. Otros Impuestos Locales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "electromagneticas": [
@@ -42551,6 +43313,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de elección y duración del ma"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-283",
+      "Artículo 283. Sistema de votación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-287",
+      "Artículo 287. Garantías."
     ]
   ],
   "elisa": [
@@ -42581,6 +43355,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría del Interior."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Política Interior."
     ]
   ],
   "elimina": [
@@ -42619,6 +43405,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-42",
       "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "eligio": [
@@ -42627,6 +43419,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-92",
+      "Artículo 92. Composición y duración del mandato."
     ]
   ],
   "electrogenos": [
@@ -42647,6 +43445,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "eliminarlos": [
@@ -42655,6 +43459,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-35",
       "Artículo 35. Símbolos y elementos contrarios a la memor"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-203",
+      "Artículo 203. Condición de responsable o encargado del "
     ]
   ],
   "eludirlo": [
@@ -42857,6 +43667,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-68",
       "Artículo 68. Cuantía mínima de aprobación de gastos de "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratación en el ámbito de la Administra"
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-17",
+      "Artículo 17. Servicios Provinciales y Servicios de Ceut"
     ]
   ],
   "elevador": [
@@ -43029,6 +43851,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-23",
       "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-3",
+      "Artículo 3. Procedimiento de análisis de mercado."
     ]
   ],
   "elastica": [
@@ -43125,6 +43953,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-43",
       "Artículo 43."
+    ]
+  ],
+  "eligieron": [
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-113",
+      "Artículo 113. Cese."
     ]
   ]
 };

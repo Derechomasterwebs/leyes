@@ -2393,6 +2393,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-44",
+      "Artículo 44. Revocación."
     ]
   ],
   "omitida": [
@@ -2705,6 +2711,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-36",
       "Artículo 36. Redacción de asientos."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title2",
+      "art-6",
+      "Artículo 6. Circulares de la Agencia Española de Protec"
     ]
   ],
   "omfn": [
@@ -2759,6 +2771,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de la fabricación de labor"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
     ]
   ],
   "omitira": [
@@ -2787,6 +2805,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-8",
       "Artículo 8. Principio de veracidad."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title6",
+      "art-29",
+      "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
     ]
   ],
   "omc": [

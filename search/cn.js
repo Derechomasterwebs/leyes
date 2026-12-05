@@ -1558,5 +1558,13 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "art-32",
       "Artículo 32. Resoluciones y actos administrativos y rég"
     ]
+  ],
+  "cnpic": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
+    ]
   ]
 };

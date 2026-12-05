@@ -247,6 +247,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-79",
+      "Artículo 79. Anuncios de formalización de los contratos"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento para la autorización de la c"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorización para la comercialización de j"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorización excepcional para la comercial"
     ]
   ],
   "evaluacion": [
@@ -2773,6 +2803,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-8",
+      "Artículo 8. Agua."
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Instituto Soci"
     ]
   ],
   "evacuaciones": [
@@ -5113,6 +5155,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-101",
+      "Artículo 101. Ámbito de aplicación del concurso de proy"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
     ]
   ],
   "eventos": [
@@ -6191,6 +6245,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-63",
       "Artículo 63. Procedimiento preferente."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-27",
+      "Artículo 27. Principios de la contratación."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-4",
+      "Artículo 4. Imposición, mantenimiento, modificación y s"
     ]
   ],
   "evaluara": [
@@ -7021,6 +7087,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-69",
+      "Artículo 69. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-67",
+      "Artículo 67. Nivel adecuado de protección acordado por "
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-28",
+      "Artículo 28. Seguimiento y evaluación de los proyectos "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-4",
+      "Artículo 4. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title6",
+      "art-55",
+      "Artículo 55. Adquisición de bienes muebles, armamento y"
     ]
   ],
   "evitando": [
@@ -7731,6 +7839,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ],
   "eventuales": [
@@ -8543,6 +8669,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-25",
       "Artículo 25. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-35",
+      "Artículo 35. Retribuciones de los funcionarios interino"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-51",
+      "Artículo 51. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-43",
+      "Artículo 43. Pliegos de condiciones, subrogación de tra"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-97",
+      "Artículo 97. Subastas electrónicas."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento para la solicitud y el otorg"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-31",
+      "Artículo 31. Contrato de juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-35",
+      "Artículo 35. Registros de usuario y cuentas de juego."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-75",
+      "Artículo 75. Garantías del cumplimiento de los códigos "
     ]
   ],
   "eventualidades": [
@@ -8769,6 +8949,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-259-quater",
       "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorización excepcional para la comercial"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-29",
+      "Artículo 29. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-14",
+      "Artículo 14. Límites a los importes destinados a la rea"
     ]
   ],
   "evaluado": [
@@ -9065,6 +9269,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-83",
+      "Artículo 83. Procedimiento restringido."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento de licitación con negociació"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-86",
+      "Artículo 86. Diálogo competitivo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-87",
+      "Artículo 87. Asociación para la innovación."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
     ]
   ],
   "evaluativo": [
@@ -10471,6 +10705,78 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. Consejo de Gobernanza."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-8",
+      "Artículo 8. Aspectos generales de la evaluación clínica"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-9",
+      "Artículo 9. Aspectos específicos de la evaluación clíni"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-10",
+      "Artículo 10. Aspectos específicos de la evaluación clín"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-13",
+      "Artículo 13. Evaluación y protección de datos personale"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-15",
+      "Artículo 15. Efectos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-17",
+      "Artículo 17. Actualización y revisión de las evaluacion"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de las entidades desarrollado"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-24",
+      "Artículo 24. Garantía de calidad."
     ]
   ],
   "evaluaran": [
@@ -10773,6 +11079,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-86",
+      "Artículo 86. Diálogo competitivo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-95",
+      "Artículo 95. Incorporación de empresas al sistema."
     ]
   ],
   "evaluaciones": [
@@ -11923,6 +12241,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-67",
       "Artículo 67. Coordinación de los órganos de la Administ"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-210",
+      "Artículo 210. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-112",
+      "Artículo 112. Copia o reproducción."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title6",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
     ]
   ],
   "evaluada": [
@@ -12159,6 +12501,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-243-ter",
       "Artículo 243 ter. Perímetros de protección de captacion"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-8",
+      "Artículo 8. Aspectos generales de la evaluación clínica"
     ]
   ],
   "evita": [
@@ -12321,6 +12675,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-22",
       "Artículo 22. Programas de cualificación y reconocimient"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-67",
+      "Artículo 67. Cálculo del ciclo de vida."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
     ]
   ],
   "evaluarse": [
@@ -12777,6 +13143,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-22",
       "Artículo 22. Procedimientos de admisión de quienes haya"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-26",
+      "Artículo 26. Declaración de independencia, transparenci"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación de los aspectos no clínicos."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-19",
+      "Artículo 19. Consultas científicas."
     ]
   ],
   "evaluables": [
@@ -13113,6 +13509,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-66",
       "Artículo 66. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones aplicables."
     ]
   ],
   "evidente": [
@@ -13635,6 +14043,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-6",
+      "Artículo 6. Programas formativos."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-8",
+      "Artículo 8. Aspectos generales de la evaluación clínica"
     ]
   ],
   "evitarla": [
@@ -14033,6 +14453,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Seguridad de los datos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-179",
+      "Artículo 179. Prevención de conflictos de interés."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-48",
+      "Artículo 48. Ficheros de exclusión del envío de comunic"
     ]
   ],
   "evitarse": [
@@ -14155,6 +14587,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispensas y prórrogas."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-101",
+      "Artículo 101. Gestión y distribución de soportes."
     ]
   ],
   "evaluarle": [
@@ -14321,6 +14759,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Disposición de la carga."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-194",
+      "Artículo 194. Sanciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-196",
+      "Artículo 196. Criterios de graduación de las sanciones."
     ]
   ],
   "evangelicas": [
@@ -14649,6 +15099,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-105",
+      "Artículo 105. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-195",
+      "Artículo 195. Retribuciones."
     ]
   ],
   "evitable": [
@@ -15257,6 +15719,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento para la autorización de la c"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorización para la comercialización de j"
     ]
   ],
   "evacuen": [
@@ -15821,6 +16295,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-42",
       "Artículo 42. Formación en Enfermería responsable de cui"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "evacuarlo": [
@@ -16045,6 +16531,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-46",
       "Artículo 46. Obsequios o favores."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios rectores de la gestión del Fondo"
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "evacue": [
@@ -16703,6 +17201,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-499-ter",
       "Artículo 499 ter. Revocación de la exoneración en caso "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
     ]
   ],
   "evoluciones": [
@@ -16765,6 +17269,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los profesores."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
     ]
   ],
   "evitarlas": [
@@ -17247,6 +17757,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title15",
       "art-15-4",
       "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
     ]
   ],
   "evapotranspiracion": [

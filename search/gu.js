@@ -853,6 +853,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-37",
+      "Artículo 37. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-13",
+      "Artículo 13. Exigencia de inscripción y exenciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "gubernativa": [
@@ -2039,6 +2087,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-28",
       "Artículo 28. Datos incluidos en las fuentes de acceso p"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "guia": [
@@ -4463,6 +4523,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "guardar": [
@@ -5311,6 +5377,60 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-188",
+      "Artículo 188. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-81",
+      "Artículo 81. Aplicación de los niveles de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-103",
+      "Artículo 103. Registro de accesos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-123",
+      "Artículo 123. Personal competente para la realización d"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-15",
+      "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title4",
+      "art-33",
+      "Artículo 33. Personal funcionario."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title4",
+      "art-39",
+      "Artículo 39. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "guarden": [
@@ -5805,6 +5925,60 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-34",
       "Articulo 34. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-59",
+      "Artículo 59. Limitaciones del importe de la revalorizac"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title8",
+      "art-129",
+      "Artículo 129. Minas de Almadén y Arrayanes."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripciones técnicas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-108",
+      "Artículo 108. Pagos a subcontratistas y suministradores"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitud del consentimiento en el marco d"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title2",
+      "art-6",
+      "Artículo 6. Circulares de la Agencia Española de Protec"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-25",
+      "Artículo 25. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "gubernativas": [
@@ -5897,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-109",
+      "Artículo 109. Supresión de tasas y exacciones parafisca"
     ]
   ],
   "guarde": [
@@ -6115,6 +6295,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-34",
       "Articulo 34. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-59",
+      "Artículo 59. Limitaciones del importe de la revalorizac"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-27",
+      "Artículo 27. Principios de la contratación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-200",
+      "Artículo 200."
     ]
   ],
   "guie": [
@@ -6129,6 +6339,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-26",
+      "Artículo 26. Convenios."
     ]
   ],
   "gubernamentales": [
@@ -6527,6 +6743,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-69",
       "Artículo 69. Apoyo al movimiento asociativo de los inmi"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-46",
+      "Artículo 46. Etiquetas."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-31",
+      "Artículo 31. Acogida de los solicitantes de protección "
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Detección de tecnologías emergentes."
     ]
   ],
   "guerra": [
@@ -7613,6 +7853,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-87",
       "Artículo 87. Autores"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
     ]
   ],
   "guarderia": [
@@ -7755,6 +8001,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-6",
       "Artículo 6. Documentos fehacientes a efectos de identif"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencia Global de Proyecto de Transferenc"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ],
   "guipuzcoa": [
@@ -8011,6 +8275,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-19",
+      "Artículo 19. Efectos de la presentación de la solicitud"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-60",
+      "Artículo 60. Beneficiarios."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
     ]
   ],
   "gubernativos": [
@@ -8353,6 +8641,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-30",
+      "Artículo 30. Capacidad de los operadores económicos y d"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-103",
+      "Artículo 103. Registro de accesos."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title9",
+      "art-35",
+      "Artículo 35. Confidencialidad de la información."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición del Consejo Rector."
     ]
   ],
   "guiara": [
@@ -8599,6 +8911,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-98",
+      "Artículo 98. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
     ]
   ],
   "guardas": [
@@ -9601,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-27-bis",
       "Artículo 27 bis. Deducción por inversiones en territori"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "gula": [
@@ -9929,6 +10265,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title29",
       "art-1463",
       "Artículo 1463."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "guarnicion": [
@@ -10245,6 +10587,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-19",
       "Artículo 19. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Detección de tecnologías emergentes."
     ]
   ],
   "guardada": [
@@ -10439,6 +10787,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ]
+  ],
+  "guiandose": [
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ]
 };

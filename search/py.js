@@ -241,6 +241,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title6",
       "art-26",
       "Artículo 26. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-126",
+      "Artículo 126. Gobernanza."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-12",
+      "Artículo 12. Empresas adjudicatarias y estrategia de in"
     ]
   ],
   "pymes": [
@@ -429,6 +441,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title6",
       "art-36",
       "Artículo 36. Funciones y estructura de la Fundación Est"
+    ],
+    [
+      "BOE-A-2007-19884",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligatoriedad del Plan."
     ]
   ]
 };

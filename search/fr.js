@@ -1953,6 +1953,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-109",
+      "Artículo 109. Supresión de tasas y exacciones parafisca"
     ]
   ],
   "frondosas": [
@@ -2695,6 +2701,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "frescos": [
@@ -3509,6 +3533,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-66",
       "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitudes presentadas en puestos fronter"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-25",
+      "Artículo 25. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervención en la tramitación de protecci"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-204",
+      "Artículo 204."
     ]
   ],
   "fraude": [
@@ -4647,6 +4701,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-264",
       "Artículo 264. Contenido de la hoja."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "fraccionada": [
@@ -4733,6 +4799,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
     ]
   ],
   "fraccionaria": [
@@ -5037,6 +5109,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "fraudulentos": [
@@ -5183,6 +5261,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios relativos a la calidad de los da"
     ]
   ],
   "francas": [
@@ -5583,6 +5673,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-21",
       "Artículo 21. La gestión de los parques nacionales."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Protección Internacio"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-19",
+      "Artículo 19. Efectos de la presentación de la solicitud"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitudes presentadas en puestos fronter"
     ]
   ],
   "fraudulentas": [
@@ -6853,6 +6967,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-118",
       "Artículo 118. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
     ]
   ],
   "fraccionarse": [
@@ -6969,6 +7107,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Descansos y vacaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-52",
+      "Artículo 52. Objeto del contrato."
     ]
   ],
   "frecuentes": [
@@ -7171,6 +7315,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
     ]
   ],
   "francia": [
@@ -7295,6 +7463,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
     ]
   ],
   "franquicia": [
@@ -7895,6 +8075,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35-ter",
       "Artículo 35 ter. Modelo de gestión de contingencias mig"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
     ]
   ],
   "franca": [
@@ -9583,6 +9769,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado de los zumos de frutas concentra"
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias primas, ingredientes, tratamientos"
+    ],
+    [
+      "BOE-A-2003-13473",
+      "title1",
+      "articulo-unico-aprobacion",
+      "Artículo único. Aprobación."
     ]
   ],
   "franqueados": [
@@ -10401,6 +10617,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-66",
       "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
     ]
   ],
   "fronterizo": [
@@ -10565,6 +10805,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-66",
       "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitudes presentadas en puestos fronter"
     ]
   ],
   "fraudulentamente": [
@@ -10723,6 +10969,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title28",
       "art-1425",
       "Artículo 1425."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "fronterizas": [
@@ -10893,6 +11151,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones de la Administración del Estado."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-34",
+      "Artículo 34. Intervención en el procedimiento de solici"
     ]
   ],
   "fraudulenta": [
@@ -11419,6 +11683,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de los pagos fraccionados en el mé"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-8",
+      "Artículo 8. Pagos a cuenta de establecimientos permanen"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-18",
+      "Artículo 18. Obligación de practicar pagos fraccionados"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-19",
+      "Artículo 19. Deuda tributaria."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-23",
+      "Artículo 23. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title7",
+      "art-38",
+      "Artículo 38. Entidades con presencia en territorio espa"
     ]
   ],
   "frustrado": [
@@ -11463,6 +11757,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-54",
       "Artículo 54. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
     ]
   ],
   "fraccionado": [
@@ -11681,6 +11981,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "franjas": [
@@ -12443,6 +12755,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos de inscripción y matrícula."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
     ]
   ],
   "francisco": [
@@ -12565,6 +12901,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-88",
       "Artículo 88. Superación de los límites en la cantidad d"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
     ]
   ],
   "fraccionamientos": [
@@ -12731,6 +13073,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-25",
       "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
     ]
   ],
   "fracaso": [
@@ -13507,6 +13855,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-154",
+      "Artículo 154. Incompatibilidades de los operadores de b"
     ]
   ],
   "frob": [
@@ -14317,6 +14671,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "fraccionandose": [
@@ -14433,6 +14793,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones específicas sobre etiquetado,"
     ]
   ],
   "freir": [

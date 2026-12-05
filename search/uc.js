@@ -361,6 +361,24 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title1",
       "art-2",
       "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías de la financiación reembolsable "
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-21",
+      "Artículo 21. Financiación no reembolsable."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-24",
+      "Artículo 24. Composición del Comité del FIEM."
     ]
   ],
   "ucranianas": [

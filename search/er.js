@@ -3005,6 +3005,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-22",
+      "Artículo 22. Gestión del Patrimonio de la Vivienda."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "erupciones": [
@@ -3115,6 +3127,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-52",
       "Artículo 52. Medidas de actuación y fomento en el ámbit"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "erario": [
@@ -3277,6 +3295,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title15",
       "art-236",
       "Artículo 236. Revisión y error judicial, competencia y "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-58",
+      "Artículo 58. Principios generales."
     ]
   ],
   "eruptivos": [
@@ -3491,6 +3515,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "erasmus": [
@@ -3511,6 +3547,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. La Secretaría de Estado de Ciencia, Innovac"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-34",
+      "Artículo 34. Movilidad de la comunidad universitaria."
     ]
   ],
   "erroneo": [
@@ -3581,6 +3623,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-118",
       "Artículo 118. Procedimiento de autorización de puesta e"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "eresee": [
@@ -3707,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-22",
       "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Borrador de declaración."
     ]
   ],
   "erupcion": [
@@ -3961,6 +4015,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-34",
       "Artículo 34. Clasificación de las funciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "erratica": [

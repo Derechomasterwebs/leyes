@@ -3343,6 +3343,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-17",
       "Artículo 17. Inspección del comercio exterior."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "buscan": [
@@ -5457,6 +5469,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title13",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-155",
+      "Artículo 155. Secretarías y coordinaciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-156",
+      "Artículo 156. Gerencia."
     ]
   ],
   "bulto": [
@@ -5675,6 +5705,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-87",
       "Art. 87. Emergencias."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "buceo": [
@@ -6053,6 +6089,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho a la protección específica de las s"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
     ]
   ],
   "buscador": [
@@ -6087,6 +6129,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
     ]
   ],
   "butano": [
@@ -6963,6 +7017,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-113",
       "Artículo 113. Apreciación favorable de diseños."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "buenos": [
@@ -7095,6 +7161,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-37-bis",
       "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-24",
+      "Artículo 24. Recursos económicos."
     ]
   ],
   "bursatiles": [
@@ -7517,6 +7589,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-182",
+      "Artículo 182."
     ]
   ],
   "burgos": [
@@ -7763,6 +7841,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-108",
       "Artículo 108. Modificación del Real Decreto-ley 7/2000,"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de acceso a recursos específi"
     ]
   ],
   "burocraticos": [
@@ -7845,6 +7935,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de transparencia."
     ]
   ],
   "buscara": [
@@ -8221,6 +8317,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-43",
       "Artículo 43. Tasas de origen parafiscal."
+    ]
+  ],
+  "burofax": [
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-19",
+      "Artículo 19. Plazos para la solicitud de la suspensión "
     ]
   ]
 };

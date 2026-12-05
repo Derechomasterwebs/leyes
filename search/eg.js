@@ -76,5 +76,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-4",
       "Artículo 4. Principios para la implantación de los sist"
     ]
+  ],
+  "egoistas": [
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
+    ]
   ]
 };

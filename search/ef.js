@@ -5189,6 +5189,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-129",
+      "Artículo 129. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-173",
+      "Artículo 173. Información general previa a proporcionar"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-174",
+      "Artículo 174. Información general previa a proporcionar"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios periféricos del Instituto Social"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "eficiente": [
@@ -11715,6 +11745,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-63",
       "Artículo 63. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-120",
+      "Artículo 120. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "efectuara": [
@@ -15209,6 +15245,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-179",
+      "Artículo 179. Prevención de conflictos de interés."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Institucional."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "efectuada": [
@@ -22149,6 +22203,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-29",
       "Artículo 29. Devengo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de acceso a recursos específi"
     ]
   ],
   "eficazmente": [
@@ -22355,6 +22421,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-72",
       "Artículo 72. Deber de conservación y custodia."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "eficientes": [
@@ -22705,6 +22783,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
     ]
   ],
   "efectuando": [
@@ -22967,6 +23051,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-134",
       "Artículo 134. Desembolsos pendientes."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-125",
+      "Artículo 125. Registros de Contratos."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos"
     ]
   ],
   "efectuaron": [
@@ -23163,6 +23259,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-392",
       "Artículo 392. Datos relativos a circunstancias no inscr"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimientos y calendarios de ventas"
     ]
   ],
   "efluente": [

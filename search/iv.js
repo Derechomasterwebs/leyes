@@ -343,6 +343,30 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title5",
       "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
       "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-101",
+      "Artículo 101. Ámbito de aplicación del concurso de proy"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-112",
+      "Artículo 112. Procedimiento y publicidad de las modific"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-125",
+      "Artículo 125. Registros de Contratos."
     ]
   ],
   "ive": [

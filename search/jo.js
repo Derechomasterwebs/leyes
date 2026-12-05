@@ -2375,6 +2375,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-24",
+      "Artículo 24. Recursos económicos."
     ]
   ],
   "joven": [
@@ -2563,6 +2575,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-11",
       "Artículo 11. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "joyas": [

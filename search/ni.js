@@ -4747,6 +4747,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-169",
+      "Artículo 169. Ejercicio de actividad en régimen de libr"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-170",
+      "Artículo 170. Ejercicio de actividad en régimen de dere"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ninos": [
@@ -5589,6 +5607,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-28",
+      "Artículo 28. La Subdirección General de Promoción y Aut"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos de persecución."
+    ],
+    [
+      "BOE-A-2003-15483",
+      "title1",
+      "articulo-unico-aprobacion-de-la-norma-de-calidad-para-determ",
+      "Artículo único. Aprobación de la Norma de calidad para "
     ]
   ],
   "nino": [
@@ -7733,6 +7769,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "niepi": [
@@ -7821,6 +7869,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-62",
       "Artículo 62. Contabilidad e información."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones específicas sobre etiquetado,"
     ]
   ],
   "nica": [

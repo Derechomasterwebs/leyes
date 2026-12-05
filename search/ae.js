@@ -3719,6 +3719,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "aeroportuarios": [
@@ -3955,6 +3967,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "aeroportuarias": [
@@ -4337,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-193",
       "Artículo 193. Determinación de la equivalencia temporal"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "aereo": [
@@ -5203,6 +5233,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-109",
+      "Artículo 109. Supresión de tasas y exacciones parafisca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Libro primero del real decreto-l"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-10",
+      "Artículo 10. Tránsitos."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "aeroportuaria": [
@@ -5463,6 +5529,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-28",
       "Artículo 28. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "aeronave": [
@@ -5759,6 +5831,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-13",
+      "Artículo 13. Rentas obtenidas en territorio español."
     ]
   ],
   "aereos": [
@@ -6085,6 +6169,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-5",
       "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Libro primero del real decreto-l"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-12",
+      "Artículo 12. Puertos y aeropuertos."
     ]
   ],
   "aeronautica": [
@@ -6809,6 +6905,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Agencia Estatal d"
     ]
   ],
   "aerobio": [
@@ -6943,6 +7045,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-decimo-modificacion-del-real-decreto-925-2015-de-16",
       "Artículo décimo. Modificación del Real Decreto 925/2015"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "aerotermica": [
@@ -6987,6 +7095,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-41",
       "Artículo 41. Comisión Nacional de Coordinación del Cont"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. Consejo de Gobernanza."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Plazos de las evaluaciones."
     ]
   ],
   "aesap": [
@@ -8475,6 +8601,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-8",
       "Artículo 8. Determinación de los costes subvencionables"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-90",
+      "Artículo 90. Contratación con intervención de entidades"
     ]
   ],
   "aee": [
@@ -8977,6 +9109,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "art-59",
       "Artículo 59. Control."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-24",
+      "Artículo 24. Composición del Comité del FIEM."
     ]
   ],
   "aerodeslizadores": [
@@ -9007,6 +9145,258 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-del-organismo-autonom",
+      "Artículo único. Aprobación del Estatuto del organismo a"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción orgánica."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de la AESAN OA."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-6",
+      "Artículo 6. Presidencia de la AESAN OA."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-7",
+      "Artículo 7. Funciones de la persona titular de la presi"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-13",
+      "Artículo 13. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-14",
+      "Artículo 14. Nombramiento de la persona titular de la d"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la dirección ejecutiva."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Institucional."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición de la Comisión Institucional."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Consultivo."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité Científico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-26",
+      "Artículo 26. Declaración de independencia, transparenci"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title5",
+      "art-28",
+      "Artículo 28. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title6",
+      "art-29",
+      "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-30",
+      "Artículo 30. Comité interno de coordinación y Unidad de"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento general de actuación en situ"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title8",
+      "art-32",
+      "Artículo 32. Relaciones con la Autoridad Europea de Seg"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title8",
+      "art-33",
+      "Artículo 33. Relaciones con otras autoridades en cuesti"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title9",
+      "art-34",
+      "Artículo 34. Difusión y consulta de informes, documento"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title9",
+      "art-35",
+      "Artículo 35. Confidencialidad de la información."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title10",
+      "art-36",
+      "Artículo 36. Financiación."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title10",
+      "art-36-bis",
+      "Artículo 36 bis. Participación en sociedades y fundacio"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title10",
+      "art-37",
+      "Artículo 37. Contabilidad e intervención."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title10",
+      "art-38",
+      "Artículo 38. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title11",
+      "art-39",
+      "Artículo 39. Patrimonio."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title12",
+      "art-40",
+      "Artículo 40. Régimen de contratación de la AESAN OA."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title13",
+      "art-41",
+      "Artículo 41. Informes o consultas solicitados a experto"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-42",
+      "Artículo 42. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-43",
+      "Artículo 43. Personal directivo."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-44",
+      "Artículo 44. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-45",
+      "Artículo 45. Retribuciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-46",
+      "Artículo 46. Provisión de puestos de trabajo."
     ]
   ],
   "aerotermia": [
@@ -9077,6 +9467,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-268",
       "Artículo 268. Agrupaciones europeas de interés económic"
+    ]
+  ],
+  "aecosan": [
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
     ]
   ]
 };

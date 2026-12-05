@@ -2261,6 +2261,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-24",
+      "Artículo 24. Contratos con empresas asociadas y con emp"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-216",
+      "Artículo 216."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro"
     ]
   ],
   "identicas": [
@@ -2629,6 +2683,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. Distribución de muestras gratuitas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-40",
+      "Artículo 40. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-10",
+      "Artículo 10. Supuestos que legitiman el tratamiento o c"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "identificara": [
@@ -3189,6 +3297,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-367",
       "Artículo 367. Asiento de presentación."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-3",
+      "Artículo 3. Procedimiento de análisis de mercado."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-39",
+      "Artículo 39. Subasta al alza y con proposición económic"
     ]
   ],
   "identificados": [
@@ -4609,6 +4729,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-35",
       "Artículo 35. Ordenación de los asientos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-21",
+      "Artículo 21. Proyectos de inversión."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "identificar": [
@@ -6191,6 +6329,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-69",
+      "Artículo 69. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-10",
+      "Artículo 10. Tránsitos."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-4",
+      "Artículo 4. Imposición, mantenimiento, modificación y s"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-18",
+      "Artículo 18. Imposición de obligaciones."
     ]
   ],
   "identificadas": [
@@ -6943,6 +7111,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-114",
       "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-15",
+      "Artículo 15. Efectos de las evaluaciones."
     ]
   ],
   "identidad": [
@@ -8177,6 +8369,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-122",
       "Artículo 122. Acciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-21",
+      "Artículo 21. Posibilidad de subcontratación de los serv"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-182",
+      "Artículo 182."
     ]
   ],
   "idioma": [
@@ -9267,6 +9471,66 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-74",
       "Artículo 74. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-59",
+      "Artículo 59. Limitaciones del importe de la revalorizac"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-82",
+      "Artículo 82. Procedimiento abierto."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-83",
+      "Artículo 83. Procedimiento restringido."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento de licitación con negociació"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-32",
+      "Artículo 32. Ejercicio de los derechos de rectificación"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-119",
+      "Artículo 119. Ejecución de la resolución."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho"
     ]
   ],
   "identificativos": [
@@ -9977,6 +10241,54 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos generales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-137",
+      "Artículo 137. Colaboradores externos de los mediadores "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-147",
+      "Artículo 147. Inscripción y registro interno de agentes"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-32",
+      "Artículo 32. Contenido del contrato de juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-51",
+      "Artículo 51. Inscripción definitiva."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-46",
+      "Artículo 46. Tratamiento de datos en campañas publicita"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-54",
+      "Artículo 54. Contenido de la disposición o acuerdo."
     ]
   ],
   "identificativo": [
@@ -10177,6 +10489,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-34",
       "Artículo 34. Residencia de apátridas, indocumentados y "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-56",
+      "Artículo 56. Datos registrales."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-58",
+      "Artículo 58. Inscripción a instancia del interesado."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido de la inscripción."
     ]
   ],
   "ideas": [
@@ -10323,6 +10653,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-100",
       "Artículo 100. Límites a los derechos de explotación."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
     ]
   ],
   "identificarse": [
@@ -10769,6 +11105,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-137",
+      "Artículo 137. Colaboradores externos de los mediadores "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "idoneos": [
@@ -11107,6 +11461,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-86",
+      "Artículo 86. Diálogo competitivo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Mercados de referencia."
     ]
   ],
   "identica": [
@@ -11871,6 +12243,72 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-58",
       "Artículo 58. Participación de los Ayuntamientos en los "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras disposiciones sobre el régimen retri"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-114",
+      "Artículo 114. Participación de los Ayuntamientos en los"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-79",
+      "Artículo 79. Anuncios de formalización de los contratos"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-12",
+      "Artículo 12. Plazos de vigencia de las licencias."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title7",
+      "art-37",
+      "Artículo 37. Entidades en régimen de atribución de rent"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-193",
+      "Artículo 193. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "identificada": [
@@ -12167,6 +12605,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "identificativa": [
@@ -12373,6 +12823,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-62",
       "Artículo 62. Ingreso en centros de internamiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
     ]
   ],
   "idoneo": [
@@ -12609,6 +13071,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
     ]
   ],
   "ideologicas": [
@@ -12805,6 +13273,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Subvenciones de la E.P.E. Instituto para la"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-2",
+      "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
     ]
   ],
   "idoneas": [
@@ -13053,6 +13533,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title13",
       "art-219",
       "Artículo 219. Finalidad del recurso. Legitimación del M"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "identifique": [
@@ -13535,6 +14027,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-74",
+      "Artículo 74. Compromisos adicionales."
     ]
   ],
   "identificable": [
@@ -13687,6 +14197,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
     ]
   ],
   "idiomas": [
@@ -13983,6 +14505,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-19",
       "Artículo 19. Promoción turística."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-33",
+      "Artículo 33. Títulos y programas conjuntos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-244",
+      "Artículo 244. Centro Universitario de Idiomas a Distanc"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "idea": [
@@ -14587,6 +15133,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-172",
+      "Artículo 172. Principio general."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones sobre control de precios."
     ]
   ],
   "ida": [
@@ -14733,6 +15297,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "idoneamente": [
@@ -15223,6 +15799,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-309-bis",
       "Artículo 309 bis. Inscripción de sociedad anónima europ"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-82",
+      "Artículo 82. Encargado del tratamiento."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title5",
+      "art-44",
+      "Artículo 44. Presupuestos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "identifica": [
@@ -15465,6 +16065,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-138",
       "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
     ]
   ],
   "identificandose": [
@@ -15651,6 +16257,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-20",
+      "Artículo 20. Comité de selección."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-22",
+      "Artículo 22. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "ideales": [
@@ -16053,6 +16683,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Datos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-81",
+      "Artículo 81. Aplicación de los niveles de seguridad."
     ]
   ],
   "identificarlas": [
@@ -16105,6 +16741,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title20",
       "art-181",
       "Artículo 181. Información facilitada a los titulares de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-48",
+      "Artículo 48. Ficheros de exclusión del envío de comunic"
     ]
   ],
   "identificarlos": [
@@ -16281,6 +16923,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ],
   "ideologicos": [
@@ -16425,6 +17073,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "identificase": [
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-21",
+      "Artículo 21. Posibilidad de subcontratación de los serv"
     ]
   ]
 };

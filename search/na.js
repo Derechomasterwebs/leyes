@@ -1979,6 +1979,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "nacional": [
@@ -4835,6 +4841,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-78",
       "Artículo 78. Bonificación en las cotizaciones a la Segu"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-15",
+      "Artículo 15. Definición del valor del contrato comercia"
     ]
   ],
   "naviera": [
@@ -5005,6 +5017,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-15",
+      "Artículo 15. Definición del valor del contrato comercia"
     ]
   ],
   "navales": [
@@ -5133,6 +5151,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios de alquiler de alojamientos de co"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-49",
+      "Artículo 49. Reclasificaciones e integraciones."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "naturaleza": [
@@ -6103,6 +6133,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-16",
+      "Artículo 16. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato de la Biblioteca Nacional"
     ]
   ],
   "naviero": [
@@ -7383,6 +7425,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-99",
       "Artículo 99. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "naval": [
@@ -7675,6 +7723,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-85",
       "Artículo 85. Disponibilidad a bordo de textos legales a"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de aplicación."
     ]
   ],
   "nacida": [
@@ -10385,6 +10439,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-12",
+      "Artículo 12. Nacimiento de la obligación de retener y d"
     ]
   ],
   "navidad": [
@@ -10493,6 +10553,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho de rectificación y cancelación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "nacido": [
@@ -11541,6 +11607,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-35",
       "Artículo 35. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-60",
+      "Artículo 60. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-13",
+      "Artículo 13. Exigencia de inscripción y exenciones."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Consultivo."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-noventa-y-dos",
+      "Artículo noventa y dos"
     ]
   ],
   "natos": [
@@ -11723,6 +11825,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-10",
+      "Artículo 10. Duración del mandato de los miembros del C"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-92",
+      "Artículo 92. Composición y duración del mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-95",
+      "Artículo 95. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-99",
+      "Artículo 99. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-292",
+      "Artículo 292. Tramitación de la iniciativa de reforma e"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-11",
+      "Artículo 11. El Comité Científico."
     ]
   ],
   "nauticos": [
@@ -12315,6 +12471,72 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de actuación y operaciones financiab"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-8",
+      "Artículo 8. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-45",
+      "Artículo 45. Procedimientos para el cese y la revocació"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "navarra": [
@@ -13157,6 +13379,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-114",
+      "Artículo 114. Participación de los Ayuntamientos en los"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "navarros": [
@@ -13289,6 +13535,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-36",
       "Artículo 36. Autorización de residencia y trabajo."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Apoyo a Víctimas del "
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de los solicitante"
     ]
   ],
   "nacientes": [
@@ -13713,6 +13971,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Datos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-142",
+      "Artículo 142. Definición y mandato."
     ]
   ],
   "nace": [
@@ -14685,6 +14949,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones específicas sobre etiquetado,"
     ]
   ],
   "nazcan": [
@@ -15621,6 +15891,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-186",
+      "Artículo 186."
     ]
   ],
   "nazantini": [
@@ -15831,6 +16125,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-330",
       "Artículo 330 (1)."
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Instituto Soci"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-9",
+      "Artículo 9. La Subdirección General de Acción Social Ma"
     ]
   ],
   "naufrago": [
@@ -16477,6 +16783,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ]
+  ],
+  "namibia": [
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios periféricos del Instituto Social"
     ]
   ]
 };

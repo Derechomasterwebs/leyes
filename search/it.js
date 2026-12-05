@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-26",
       "Artículo 26. Programas de formación de los servicios pú"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-11",
+      "Artículo 11. Servicios de transporte."
     ]
   ],
   "itinerario": [
@@ -1743,6 +1749,54 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-24",
       "Artículo 24. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "itinerantes": [
@@ -1819,6 +1873,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
     ]
   ],
   "italiana": [
@@ -1845,6 +1905,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
     ]
   ],
   "italiano": [
@@ -2041,6 +2113,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-27",
       "Artículo 27. Almacenamientos permitidos en sala de máqu"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones financieras de la financiación"
     ]
   ],
   "italianos": [
@@ -2157,6 +2235,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-83",
       "Artículo 83. Concepto y ámbito objetivo."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de acceso a recursos específi"
     ]
   ],
   "its": [
@@ -2165,6 +2249,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Salud Pública y Equida"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-11",
+      "Artículo 11. Servicios de transporte."
     ]
   ],
   "itinerante": [

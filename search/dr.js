@@ -405,6 +405,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-83",
       "Artículo 83. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
     ]
   ],
   "dramaticos": [
@@ -691,6 +703,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-8",
+      "Artículo 8. Agua."
     ]
   ],
   "dragados": [
@@ -965,6 +983,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-5",
       "Artículo 5. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ejecución Penal y Rein"
     ]
   ],
   "drogodependientes": [

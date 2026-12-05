@@ -2887,6 +2887,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-33",
       "Artículo 33. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones y actos administrativos."
     ]
   ],
   "agrupar": [
@@ -9059,6 +9065,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
     ]
   ],
   "agropecuaria": [
@@ -9495,6 +9513,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agroalimentario": [
@@ -9611,6 +9641,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
     ]
   ],
   "agrario": [
@@ -10177,6 +10213,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-segundo-bis-funciones",
+      "Artículo segundo bis. Funciones."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-octavo-funciones-de-la-comision-general",
+      "Artículo octavo. Funciones de la Comisión General."
     ]
   ],
   "agrarias": [
@@ -11291,6 +11345,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-117",
       "Artículo 117. Modificación de la Ley 38/1994, de 30 de "
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-septimo-la-comision-general",
+      "Artículo séptimo. La Comisión General."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
     ]
   ],
   "agricola": [
@@ -12243,6 +12309,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-108",
       "Artículo 108. Modificación del Real Decreto-ley 7/2000,"
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-segundo-bis-funciones",
+      "Artículo segundo bis. Funciones."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-septimo-la-comision-general",
+      "Artículo séptimo. La Comisión General."
     ]
   ],
   "agilidad": [
@@ -12473,6 +12551,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "agrupen": [
@@ -12739,6 +12823,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "articulo-cincuenta-y-tres-impuesto-sobre-el-valor-anadido",
       "Artículo cincuenta y tres. Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title2",
+      "art-6",
+      "Artículo 6. Circulares de la Agencia Española de Protec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-18",
+      "Artículo 18. Imposición de obligaciones."
     ]
   ],
   "agoten": [
@@ -12855,6 +12951,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-20",
       "Artículo 20. Nombramiento, cese y estructura orgánica d"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "agrupaciones": [
@@ -15119,6 +15221,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Promoción."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-15",
+      "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
     ]
   ],
   "agota": [
@@ -15361,6 +15505,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "agrupadas": [
@@ -15573,6 +15723,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-31",
+      "Artículo 31. Agrupaciones de empresarios."
     ]
   ],
   "agregada": [
@@ -16127,6 +16283,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-202",
+      "Artículo 202. Transmisión de información sobre sancione"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de consumidor vulnerable."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-14",
+      "Artículo 14. Reparto de la financiación del bono social"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-15",
+      "Artículo 15. Método de cálculo de las cuantías de repar"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-19",
+      "Artículo 19. Consultas científicas."
     ]
   ],
   "agrupando": [
@@ -16165,6 +16357,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-37",
       "Artículo 37. Funcionamiento y financiación de las Estru"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-88",
+      "Artículo 88. El documento de seguridad."
     ]
   ],
   "agregado": [
@@ -16437,6 +16635,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-126",
+      "Artículo 126. Gobernanza."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "agravamiento": [
@@ -16933,6 +17143,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-270",
       "Artículo 270. Contenido de la hoja."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-36",
+      "Artículo 36. Requisitos relativos a capacidades de otra"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-167",
+      "Artículo 167. Defensor del cliente."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-36",
+      "Artículo 36. Disposiciones comunes a los concursos y la"
     ]
   ],
   "agiles": [
@@ -17099,6 +17327,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-15",
+      "Artículo 15. Método de cálculo de las cuantías de repar"
     ]
   ],
   "agilizacion": [
@@ -17179,6 +17413,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-36",
       "Artículo 36. Recursos para agilizar y digitalizar los p"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-62",
+      "Artículo 62. Cooperación interadministrativa."
     ]
   ],
   "agrupa": [
@@ -17217,6 +17457,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza y origen."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-74",
+      "Artículo 74. Perfil de contratante."
     ]
   ],
   "agenda": [
@@ -18661,6 +18907,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
       "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "agropecuarios": [
@@ -19787,6 +20039,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-25",
       "Artículo 25. Cuerpos y escalas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución funcional de los créditos de l"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones sobre control de precios y co"
     ]
   ],
   "agricultores": [
@@ -20911,6 +21175,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-63-bis",
       "Artículo 63 bis. Certificación de los gestores de red d"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta",
+      "Artículo setenta"
     ]
   ],
   "agregarla": [
@@ -21331,6 +21601,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. Organización administrativa de ANECA, O.A."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "agregaciones": [
@@ -21925,6 +22207,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Caracteres del canon."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-15",
+      "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-50",
+      "Artículo 50. Orden jurisdiccional."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-51",
+      "Artículo 51. Tramitación de solicitudes."
     ]
   ],
   "agrarios": [
@@ -22949,6 +23255,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-45",
       "Artículo 45. Recursos."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-sexto-presidencia",
+      "Artículo sexto. Presidencia."
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-6-2",
+      "Artículo 6 [sic]. Presidencia."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Presidencia."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-11",
+      "Artículo 11. Actos y resoluciones del Director."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-13",
+      "Artículo 13. Presidencia."
     ]
   ],
   "agruparan": [
@@ -23151,6 +23493,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-196",
+      "Artículo 196. Criterios de graduación de las sanciones."
     ]
   ],
   "agotar": [
@@ -24779,6 +25127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-227",
       "Artículo 227."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title9",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve"
     ]
   ],
   "agotasen": [
@@ -24959,6 +25313,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-196",
+      "Artículo 196. Criterios de graduación de las sanciones."
     ]
   ],
   "agonistas": [
@@ -25491,6 +25851,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title15",
       "art-15-4",
       "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-109",
+      "Artículo 109. Supresión de tasas y exacciones parafisca"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "aguantarse": [
@@ -26433,6 +26805,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen de incompatibilidades."
+    ]
+  ],
+  "agronoma": [
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
+    ]
+  ],
+  "agraviados": [
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
     ]
   ]
 };

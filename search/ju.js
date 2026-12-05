@@ -15761,6 +15761,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-135",
       "Artículo 135. Sucesivos desembolsos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-57",
+      "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-10",
+      "Artículo 10. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title6",
+      "art-23",
+      "Artículo 23. Procedimiento."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "jurisdiccional": [
@@ -22845,6 +22869,138 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-108",
+      "Artículo 108. Tasa sobre el juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-3",
+      "Artículo 3. Títulos habilitantes y operadores de juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-6",
+      "Artículo 6. Transmisión de licencias, autorizaciones y "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a obtener licencia."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de los interesados para la obte"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-15",
+      "Artículo 15. Convocatoria del procedimiento de otorgami"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-16",
+      "Artículo 16. Otorgamiento de licencias generales."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento para la solicitud y el otorg"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de licencias singulares y reglam"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito y límites de la autorización."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento y plazos para la resolución."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-24",
+      "Artículo 24. Autorización para la comercialización no o"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento para la autorización de la c"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorización para la comercialización de j"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorización excepcional para la comercial"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-28",
+      "Artículo 28. Transmisión de la autorización."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-29",
+      "Artículo 29. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-30",
+      "Artículo 30. Colaboradores en la comercialización de pr"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligaciones del participante."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-35",
+      "Artículo 35. Registros de usuario y cuentas de juego."
     ]
   ],
   "jugador": [
@@ -22907,6 +23063,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-9",
       "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-31",
+      "Artículo 31. Contrato de juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. Sistema de límites de depósito conjunt"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-17",
+      "Artículo 17. Presentación de resultados en los juegos."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables a las personas incursas"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-26",
+      "Artículo 26. Interacción específica con la persona incu"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión de cuentas de juego por autoexc"
     ]
   ],
   "jugadores": [
@@ -23065,6 +23269,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-3",
+      "Artículo 3. Títulos habilitantes y operadores de juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligaciones del participante."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-12",
+      "Artículo 12. Mensaje específico dirigido a nuevos jugad"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-22",
+      "Artículo 22. Mensaje reforzado a nuevos participantes j"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimientos de seguimiento y detección "
     ]
   ],
   "jugada": [
@@ -23099,6 +23345,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-3",
+      "Artículo 3. Títulos habilitantes y operadores de juego."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-35",
+      "Artículo 35. Registros de usuario y cuentas de juego."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "justo": [
@@ -23521,6 +23791,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-50",
       "Artículo 50. Contratación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-46",
+      "Artículo 46. Etiquetas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de información, uso de datos y da"
     ]
   ],
   "justifican": [
@@ -24093,6 +24387,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-37",
+      "Artículo 37. Información a los candidatos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-39",
+      "Artículo 39. Anulación de clasificaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejercicio del derecho de oposición."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-83",
+      "Artículo 83. Creación y supresión de los centros UNED e"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve"
     ]
   ],
   "jubilacion": [
@@ -25147,6 +25495,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-regimen-aplicable-a-los-contratos-de-relevo-e",
       "Artículo único. Régimen aplicable a los contratos de re"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-63",
+      "Artículo 63. Entidades o sistemas de previsión social d"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-64",
+      "Artículo 64. Prestaciones extraordinarias por actos de "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-178",
+      "Artículo 178. Profesorado emérito."
     ]
   ],
   "justifique": [
@@ -26609,6 +26975,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-18",
       "Artículo 18. Aplicación y justificación de las bonifica"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-22",
+      "Artículo 22. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "justificaron": [
@@ -26851,6 +27235,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la libertad de circulación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-33",
+      "Artículo 33. Denegación de los derechos de rectificació"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "justificado": [
@@ -27881,6 +28283,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-91",
       "Artículo 91. Reasignación del uso de bandas de frecuenc"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title7",
+      "art-121",
+      "Artículo 121. Régimen jurídico de la reclamación."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "juntas": [
@@ -29379,6 +29793,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-53",
       "Artículo 53. Operaciones sujetas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-52",
+      "Artículo 52. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-71",
+      "Artículo 71. Decisión de no adjudicar o celebrar el con"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-35",
+      "Artículo 35. Registros de usuario y cuentas de juego."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title2",
+      "art-6",
+      "Artículo 6. Circulares de la Agencia Española de Protec"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "justificandolo": [
@@ -29459,6 +29915,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-52",
+      "Artículo 52. Objeto del contrato."
     ]
   ],
   "jueza": [
@@ -30851,6 +31313,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title25",
       "art-855",
       "Artículo 855."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
     ]
   ],
   "justificando": [
@@ -31183,6 +31651,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-230",
       "Artículo 230. Documentos complementarios."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-157",
+      "Artículo 157. Requisitos de los corredores de seguros."
     ]
   ],
   "justificados": [
@@ -32297,6 +32777,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Datos especialmente protegidos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
     ]
   ],
   "jueces": [
@@ -34481,6 +34973,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title6",
+      "art-23",
+      "Artículo 23. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-8",
+      "Artículo 8. Régimen jurídico y composición del Consejo "
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco-quinquies",
+      "Artículo setenta y cinco quinquies"
     ]
   ],
   "juvenil": [
@@ -34777,6 +35299,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Destinatarios de las iniciativas de formaci"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
     ]
   ],
   "junta": [
@@ -35999,6 +36527,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
     ]
   ],
   "juventud": [
@@ -36609,6 +37143,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
     ]
   ],
   "jurisdiccionalmente": [
@@ -36901,6 +37441,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
     ]
   ],
   "judicialmente": [
@@ -38241,6 +38787,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-29",
       "Artículo 29. Programa Individual de Atención."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-74",
+      "Artículo 74. Perfil de contratante."
     ]
   ],
   "jurada": [
@@ -39169,6 +39721,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-108",
+      "Artículo 108. Pagos a subcontratistas y suministradores"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-179",
+      "Artículo 179."
     ]
   ],
   "justificandolas": [
@@ -39611,6 +40181,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-16",
       "Artículo 16. Entornos controlados de pruebas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglas especiales de la residencia en dete"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
     ]
   ],
   "justificables": [
@@ -39649,6 +40237,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title17",
       "art-36-9",
       "Artículo 36. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-69",
+      "Artículo 69. Ofertas anormalmente bajas."
     ]
   ],
   "justificadamente": [
@@ -39777,6 +40371,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-90",
       "Artículo 90. Modificación de los títulos habilitantes p"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-40",
+      "Artículo 40. Control de los recursos asignados."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-61",
+      "Artículo 61. Control de asignaciones."
     ]
   ],
   "jurado": [
@@ -40007,6 +40613,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-103",
+      "Artículo 103. Comunicaciones en los concursos de proyec"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-104",
+      "Artículo 104. Jurado del concurso de proyectos."
     ]
   ],
   "justifica": [
@@ -40315,6 +40939,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-124",
+      "Artículo 124. Información sobre los contratos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-137",
+      "Artículo 137. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-182",
+      "Artículo 182."
     ]
   ],
   "justificaciones": [
@@ -40617,6 +41271,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-36",
       "Artículo 36. Rendición de la información."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-39",
+      "Artículo 39. Anulación de clasificaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-45",
+      "Artículo 45. Vigencia, cancelación, retención y ejecuci"
     ]
   ],
   "justificase": [
@@ -40953,6 +41625,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-179",
+      "Artículo 179. Profesorado sustituto."
     ]
   ],
   "juezas": [
@@ -41463,6 +42141,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Interpretación."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta"
     ]
   ],
   "juicios": [
@@ -41987,6 +42671,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-16",
+      "Artículo 16. Mensajes específicos de autoevaluación."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de las evaluaciones."
     ]
   ],
   "jubilados": [
@@ -42195,6 +42891,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-20",
+      "Artículo 20. Comité de selección."
     ]
   ],
   "juro": [
@@ -42209,6 +42911,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-44",
       "Artículo 44. Juramento o promesa."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
     ]
   ],
   "jurar": [
@@ -42295,6 +43003,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "juzgar": [
@@ -42363,6 +43077,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo"
     ]
   ],
   "jurisprudencial": [
@@ -42613,6 +43333,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-246-bis",
       "Artículo 246 bis. Contenido de la declaración de vertid"
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-septimo-la-comision-general",
+      "Artículo séptimo. La Comisión General."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "juzguen": [
@@ -42893,6 +43625,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
     ]
   ],
   "juan": [
@@ -42931,6 +43669,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Instituto Soci"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-9",
+      "Artículo 9. La Subdirección General de Acción Social Ma"
     ]
   ],
   "jubilaciones": [
@@ -43211,6 +43961,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-136",
       "Artículo 136. Arbitraje y mediación."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta"
     ]
   ],
   "juzgador": [
@@ -44255,6 +45017,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-16",
+      "Artículo 16. Mensajes específicos de autoevaluación."
     ]
   ],
   "jugar": [
@@ -44269,6 +45037,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-34",
+      "Artículo 34. Mensaje específico para personas que hubie"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimientos de seguimiento y detección "
     ]
   ],
   "jugados": [
@@ -44311,6 +45097,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-24",
+      "Artículo 24. Detección de comportamientos de riesgo de "
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-34",
+      "Artículo 34. Mensaje específico para personas que hubie"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimientos de seguimiento y detección "
     ]
   ],
   "judo": [
@@ -44897,6 +45713,78 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-36",
+      "Artículo 36. Límites a los depósitos."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-15",
+      "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-19",
+      "Artículo 19. Mensaje específico para participantes con "
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables a las personas incursas"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-26",
+      "Artículo 26. Interacción específica con la persona incu"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a los medios de pago de los p"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-31",
+      "Artículo 31. Suspensión de cuentas de juego por autopro"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-34",
+      "Artículo 34. Mensaje específico para personas que hubie"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimientos de seguimiento y detección "
     ]
   ],
   "junior": [
@@ -45011,6 +45899,28 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "articulo-cincuenta",
       "Artículo cincuenta."
+    ]
+  ],
+  "justificarian": [
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-157",
+      "Artículo 157. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-62",
+      "Artículo 62."
+    ]
+  ],
+  "jugando": [
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-16",
+      "Artículo 16. Mensajes específicos de autoevaluación."
     ]
   ]
 };

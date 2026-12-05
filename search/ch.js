@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
       "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-36",
+      "Artículo 36. Disposiciones comunes a los concursos y la"
     ]
   ],
   "cheques": [
@@ -1093,6 +1099,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-65",
       "Art. 65. Clasificación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "choque": [

@@ -5883,6 +5883,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-33",
+      "Artículo 33. Reducción o retirada de las condiciones de"
     ]
   ],
   "abandonado": [
@@ -6137,6 +6143,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-42",
+      "Artículo 42. Cese del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title5",
+      "art-43",
+      "Artículo 43. Cese de la protección subsidiaria."
     ]
   ],
   "abandono": [
@@ -7301,6 +7319,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-59",
+      "Artículo 59. Exclusión de actuaciones y prácticas restr"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-92",
+      "Artículo 92. Acuerdos marco."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-97",
+      "Artículo 97. Subastas electrónicas."
     ]
   ],
   "abono": [
@@ -10063,6 +10099,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-63",
       "Artículo 63. Pensiones extraordinarias causadas por act"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abandonarla": [
@@ -10095,6 +10137,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title16",
       "art-285",
       "Artículo 285. Lanzamiento del trabajador de la vivienda"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "abiertos": [
@@ -11071,6 +11119,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-23",
       "Artículo 23. Inteligencia Artificial y mecanismos de to"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Detección de tecnologías emergentes."
     ]
   ],
   "abandona": [
@@ -11693,6 +11747,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-34",
       "Articulo 34. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-41",
+      "Artículo 41. Retribuciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-59",
+      "Artículo 59. Limitaciones del importe de la revalorizac"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
     ]
   ],
   "abonados": [
@@ -12415,6 +12493,96 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-142",
+      "Artículo 142. Requisitos a efectos de garantizar las ob"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-157",
+      "Artículo 157. Requisitos de los corredores de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones aplicables."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-42",
+      "Artículo 42. Concepto de conservación de números."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-43",
+      "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones y procedimientos."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-45",
+      "Artículo 45. Contraprestaciones económicas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-46",
+      "Artículo 46. Modalidades de conservación de números."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-50",
+      "Artículo 50. Numeración de abonado."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-62",
+      "Artículo 62. Modificación y cancelación de asignaciones"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ],
   "abonaran": [
@@ -12867,6 +13035,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-60",
       "Articulo 60. Entregas a cuenta y liquidaciones definiti"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-30",
+      "Artículo 30. Trienios y recompensas de los altos cargos"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-117",
+      "Artículo 117. Entregas a cuenta y liquidaciones definit"
     ]
   ],
   "abonara": [
@@ -15141,6 +15327,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-62",
+      "Artículo 62. Modificación y cancelación de asignaciones"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-61",
+      "Artículo 61. Creación, modificación y supresión."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-292",
+      "Artículo 292. Tramitación de la iniciativa de reforma e"
     ]
   ],
   "abonando": [
@@ -15341,6 +15545,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-152",
       "Artículo 152."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-58",
+      "Artículo 58. Pensiones no revalorizables para 1988."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "abandonar": [
@@ -15733,6 +15949,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "articulo-cincuenta-y-nueve",
       "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-15",
+      "Artículo 15. Necesidades de protección internacional su"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación, reparaciones y gastos reperc"
     ]
   ],
   "abuso": [
@@ -16437,6 +16683,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos generales."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-47",
+      "Artículo 47. Menores."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco"
     ]
   ],
   "absentismo": [
@@ -16651,6 +16909,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-23",
       "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-22",
+      "Artículo 22. Fundamento, ejercicio y garantía de la inv"
     ]
   ],
   "abstenerse": [
@@ -17139,6 +17403,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-38",
+      "Artículo 38. Imparcialidad en la clasificación y relaci"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "abstencion": [
@@ -17729,6 +18005,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-7",
+      "Artículo 7. Motivos de persecución."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-115",
+      "Artículo 115. Régimen de suplencia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-226",
+      "Artículo 226. Comisión de Convivencia."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta",
+      "Artículo ochenta"
     ]
   ],
   "abstengan": [
@@ -17895,6 +18195,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-15",
       "Artículo 15. Identificación de amenazas y adopción de m"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité Científico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-26",
+      "Artículo 26. Declaración de independencia, transparenci"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-30",
+      "Artículo 30. Comité interno de coordinación y Unidad de"
     ]
   ],
   "abonada": [
@@ -18251,6 +18569,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-130",
+      "Artículo 130. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de liquidación de las cantid"
     ]
   ],
   "abogacia": [
@@ -20871,6 +21201,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "articulo-veintiuno-impago-de-los-gastos-comunes-medidas-prev",
       "Artículo veintiuno. Impago de los gastos comunes, medid"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-32",
+      "Artículo 32. Contenido del contrato de juego."
     ]
   ],
   "absolutos": [
@@ -22089,6 +22431,66 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-108",
       "Artículo 108. Modificación del Real Decreto-ley 7/2000,"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-15",
+      "Artículo 15. Selección de operador llamada a llamada."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-43",
+      "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones y procedimientos."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-45",
+      "Artículo 45. Contraprestaciones económicas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-50",
+      "Artículo 50. Numeración de abonado."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-59",
+      "Artículo 59. Condiciones generales para la utilización "
     ]
   ],
   "abonarse": [
@@ -22505,6 +22907,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-170",
       "Artículo 170. Escritura de reducción del capital social"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-63",
+      "Artículo 63. Entidades o sistemas de previsión social d"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Apoyo a Víctimas del "
     ]
   ],
   "absoluto": [
@@ -22831,6 +23245,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-106",
+      "Artículo 106. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "absorbidas": [
@@ -23495,6 +23915,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones del operador en relación con "
     ]
   ],
   "abarcando": [
@@ -23895,6 +24321,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-17",
       "Artículo 17. Seguimiento y control."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-116",
+      "Artículo 116. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Mercados de referencia."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-27",
+      "Artículo 27. Financiación del Sistema para la evaluació"
     ]
   ],
   "abran": [
@@ -24199,6 +24649,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-110-bis",
       "Artículo 110 bis. Disposiciones relativas a la cesión d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "abstractas": [
@@ -24207,6 +24663,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-115",
       "Artículo 115. Consultas preliminares del mercado."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-41",
+      "Artículo 41. Consultas preliminares del mercado."
     ]
   ],
   "abrirse": [
@@ -24355,6 +24817,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-210",
       "Artículo 210. Cumplimiento de los contratos y recepción"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
     ]
   ],
   "abonen": [
@@ -24705,6 +25173,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-29",
       "Artículo 29. Permisos individuales de formación."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto de pensiones públicas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title6",
+      "art-31",
+      "Artículo 31. Obligación de retener e ingresar a cuenta."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "abonables": [
@@ -25143,6 +25635,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-21",
       "Artículo 21. Cálculo del valor de la producción comerci"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "abancalamiento": [
@@ -26171,6 +26669,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-65",
       "Artículo 65. Responsabilidades."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro"
     ]
   ],
   "absolutoria": [
@@ -26311,6 +26815,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-65",
       "Artículo 65. Responsabilidades."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-60",
+      "Artículo 60. Beneficiarios."
     ]
   ],
   "abstenga": [
@@ -26819,6 +27341,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-95",
       "Artículo 95. Procedimiento sancionador ordinario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-173",
+      "Artículo 173. Información general previa a proporcionar"
     ]
   ],
   "abonandose": [
@@ -26911,6 +27439,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-55",
+      "Artículo 55. Determinación inicial de pensiones asisten"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-57",
+      "Artículo 57. Revalorización y modificación de los valor"
     ]
   ],
   "abarque": [
@@ -27495,6 +28035,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-22",
       "Artículo 22. Ficheros de las Fuerzas y Cuerpos de Segur"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-208",
+      "Artículo 208. Observancia de las disposiciones legales."
     ]
   ],
   "abastezca": [
@@ -28245,6 +28791,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-297",
       "Artículo 297."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title3",
+      "art-5",
+      "Artículo 5. Determinación de la base imponible correspo"
     ]
   ],
   "absolviendo": [
@@ -29219,6 +29771,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-19",
+      "Artículo 19. Consultas científicas."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantías de participación de pacientes, c"
     ]
   ],
   "absolvire": [
@@ -29259,6 +29829,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Excepciones a la obligación de factura elec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-18",
+      "Artículo 18. Imposición de obligaciones."
     ]
   ],
   "abanico": [
@@ -29273,6 +29849,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "abandonan": [
@@ -29583,6 +30165,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-56",
+      "Artículo 56. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-59",
+      "Artículo 59. Limitaciones del importe de la revalorizac"
     ]
   ],
   "abandonaron": [
@@ -29769,6 +30363,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-decimo-comision-de-coordinacion-con-las-administrac",
+      "Artículo décimo. Comisión de Coordinación con las Admin"
     ]
   ],
   "abastecer": [
@@ -29905,6 +30505,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-77",
       "Artículo 77. Determinación del requerimiento de subordi"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "abarcan": [
@@ -30561,6 +31167,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-103",
       "Artículo 103. Régimen del coaseguro comunitario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-129",
+      "Artículo 129. Ámbito objetivo de aplicación."
     ]
   ],
   "abisales": [
@@ -30905,6 +31517,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Pensiones no revalorizables para 1987."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-58",
+      "Artículo 58. Pensiones no revalorizables para 1988."
     ]
   ],
   "abocadas": [
@@ -31239,6 +31857,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "abolida": [
@@ -31769,6 +32393,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-15",
       "Artículo 15. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-40",
+      "Artículo 40. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "absorbiendo": [

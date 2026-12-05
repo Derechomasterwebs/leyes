@@ -345,6 +345,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayudas, becas y otras percepciones económi"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de consumidor vulnerable."
     ]
   ],
   "ipeem": [
@@ -393,6 +399,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-223",
       "Artículo 223."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-8",
+      "Artículo 8. Causas de exclusión."
     ]
   ],
   "ipca": [

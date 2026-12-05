@@ -221,6 +221,12 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "title7",
       "art-33",
       "Artículo 33. Régimen de control."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
     ]
   ]
 };

@@ -2665,6 +2665,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-179",
+      "Artículo 179. Profesorado sustituto."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios."
     ]
   ],
   "laborales": [
@@ -5029,6 +5065,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-75",
       "Artículo 75. Desmotadoras autorizadas y período de entr"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-17",
+      "Artículo 17. Exclusión de actividades sometidas directa"
     ]
   ],
   "lavado": [
@@ -6337,6 +6379,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-19",
       "Artículo 19. Desarrollo del procedimiento."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "laudos": [
@@ -6519,6 +6567,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-16",
       "Artículo 16. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "lactancia": [
@@ -7301,6 +7361,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-18",
+      "Artículo 18. Período de pago de la factura eléctrica."
     ]
   ],
   "labores": [
@@ -9939,6 +10005,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
     ]
   ],
   "lactantes": [
@@ -9995,6 +10067,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2003-15483",
+      "title1",
+      "articulo-unico-aprobacion-de-la-norma-de-calidad-para-determ",
+      "Artículo único. Aprobación de la Norma de calidad para "
     ]
   ],
   "laser": [
@@ -10257,6 +10335,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-31",
       "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "lanzamientos": [
@@ -11035,6 +11119,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
     ]
   ],
   "largas": [
@@ -11227,6 +11317,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title43",
       "art-1961",
       "Artículo 1961."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-98",
+      "Artículo 98. Catálogos electrónicos."
     ]
   ],
   "laminada": [
@@ -11611,6 +11707,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "largos": [
@@ -11669,6 +11777,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "latina": [
@@ -11829,6 +11943,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
     ]
   ],
   "lactea": [
@@ -11891,6 +12011,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-96",
       "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
     ]
   ],
   "lastre": [
@@ -12125,6 +12251,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos colegiados."
     ]
   ],
   "lacustres": [
@@ -12539,6 +12671,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-17",
       "Artículo 17. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-37",
+      "Artículo 37. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "lactacion": [

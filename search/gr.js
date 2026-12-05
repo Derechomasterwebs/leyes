@@ -1665,6 +1665,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-25-bis",
       "Artículo 25 bis. Fomento de la cultura."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
     ]
   ],
   "grave": [
@@ -7019,6 +7025,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-196",
+      "Artículo 196. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-199",
+      "Artículo 199. Denuncia pública y remisión al régimen sa"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-75",
+      "Artículo 75. Garantías del cumplimiento de los códigos "
     ]
   ],
   "gratuito": [
@@ -8187,6 +8211,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Empresas beneficiarias y obligaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-75",
+      "Artículo 75. Garantías del cumplimiento de los códigos "
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "gratuita": [
@@ -9923,6 +9959,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "articulo-cincuenta-y-nueve",
       "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "grosor": [
@@ -9987,6 +10029,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-67",
       "Artículo 67. Control sobre la difusión de actuaciones t"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-94",
+      "Artículo 94. Copias de respaldo y recuperación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-100",
+      "Artículo 100. Registro de incidencias."
     ]
   ],
   "grabacion": [
@@ -10331,6 +10391,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-6",
+      "Artículo 6. Banco de datos."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-9",
+      "Artículo 9. Datos de carácter electoral y político."
     ]
   ],
   "graduado": [
@@ -11029,6 +11107,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-194",
+      "Artículo 194. Escalas."
     ]
   ],
   "graduada": [
@@ -12429,6 +12513,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-22",
       "Artículo 22. Normas especiales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras disposiciones sobre el régimen retri"
     ]
   ],
   "gran": [
@@ -14657,6 +14753,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-201",
+      "Artículo 201."
     ]
   ],
   "grandes": [
@@ -16549,6 +16651,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-242",
       "Artículo 242. Obligaciones de colaboración con la CNMV."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de los solicitante"
     ]
   ],
   "gracias": [
@@ -16617,6 +16725,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-36",
       "Artículo 36. Acreditación de la verificación de las car"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-8",
+      "Artículo 8. Agua."
     ]
   ],
   "granel": [
@@ -17105,6 +17219,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-105",
+      "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "gracia": [
@@ -17173,6 +17305,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones financieras de la financiación"
     ]
   ],
   "grava": [
@@ -17295,6 +17433,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
     ]
   ],
   "gratuitas": [
@@ -17967,6 +18111,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "gramos": [
@@ -18865,6 +19015,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title12",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-59",
+      "Artículo 59. Modelos y soportes para la notificación."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-30",
+      "Artículo 30. Obligaciones de las partes."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-50",
+      "Artículo 50. Numeración de abonado."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title5",
+      "art-49",
+      "Artículo 49. Cesión gratuita."
     ]
   ],
   "grabados": [
@@ -19265,6 +19445,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-106",
+      "Artículo 106. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "grasas": [
@@ -19955,6 +20147,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-45",
       "Artículo 45. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuota tributaria."
     ]
   ],
   "gravado": [
@@ -20361,6 +20565,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "articulo-septimo-modificacion-de-la-ley-hipotecaria-de-8-de-",
       "Artículo séptimo. Modificación de la Ley Hipotecaria, d"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación, reparaciones y gastos reperc"
     ]
   ],
   "granalla": [
@@ -20647,6 +20857,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-88",
+      "Artículo 88. Tarifa del Impuesto sobre la Renta de las "
     ]
   ],
   "grandeza": [
@@ -20697,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-76",
       "Artículo 76. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-104",
+      "Artículo 104. Impuesto sobre Transmisiones Patrimoniale"
     ]
   ],
   "gravoso": [
@@ -21335,6 +21557,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title25",
       "art-858",
       "Artículo 858."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad legal."
     ]
   ],
   "gravimetrica": [
@@ -21505,6 +21733,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-212",
       "Artículo 212."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-17",
+      "Artículo 17. Diversidad de establecimientos permanentes"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title6",
+      "art-25",
+      "Artículo 25. Cuota tributaria."
     ]
   ],
   "gradualmente": [
@@ -21697,6 +21937,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Rentas exentas."
     ]
   ],
   "grad": [
@@ -21879,6 +22125,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-23",
       "Artículo 23. Actos discriminatorios."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-220",
+      "Artículo 220. Derechos de la representación del estudia"
     ]
   ],
   "graficas": [
@@ -22211,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-18",
       "Artículo 18. Promoción comercial."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "granada": [
@@ -22521,6 +22779,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-115",
       "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "grua": [
@@ -23283,6 +23547,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-57",
       "Art. 57. Manipulación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "gruesos": [
@@ -23603,6 +23873,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title9",
+      "art-46",
+      "Artículo 46. Opción para contribuyentes residentes en o"
     ]
   ],
   "granulos": [
@@ -23705,6 +23981,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "articulo-cincuenta-y-cinco",
       "Artículo cincuenta y cinco."
+    ]
+  ],
+  "group": [
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
     ]
   ]
 };

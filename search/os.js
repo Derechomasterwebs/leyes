@@ -3341,6 +3341,78 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-77",
       "Artículo 77. Ampliación y transferencia de créditos."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-20",
+      "Artículo 20. Comité de selección."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-sexto-bis-consejo-rector",
+      "Artículo sexto bis. Consejo Rector."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-septimo-la-comision-general",
+      "Artículo séptimo. La Comisión General."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-decimo-comision-de-coordinacion-con-las-administrac",
+      "Artículo décimo. Comisión de Coordinación con las Admin"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-129",
+      "Artículo 129. Definición."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento del Pleno, de la Comisión Pe"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-11",
+      "Artículo 11. El Comité Científico."
     ]
   ],
   "oscilaciones": [
@@ -4423,6 +4495,48 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-351",
       "Artículo 351. Solicitud de nombramiento de auditores de"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-57",
+      "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-6",
+      "Artículo 6. La Dirección."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title7",
+      "art-26",
+      "Artículo 26. Personal de la Agencia."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-14",
+      "Artículo 14. Nombramiento de la persona titular de la d"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-15",
+      "Artículo 15. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-118",
+      "Artículo 118. Definición."
     ]
   ],
   "ostentan": [
@@ -4791,6 +4905,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-47",
+      "Artículo 47. Depuración de datos personales."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ostentando": [
@@ -4985,6 +5117,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
     ]
   ],
   "ostentaria": [
@@ -5639,6 +5777,20 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ]
+  ],
+  "osce": [
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
     ]
   ]
 };

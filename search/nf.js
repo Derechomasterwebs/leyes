@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (nf).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["nf"] = {
+  "nfpoc": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
+    ]
+  ]
+};

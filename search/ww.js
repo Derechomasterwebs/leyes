@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title2",
       "art-28",
       "Artículo 28. Solicitud de la autorización y documentos "
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ]
 };

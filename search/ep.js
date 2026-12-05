@@ -599,6 +599,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-14",
       "Artículo 14. Vacunación."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ejecución Penal y Rein"
     ]
   ],
   "epigrafes": [
@@ -1027,6 +1033,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "epigrafe": [
@@ -1791,6 +1809,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-106",
+      "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "epocas": [
@@ -2249,6 +2291,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-30",
+      "Artículo 30. Comité interno de coordinación y Unidad de"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento general de actuación en situ"
     ]
   ],
   "epidemiologia": [
@@ -2287,6 +2341,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas generales de vigilancia de las zoono"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
     ]
   ],
   "epidemiologico": [
@@ -2347,6 +2407,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-100",
       "Artículo 100. La Comisión Nacional de los Mercados y la"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title4",
+      "art-23",
+      "Artículo 23. Competencias en materia de acceso e interc"
     ]
   ],
   "epe": [

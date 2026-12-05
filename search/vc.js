@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["vc"] = {
       "art-97",
       "Artículo 97. Cánones ferroviarios."
     ]
+  ],
+  "vcc": [
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
+    ]
   ]
 };

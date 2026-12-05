@@ -1049,6 +1049,54 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuantía y destino de los mismos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-65",
+      "Artículo 65. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-66",
+      "Artículo 66. Avales del Instituto Nacional de Industria"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-67",
+      "Artículo 67. Avales del Instituto Nacional de Hidrocarb"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-68",
+      "Artículo 68. Información de avales del Instituto Nacion"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-69",
+      "Artículo 69. información de avales a las Cortes General"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-70",
+      "Artículo 70. Avales del Crédito Oficial por reconversió"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-71",
+      "Artículo 71. Sociedad Mixta de Segundo Aval."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-43",
+      "Artículo 43. Forma de constitución de las garantías."
     ]
   ],
   "aval": [
@@ -2313,6 +2361,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-55",
       "Artículo 55. Registro electrónico de convenios entre Co"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-78",
+      "Artículo 78. Obligaciones posteriores a la inscripción "
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title6",
+      "art-46",
+      "Artículo 46. Régimen general de protección."
     ]
   ],
   "aviso": [
@@ -3059,6 +3125,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "avalen": [
@@ -3141,6 +3213,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia orgánica: reglas generales."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
     ]
   ],
   "avocado": [
@@ -3211,6 +3289,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-25",
+      "Artículo 25. Funciones del Director de la Agencia."
     ]
   ],
   "avalada": [
@@ -3775,6 +3859,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-14",
       "Artículo 14. Plan de transparencia judicial."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-23",
+      "Artículo 23. Contratos en los ámbitos de la defensa y d"
     ]
   ],
   "avalista": [
@@ -3861,6 +3951,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-109",
       "Artículo 109. Procedimiento para la resolución de los c"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-45",
+      "Artículo 45. Vigencia, cancelación, retención y ejecuci"
     ]
   ],
   "avances": [
@@ -4265,6 +4361,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-18",
       "Artículo 18. Comité de seguimiento de las medidas de ac"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-9",
+      "Artículo 9. Datos de carácter electoral y político."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-17",
+      "Artículo 17. Actualización y revisión de las evaluacion"
     ]
   ],
   "averias": [
@@ -4471,6 +4591,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-145",
+      "Artículo 145. Incompatibilidades de los agentes de segu"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-154",
+      "Artículo 154. Incompatibilidades de los operadores de b"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-159",
+      "Artículo 159. Incompatibilidades de los corredores de s"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-17",
+      "Artículo 17. Suministro del conjunto mínimo de líneas s"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación, reparaciones y gastos reperc"
     ]
   ],
   "aviones": [
@@ -4569,6 +4719,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "avion": [
@@ -5401,6 +5557,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
     ]
   ],
   "avanzado": [
@@ -5977,6 +6139,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección de la Agencia Estatal Comisió"
     ]
   ],
   "avenidas": [
@@ -6623,6 +6797,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Acciones formativas y áreas prioritarias."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Tráfico."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-9",
+      "Artículo 9. Datos de carácter electoral y político."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-13",
+      "Artículo 13. Presidencia."
     ]
   ],
   "avanzados": [
@@ -7275,6 +7467,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-211",
+      "Artículo 211."
     ]
   ],
   "avalistas": [
@@ -8051,6 +8249,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-130",
+      "Artículo 130. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-17",
+      "Artículo 17. Suministro del conjunto mínimo de líneas s"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "avanzaran": [
@@ -8621,6 +8843,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuantía y destino de los mismos."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencia Global de Proyecto de Transferenc"
     ]
   ],
   "avise": [
@@ -9161,6 +9389,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-179",
+      "Artículo 179."
     ]
   ],
   "averiguado": [
@@ -9495,6 +9729,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-31",
       "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación, modificación o supresión de cent"
     ]
   ],
   "avancen": [

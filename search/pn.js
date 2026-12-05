@@ -113,6 +113,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación de las inversiones públicas."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
     ]
   ],
   "pncoca": [

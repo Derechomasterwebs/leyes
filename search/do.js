@@ -3539,6 +3539,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-26",
       "Artículo 26. Régimen especial de las empresas productor"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-13",
+      "Artículo 13. Exigencia de inscripción y exenciones."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-15",
+      "Artículo 15. Obligaciones del retenedor y del obligado "
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title6",
+      "art-31",
+      "Artículo 31. Obligación de retener e ingresar a cuenta."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "dotacion": [
@@ -5579,6 +5609,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-108",
       "Artículo 108. Modificación del Real Decreto-ley 7/2000,"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title2",
+      "art-1",
+      "Artículo 1. Elementos patrimoniales afectos al establec"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimientos de consulta y de notificació"
     ]
   ],
   "documentos": [
@@ -7499,6 +7541,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
     ]
   ],
   "donaciones": [
@@ -8377,6 +8425,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
     ]
   ],
   "donacion": [
@@ -8901,6 +8973,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-39",
       "Artículo 39. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-3",
+      "Artículo 3. Exención de autorización."
     ]
   ],
   "dolo": [
@@ -9539,6 +9617,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-veintitres",
+      "Artículo veintitrés"
     ]
   ],
   "documento": [
@@ -11037,6 +11121,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "domicilio": [
@@ -12235,6 +12337,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-20",
       "Artículo 20. Incentivos económicos regionales."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-223",
+      "Artículo 223. Unidades de la convivencia universitaria."
     ]
   ],
   "dotaran": [
@@ -12779,6 +12893,186 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "articulo-veinte",
       "Artículo veinte."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición de la Universidad Nacional de Ed"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-10",
+      "Artículo 10. Enseñanzas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanzas oficiales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación e implantación de las enseñanzas "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-21",
+      "Artículo 21. Premios extraordinarios."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-23",
+      "Artículo 23. Apoyo, impulso y orientación de la investi"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-28",
+      "Artículo 28. Formalización."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-36",
+      "Artículo 36. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-37",
+      "Artículo 37. Facultades y escuelas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación, modificación o supresión de cent"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-41",
+      "Artículo 41. Atribuciones y obligaciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-42",
+      "Artículo 42. Reglamento de régimen interior."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-43",
+      "Artículo 43. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-47",
+      "Artículo 47. Composición y medios."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-85",
+      "Artículo 85. Órganos de la Universidad."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-92",
+      "Artículo 92. Composición y duración del mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-95",
+      "Artículo 95. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-105",
+      "Artículo 105. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-106",
+      "Artículo 106. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-107",
+      "Artículo 107. Comisiones delegadas y Comisión Permanent"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-116",
+      "Artículo 116. Moción de censura."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-133",
+      "Artículo 133. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-134",
+      "Artículo 134. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-138",
+      "Artículo 138. Subdirecciones de escuelas de doctorado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-141",
+      "Artículo 141. Secretaría de Escuela de Doctorado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-277",
+      "Artículo 277. Censos y mesas electorales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-281",
+      "Artículo 281. Funciones de la Comisión Electoral Centra"
     ]
   ],
   "dominar": [
@@ -13401,6 +13695,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-109",
+      "Artículo 109. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-120",
+      "Artículo 120. Candidaturas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-124",
+      "Artículo 124. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-144",
+      "Artículo 144. Definición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-146",
+      "Artículo 146. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-153",
+      "Artículo 153. Dirección del centro asociado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-173",
+      "Artículo 173. Personal docente e investigador laboral."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-174",
+      "Artículo 174. Profesorado ayudante doctor."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-175",
+      "Artículo 175. Profesorado permanente laboral."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-183",
+      "Artículo 183. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-288",
+      "Artículo 288. Ponderación del voto."
     ]
   ],
   "doctora": [
@@ -13541,6 +13907,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-13",
       "Artículo 13. Expedición de Títulos Conjuntos de Doctor "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-139",
+      "Artículo 139. Secretaría de facultad o escuela."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-144",
+      "Artículo 144. Definición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-153",
+      "Artículo 153. Dirección del centro asociado."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-174",
+      "Artículo 174. Profesorado ayudante doctor."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-175",
+      "Artículo 175. Profesorado permanente laboral."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-288",
+      "Artículo 288. Ponderación del voto."
     ]
   ],
   "docente": [
@@ -17947,6 +18349,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "documentara": [
@@ -18189,6 +18639,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-54",
       "Artículo 54. Inspecciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-27",
+      "Artículo 27. Principios de la contratación."
     ]
   ],
   "domingos": [
@@ -18433,6 +18889,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "domiciliario": [
@@ -19019,6 +19481,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-19",
       "Artículo 19. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Instituto Soci"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-184",
+      "Artículo 184. Promoción interna."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-133",
+      "Artículo 133."
     ]
   ],
   "dotadas": [
@@ -19261,6 +19747,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-26",
       "Artículo 26. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-45",
+      "Artículo 45. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-111",
+      "Artículo 111. Almacenamiento de la información."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-185",
+      "Artículo 185. Criterios de selección de los concursos p"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "dota": [
@@ -19341,6 +19857,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-122",
+      "Artículo 122. Proyectos de inversión del Fondo de Compe"
     ]
   ],
   "dotada": [
@@ -19601,6 +20123,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición de la Universidad Nacional de Ed"
     ]
   ],
   "dolor": [
@@ -19941,6 +20469,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "doctrina": [
@@ -20147,6 +20681,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "articulo-cincuenta",
       "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-trece",
+      "Artículo trece"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title9",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve"
     ]
   ],
   "documentales": [
@@ -20725,6 +21289,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-16",
       "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-29",
+      "Artículo 29. La Secretaría General de la Agencia Españo"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-7",
+      "Artículo 7. La Dirección."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "doblaje": [
@@ -21193,6 +21793,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "domiciliado": [
@@ -21603,6 +22215,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-169",
+      "Artículo 169. Ejercicio de actividad en régimen de libr"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-170",
+      "Artículo 170. Ejercicio de actividad en régimen de dere"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-210",
+      "Artículo 210. Medidas de intervención."
     ]
   ],
   "domiciliados": [
@@ -21851,6 +22481,66 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-129",
+      "Artículo 129. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-133",
+      "Artículo 133. Registro administrativo de distribuidores"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-168",
+      "Artículo 168. Protección administrativa del cliente de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-171",
+      "Artículo 171. Remisión general."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-186",
+      "Artículo 186. Control de los distribuidores de seguros "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-191",
+      "Artículo 191. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-206",
+      "Artículo 206. Normas generales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-210",
+      "Artículo 210. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-211",
+      "Artículo 211. Normas de interés general."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "dolencia": [
@@ -22331,6 +23021,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-226-bis",
       "Artículo 226 bis. Constitución mediante fusión de una s"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "documentaran": [
@@ -22633,6 +23359,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-124",
+      "Artículo 124. Información sobre los contratos."
     ]
   ],
   "doloso": [
@@ -23019,6 +23751,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-34",
       "Artículo 34. Órganos rectores."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-veintitres",
+      "Artículo veintitrés"
     ]
   ],
   "dominadas": [
@@ -23713,6 +24457,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-53",
       "Artículo 53. Operaciones sujetas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-104",
+      "Artículo 104. Impuesto sobre Transmisiones Patrimoniale"
     ]
   ],
   "documentarse": [
@@ -24287,6 +25037,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-76",
+      "Artículo 76. Otras operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-26",
+      "Artículo 26. Órganos operativos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "documentado": [
@@ -24553,6 +25321,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-142",
       "Artículo 142. Título inscribible."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-97",
+      "Artículo 97. Subastas electrónicas."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de los solicitante"
     ]
   ],
   "documentada": [
@@ -24819,6 +25605,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-352",
       "Artículo 352. Legitimación para solicitar el nombramien"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-50",
+      "Artículo 50. Definiciones de las prescripciones técnica"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "dolosa": [
@@ -24995,6 +25793,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-57",
       "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-27",
+      "Artículo 27. Principios de la contratación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-195",
+      "Artículo 195. Responsabilidad de quienes ejercen cargos"
     ]
   ],
   "dotandola": [
@@ -25169,6 +25979,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones de eliminación del instrumento"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-89",
+      "Artículo 89. Funciones y obligaciones del personal."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "donativos": [
@@ -25291,6 +26119,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title12",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title6",
+      "art-26",
+      "Artículo 26. Deducciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
     ]
   ],
   "documenten": [
@@ -25401,6 +26241,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-53",
+      "Artículo 53. Normas sobre retención, transmisión y obli"
     ]
   ],
   "dominante": [
@@ -26117,6 +26963,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-45",
       "Artículo 45. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades sujetas a este real decreto-ley e"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-24",
+      "Artículo 24. Contratos con empresas asociadas y con emp"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-3",
+      "Artículo 3. Procedimiento de análisis de mercado."
     ]
   ],
   "donante": [
@@ -26813,6 +27677,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-31",
       "Artículo 31. Censo promocional."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "doctrinal": [
@@ -27251,6 +28121,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-64",
       "Artículo 64. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-45",
+      "Artículo 45. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-121",
+      "Artículo 121. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "dora": [
@@ -27711,6 +28599,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-74",
       "Artículo 74. Medicamentos destinados al tratamiento de "
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección de la Agencia Estatal Comisió"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-14",
+      "Artículo 14. La estructura orgánica."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-15",
+      "Artículo 15. La Secretaría General."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-16",
+      "Artículo 16. Departamento de Políticas de Prevención de"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-17",
+      "Artículo 17. Departamento de Control del Dopaje."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión de Coordinación de Lucha contra e"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios de gestión de la CELAD."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title7",
+      "art-28",
+      "Artículo 28. Personal directivo."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title8",
+      "art-30",
+      "Artículo 30. Recursos económicos."
     ]
   ],
   "dominical": [
@@ -27843,6 +28803,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-26",
       "Artículo 26. Títulos y programas conjuntos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación e implantación de las enseñanzas "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-33",
+      "Artículo 33. Títulos y programas conjuntos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-119",
+      "Artículo 119. Competencias."
     ]
   ],
   "doctores": [
@@ -27899,6 +28877,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-46",
+      "Artículo 46. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-52",
+      "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
     ]
   ],
   "doctoras": [
@@ -27913,6 +28915,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-32",
       "Artículo 32. Composición de las comisiones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-46",
+      "Artículo 46. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-52",
+      "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-94",
+      "Artículo 94. Definición y competencias."
     ]
   ],
   "dolosos": [
@@ -28655,6 +29681,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-69",
       "Artículo 69. Otras obligaciones formales de información"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
     ]
   ],
   "donado": [
@@ -28879,6 +29911,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-31",
       "Artículo 31. Documentación administrativa."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-21",
+      "Artículo 21. Canon arrendaticio de uso."
     ]
   ],
   "dolencias": [
@@ -29473,6 +30517,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Distribución de muestras gratuitas."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
     ]
   ],
   "dosificacion": [
@@ -29669,6 +30725,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-4",
+      "Artículo 4. Ficheros o tratamientos excluidos."
     ]
   ],
   "donantes": [
@@ -30019,6 +31081,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-26",
       "Artículo 26. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-45",
+      "Artículo 45. Relaciones de puestos de trabajo."
     ]
   ],
   "dotacional": [
@@ -30069,6 +31137,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-47",
       "Artículo 47. Supuestos de reversión y de retasación."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-21",
+      "Artículo 21. Canon arrendaticio de uso."
     ]
   ],
   "dorado": [
@@ -30351,6 +31425,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de liquidación de las cantid"
     ]
   ],
   "donadas": [
@@ -30511,6 +31591,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-86",
       "Artículo 86. Concursos."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-12",
+      "Artículo 12. Empresas adjudicatarias y estrategia de in"
     ]
   ],
   "doras": [
@@ -30825,6 +31911,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-23",
       "Artículo 23. Trabajos y memorias de evaluación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-49",
+      "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-105",
+      "Artículo 105. Definición y competencias."
     ]
   ],
   "dominios": [
@@ -30969,6 +32067,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Apertura de los sobres."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-17",
+      "Artículo 17. Departamento de Control del Dopaje."
     ]
   ],
   "domicliaria": [
@@ -31035,6 +32139,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-62",
       "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
     ]
   ],
   "dominacion": [
@@ -31219,6 +32329,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "domiciliarse": [
@@ -31257,6 +32391,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-43",
       "Artículo 43. De determinados colectivos integrados en e"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "dobladas": [
@@ -31341,6 +32487,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-trece",
       "Artículo trece"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-29",
+      "Artículo 29. Oferta."
     ]
   ],
   "donada": [
@@ -31473,6 +32625,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones y requisitos básicos para la a"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-108",
+      "Artículo 108. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-119",
+      "Artículo 119. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-209",
+      "Artículo 209. Nombramientos y concesión de venia docend"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-275",
+      "Artículo 275. Sufragio activo y pasivo."
     ]
   ],
   "download": [
@@ -32095,6 +33271,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-76",
+      "Artículo 76. Otras operaciones de endeudamiento."
     ]
   ],
   "dolar": [
@@ -32117,6 +33299,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ]
+  ],
+  "dore": [
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
+    ]
+  ],
+  "domiciliaran": [
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-37",
+      "Artículo 37."
     ]
   ]
 };

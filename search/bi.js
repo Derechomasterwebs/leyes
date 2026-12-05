@@ -2213,6 +2213,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-251",
       "Artículo 251. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirecciones generales."
     ]
   ],
   "bilateral": [
@@ -2707,6 +2725,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-26",
       "Artículo 26. Subdirección de Estrategia, Seguimiento y "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-70",
+      "Artículo 70. Preferencia de ofertas comunitarias en los"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres"
     ]
   ],
   "biodiversidad": [
@@ -4683,6 +4725,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-23",
       "Artículo 23. Dirección de Cooperación Financiera y Gere"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-21",
+      "Artículo 21. Financiación no reembolsable."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de la deuda FIEM."
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-8",
+      "Artículo 8. La Subdirección General de Seguridad Social"
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-13",
+      "Artículo 13. Las direcciones provinciales."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "biologicas": [
@@ -4973,6 +5051,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-25",
+      "Artículo 25. Autorizaciones Generales de Exportación de"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title4",
+      "art-17",
+      "Artículo 17. Departamento de Control del Dopaje."
     ]
   ],
   "billete": [
@@ -5131,6 +5227,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "billetes": [
@@ -5445,6 +5553,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorización excepcional para la comercial"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "bienal": [
@@ -5663,6 +5825,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-23",
       "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-201",
+      "Artículo 201. Formación."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-206",
+      "Artículo 206. Órganos de negociación."
     ]
   ],
   "biblioteca": [
@@ -5983,6 +6157,234 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "articulo-setenta-y-siete",
       "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-29",
+      "Artículo 29. La Secretaría General de la Agencia Españo"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title4",
+      "art-14",
+      "Artículo 14. Secretaría General."
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Instituciones Peniten"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-192",
+      "Artículo 192. Composición y funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-236",
+      "Artículo 236. Biblioteca."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-17",
+      "Artículo 17. Departamento de Publicaciones y Fomento de"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto",
+      "Artículo único. Aprobación del Estatuto."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-3",
+      "Artículo 3. Estructura organizativa de la Biblioteca Na"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-4",
+      "Artículo 4. La Presidencia de la Biblioteca Nacional de"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias y funciones del Pleno del Real"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-9",
+      "Artículo 9. Funcionamiento del Pleno, de la Comisión Pe"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-10",
+      "Artículo 10. Dirección de la Biblioteca Nacional de Esp"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-11",
+      "Artículo 11. El Comité Científico."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-12",
+      "Artículo 12. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura administrativa."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-14",
+      "Artículo 14. La Gerencia."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-16",
+      "Artículo 16. La División de Procesos y Servicios Digita"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-17",
+      "Artículo 17. La División Cultural."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal de la Biblioteca Nacional de Espa"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title5",
+      "art-19",
+      "Artículo 19. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title6",
+      "art-20",
+      "Artículo 20. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title6",
+      "art-21",
+      "Artículo 21. Bienes propios."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title6",
+      "art-22",
+      "Artículo 22. Bienes adscritos."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-23",
+      "Artículo 23. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-24",
+      "Artículo 24. Recursos económicos."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-25",
+      "Artículo 25. Ingreso por actividades propias y cesión d"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-26",
+      "Artículo 26. Participación en sociedades y fundaciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-27",
+      "Artículo 27. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-28",
+      "Artículo 28. Control económico-financiero."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-29",
+      "Artículo 29. Contabilidad."
     ]
   ],
   "bibliotecas": [
@@ -6555,6 +6957,78 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría del Interior."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-194",
+      "Artículo 194. Escalas."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-236",
+      "Artículo 236. Biblioteca."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-10",
+      "Artículo 10. Dirección de la Biblioteca Nacional de Esp"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-16",
+      "Artículo 16. La División de Procesos y Servicios Digita"
     ]
   ],
   "biotica": [
@@ -7523,6 +7997,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "articulo-setenta-y-ocho",
       "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-236",
+      "Artículo 236. Biblioteca."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-10",
+      "Artículo 10. Dirección de la Biblioteca Nacional de Esp"
     ]
   ],
   "bibliografico": [
@@ -7645,6 +8131,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
     ]
   ],
   "bibliograficos": [
@@ -7707,6 +8217,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. La Subdirección General de Estudios, Estad"
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title4",
+      "art-14",
+      "Artículo 14. Secretaría General."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
     ]
   ],
   "biometricos": [
@@ -7739,6 +8261,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-133",
       "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "biometricas": [
@@ -8187,6 +8715,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "bingo": [
@@ -8415,6 +8949,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
     ]
   ],
   "bim": [
@@ -8447,6 +8987,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
     ]
   ],
   "biomecanica": [
@@ -8975,6 +9521,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-38",
       "Artículo 38. Definición del catálogo."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-215",
+      "Artículo 215. Derechos relativos a la formación académi"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
     ]
   ],
   "bibliotecaria": [
@@ -8989,6 +9553,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General del Libro, del Cómic y de"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
     ]
   ],
   "bibliotecarias": [
@@ -8997,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
     ]
   ],
   "bibliograficas": [
@@ -9017,6 +9599,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. Centro Documental de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-17",
+      "Artículo 17. La División Cultural."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-24",
+      "Artículo 24. Recursos económicos."
     ]
   ],
   "bibliotecarios": [
@@ -9079,6 +9673,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-28",
       "Artículo 28. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-53",
+      "Artículo 53. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias y funciones del Pleno del Real"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-10",
+      "Artículo 10. Dirección de la Biblioteca Nacional de Esp"
     ]
   ],
   "bicentenario": [
@@ -10965,6 +11577,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias específicas de la modalidad de Ci"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo Consultivo. Composición."
     ]
   ],
   "biopsicosocial": [
@@ -11083,6 +11707,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "bianualmente": [
@@ -11315,6 +11945,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-51",
       "Artículo 51. Procedimiento simplificado para aprobación"
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisiones Provinciales y de Ceuta y Melil"
     ]
   ],
   "bimestrales": [
@@ -11639,6 +12275,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "biosfera": [
@@ -11829,6 +12471,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-19",
       "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-2",
+      "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
     ]
   ],
   "bibliometricos": [
@@ -11897,6 +12551,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-33",
       "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-16",
+      "Artículo 16. La División de Procesos y Servicios Digita"
     ]
   ],
   "bibliometria": [
@@ -11977,6 +12643,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title20",
       "art-155",
       "Artículo 155. Competencias de las Administraciones Públ"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "bizkaia": [
@@ -12265,6 +12937,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirecciones generales."
     ]
   ],
   "bioensayo": [
@@ -12287,6 +12965,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "bioetico": [
@@ -12397,6 +13087,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-39",
       "Artículo 39. Facturación."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-33",
+      "Artículo 33. Pagas extraordinarias."
     ]
   ],
   "bidireccionalidad": [
@@ -12465,6 +13161,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
     ]
   ],
   "biocontencion": [
@@ -12901,6 +13603,20 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-72",
+      "Artículo 72. Límite de la Deuda Pública."
+    ]
+  ],
+  "biblioteconomia": [
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-15",
+      "Artículo 15. La Dirección Técnica."
     ]
   ]
 };

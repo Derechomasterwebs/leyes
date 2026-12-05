@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title4",
       "art-31",
       "Artículo 31. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento."
     ]
   ],
   "dnsh": [

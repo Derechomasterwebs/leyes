@@ -3633,6 +3633,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-75",
+      "Artículo 75. Garantías del cumplimiento de los códigos "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "ajustadas": [
@@ -3743,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-410",
       "Artículo 410. Entrada de solicitudes."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-decimo",
+      "Artículo décimo."
     ]
   ],
   "ajena": [
@@ -5211,6 +5229,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-396",
       "Artículo 396. Inclusión de entidades no inscribibles en"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitud del bono social."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-53",
+      "Artículo 53. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-27",
+      "Artículo 27. Financiación del Sistema para la evaluació"
     ]
   ],
   "ajustan": [
@@ -5621,6 +5663,42 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripciones técnicas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-48",
+      "Artículo 48. Normas de aseguramiento de la calidad y no"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-58",
+      "Artículo 58. Principios generales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-64",
+      "Artículo 64. Información a los candidatos y licitadores"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-72",
+      "Artículo 72. Adjudicación de los contratos."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-7",
+      "Artículo 7. Simbología."
     ]
   ],
   "ajusta": [
@@ -6019,6 +6097,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-21",
       "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-183",
+      "Artículo 183. Modalidad de transmisión de información e"
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title4",
+      "art-5",
+      "Artículo 5. Régimen jurídico del Consejo Rector."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "ajustes": [
@@ -8455,6 +8557,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-5",
       "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-72",
+      "Artículo 72. Iniciativa y ámbito de aplicación."
     ]
   ],
   "ajustados": [
@@ -8757,6 +8865,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-36",
       "Artículo 36. Redacción de asientos."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title9",
+      "articulo-ciento-dos",
+      "Artículo ciento dos"
     ]
   ],
   "ajustandose": [
@@ -9077,6 +9191,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-33",
       "Artículo 33. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-46",
+      "Artículo 46. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "ajusten": [
@@ -9907,6 +10033,54 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-1",
+      "Artículo 1. De la aprobación y ámbito de los Presupuest"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-85",
+      "Artículo 85. Procedimiento negociado sin publicidad."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-96",
+      "Artículo 96. Adjudicación de los contratos específicos "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-181",
+      "Artículo 181. Análisis de idoneidad y adecuación e info"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "ajenas": [
@@ -10731,6 +10905,60 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-31",
       "Artículo 31. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-56",
+      "Artículo 56. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-36",
+      "Artículo 36. Requisitos relativos a capacidades de otra"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-21",
+      "Artículo 21. Financiación no reembolsable."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-8",
+      "Artículo 8. Régimen jurídico y composición del Consejo "
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-27",
+      "Artículo 27. Archivo de la solicitud."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-281",
+      "Artículo 281. Funciones de la Comisión Electoral Centra"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
     ]
   ],
   "ajustado": [
@@ -11105,6 +11333,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-137",
       "Artículo 137. Normas especiales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-14",
+      "Artículo 14. Forma de recabar el consentimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-17",
+      "Artículo 17. Revocación del consentimiento."
     ]
   ],
   "ajeno": [
@@ -11383,6 +11629,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-37",
       "Artículo 37. Principio general de independencia."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-83",
+      "Artículo 83. Prestaciones de servicios sin acceso a dat"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-91",
+      "Artículo 91. Control de acceso."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-23",
+      "Artículo 23. Actividades promocionales dirigidas a part"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "ajuar": [

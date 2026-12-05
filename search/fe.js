@@ -6225,6 +6225,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-31",
       "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-15",
+      "Artículo 15. Convocatoria del procedimiento de otorgami"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento para la autorización de la c"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorización para la comercialización de j"
     ]
   ],
   "fechadas": [
@@ -9507,6 +9525,60 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-31",
       "Artículo 31. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-56",
+      "Artículo 56. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-74",
+      "Artículo 74. Perfil de contratante."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-75",
+      "Artículo 75. Plataforma de Contratación del Sector Públ"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos de los interesados para la obte"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-19",
+      "Artículo 19. Plazos para la solicitud de la suspensión "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-21",
+      "Artículo 21. Procedimientos de comunicación."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimientos y calendarios de ventas"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "ferias": [
@@ -9983,6 +10055,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "ferrocarriles": [
@@ -10327,6 +10411,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuantía y destino de los mismos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-2",
+      "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-65",
+      "Artículo 65. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title1",
+      "articulo-unico-creacion-de-la-agencia-estatal-de-seguridad-f",
+      "Artículo único. Creación de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "fedatarios": [
@@ -10461,6 +10581,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-53",
+      "Artículo 53. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ferial": [
@@ -11139,6 +11271,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-26",
       "Artículo 26. Modificación del artículo 29 de la Ley 24/"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-26",
+      "Artículo 26. Órganos operativos."
     ]
   ],
   "ferrocarril": [
@@ -12029,6 +12173,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Libro primero del real decreto-l"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-11",
+      "Artículo 11. Servicios de transporte."
     ]
   ],
   "fese": [
@@ -12183,6 +12339,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
     ]
   ],
   "fedatario": [
@@ -12383,6 +12545,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-53",
+      "Artículo 53. Normas sobre retención, transmisión y obli"
     ]
   ],
   "federal": [
@@ -12433,6 +12601,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
     ]
   ],
   "fecundado": [
@@ -13201,6 +13393,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-247",
+      "Artículo 247. Centro de Atención al Estudiantado."
     ]
   ],
   "federativas": [
@@ -13929,6 +14127,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-18",
+      "Artículo 18. Período de pago de la factura eléctrica."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-19",
+      "Artículo 19. Plazos para la solicitud de la suspensión "
     ]
   ],
   "ferreas": [
@@ -14369,6 +14579,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-17",
       "Artículo 17. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-37",
+      "Artículo 37. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "feminista": [
@@ -14965,6 +15181,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-18",
       "Artículo 18. Comité de seguimiento de las medidas de ac"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
     ]
   ],
   "fempa": [
@@ -16023,6 +16245,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
     ]
   ],
   "fechando": [
@@ -16367,6 +16595,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-17",
       "Artículo 17. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de gestión de créditos de inversion"
     ]
   ],
   "fepyme": [
@@ -16701,6 +16935,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-2",
+      "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ferratas": [
@@ -16839,6 +17091,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "articulo-cuarenta-y-cinco",
       "Artículo cuarenta y cinco."
+    ]
+  ],
+  "fenecidos": [
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta"
     ]
   ]
 };

@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["tj"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title7",
+      "art-115",
+      "Artículo 115. Causas de nulidad derivadas del derecho a"
     ]
   ]
 };

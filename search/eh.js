@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title2",
       "art-30",
       "Artículo 30. Concepto de convenio y de transferencia en"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title5",
+      "art-45",
+      "Artículo 45. Contabilidad."
     ]
   ]
 };

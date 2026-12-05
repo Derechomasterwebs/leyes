@@ -5231,6 +5231,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Instituciones Peniten"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de uso de vivienda militar."
     ]
   ],
   "alta": [
@@ -10595,6 +10613,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-110",
+      "Artículo 110. Modificaciones previstas en el pliego de "
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligaciones del participante."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-91",
+      "Artículo 91. Control de acceso."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-3",
+      "Artículo 3. Procedimiento de análisis de mercado."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "altura": [
@@ -13821,6 +13875,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-35",
       "Artículo 35. Comisión Técnica."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-54",
+      "Artículo 54. Plazo de duración de los contratos."
     ]
   ],
   "alimentados": [
@@ -14421,6 +14481,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "articulo-catorce",
       "Artículo catorce."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "alusion": [
@@ -15563,6 +15641,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "alejado": [
@@ -15619,6 +15703,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-126-quinquies",
       "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title3",
+      "art-36",
+      "Artículo 36. Límites a los depósitos."
     ]
   ],
   "almacen": [
@@ -16101,6 +16191,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "almacena": [
@@ -16133,6 +16235,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-25",
       "Artículo 25. Obligaciones de los titulares respecto a l"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "aleatoriedad": [
@@ -17031,6 +17139,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-decimosexto",
       "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-13",
+      "Artículo 13. Rentas obtenidas en territorio español."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title6",
+      "articulo-veinte",
+      "Artículo veinte."
     ]
   ],
   "aleatorios": [
@@ -20451,6 +20589,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-71",
+      "Artículo 71. Decisión de no adjudicar o celebrar el con"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title7",
+      "art-119",
+      "Artículo 119. Objeto de reclamaciones."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-28",
+      "Artículo 28. Solicitud."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-61",
+      "Artículo 61. Reconocimiento del derecho."
     ]
   ],
   "alegado": [
@@ -22011,6 +22173,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-19",
       "Artículo 19. Promoción turística."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
     ]
   ],
   "alternativos": [
@@ -22697,6 +22865,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-13",
+      "Artículo 13. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-225",
+      "Artículo 225. Normas de convivencia."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "alude": [
@@ -23113,6 +23323,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-185",
+      "Artículo 185. Requisitos en el diseño, aprobación y con"
     ]
   ],
   "alegada": [
@@ -23409,6 +23625,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title7",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve"
     ]
   ],
   "altere": [
@@ -23657,6 +23879,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title5",
+      "art-49",
+      "Artículo 49. Cesión gratuita."
     ]
   ],
   "alegarse": [
@@ -24063,6 +24303,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "alertas": [
@@ -24299,6 +24545,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-111",
       "Artículo 111. Sistema de comunicación con los beneficia"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-74",
+      "Artículo 74. Perfil de contratante."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de la AESAN OA."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title6",
+      "art-29",
+      "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
     ]
   ],
   "alteren": [
@@ -25035,6 +25311,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-14",
       "Artículo 14. Gestión, valorización, reciclaje y descont"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorización para la comercialización de j"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-96",
+      "Artículo 96. Auditoría."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-5",
+      "Artículo 5. El Director."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-13",
+      "Artículo 13. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
     ]
   ],
   "alcanzarse": [
@@ -25319,6 +25637,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-124",
       "Artículo 124. Mecanismo para el establecimiento de los "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-292",
+      "Artículo 292. Tramitación de la iniciativa de reforma e"
     ]
   ],
   "alterara": [
@@ -25537,6 +25861,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-31",
       "Artículo 31. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-56",
+      "Artículo 56. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-107",
+      "Artículo 107. Subcontratación."
     ]
   ],
   "alegar": [
@@ -25953,6 +26289,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-39",
+      "Artículo 39. Anulación de clasificaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-36",
+      "Artículo 36. Derecho de oposición a las decisiones basa"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco"
     ]
   ],
   "alterada": [
@@ -27309,6 +27669,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-86",
+      "Artículo 86. Régimen de trabajo fuera de los locales de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-111",
+      "Artículo 111. Almacenamiento de la información."
     ]
   ],
   "almacenaran": [
@@ -27383,6 +27755,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-126",
       "Artículo 126. Obras dentro y sobre el dominio público h"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-93",
+      "Artículo 93. Identificación y autenticación."
     ]
   ],
   "almacenados": [
@@ -27787,6 +28165,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Ficheros de las Fuerzas y Cuerpos de Segur"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-56",
+      "Artículo 56. Tratamiento de datos en distintos soportes"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "alto": [
@@ -31045,6 +31435,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
     ]
   ],
   "alimentos": [
@@ -34327,6 +34723,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "almacenaje": [
@@ -34623,6 +35025,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
       "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "altera": [
@@ -34727,6 +35135,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-41",
       "Artículo 41. Limitación temporal a la acumulación de ej"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-110",
+      "Artículo 110. Modificaciones previstas en el pliego de "
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "alterado": [
@@ -34945,6 +35371,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-73",
       "Artículo 73. Proyectos de inversión."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-21",
+      "Artículo 21. Proyectos de inversión."
     ]
   ],
   "alentara": [
@@ -34959,6 +35391,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-20",
       "Artículo 20. Acciones prioritarias."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "alcanzadas": [
@@ -35119,6 +35557,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-32",
       "Artículo 32. Integración del riesgo del cambio climátic"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-24",
+      "Artículo 24. Garantía de calidad."
     ]
   ],
   "alicuota": [
@@ -35759,6 +36203,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-185",
       "Artículo 185. Administración y representación de la soc"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
     ]
   ],
   "alojado": [
@@ -36063,6 +36513,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro"
     ]
   ],
   "alusiones": [
@@ -36673,6 +37129,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-62",
+      "Artículo 62. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-288",
+      "Artículo 288. Ponderación del voto."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "aludida": [
@@ -36789,6 +37263,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas sobre financiación del Patrimonio H"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
     ]
   ],
   "alza": [
@@ -36971,6 +37457,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas específicas relativas al tipo de in"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-4",
+      "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-39",
+      "Artículo 39. Subasta al alza y con proposición económic"
     ]
   ],
   "alzado": [
@@ -37645,6 +38149,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-15",
       "Artículo 15. Organización del Bachillerato en tres años"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación de los aspectos no clínicos."
     ]
   ],
   "alzara": [
@@ -38209,6 +38731,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-71",
       "Artículo 71. Contenido mínimo de los contratos o, en el"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno, ejecutivos y consultiv"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirecciones generales."
     ]
   ],
   "alquileres": [
@@ -38277,6 +38823,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Política Interior."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-16",
+      "Artículo 16. Director Gerente."
     ]
   ],
   "alcanzasen": [
@@ -38525,6 +39083,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Estadística oficial."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-75",
+      "Artículo 75. Plataforma de Contratación del Sector Públ"
     ]
   ],
   "alojarse": [
@@ -38739,6 +39303,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
     ]
   ],
   "alemania": [
@@ -38789,6 +39365,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
     ]
   ],
   "aluminio": [
@@ -39153,6 +39753,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "articulo-sesenta-y-uno",
       "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title7",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve"
     ]
   ],
   "alojamiento": [
@@ -39821,6 +40445,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-167",
+      "Artículo 167. Desplazamientos del personal docente e in"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "albanileria": [
@@ -40127,6 +40763,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-40",
       "Artículo 40. Devengo y pago."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-10",
+      "Artículo 10. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "alcohol": [
@@ -43083,6 +43731,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-49",
       "Artículo 49. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "alimento": [
@@ -44751,6 +45405,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "articulo-treinta-y-seis",
       "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-59",
+      "Artículo 59. Destinos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-61",
+      "Artículo 61. Reconocimiento del derecho."
     ]
   ],
   "alegue": [
@@ -45239,6 +45905,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-59",
+      "Artículo 59. Inscripción a petición de tercero interesa"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-138",
+      "Artículo 138. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-149",
+      "Artículo 149. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-194",
+      "Artículo 194."
     ]
   ],
   "alegando": [
@@ -45427,6 +46117,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title13",
       "art-144",
       "Artículo 144. Oposiciones a la solicitud."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
     ]
   ],
   "alcanzando": [
@@ -46077,6 +46773,138 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-agencia-de-info",
+      "Artículo único. Aprobación del Estatuto de la Agencia d"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno, ejecutivos y consultiv"
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Presidencia."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-5",
+      "Artículo 5. El Director."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura básica."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de personal."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-9",
+      "Artículo 9. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la dirección ejecutiva."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité Científico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-30",
+      "Artículo 30. Comité interno de coordinación y Unidad de"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title9",
+      "art-35",
+      "Artículo 35. Confidencialidad de la información."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado de los zumos de frutas concentra"
     ]
   ],
   "alguien": [
@@ -46405,6 +47233,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "alterados": [
@@ -46611,6 +47445,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "aldea": [
@@ -47023,6 +47863,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-107",
       "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "alcantarillado": [
@@ -47259,6 +48105,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-60",
       "Articulo 60. Entregas a cuenta y liquidaciones definiti"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-114",
+      "Artículo 114. Participación de los Ayuntamientos en los"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-117",
+      "Artículo 117. Entregas a cuenta y liquidaciones definit"
     ]
   ],
   "alzar": [
@@ -47309,6 +48167,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title20",
       "art-577",
       "Artículo 577."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-31",
+      "Artículo 31. Suspensión de cuentas de juego por autopro"
     ]
   ],
   "aljaferia": [
@@ -47633,6 +48497,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-40",
       "Artículo 40. Supuestos específicos de exención de la si"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-9",
+      "Artículo 9. Beneficiarios de la financiación."
     ]
   ],
   "alquilen": [
@@ -48277,6 +49147,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-37",
       "Artículo 37. Principio general de independencia."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la dirección ejecutiva."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title6",
+      "art-29",
+      "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8-ter",
+      "Artículo 8 ter. Dirección General de Protección Civil y"
     ]
   ],
   "almacenadas": [
@@ -48623,6 +49523,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de actuación y operaciones financiab"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
     ]
   ],
   "almacenada": [
@@ -48817,6 +49723,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-357",
       "Artículo 357. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title4",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "alianzas": [
@@ -49077,6 +50001,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-31",
+      "Artículo 31. Estrategia de internacionalización."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-32",
+      "Artículo 32. Alianzas interuniversitarias."
     ]
   ],
   "alveo": [
@@ -49699,6 +50635,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta",
+      "Artículo treinta."
     ]
   ],
   "aludidas": [
@@ -49821,6 +50763,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-decimoquinto",
       "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco-quinquies",
+      "Artículo setenta y cinco quinquies"
     ]
   ],
   "alzadas": [
@@ -50033,6 +50987,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "albergues": [
@@ -51369,6 +52329,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-152",
       "Artículo 152."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "allanase": [
@@ -51743,6 +52709,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-40",
       "Artículo 40. Recursos órbita-espectro: Concepto y natur"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitudes presentadas en puestos fronter"
     ]
   ],
   "alimentarias": [
@@ -51955,6 +52933,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-7",
+      "Artículo 7. Funciones de la persona titular de la presi"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la dirección ejecutiva."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title6",
+      "art-29",
+      "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento general de actuación en situ"
     ]
   ],
   "alineacion": [
@@ -52023,6 +53043,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-120",
       "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-4",
+      "Artículo 4. Consejo de Gobernanza."
     ]
   ],
   "aledanos": [
@@ -53303,6 +54329,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
     ]
   ],
   "alternando": [
@@ -53893,6 +54925,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-152",
       "Artículo 152. Requisitos de difusión y tratamiento de l"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "alquilarlos": [
@@ -54935,6 +55973,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
     ]
   ],
   "aluden": [
@@ -55403,6 +56447,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-65",
       "Artículo 65. Garantía financiera."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno"
     ]
   ],
   "alfabeticamente": [
@@ -55739,6 +56789,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
     ]
   ],
   "alrededores": [
@@ -56189,6 +57245,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta",
+      "Artículo treinta."
     ]
   ],
   "albergan": [
@@ -56981,6 +58043,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-89",
       "Artículo 89. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "almidon": [
@@ -57105,6 +58185,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. El número de identificación fiscal de las "
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-27",
+      "Artículo 27. Competencias del Ministerio de Industria, "
     ]
   ],
   "alferez": [
@@ -57191,6 +58277,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-128",
       "Artículo 128. Empleos de los reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-62",
+      "Artículo 62. Cuantía y naturaleza."
     ]
   ],
   "alquilada": [
@@ -57643,6 +58735,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-39",
       "Artículo 39. Privación de subvenciones."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-28",
+      "Artículo 28. La Subdirección General de Promoción y Aut"
     ]
   ],
   "alternan": [
@@ -57671,6 +58769,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-371",
       "Artículo 371. Remisión al Ministerio de Economía y Haci"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alojaran": [
@@ -57685,6 +58789,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21. Registros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-75",
+      "Artículo 75. Plataforma de Contratación del Sector Públ"
     ]
   ],
   "alterase": [
@@ -57963,6 +59073,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "almazaras": [
@@ -59189,6 +60305,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-78",
       "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title8",
+      "art-129",
+      "Artículo 129. Minas de Almadén y Arrayanes."
     ]
   ],
   "almacenaren": [
@@ -59211,6 +60333,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de la investigación empírica apl"
     ]
   ],
   "altruistas": [
@@ -59265,6 +60393,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimientos de consulta y de notificació"
     ]
   ],
   "alelicas": [
@@ -59383,6 +60517,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-30",
       "Artículo 30. Cuerpo General de la Armada."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-62",
+      "Artículo 62. Cuantía y naturaleza."
     ]
   ],
   "alquilacion": [
@@ -59893,6 +61033,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title14",
       "art-129-bis",
       "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alambrico": [
@@ -60177,6 +61323,70 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ]
+  ],
+  "almacenaron": [
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-29",
+      "Artículo 29. Otorgamiento del acceso."
+    ]
+  ],
+  "almacenables": [
+    [
+      "BOE-A-2004-14532",
+      "title3",
+      "art-5",
+      "Artículo 5. Determinación de la base imponible correspo"
+    ]
+  ],
+  "alinearan": [
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-43",
+      "Artículo 43. Soluciones técnicas y administrativas."
+    ]
+  ],
+  "alimentarius": [
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ]
+  ],
+  "alergologia": [
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité Científico. Composición."
+    ]
+  ],
+  "alijos": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ]
+  ],
+  "alegandose": [
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco-quater",
+      "Artículo setenta y cinco quater"
+    ]
+  ],
+  "alargando": [
+    [
+      "BOE-A-1979-23709",
+      "title6",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho"
     ]
   ]
 };

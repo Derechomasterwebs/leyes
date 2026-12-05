@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Instituciones Peniten"
     ]
   ],
   "smn": [
@@ -575,6 +581,14 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title7",
       "art-93",
       "Artículo 93. Patrón Profesional de Embarcaciones de Rec"
+    ]
+  ],
+  "smc": [
+    [
+      "BOE-A-2017-15855",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
     ]
   ]
 };

@@ -424,5 +424,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-4",
       "Artículo 4.º"
     ]
+  ],
+  "zangger": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
   ]
 };

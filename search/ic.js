@@ -257,6 +257,42 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-50",
+      "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones con medios propios de la Admini"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-22",
+      "Artículo 22. Gestión del Fondo."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-24",
+      "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de la deuda FIEM."
     ]
   ],
   "icom": [
@@ -679,6 +715,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-9",
       "Artículo 9. Sistemas interactivos de información."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
     ]
   ],
   "icjce": [
@@ -1049,6 +1091,20 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ]
+  ],
+  "icae": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-22",
+      "Artículo 22. Licencia Individual de Transferencia de Ma"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-23",
+      "Artículo 23. Licencia Global de Transferencia de Materi"
     ]
   ]
 };

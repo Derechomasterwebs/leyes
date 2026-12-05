@@ -201,6 +201,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones de la Dirección General."
     ]
   ],
   "ieai": [

@@ -85,6 +85,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-6",
       "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
     ]
   ],
   "odio": [
@@ -237,6 +255,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title6",
       "art-54",
       "Artículo 54. Campañas y apoyo a las organizaciones de v"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "odontologo": [

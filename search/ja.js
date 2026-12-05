@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title12",
       "articulo-noventa",
       "Artículo noventa."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación, reparaciones y gastos reperc"
     ]
   ],
   "jazz": [
@@ -1223,6 +1229,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2003-13473",
+      "title1",
+      "articulo-unico-aprobacion",
+      "Artículo único. Aprobación."
     ]
   ],
   "jar": [

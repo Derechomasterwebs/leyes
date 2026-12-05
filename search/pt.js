@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title3",
       "art-28",
       "Artículo 28. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-53",
+      "Artículo 53. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-88",
+      "Artículo 88. Tarifa del Impuesto sobre la Renta de las "
     ]
   ]
 };

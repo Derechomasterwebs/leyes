@@ -50,5 +50,21 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
+  ],
+  "wassenaar": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
+  ],
+  "walvis": [
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios periféricos del Instituto Social"
+    ]
   ]
 };

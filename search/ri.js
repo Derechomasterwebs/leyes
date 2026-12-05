@@ -2065,6 +2065,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-162",
       "Artículo 162. Inscripción de la reducción de capital de"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-22",
+      "Artículo 22. Gestión del Patrimonio de la Vivienda."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-15",
+      "Artículo 15. Método de cálculo de las cuantías de repar"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2001-1946",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía de gestión."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title4",
+      "art-8",
+      "Artículo 8. Régimen jurídico y composición del Consejo "
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "rinones": [
@@ -3169,6 +3205,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Comunicaciones de los organismos pagadores"
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
     ]
   ],
   "ritmo": [
@@ -3303,6 +3351,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de acceso a recursos específi"
     ]
   ],
   "rigen": [
@@ -4091,6 +4145,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-27",
       "Artículo 27. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades sujetas a este real decreto-ley e"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-24",
+      "Artículo 24. Contratos con empresas asociadas y con emp"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-34",
+      "Artículo 34. Publicidad del sistema de clasificación pr"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title13",
+      "art-217",
+      "Artículo 217. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title7",
+      "art-40",
+      "Artículo 40. Contratación."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de propiedad y publicidad de los e"
     ]
   ],
   "rige": [
@@ -4801,6 +4903,120 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-44",
+      "Artículo 44. Ejercicio de los derechos de acceso, recti"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title2",
+      "art-3",
+      "Artículo 3. Normativa aplicable."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title7",
+      "art-26",
+      "Artículo 26. Personal de la Agencia."
+    ],
+    [
+      "BOE-A-2007-18582",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title12",
+      "art-40",
+      "Artículo 40. Régimen de contratación de la AESAN OA."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-42",
+      "Artículo 42. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title6",
+      "art-28",
+      "Artículo 28. Principios generales."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-254",
+      "Artículo 254. Recursos económicos."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza, denominación y régimen jurídico"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title7",
+      "art-24",
+      "Artículo 24. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title9",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "rijan": [
@@ -5121,6 +5337,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-14",
       "Artículo 14. Fomento de la compra pública innovadora pa"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen económico-financiero y patrimonial"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-253",
+      "Artículo 253. Patrimonio."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-254",
+      "Artículo 254. Recursos económicos."
     ]
   ],
   "riego": [
@@ -5923,6 +6157,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-210",
       "Artículo 210. La Comisión Mixta de Asuntos Económicos y"
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-17",
+      "Artículo 17. Servicios Provinciales y Servicios de Ceut"
     ]
   ],
   "rija": [
@@ -6141,6 +6381,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-52",
+      "Artículo 52. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-81",
+      "Artículo 81. Aplicación de los niveles de seguridad."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-47",
+      "Artículo 47. Enajenación de bienes muebles, armamento, "
     ]
   ],
   "rite": [
@@ -6501,6 +6765,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-18",
       "Artículo 18. Gestión de derechos de naturaleza pública "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-42",
+      "Artículo 42. Enajenación de viviendas ocupadas."
     ]
   ],
   "rigurosa": [
@@ -6569,6 +6839,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "articulo-cincuenta-y-siete",
       "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title6",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
     ]
   ],
   "riqueza": [
@@ -6853,6 +7135,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title4",
+      "art-17",
+      "Artículo 17. La División Cultural."
     ]
   ],
   "riadas": [
@@ -8059,6 +8347,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-29",
+      "Artículo 29. Oferta."
     ]
   ],
   "ritmos": [
@@ -8343,6 +8637,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-40",
       "Artículo 40. Devengo y pago."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title4",
+      "art-10",
+      "Artículo 10. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "rinda": [
@@ -8417,6 +8723,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-44",
       "Artículo 44. Publicidad del ejercicio profesional priva"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "rina": [
@@ -8859,6 +9171,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-118",
+      "Artículo 118. Participación de las Comunidades Autónoma"
     ]
   ],
   "rico": [
@@ -9559,6 +9877,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ]
+  ],
+  "ricina": [
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ]
 };

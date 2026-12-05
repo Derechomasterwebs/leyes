@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-37",
       "Art. 37."
     ]
+  ],
+  "lnstituto": [
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ]
   ]
 };

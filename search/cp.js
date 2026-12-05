@@ -79,6 +79,30 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title4",
       "art-67",
       "Artículo 67. Contenido de los pliegos de cláusulas admi"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del Libro primero del real decreto-l"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-3",
+      "Artículo 3. Nomenclatura."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-20",
+      "Artículo 20. Exclusiones específicas relativas a los co"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-65",
+      "Artículo 65. Contratos reservados."
     ]
   ],
   "cpc": [
@@ -185,6 +209,26 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Atención Humanitaria y"
+    ]
+  ],
+  "cpri": [
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-230",
+      "Artículo 230. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-231",
+      "Artículo 231. Dirección, composición y funcionamiento d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-232",
+      "Artículo 232. Servicio de Inspección."
     ]
   ]
 };

@@ -883,6 +883,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "onerosos": [
@@ -1607,6 +1625,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "articulo-septimo-modificacion-de-la-ley-hipotecaria-de-8-de-",
       "Artículo séptimo. Modificación de la Ley Hipotecaria, d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad legal."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title6",
+      "art-54",
+      "Artículo 54. Adquisición de bienes inmuebles o derechos"
     ]
   ],
   "onerosas": [
@@ -1807,6 +1849,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title6",
+      "art-55",
+      "Artículo 55. Adquisición de bienes muebles, armamento y"
     ]
   ],
   "onzas": [
@@ -2003,6 +2051,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "articulo-octavo-modificacion-de-la-ley-24-1988-de-28-de-juli",
       "Artículo octavo. Modificación de la Ley 24/1988, de 28 "
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title6",
+      "art-54",
+      "Artículo 54. Adquisición de bienes inmuebles o derechos"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title6",
+      "art-55",
+      "Artículo 55. Adquisición de bienes muebles, armamento y"
     ]
   ],
   "onomastica": [
@@ -2697,6 +2763,22 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "articulo-cincuenta-y-cuatro",
       "Artículo cincuenta y cuatro."
+    ]
+  ],
+  "onip": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ]
+  ],
+  "ongadh": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ]
 };

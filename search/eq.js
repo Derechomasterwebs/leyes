@@ -6075,6 +6075,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-172",
+      "Artículo 172. Principio general."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
     ]
   ],
   "equivaldran": [
@@ -7365,6 +7377,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-19",
       "Artículo 19. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "equivalentes": [
@@ -8419,6 +8437,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-45",
       "Artículo 45. En el Régimen Especial Agrario."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-16",
+      "Artículo 16. Preselección de operador."
     ]
   ],
   "equipajes": [
@@ -8697,6 +8721,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-26",
       "Artículo 26. Modificación del artículo 29 de la Ley 24/"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "equipamiento": [
@@ -9841,6 +9889,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-57",
       "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-256",
+      "Artículo 256. Presupuesto."
     ]
   ],
   "equilibrio": [
@@ -10879,6 +10933,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-36",
       "Artículo 36. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-61",
+      "Artículo 61. Limitaciones para el reconocimiento de com"
     ]
   ],
   "equitativo": [
@@ -11217,6 +11277,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
     ]
   ],
   "equiparada": [
@@ -11643,6 +11709,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-45",
       "Artículo 45. Admisión de estudiantes con estudios unive"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title8",
+      "art-62",
+      "Artículo 62. Cuantía y naturaleza."
     ]
   ],
   "equiparable": [
@@ -11759,6 +11831,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-67",
+      "Artículo 67. Nivel adecuado de protección acordado por "
     ]
   ],
   "equiparado": [
@@ -12305,6 +12383,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-26",
       "Artículo 26. Planes de resolución de grupos."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-5",
+      "Artículo 5. Modalidad de educación a distancia."
     ]
   ],
   "equiparara": [
@@ -12373,6 +12463,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-17",
       "Artículo 17. Familiares reagrupables."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-190",
+      "Artículo 190. Cancelación de la inscripción del registr"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "equiparados": [
@@ -12953,6 +13055,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Del transporte de personas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-130",
+      "Artículo 130. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-13",
+      "Artículo 13. Exigencia de inscripción y exenciones."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "equipan": [
@@ -13041,6 +13167,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "equipar": [
@@ -13369,6 +13501,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title21",
       "art-194",
       "Artículo 194. Funciones de mediación, arbitraje, determ"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones relativas a los sistemas de ac"
     ]
   ],
   "equivaldria": [
@@ -13841,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
     ]
   ],
   "equiparse": [

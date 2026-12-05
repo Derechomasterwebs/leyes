@@ -337,6 +337,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Complemento de destino."
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title7",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
     ]
   ],
   "aire": [
@@ -1963,6 +1969,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "articulo-treinta-y-uno-incremento-de-pensiones-de-seguridad-",
       "Artículo treinta y uno. Incremento de pensiones de Segu"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-52",
+      "Artículo 52. Objeto del contrato."
     ]
   ],
   "aislada": [
@@ -2481,6 +2493,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-89",
       "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-112",
+      "Artículo 112. Procedimiento y publicidad de las modific"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "aisladas": [
@@ -2771,6 +2807,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "aislando": [

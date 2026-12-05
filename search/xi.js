@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-165",
+      "Artículo 165. Requisitos y organización de los cursos d"
     ]
   ],
   "xiv": [

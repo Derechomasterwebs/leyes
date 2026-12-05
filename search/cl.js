@@ -175,6 +175,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-15",
       "Artículo 15. Estaciones que utilizan el dominio público"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-28",
+      "Artículo 28. Confidencialidad."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-31",
+      "Artículo 31. División de Innovación Tecnológica."
     ]
   ],
   "clasificacion": [
@@ -1769,6 +1781,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-40",
+      "Artículo 40. Convocatoria de licitación por medio de un"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios de selección cualitativa de cand"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2011-8282",
+      "title3",
+      "art-13",
+      "Artículo 13. Las direcciones provinciales."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "clasificarse": [
@@ -4557,6 +4599,54 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-49",
+      "Artículo 49. Reclasificaciones e integraciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-38",
+      "Artículo 38. Imparcialidad en la clasificación y relaci"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-57",
+      "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-69",
+      "Artículo 69. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-73",
+      "Artículo 73. Perfección y formalización de los contrato"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-4",
+      "Artículo 4. Ficheros o tratamientos excluidos."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "clasifican": [
@@ -5213,6 +5303,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-66",
       "Artículo 66. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-135",
+      "Artículo 135. Clases de mediadores de seguros."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-80",
+      "Artículo 80. Niveles de seguridad."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-196",
+      "Artículo 196."
     ]
   ],
   "clandestino": [
@@ -8667,6 +8781,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-264",
       "Artículo 264. Contenido de la hoja."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-110",
+      "Artículo 110. Modificaciones previstas en el pliego de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-153",
+      "Artículo 153. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Rentas exentas."
     ]
   ],
   "claridad": [
@@ -9311,6 +9455,78 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-296",
       "Artículo 296. Registro competente."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-69",
+      "Artículo 69. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-176",
+      "Artículo 176. Deber general de información previa sobre"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-180",
+      "Artículo 180. Información previa a facilitar a los clie"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-117",
+      "Artículo 117. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-225",
+      "Artículo 225. Normas de convivencia."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco"
     ]
   ],
   "clinica": [
@@ -10545,6 +10761,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title13",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios de selección cualitativa de cand"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-164",
+      "Artículo 164. Relación de puestos de trabajo del person"
     ]
   ],
   "clases": [
@@ -12007,6 +12241,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-308-septies",
       "Artículo 308 septies. Modificación registral de datos d"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title8",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
     ]
   ],
   "clandestinamente": [
@@ -13769,6 +14009,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "claramente": [
@@ -14841,6 +15087,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-29",
+      "Artículo 29. Otorgamiento del acceso."
     ]
   ],
   "clave": [
@@ -15443,6 +15701,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-385",
       "Artículo 385. Procedimiento de remisión."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de acceso a recursos específi"
     ]
   ],
   "clausulado": [
@@ -15523,6 +15793,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-36",
       "Artículo 36. Reglas específicas para la provisión de ex"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title7",
+      "art-114",
+      "Artículo 114. Supuestos de invalidez."
     ]
   ],
   "claras": [
@@ -15651,6 +15927,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title20",
       "art-164",
       "Artículo 164. Tarifas generales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-176",
+      "Artículo 176. Deber general de información previa sobre"
     ]
   ],
   "clasificaciones": [
@@ -15929,6 +16211,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitudes de alta y baja."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-33",
+      "Artículo 33. Sistema de clasificación propio."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-35",
+      "Artículo 35. Acuerdos de clasificación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title2",
+      "art-39",
+      "Artículo 39. Anulación de clasificaciones."
     ]
   ],
   "clemencia": [
@@ -16281,6 +16581,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-55",
       "Artículo 55. Integración en las escalas de técnicos esp"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "clasificado": [
@@ -16697,6 +17003,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-15",
       "Artículo 15. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "clasificadoras": [
@@ -17111,6 +17423,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-100",
+      "Artículo 100. Número de participantes."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title8",
+      "art-73",
+      "Artículo 73. Contenido."
     ]
   ],
   "claro": [
@@ -17443,6 +17767,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-17",
+      "Artículo 17. Presentación de resultados en los juegos."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-7",
+      "Artículo 7. Contribuciones a organismos internacionales"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-9",
+      "Artículo 9. Beneficiarios de la financiación."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-12",
+      "Artículo 12. Empresas adjudicatarias y estrategia de in"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-22",
+      "Artículo 22. Funciones de la Comisión de Control."
     ]
   ],
   "clinicos": [
@@ -17895,6 +18249,72 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "articulo-noventa",
       "Artículo noventa."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-9",
+      "Artículo 9. Aspectos específicos de la evaluación clíni"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-10",
+      "Artículo 10. Aspectos específicos de la evaluación clín"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación de los aspectos no clínicos."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de información, uso de datos y da"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Detección de tecnologías emergentes."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de las entidades desarrollado"
+    ],
+    [
+      "BOE-A-1967-5592",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "climatizacion": [
@@ -18379,6 +18799,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "articulo-noventa",
       "Artículo noventa."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-10",
+      "Artículo 10. Información y asistencia sobre juego segur"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-8",
+      "Artículo 8. Aspectos generales de la evaluación clínica"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-14",
+      "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-17",
+      "Artículo 17. Actualización y revisión de las evaluacion"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title4",
+      "art-20",
+      "Artículo 20. Detección de tecnologías emergentes."
     ]
   ],
   "cliches": [
@@ -18815,6 +19277,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title2",
+      "art-5",
+      "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido de las evaluaciones."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-8",
+      "Artículo 8. Aspectos generales de la evaluación clínica"
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación de los aspectos no clínicos."
     ]
   ],
   "clientelares": [
@@ -19215,6 +19707,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-24",
       "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ejecución Penal y Rein"
+    ],
+    [
+      "BOE-A-2026-11584",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "clientela": [
@@ -20015,6 +20519,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-154",
       "Artículo 154. Requisitos relativos al órgano de adminis"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-10",
+      "Artículo 10. Información y asistencia sobre juego segur"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas dirigidas a la clientela privilegi"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title3",
+      "art-28",
+      "Artículo 28. Exclusión de los servicios de atención esp"
     ]
   ],
   "clasificatorio": [
@@ -20385,6 +20913,138 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "articulo-ochenta",
       "Artículo ochenta."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-61",
+      "Artículo 61. Creación, modificación y supresión."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-72",
+      "Artículo 72. Reglamento de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-85",
+      "Artículo 85. Órganos de la Universidad."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-86",
+      "Artículo 86. Órganos de los centros asociados de la UNE"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-91",
+      "Artículo 91. Definición y competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-92",
+      "Artículo 92. Composición y duración del mandato."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-93",
+      "Artículo 93. Funcionamiento."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-95",
+      "Artículo 95. Composición."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-119",
+      "Artículo 119. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-125",
+      "Artículo 125. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-152",
+      "Artículo 152. Claustro del centro."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-154",
+      "Artículo 154. Representación de direcciones de centros "
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title7",
+      "art-229",
+      "Artículo 229. Elección y funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title8",
+      "art-262",
+      "Artículo 262. Informe al Claustro Universitario."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-280",
+      "Artículo 280. Comisión Electoral Central."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-281",
+      "Artículo 281. Funciones de la Comisión Electoral Centra"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-282",
+      "Artículo 282. Elecciones de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-289",
+      "Artículo 289. Convocatoria extraordinaria de elecciones"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-290",
+      "Artículo 290. Iniciativa del procedimiento de reforma e"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-291",
+      "Artículo 291. Iniciativa del procedimiento de reforma e"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-292",
+      "Artículo 292. Tramitación de la iniciativa de reforma e"
     ]
   ],
   "clasico": [
@@ -20977,6 +21637,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title6",
+      "art-19",
+      "Artículo 19. Plazos para la solicitud de la suspensión "
     ]
   ],
   "clarificar": [
@@ -21407,6 +22073,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title5",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "cl2020m": [
@@ -21883,6 +22555,28 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "articulo-cincuenta-y-nueve",
       "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title9",
+      "art-282",
+      "Artículo 282. Elecciones de los órganos colegiados."
+    ]
+  ],
+  "claustral": [
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-92",
+      "Artículo 92. Composición y duración del mandato."
+    ]
+  ],
+  "claustrales": [
+    [
+      "BOE-A-2026-5715",
+      "title10",
+      "art-292",
+      "Artículo 292. Tramitación de la iniciativa de reforma e"
     ]
   ]
 };

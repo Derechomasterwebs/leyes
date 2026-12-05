@@ -589,6 +589,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-10",
+      "Artículo 10. Recursos económicos y patrimonio."
     ]
   ],
   "otorgado": [
@@ -4237,6 +4243,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-201",
       "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-34",
+      "Artículo 34. Disposiciones generales y trámites previos"
     ]
   ],
   "otorgados": [
@@ -5115,6 +5127,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuantía y destino de los mismos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-68",
+      "Artículo 68. Información de avales del Instituto Nacion"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-69",
+      "Artículo 69. información de avales a las Cortes General"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-107",
+      "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-128",
+      "Artículo 128. Definiciones."
     ]
   ],
   "otorgada": [
@@ -6163,6 +6199,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-13",
       "Artículo 13. Uso compartido del dominio público radioel"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-132",
+      "Artículo 132. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-27",
+      "Artículo 27. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "otorgue": [
@@ -7877,6 +7937,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-41",
       "Artículo 41. Procedimiento de inscripción de las entida"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-70",
+      "Artículo 70. Transferencias sujetas a autorización del "
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-9",
+      "Artículo 9. Beneficiarios de la financiación."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title4",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "otorgase": [
@@ -9017,6 +9107,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "articulo-veinte",
       "Artículo veinte."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-31",
+      "Artículo 31. Pérdida del derecho de uso."
     ]
   ],
   "otorgaron": [
@@ -9299,6 +9401,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. Residencia temporal y trabajo de mujer"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-22",
+      "Artículo 22. Propuesta y comunicación de candidaturas."
     ]
   ],
   "otorgantes": [
@@ -9529,6 +9637,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-137",
+      "Artículo 137. Iniciación del procedimiento."
     ]
   ],
   "otorgaran": [
@@ -10107,6 +10221,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-248",
       "Artículo 248. Activo sobrevenido."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-30",
+      "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "otorgarlos": [
@@ -10705,6 +10831,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-8",
       "Artículo 8. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-147",
+      "Artículo 147. Inscripción y registro interno de agentes"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-69",
+      "Artículo 69. Suspensión temporal de las transferencias."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-70",
+      "Artículo 70. Transferencias sujetas a autorización del "
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas dirigidas a la clientela privilegi"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
     ]
   ],
   "otorgable": [
@@ -10775,6 +10943,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-19",
       "Artículo 19. Declaración de la situación de servicios e"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Coordinación y Estudio"
     ]
   ],
   "otpce": [
@@ -11017,6 +11203,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento y plazos para la resolución."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title3",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "otorgaren": [
@@ -11099,6 +11303,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "articulo-sesenta-y-ocho",
       "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title8",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve"
     ]
   ],
   "otorgandose": [

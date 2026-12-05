@@ -131,6 +131,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title1",
       "art-11",
       "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-8",
+      "Artículo 8. De la Comisión Permanente de Selección."
     ]
   ]
 };

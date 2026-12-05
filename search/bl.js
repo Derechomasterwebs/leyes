@@ -385,6 +385,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-decimotercero",
       "Artículo decimotercero."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-176",
+      "Artículo 176. Deber general de información previa sobre"
     ]
   ],
   "blanqueo": [
@@ -1523,6 +1529,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-88",
       "Artículo 88. Superación de los límites en la cantidad d"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento de llamadas telefónicas."
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-63",
+      "Artículo 63. Registro público de numeración."
     ]
   ],
   "bloqueada": [
@@ -1877,6 +1895,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho de rectificación y cancelación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios relativos a la calidad de los da"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-31",
+      "Artículo 31. Derechos de rectificación y cancelación."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-27",
+      "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title3",
+      "art-28",
+      "Artículo 28. La Subdirección General de Promoción y Aut"
     ]
   ],
   "bloque": [
@@ -2835,6 +2883,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-17",
+      "Artículo 17. Revocación del consentimiento."
     ]
   ],
   "blending": [
@@ -3025,6 +3079,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-33",
       "Artículo 33. Encargado del tratamiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación de los datos por el encargado"
     ]
   ],
   "blockchain": [

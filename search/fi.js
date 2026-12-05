@@ -13235,6 +13235,114 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Integración de los inmigrantes."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-21",
+      "Artículo 21. Contratos y concurso de proyectos relacion"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-23",
+      "Artículo 23. Contratos en los ámbitos de la defensa y d"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-4",
+      "Artículo 4. Exportación de bienes y/o servicios."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-6",
+      "Artículo 6. Asistencias técnicas, consultorías y estudi"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones con medios propios de la Admini"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios aplicables a la selección y adj"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-12",
+      "Artículo 12. Empresas adjudicatarias y estrategia de in"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los adjudicatarios."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-22",
+      "Artículo 22. Gestión del Fondo."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-28",
+      "Artículo 28. Seguimiento y evaluación de los proyectos "
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title5",
+      "art-25",
+      "Artículo 25. Funciones del Director de la Agencia."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-34",
+      "Artículo 34. Movilidad de la comunidad universitaria."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-6",
+      "Artículo 6. Tecnologías objeto de la evaluación."
     ]
   ],
   "fijados": [
@@ -21681,6 +21789,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. De la financiación de los Créditos del Sect"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-3",
+      "Artículo 3. De la financiación de los créditos de los P"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-3",
+      "Artículo 3. Operaciones, proyectos y actuaciones financ"
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title7",
+      "art-41",
+      "Artículo 41. Financiación."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "financieros": [
@@ -29589,6 +29721,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "articulo-noventa-y-seis",
       "Artículo noventa y seis."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripciones técnicas."
     ]
   ],
   "financiaran": [
@@ -30047,6 +30185,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. De la financiación de los Créditos del Sect"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title1",
+      "art-3",
+      "Artículo 3. De la financiación de los créditos de los P"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-4",
+      "Artículo 4. Exportación de bienes y/o servicios."
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "fijaran": [
@@ -34077,6 +34233,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-385",
       "Artículo 385. Procedimiento de remisión."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios rectores de la gestión del Fondo"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones y actos administrativos."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos de la concesión del derecho de asi"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-28",
+      "Artículo 28. Formalización."
     ]
   ],
   "fileteado": [
@@ -34419,6 +34605,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-40",
+      "Artículo 40. Notificación de inclusión."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistemas de información, uso de datos y da"
     ]
   ],
   "fijan": [
@@ -34991,6 +35189,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-29",
       "Artículo 29. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-37",
+      "Artículo 37. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-40",
+      "Artículo 40. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "finales": [
@@ -36477,6 +36717,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-8",
+      "Artículo 8. Comprobación de los requisitos para la apli"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de la deuda FIEM."
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
+    ],
+    [
+      "BOE-A-2016-11997",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y competencias de la Comisión P"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2026-11587",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantías de participación de pacientes, c"
     ]
   ],
   "firmada": [
@@ -37531,6 +37807,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Empresas beneficiarias y obligaciones."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
     ]
   ],
   "firmeza": [
@@ -40003,6 +40285,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-99",
+      "Artículo 99. Control de acceso físico."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-124",
+      "Artículo 124. Obtención de información."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-215",
+      "Artículo 215. Derechos relativos a la formación académi"
     ]
   ],
   "filiales": [
@@ -42411,6 +42717,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "articulo-cincuenta-y-nueve",
       "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2021-9175",
+      "title5",
+      "art-45",
+      "Artículo 45. Contabilidad."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title8",
+      "art-32",
+      "Artículo 32. Contabilidad."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title8",
+      "art-46",
+      "Artículo 46. Régimen contable y de información económic"
     ]
   ],
   "finalizado": [
@@ -44047,6 +44377,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto de pensiones públicas."
+    ],
+    [
+      "BOE-A-2020-13969",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
+      "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-36",
+      "Artículo 36. Derecho de oposición a las decisiones basa"
+    ],
+    [
+      "BOE-A-2025-4320",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "firmantes": [
@@ -44307,6 +44661,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-23",
+      "Artículo 23. Contratos en los ámbitos de la defensa y d"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-29",
+      "Artículo 29. Licencia Global de Transferencia de Compon"
     ]
   ],
   "firmado": [
@@ -45769,6 +46141,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-catorce",
       "Artículo catorce."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-57",
+      "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title8",
+      "art-125",
+      "Artículo 125. Registros de Contratos."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title2",
+      "art-14",
+      "Artículo 14. Acreditación de la solvencia técnica, econ"
+    ],
+    [
+      "BOE-A-1982-9070",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title13",
+      "art-41",
+      "Artículo 41. Informes o consultas solicitados a experto"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-185",
+      "Artículo 185. Criterios de selección de los concursos p"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-186",
+      "Artículo 186. Selección de personal docente e investiga"
+    ],
+    [
+      "BOE-A-2013-10611",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado de los zumos de frutas concentra"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-28",
+      "Artículo 28. Solicitud."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title9",
+      "art-64",
+      "Artículo 64. Régimen general."
     ]
   ],
   "figure": [
@@ -49395,6 +49827,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "articulo-quince",
       "Artículo quince."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title6",
+      "art-21",
+      "Artículo 21. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-23",
+      "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-29",
+      "Artículo 29. Oferta."
     ]
   ],
   "finalice": [
@@ -50679,6 +51135,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-126",
+      "Artículo 126. Resultado de las actuaciones previas."
     ]
   ],
   "finiquito": [
@@ -51377,6 +51839,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-378",
       "Artículo 378. Cierre del Registro por falta de depósito"
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "finaliza": [
@@ -51547,6 +52027,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de uso de vivienda militar."
     ]
   ],
   "fijando": [
@@ -52125,6 +52611,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-21",
       "Artículo 21. Creación de empleo."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-1979-27761",
+      "title1",
+      "articulo-sexto-presidencia",
+      "Artículo sexto. Presidencia."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-1997-9874",
+      "title1",
+      "art-6-2",
+      "Artículo 6 [sic]. Presidencia."
+    ],
+    [
+      "BOE-A-2014-4580",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Presidencia."
+    ],
+    [
+      "BOE-A-2011-6872",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. De la Presidencia."
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-7",
+      "Artículo 7. Funciones de la persona titular de la presi"
     ]
   ],
   "firmen": [
@@ -52879,6 +53407,240 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-23",
       "Artículo 23. Libros."
+    ],
+    [
+      "BOE-A-2011-17836",
+      "title4",
+      "art-46",
+      "Artículo 46. Registros del sector del juego."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-4",
+      "Artículo 4. Ficheros o tratamientos excluidos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-27",
+      "Artículo 27. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-34",
+      "Artículo 34. Derecho de oposición."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos para la inclusión de los datos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-39",
+      "Artículo 39. Información previa a la inclusión."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-44",
+      "Artículo 44. Ejercicio de los derechos de acceso, recti"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-47",
+      "Artículo 47. Depuración de datos personales."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-48",
+      "Artículo 48. Ficheros de exclusión del envío de comunic"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-49",
+      "Artículo 49. Ficheros comunes de exclusión del envío de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-52",
+      "Artículo 52. Disposición o Acuerdo de creación, modific"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-53",
+      "Artículo 53. Forma de la disposición o acuerdo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-54",
+      "Artículo 54. Contenido de la disposición o acuerdo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-55",
+      "Artículo 55. Notificación de ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-57",
+      "Artículo 57. Ficheros en los que exista más de un respo"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-58",
+      "Artículo 58. Notificación de la modificación o supresió"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-59",
+      "Artículo 59. Modelos y soportes para la notificación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-60",
+      "Artículo 60. Inscripción de los ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-63",
+      "Artículo 63. Inscripción de oficio de ficheros de titul"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-64",
+      "Artículo 64. Colaboración con las autoridades de contro"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-79",
+      "Artículo 79. Alcance."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-80",
+      "Artículo 80. Niveles de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-81",
+      "Artículo 81. Aplicación de los niveles de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-87",
+      "Artículo 87. Ficheros temporales o copias de trabajo de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-88",
+      "Artículo 88. El documento de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-94",
+      "Artículo 94. Copias de respaldo y recuperación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-95",
+      "Artículo 95. Responsable de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-105",
+      "Artículo 105. Obligaciones comunes."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-110",
+      "Artículo 110. Auditoría."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-111",
+      "Artículo 111. Almacenamiento de la información."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-121",
+      "Artículo 121. Inmovilización de ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-124",
+      "Artículo 124. Obtención de información."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-125",
+      "Artículo 125. Actuaciones presenciales."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-131",
+      "Artículo 131. Especialidades en la notificación de fich"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-135",
+      "Artículo 135. Iniciación del procedimiento."
     ]
   ],
   "fichero": [
@@ -53391,6 +54153,396 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-333",
       "Artículo 333. Presentación de hojas encuadernadas."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-4",
+      "Artículo 4. Ficheros o tratamientos excluidos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios relativos a la calidad de los da"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-13",
+      "Artículo 13. Consentimiento para el tratamiento de dato"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-17",
+      "Artículo 17. Revocación del consentimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-19",
+      "Artículo 19. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-21",
+      "Artículo 21. Posibilidad de subcontratación de los serv"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title3",
+      "art-22",
+      "Artículo 22. Conservación de los datos por el encargado"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-23",
+      "Artículo 23. Carácter personalísimo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-24",
+      "Artículo 24. Condiciones generales para el ejercicio de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-27",
+      "Artículo 27. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-28",
+      "Artículo 28. Ejercicio del derecho de acceso."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-29",
+      "Artículo 29. Otorgamiento del acceso."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-30",
+      "Artículo 30. Denegación del acceso."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-32",
+      "Artículo 32. Ejercicio de los derechos de rectificación"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-33",
+      "Artículo 33. Denegación de los derechos de rectificació"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejercicio del derecho de oposición."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-36",
+      "Artículo 36. Derecho de oposición a las decisiones basa"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-38",
+      "Artículo 38. Requisitos para la inclusión de los datos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-40",
+      "Artículo 40. Notificación de inclusión."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-42",
+      "Artículo 42. Acceso a la información contenida en el fi"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-43",
+      "Artículo 43. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-44",
+      "Artículo 44. Ejercicio de los derechos de acceso, recti"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-49",
+      "Artículo 49. Ficheros comunes de exclusión del envío de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-50",
+      "Artículo 50. Derechos de acceso, rectificación y cancel"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho de oposición."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-52",
+      "Artículo 52. Disposición o Acuerdo de creación, modific"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-54",
+      "Artículo 54. Contenido de la disposición o acuerdo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-55",
+      "Artículo 55. Notificación de ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-56",
+      "Artículo 56. Tratamiento de datos en distintos soportes"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-57",
+      "Artículo 57. Ficheros en los que exista más de un respo"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-58",
+      "Artículo 58. Notificación de la modificación o supresió"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-59",
+      "Artículo 59. Modelos y soportes para la notificación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-60",
+      "Artículo 60. Inscripción de los ficheros."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-61",
+      "Artículo 61. Cancelación de la inscripción."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title6",
+      "art-63",
+      "Artículo 63. Inscripción de oficio de ficheros de titul"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title7",
+      "art-70",
+      "Artículo 70. Transferencias sujetas a autorización del "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-81",
+      "Artículo 81. Aplicación de los niveles de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-82",
+      "Artículo 82. Encargado del tratamiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-83",
+      "Artículo 83. Prestaciones de servicios sin acceso a dat"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-84",
+      "Artículo 84. Delegación de autorizaciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-86",
+      "Artículo 86. Régimen de trabajo fuera de los locales de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-87",
+      "Artículo 87. Ficheros temporales o copias de trabajo de"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-88",
+      "Artículo 88. El documento de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-89",
+      "Artículo 89. Funciones y obligaciones del personal."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-91",
+      "Artículo 91. Control de acceso."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-92",
+      "Artículo 92. Gestión de soportes y documentos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-93",
+      "Artículo 93. Identificación y autenticación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-94",
+      "Artículo 94. Copias de respaldo y recuperación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-95",
+      "Artículo 95. Responsable de seguridad."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-96",
+      "Artículo 96. Auditoría."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-98",
+      "Artículo 98. Identificación y autenticación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-100",
+      "Artículo 100. Registro de incidencias."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-101",
+      "Artículo 101. Gestión y distribución de soportes."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-103",
+      "Artículo 103. Registro de accesos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-105",
+      "Artículo 105. Obligaciones comunes."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-106",
+      "Artículo 106. Criterios de archivo."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-107",
+      "Artículo 107. Dispositivos de almacenamiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-111",
+      "Artículo 111. Almacenamiento de la información."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title9",
+      "art-114",
+      "Artículo 114. Traslado de documentación."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-116",
+      "Artículo 116. Publicidad de las resoluciones."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-117",
+      "Artículo 117. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title10",
+      "art-119",
+      "Artículo 119. Ejecución de la resolución."
     ]
   ],
   "fielmente": [
@@ -53561,6 +54713,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title1",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
     ]
   ],
   "financieramente": [
@@ -53883,6 +55041,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
       "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-57",
+      "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-61",
+      "Artículo 61. Normas aplicables a las comunicaciones."
     ]
   ],
   "fiscalizacion": [
@@ -54969,6 +56139,60 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-22",
       "Artículo 22. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-63",
+      "Artículo 63. Entidades o sistemas de previsión social d"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-3",
+      "Artículo 3. Operaciones, proyectos y actuaciones financ"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-6",
+      "Artículo 6. Asistencias técnicas, consultorías y estudi"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones con medios propios de la Admini"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-21",
+      "Artículo 21. Financiación no reembolsable."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-22",
+      "Artículo 22. Gestión del Fondo."
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-17477",
+      "title8",
+      "art-30",
+      "Artículo 30. Recursos económicos."
+    ],
+    [
+      "BOE-A-2014-13360",
+      "title7",
+      "art-41",
+      "Artículo 41. Financiación."
     ]
   ],
   "financie": [
@@ -55055,6 +56279,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-63",
+      "Artículo 63. Entidades o sistemas de previsión social d"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title2",
+      "art-4",
+      "Artículo 4. Consumidor en riesgo de exclusión social."
     ]
   ],
   "firmara": [
@@ -55357,6 +56593,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-75",
+      "Artículo 75. Centros institucionales."
     ]
   ],
   "fiscalizador": [
@@ -55653,6 +56895,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Tribunal Económico-Administrativo Central."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-106",
+      "Artículo 106. Obligaciones relativas a las disposicione"
     ]
   ],
   "figuras": [
@@ -56117,6 +57365,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-147",
+      "Artículo 147. Competencias."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-159",
+      "Artículo 159. Dirección del centro."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-168",
+      "Artículo 168. Comisiones de servicio en otros organismo"
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura orgánica del INVIED O.A."
     ]
   ],
   "fiscalia": [
@@ -57033,6 +58311,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuantía y destino de los mismos."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title5",
+      "art-71",
+      "Artículo 71. Sociedad Mixta de Segundo Aval."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho"
     ]
   ],
   "firman": [
@@ -57871,6 +59161,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title11",
       "articulo-ochenta",
       "Artículo ochenta."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de control."
     ]
   ],
   "finalizados": [
@@ -58047,6 +59343,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-52",
       "Artículo 52. Pérdida de beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-28",
+      "Artículo 28. Seguimiento y evaluación de los proyectos "
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité Científico."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-6",
+      "Artículo 6. Banco de datos."
+    ],
+    [
+      "BOE-A-1997-16372",
+      "title1",
+      "art-13",
+      "Artículo 13. Presidencia."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-41",
+      "Artículo 41. Procedimientos y calendarios de ventas"
     ]
   ],
   "fiabilidad": [
@@ -58697,6 +60023,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Ficheros de las Fuerzas y Cuerpos de Segur"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-57",
+      "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-36",
+      "Artículo 36. Derecho de oposición a las decisiones basa"
     ]
   ],
   "fijadas": [
@@ -60251,6 +61595,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-4",
+      "Artículo 4. Exportación de bienes y/o servicios."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-12",
+      "Artículo 12. Empresas adjudicatarias y estrategia de in"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-16",
+      "Artículo 16. Definición del valor de los bienes y servi"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-17",
+      "Artículo 17. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-19",
+      "Artículo 19. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios de valoración de las operaciones"
     ]
   ],
   "figurando": [
@@ -60391,6 +61777,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-182",
+      "Artículo 182. Modalidad de transmisión de información g"
     ]
   ],
   "fidelizacion": [
@@ -60455,6 +61847,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-199",
       "Artículo 199. Clases de contravalor en el aumento del c"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-66",
+      "Artículo 66. Criterios de adjudicación del contrato."
     ]
   ],
   "filpe": [
@@ -61549,6 +62947,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-30",
       "Artículo 30. Modificación de la Ley 230/1963, de 28 de "
+    ],
+    [
+      "BOE-A-2008-979",
+      "title4",
+      "art-23",
+      "Artículo 23. Carácter personalísimo."
     ]
   ],
   "fisicamente": [
@@ -62057,6 +63461,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Articulo 27. Concepto de Pensiones públicas."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratación directa de inversiones."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto de pensiones públicas."
+    ],
+    [
+      "BOE-A-1980-18458",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-23",
+      "Artículo 23. Apoyo, impulso y orientación de la investi"
     ]
   ],
   "figurase": [
@@ -62895,6 +64329,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-194",
+      "Artículo 194. Sanciones."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Rentas exentas."
     ]
   ],
   "figurasen": [
@@ -62945,6 +64391,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-64",
       "Artículo 64. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title7",
+      "art-121",
+      "Artículo 121. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-141",
+      "Artículo 141. Contrato de agencia de seguros."
     ]
   ],
   "figurado": [
@@ -63043,6 +64501,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
       "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-60",
+      "Artículo 60. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title6",
+      "art-111",
+      "Artículo 111. Modificaciones no previstas en el pliego "
     ]
   ],
   "fianza": [
@@ -63831,6 +65301,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title13",
+      "art-217",
+      "Artículo 217. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-36",
+      "Artículo 36. Disposiciones comunes a los concursos y la"
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title4",
+      "art-39",
+      "Artículo 39. Subasta al alza y con proposición económic"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
     ]
   ],
   "financiada": [
@@ -64145,6 +65639,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-9",
+      "Artículo 9. Aplicación del bono social."
     ]
   ],
   "finca": [
@@ -65073,6 +66573,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
     ]
   ],
   "filantropica": [
@@ -65899,6 +67411,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title4",
+      "art-14",
+      "Artículo 14. Rentas exentas."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
     ]
   ],
   "firmadas": [
@@ -66251,6 +67775,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-129",
       "Artículo 129. Normas sobre retención, transmisión y obl"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-53",
+      "Artículo 53. Normas sobre retención, transmisión y obli"
     ]
   ],
   "firmemente": [
@@ -67039,6 +68569,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-15",
+      "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2004-21841",
+      "title5",
+      "art-55",
+      "Artículo 55. Resolución."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-178",
+      "Artículo 178. Profesorado emérito."
     ]
   ],
   "filiacion": [
@@ -67863,6 +69423,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Apoyo a Víctimas del "
     ]
   ],
   "finalizare": [
@@ -68081,6 +69647,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-25",
       "Artículo 25. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-51",
+      "Artículo 51. Contratación de personal laboral con cargo"
     ]
   ],
   "financiaciones": [
@@ -68155,6 +69727,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-96",
       "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones financieras de la financiación"
     ]
   ],
   "fiscalice": [
@@ -68169,6 +69747,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-218",
       "Artículo 218. Informes sobre resolución de discrepancia"
+    ],
+    [
+      "BOE-A-2003-23103",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "fiscalizara": [
@@ -68889,6 +70473,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Financiación de las acciones formativas."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-3",
+      "Artículo 3. Operaciones, proyectos y actuaciones financ"
     ]
   ],
   "figueres": [
@@ -69313,6 +70903,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title4",
+      "art-36",
+      "Artículo 36. Centros y estructuras."
     ]
   ],
   "finalizando": [
@@ -69541,6 +71137,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title3",
+      "art-38",
+      "Artículo 38. Retribuciones del Voluntariado Especial de"
     ]
   ],
   "fiscalizados": [
@@ -69761,6 +71363,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "finas": [
@@ -71847,6 +73455,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-49",
       "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-979",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "financial": [
@@ -71959,6 +73573,174 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-13-bis",
       "Artículo 13 bis."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-del-fondo-para-la-i",
+      "Artículo único. Aprobación del Reglamento del Fondo par"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y Naturaleza del Fondo para la Inter"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios rectores de la gestión del Fondo"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-3",
+      "Artículo 3. Operaciones, proyectos y actuaciones financ"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-4",
+      "Artículo 4. Exportación de bienes y/o servicios."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-6",
+      "Artículo 6. Asistencias técnicas, consultorías y estudi"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-7",
+      "Artículo 7. Contribuciones a organismos internacionales"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones con medios propios de la Admini"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías de la financiación reembolsable "
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios aplicables a la selección y adj"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-12",
+      "Artículo 12. Empresas adjudicatarias y estrategia de in"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones de los adjudicatarios."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-14",
+      "Artículo 14. Modalidades de la financiación."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-15",
+      "Artículo 15. Definición del valor del contrato comercia"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-16",
+      "Artículo 16. Definición del valor de los bienes y servi"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-17",
+      "Artículo 17. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones financieras de la financiación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-19",
+      "Artículo 19. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones financieras de la financiación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-22",
+      "Artículo 22. Gestión del Fondo."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-23",
+      "Artículo 23. El Comité del Fondo para la Internacionali"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-24",
+      "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-25",
+      "Artículo 25. Funcionamiento del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-26",
+      "Artículo 26. Funciones del Comité del FIEM y aprobación"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-28",
+      "Artículo 28. Seguimiento y evaluación de los proyectos "
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-29",
+      "Artículo 29. Control parlamentario."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de la deuda FIEM."
     ]
   ],
   "fiex": [
@@ -72395,6 +74177,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Art. 15."
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-13",
+      "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2023-6735",
+      "title2",
+      "art-15",
+      "Artículo 15. Configuración previa de la sesión de juego"
     ]
   ],
   "film": [
@@ -72423,6 +74217,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Patrimonio cultural y patrimonio histórico"
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
     ]
   ],
   "filetes": [
@@ -72909,6 +74709,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-179",
       "Artículo 179. Duración de la sociedad."
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco"
+    ],
+    [
+      "BOE-A-1979-23709",
+      "title4",
+      "articulo-setenta-y-cinco-quinquies",
+      "Artículo setenta y cinco quinquies"
     ]
   ],
   "fibrosos": [
@@ -73243,6 +75061,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-92",
       "Artículo 92. Defensa del patrimonio de la emigración."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
     ]
   ],
   "fisicoquimico": [
@@ -73317,6 +75147,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Confidencialidad."
+    ],
+    [
+      "BOE-A-2017-15855",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen presupuestario, económico-financier"
     ]
   ],
   "fidedignas": [
@@ -73465,6 +75301,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Reintegro."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-14",
+      "Artículo 14. Modalidades de la financiación."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-17",
+      "Artículo 17. Características de los créditos, préstamos"
     ]
   ],
   "fieles": [
@@ -74057,6 +75905,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-37-bis",
       "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
     ]
   ],
   "fijaciones": [
@@ -74137,6 +75991,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title5",
+      "art-18",
+      "Artículo 18. Determinación de la base imponible."
     ]
   ],
   "financiaron": [
@@ -74153,6 +76013,38 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Datos especialmente protegidos."
+    ]
+  ],
+  "filatelicos": [
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-13",
+      "Artículo 13. Servicios postales."
+    ]
+  ],
+  "finalizarlo": [
+    [
+      "BOE-A-2011-1010",
+      "title5",
+      "art-21",
+      "Artículo 21. Financiación no reembolsable."
+    ]
+  ],
+  "fiaf": [
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
+    ]
+  ],
+  "filmografia": [
+    [
+      "BOE-A-1997-1450",
+      "title1",
+      "art-7",
+      "Artículo 7. Estructura orgánica."
     ]
   ]
 };

@@ -2767,6 +2767,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-173",
+      "Artículo 173. Personal docente e investigador laboral."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-174",
+      "Artículo 174. Profesorado ayudante doctor."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-183",
+      "Artículo 183. Comisiones de selección."
     ]
   ],
   "ayudar": [
@@ -2979,6 +2997,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General de Inclusión."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-129",
+      "Artículo 129. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title10",
+      "art-212",
+      "Artículo 212. Modificación del texto refundido de la Le"
     ]
   ],
   "ayuntamiento": [
@@ -4039,6 +4075,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "articulo-sesenta-y-tres",
       "Artículo sesenta y tres."
+    ],
+    [
+      "BOE-A-1977-12792",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title6",
+      "art-194",
+      "Artículo 194. Escalas."
     ]
   ],
   "ayudarse": [
@@ -4253,6 +4301,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-27",
       "Artículo 27"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación de la solicitud."
     ]
   ],
   "ayudantia": [

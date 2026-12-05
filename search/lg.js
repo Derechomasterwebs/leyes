@@ -182,5 +182,53 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "art-40",
       "Artículo 40. Elevación de la limitación a los pagos ant"
     ]
+  ],
+  "lg2": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
+  ],
+  "lg3": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
+  ],
+  "lg1": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
+  ],
+  "lg5": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
+  ],
+  "lg4": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
+  ],
+  "lg6": [
+    [
+      "BOE-A-2014-8926",
+      "title3",
+      "art-28",
+      "Artículo 28. Licencia General para Transferencias Intra"
+    ]
   ]
 };

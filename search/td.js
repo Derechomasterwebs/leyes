@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["td"] = {
       "title3",
       "art-14",
       "Artículo 14. Nombramiento y régimen de las personas tit"
+    ],
+    [
+      "BOE-A-2022-14059",
+      "title14",
+      "art-43",
+      "Artículo 43. Personal directivo."
     ]
   ]
 };

@@ -112,5 +112,19 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
+  ],
+  "ncc": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
+    ]
   ]
 };

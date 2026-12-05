@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-05T03:02:47.642232+00:00",
+  "generado": "2026-12-05T03:33:19.511269+00:00",
   "desde": "2026-11-05",
   "hasta": "2026-12-05",
-  "total": 91,
+  "total": 92,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -376,6 +376,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2015-11724/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2011-17836",
+      "titulo": "Real Decreto 1614/2011, de 14 de noviembre, por el que se desarrolla la Ley 13/2011, de 27 de mayo, de regulación del juego, en lo relativo a licencias, autorizaciones y registros del juego.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 68,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2011-17836/indice.js"
     },
     {
       "idBoe": "BOE-A-2009-8961",

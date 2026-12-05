@@ -3683,6 +3683,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-1990-24442",
+      "title6",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "ultimas": [
@@ -5063,6 +5069,36 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-313",
       "Artículo 313. Inscripción del Reglamento del Sindicato."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-87",
+      "Artículo 87. Asociación para la innovación."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-216",
+      "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title3",
+      "art-10",
+      "Artículo 10. Renovación del bono social."
+    ],
+    [
+      "BOE-A-2004-14532",
+      "title6",
+      "art-23",
+      "Artículo 23. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title5",
+      "art-133",
+      "Artículo 133. Definición, elección y mandato."
     ]
   ],
   "ultimaran": [
@@ -5071,6 +5107,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-176",
       "Artículo 176. Presentación, examen de las ofertas y adj"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title4",
+      "art-86",
+      "Artículo 86. Diálogo competitivo."
     ]
   ],
   "ulteriormente": [
@@ -5205,6 +5247,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-103",
       "Artículo 103. Cierre del acta notarial."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title5",
+      "art-101",
+      "Artículo 101. Ámbito de aplicación del concurso de proy"
     ]
   ],
   "ultimacion": [
@@ -5731,6 +5779,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title9",
+      "art-210",
+      "Artículo 210. Medidas de intervención."
     ]
   ],
   "ultraperiferica": [
@@ -6075,6 +6129,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
     ]
   ],
   "ultimara": [

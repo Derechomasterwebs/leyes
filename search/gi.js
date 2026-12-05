@@ -407,6 +407,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-4527",
+      "title10",
+      "art-51",
+      "Artículo 51. Liquidación provisional."
     ]
   ],
   "giros": [
@@ -457,6 +463,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-130",
       "Artículo 130. Modificación, suspensión o revocación de "
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-13",
+      "Artículo 13. Servicios postales."
     ]
   ],
   "gitana": [
@@ -571,6 +583,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-79",
       "Artículo 79. Afección de bienes."
+    ],
+    [
+      "BOE-A-1987-28404",
+      "title6",
+      "art-99",
+      "Artículo 99. Recurso de las Cámaras Oficiales de Comerc"
     ]
   ],
   "girara": [
@@ -1093,6 +1111,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-6",
       "Artículo 6. Alumnado de sistemas educativos extranjeros"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho de asilo."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title2",
+      "art-8",
+      "Artículo 8. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-20",
+      "Artículo 20. No admisión de solicitudes presentadas den"
+    ],
+    [
+      "BOE-A-2009-17242",
+      "title3",
+      "art-36",
+      "Artículo 36. Efectos de la concesión del derecho de asi"
     ]
   ],
   "ginecologicas": [
@@ -1395,6 +1437,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-24",
       "Artículo 24. Tasas por expedición de permisos de trabaj"
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-10",
+      "Artículo 10. Tránsitos."
     ]
   ],
   "gitanas": [

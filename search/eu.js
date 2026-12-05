@@ -5003,6 +5003,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title8",
       "articulo-setenta-y-tres-ampliacion-y-transferencias-de-credi",
       "Artículo setenta y tres. Ampliación y transferencias de"
+    ],
+    [
+      "BOE-A-2017-11505",
+      "title5",
+      "art-14-bis",
+      "Artículo 14 bis. Reglas y criterios para el reparto de "
     ]
   ],
   "europa": [
@@ -5425,6 +5431,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1010",
+      "title6",
+      "art-24",
+      "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-2",
+      "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-8926",
+      "title2",
+      "art-7",
+      "Artículo 7. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "euromediterranea": [
@@ -5469,6 +5499,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title7",
       "art-44",
       "Artículo 44. Estrategias para la calidad, el reconocimi"
+    ],
+    [
+      "BOE-A-2026-5715",
+      "title3",
+      "art-32",
+      "Artículo 32. Alianzas interuniversitarias."
     ]
   ],
   "eurorregiones": [
@@ -5689,6 +5725,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title8",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de la Policía."
     ]
   ],
   "eurotaxi": [
@@ -5971,6 +6019,20 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-308-2",
       "Artículo 308 sexties. Información sobre sucursales de s"
+    ]
+  ],
+  "eurosur": [
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-3793",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Relaciones Internacion"
     ]
   ]
 };
