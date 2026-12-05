@@ -12213,6 +12213,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "pleno": [
@@ -19431,6 +19437,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "plantee": [
@@ -20771,6 +20783,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-104",
       "Artículo 104. Voto de censura."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-28",
+      "Artículo 28. Carácter público de los fondos."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
+      "Artículo sexto. Modificación de la Ley Orgánica de Fina"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "planteamiento": [
@@ -21999,6 +22029,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-42",
       "Artículo 42. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "pluralidad": [
@@ -24511,6 +24547,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Del Secretario general."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-43",
+      "Artículo 43. Del Vicedecano."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-52",
+      "Artículo 52. Ejercicio profesional y colegiación."
     ]
   ],
   "plenaria": [
@@ -25415,6 +25463,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-23",
       "Artículo 23. Extinción del contrato por voluntad del ti"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-de-financia",
+      "Artículo primero. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "pluralismo": [
@@ -25735,6 +25789,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y principios."
     ]
   ],
   "plen": [
@@ -30151,6 +30211,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "platino": [
@@ -30883,6 +30979,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-15",
+      "Artículo 15. Exposición y donación de los trabajos de l"
     ]
   ],
   "plasma": [
@@ -31747,6 +31849,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Retirada del vehículo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-41",
+      "Artículo 41. Depósito de las Laureadas y Medallas Milit"
     ]
   ],
   "plastico": [
@@ -40037,6 +40157,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. Secretaría General del Pleno."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
     ]
   ],
   "plurianualidad": [
@@ -42299,6 +42425,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Uniforme profesional."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-64",
+      "Artículo 64. Impuesto sobre la cerveza."
     ]
   ],
   "plancha": [
@@ -42461,6 +42593,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
     ]
   ],
   "playa": [
@@ -43381,6 +43519,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "pluridisciplinar": [
@@ -43721,6 +43865,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Cuantía de los pluses."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-13",
+      "Artículo 13. Puesta en red."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas comarcales."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-28",
+      "Artículo 28. Carácter público de los fondos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
     ]
   ],
   "platanos": [
@@ -44471,6 +44681,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-2",
+      "Artículo 2. Resolución de conflictos."
     ]
   ],
   "plantadas": [
@@ -47443,6 +47659,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "plazamiento": [
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
+    ]
+  ],
+  "planetaria": [
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ]
 };

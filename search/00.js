@@ -248,5 +248,13 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "art-6",
       "Artículo 6. Concesión de suplementos de crédito en el p"
     ]
+  ],
+  "000mhz": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
+    ]
   ]
 };

@@ -12637,6 +12637,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "mientras": [
@@ -15393,6 +15399,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de distribución del Fondo de Comp"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de las variables de distribución"
     ]
   ],
   "migratoria": [
@@ -25045,6 +25063,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "mineros": [
@@ -27779,6 +27821,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-71",
       "Artículo 71. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-26",
+      "Artículo 26. Transferencias de fondos."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-76",
+      "Artículo 76. Otras subvenciones a las Entidades locales"
     ]
   ],
   "minusvalias": [
@@ -30421,6 +30475,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Armonización fiscal."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "minusvalia": [
@@ -31047,6 +31113,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "minorias": [
@@ -31699,6 +31777,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-49",
       "Artículo 49. Procedimiento de aprobación del Presupuest"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen Presupuestario de las Entidades cr"
     ]
   ],
   "milesimas": [
@@ -32219,6 +32303,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-78",
       "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-86",
+      "Artículo 86. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "mineralogia": [
@@ -39625,6 +39721,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "minoritarios": [
@@ -41895,6 +42009,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-47",
+      "Artículo 47. Insignias de la Medalla Militar."
     ]
   ],
   "mililitro": [
@@ -42075,6 +42237,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "minorar": [
@@ -42737,6 +42905,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-57",
       "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
     ]
   ],
   "miercoles": [
@@ -42965,6 +43139,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios Jurídicos delegados centrales."
     ]
   ],
   "miedo": [
@@ -43469,6 +43649,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-34",
       "Artículo 34. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-13",
+      "Artículo 13. Fecha de presentación de la solicitud."
     ]
   ],
   "minimicen": [
@@ -45195,6 +45387,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "mino": [
@@ -45599,6 +45797,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la concesión de microcréditos p"
     ]
   ],
   "midan": [
@@ -47719,6 +47923,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-51",
       "Artículo 51. Identificación de animales de compañía."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-9",
+      "Artículo 9. Identificación de los animales potencialmen"
     ]
   ],
   "mimos": [
@@ -48121,6 +48331,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "microbios": [

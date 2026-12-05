@@ -14755,6 +14755,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "validaciones": [
@@ -25865,6 +25871,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-62",
       "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos laborales."
     ]
   ],
   "valorando": [
@@ -27459,6 +27471,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-32",
       "Artículo 32. Sistema de selección."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-27",
+      "Artículo 27. Efectividad de servicios y méritos."
     ]
   ],
   "vasco": [
@@ -29223,6 +29241,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-14",
+      "Artículo 14. Movilidad."
     ]
   ],
   "valoren": [
@@ -31129,6 +31153,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-54",
       "Artículo 54. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión de actos en vía administrativa."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-28",
+      "Artículo 28. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-30",
+      "Artículo 30. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección provisional."
     ]
   ],
   "varien": [
@@ -33053,6 +33101,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "valorados": [
@@ -33769,6 +33823,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-60",
       "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-61",
+      "Artículo 61. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title6",
+      "art-12",
+      "Artículo 12. Justificación de la inversión en acuerdos "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
     ]
   ],
   "valorizacion": [
@@ -35113,6 +35185,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valencia": [
@@ -35835,6 +35913,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-88",
+      "Artículo 88. Fondos de Compensación Interterritorial."
     ]
   ],
   "valenciana": [
@@ -36575,6 +36659,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "valenciano": [
@@ -36993,6 +37083,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la determinación de la s"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-53",
+      "Artículo 53. Misión de la enfermería."
     ]
   ],
   "vaque": [
@@ -37605,6 +37701,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "vacacional": [
@@ -45145,6 +45247,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "varsovia": [
@@ -45489,6 +45597,72 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de primeros transformadores."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los primeros transformadore"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-8",
+      "Artículo 8. Información que deberán presentar los prime"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos y compromisos de transformación."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title4",
+      "art-17",
+      "Artículo 17. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicaciones y suministro de información"
     ]
   ],
   "valorador": [
@@ -46329,6 +46503,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de primeros transformadores."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de la ayuda."
     ]
   ],
   "vasija": [
@@ -47205,6 +47391,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicación de los originales."
     ]
   ],
   "varaderos": [
@@ -49443,6 +49635,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "varar": [
@@ -50083,6 +50281,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Financiación de los tipos de intervención e"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-10",
+      "Artículo 10. Control sanitario."
     ]
   ],
   "vasijas": [
@@ -50909,6 +51113,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "vaporice": [
@@ -51394,6 +51604,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
   "varetas": [
     [
       "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "vandeadvokaat": [
+    [
+      "BOE-A-2001-15216",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

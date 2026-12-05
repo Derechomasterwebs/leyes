@@ -10863,6 +10863,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-41",
       "Artículo 41. Solicitud de transformación de un registro"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-115",
+      "Artículo 115. Régimen jurídico de los actos y acuerdos "
     ]
   ],
   "ajustandose": [
@@ -14159,6 +14165,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-6",
       "Artículo 6. Pago en período voluntario."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la condición de residente."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
     ]
   ],
   "ajeno": [
@@ -14989,6 +15007,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-4",
       "Artículo 4. Designación de las comisiones de servicio."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-8",
+      "Artículo 8. Inadmisión de peticiones."
     ]
   ],
   "ajuar": [

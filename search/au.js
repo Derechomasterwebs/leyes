@@ -23089,6 +23089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción registral de las explotaciones "
     ]
   ],
   "automatico": [
@@ -27155,6 +27161,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-14",
       "Artículo 14. De la ordenación del ejercicio y la activi"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
     ]
   ],
   "autos": [
@@ -32251,6 +32263,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "audiovisual": [
@@ -36683,6 +36701,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-43",
       "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-18",
+      "Artículo 18. Permisos e interrupciones."
     ]
   ],
   "ausentarse": [
@@ -36979,6 +37009,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-18",
+      "Artículo 18. Permisos e interrupciones."
     ]
   ],
   "automatizados": [
@@ -37497,6 +37533,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-11",
+      "Artículo 11. Seguridad y confidencialidad."
     ]
   ],
   "automaticamente": [
@@ -38563,6 +38605,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la condición de residente."
     ]
   ],
   "audioconferencias": [
@@ -42843,6 +42891,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title7",
+      "art-57",
+      "Artículo 57. Servicios generales del Colegio."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-12",
+      "Artículo 12. De la dependencia, responsabilidad y deber"
     ]
   ],
   "autobuses": [
@@ -46549,6 +46609,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inspección y control."
     ]
   ],
   "aumentar": [
@@ -52023,6 +52089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title16",
       "art-266",
       "Artículo 266."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-8",
+      "Artículo 8. Autentificación de documentos."
     ]
   ],
   "autopistas": [
@@ -53963,6 +54035,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
     ]
   ],
   "audio": [
@@ -55741,6 +55819,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-63",
       "Artículo 63. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
     ]
   ],
   "autorizase": [
@@ -55815,6 +55899,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Protección de las personas que no tengan c"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title3",
+      "art-7",
+      "Artículo 7. Fondos a justificar."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title3",
+      "art-8",
+      "Artículo 8. Fondos del anticipo de caja fija."
     ]
   ],
   "autorizaran": [
@@ -56935,6 +57031,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-aprobacion-de-los-estatutos-generales-de-los-",
       "Artículo único. Aprobación de los Estatutos Generales d"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
     ]
   ],
   "ausentado": [
@@ -58289,6 +58391,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado de capacidad física."
     ]
   ],
   "aumentandose": [
@@ -59009,6 +59117,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Del Vicetesorero."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-45",
+      "Artículo 45. Del Vicesecretario."
     ]
   ],
   "autoadministre": [
@@ -60004,6 +60118,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2001-24964",
       "title2",
       "art-14",
       "Artículo 14. Autorización de los costes de personal de "
@@ -61207,6 +61327,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-45",
       "Artículo 45. Presupuesto."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title7",
+      "art-56",
+      "Artículo 56. Instituciones del Colegio."
     ]
   ],
   "automatizacion": [
@@ -62321,6 +62447,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-20",
+      "Artículo 20. Efectos de la resolución."
     ]
   ],
   "autocartera": [
@@ -62853,6 +62997,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Compatibilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "auna": [
@@ -63229,6 +63379,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "aumentarse": [
@@ -63715,6 +63871,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-17",
+      "Artículo 17. Visado diferido y convenios de visado."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "autorizarlas": [
@@ -65103,6 +65271,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-28",
       "Artículo 28. La Junta General."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
     ]
   ],
   "autoproductores": [
@@ -65733,6 +65913,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-1",
+      "Artículo 1. Contenido."
     ]
   ],
   "austria": [
@@ -65759,6 +65945,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autoctonas": [
@@ -66097,6 +66289,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aularios": [
@@ -67931,6 +68129,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-4",
+      "Artículo 4. Reconocimientos médicos periódicos."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "autosuficiente": [
@@ -68389,6 +68599,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-74",
       "Artículo 74. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-79",
+      "Artículo 79. Información a suministrar por las Corporac"
     ]
   ],
   "autoliquidado": [
@@ -68643,6 +68859,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Fianza."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "autoliquidando": [
@@ -70377,6 +70599,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Proceso productivo."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-36",
+      "Artículo 36. Programación de inversiones."
     ]
   ],
   "auricular": [
@@ -71317,6 +71545,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Presentaciones, comunicaciones y notificaci"
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-8",
+      "Artículo 8. Autentificación de documentos."
     ]
   ],
   "auditivos": [
@@ -74685,6 +74919,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "auxiliandose": [
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-53",
+      "Artículo 53. Misión de la enfermería."
+    ]
+  ],
+  "autentificados": [
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalidades de la inscripción."
     ]
   ]
 };

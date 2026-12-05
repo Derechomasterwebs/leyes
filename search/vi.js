@@ -27471,6 +27471,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción y adiestramiento."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-118",
+      "Artículo 118. Certificación de acuerdos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-144",
+      "Artículo 144. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-145",
+      "Artículo 145. Candidaturas."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-146",
+      "Artículo 146. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-10",
+      "Artículo 10. Cantidades nacionales garantizadas."
     ]
   ],
   "vinculos": [
@@ -33909,6 +33945,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura y relaciones de los planes de es"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
     ]
   ],
   "violacion": [
@@ -36135,6 +36177,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-127",
+      "Artículo 127. Convalidación."
     ]
   ],
   "videoconferencias": [
@@ -38007,6 +38055,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-19",
       "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-53",
+      "Artículo 53. Atribuciones de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-55",
+      "Artículo 55. Del Decano territorial."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-38",
+      "Artículo 38. El Presidente."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de los Procedimientos Contenciosos d"
     ]
   ],
   "vinculo": [
@@ -41407,6 +41503,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-41",
+      "Artículo 41. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-undecimo-bis-mantenimiento-de-bonificaciones",
+      "Artículo undécimo bis. Mantenimiento de bonificaciones."
     ]
   ],
   "videoconferencia": [
@@ -49841,6 +49961,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-29",
+      "Artículo 29. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-34",
+      "Artículo 34. Ventajas económicas."
     ]
   ],
   "vincula": [
@@ -52717,6 +52849,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-20",
       "Artículo 20. El Secretario."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-63",
+      "Artículo 63. Recaudación de los recursos económicos."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-64",
+      "Artículo 64. Presupuesto general del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title8",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "viniese": [
@@ -55373,6 +55547,72 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-28",
       "Artículo 28. Ocupación de cargos vacantes durante un ma"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-14",
+      "Artículo 14. Secretario general."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-30",
+      "Artículo 30. El Consejo de Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-34",
+      "Artículo 34. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-45",
+      "Artículo 45. Del Vicesecretario."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-25",
+      "Artículo 25. Órganos colegiados y órganos unipersonales"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición y funciones de la Comisión Eje"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-40",
+      "Artículo 40. El Secretario General y el Vicesecretario "
     ]
   ],
   "visado": [
@@ -56657,6 +56897,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-1",
       "Artículo 1. Ambito de aplicación."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento y registro de las agrupacion"
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro General de Agrupaciones de Product"
     ]
   ],
   "viaductos": [
@@ -59091,6 +59355,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
     ]
   ],
   "vino": [
@@ -61161,6 +61431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "videomagneticos": [
@@ -63413,6 +63689,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades del beneficiario."
     ]
   ],
   "viajado": [
@@ -64811,6 +65093,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-127",
+      "Artículo 127. Convalidación."
     ]
   ],
   "viva": [
@@ -65329,6 +65617,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-48",
       "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-49",
+      "Artículo 49. Información de la evolución de la Deuda de"
     ]
   ],
   "vinieren": [
@@ -69341,6 +69635,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-4",
+      "Artículo 4. Reconocimientos médicos periódicos."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "vicesecretaria": [
@@ -70855,6 +71161,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Protección de la maternidad durante la for"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "vieran": [
@@ -71261,6 +71573,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-13",
+      "Artículo 13. Vicerrectores."
     ]
   ],
   "vicerrectorias": [
@@ -71861,6 +72197,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-83",
       "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
     ]
   ],
   "videollamada": [
@@ -72083,6 +72431,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "vinagre": [
@@ -72381,6 +72741,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen de resarcimiento de los altos cargo"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-40",
+      "Artículo 40. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
     ]
   ],
   "viernes": [
@@ -73001,6 +73373,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-29",
+      "Artículo 29. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-34",
+      "Artículo 34. Ventajas económicas."
     ]
   ],
   "viuda": [
@@ -73213,6 +73597,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para la"
     ]
   ],
   "visibles": [
@@ -76923,6 +77313,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Tramitación de procedimiento penal por los "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-31",
+      "Artículo 31. Régimen de funcionamiento del Pleno."
     ]
   ],
   "violento": [
@@ -80707,6 +81103,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-53",
       "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "videollamadas": [
@@ -80911,6 +81313,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-49",
       "Artículo 49. Límites a la extensión de la nulidad o anu"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-124",
+      "Artículo 124. Transmisibilidad."
     ]
   ],
   "visitadores": [
@@ -81316,6 +81724,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2001-24964",
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
@@ -81781,6 +82195,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "visara": [
@@ -81831,6 +82251,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-52",
       "Artículo 52. Visado colegial"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-42",
+      "Artículo 42. Funciones del Decano-Presidente."
     ]
   ],
   "viso": [
@@ -81863,6 +82289,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-64",
+      "Artículo 64. Presupuesto general del Colegio."
     ]
   ],
   "vilanova": [
@@ -82143,6 +82575,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-66",
       "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-125",
+      "Artículo 125. Conversión de actos viciados."
     ]
   ],
   "viciado": [
@@ -83173,6 +83611,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos especiales para la concesión de"
     ]
   ],
   "violenta": [
@@ -83445,6 +83889,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-19",
       "Artículo 19. Importación de cisternas, vehículos baterí"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "vigon": [
@@ -84885,6 +85335,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la Real y Militar"
     ]
   ],
   "vistiendo": [
@@ -85637,6 +86093,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-60",
       "Artículo 60. Licencias."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-48",
+      "Artículo 48. Licencia."
     ]
   ],
   "videogramas": [
@@ -86127,6 +86589,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronato."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-13",
+      "Artículo 13. Vicerrectores."
     ]
   ],
   "vicedecanos": [
@@ -86485,6 +86959,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-30",
+      "Artículo 30. El Consejo de Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-34",
+      "Artículo 34. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-37",
+      "Artículo 37. Acuerdos de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-42",
+      "Artículo 42. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-43",
+      "Artículo 43. Del Vicedecano."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-51",
+      "Artículo 51. La Junta de Gobierno Territorial."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-55",
+      "Artículo 55. Del Decano territorial."
     ]
   ],
   "vigesimosexta": [
@@ -87453,6 +87975,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-28",
       "Artículo 28. Ocupación de cargos vacantes durante un ma"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-25",
+      "Artículo 25. Órganos colegiados y órganos unipersonales"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición y funciones de la Comisión Eje"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
     ]
   ],
   "vitral": [
@@ -87493,6 +88033,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
     ]
   ],
   "vio": [
@@ -88443,6 +88989,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "viv": [
@@ -88537,6 +89089,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "vicegerente": [
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-15",
+      "Artículo 15. Gerente."
     ]
   ]
 };

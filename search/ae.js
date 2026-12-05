@@ -15151,6 +15151,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "aede": [
@@ -16185,6 +16191,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de ingreso en el Colegio."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para la emisión y modificaci"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos relativos al otorgamiento o "
     ]
   ],
   "aeronautico": [
@@ -17051,6 +17075,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-8",
+      "Artículo 8. Directivas de aeronavegabilidad."
     ]
   ],
   "aeronavegabilidad": [
@@ -17665,6 +17701,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-2",
+      "Artículo 2. Reglas aplicables a las certificaciones, ap"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-8",
+      "Artículo 8. Directivas de aeronavegabilidad."
     ]
   ],
   "aeroclubes": [
@@ -19907,6 +19961,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "aeroes": [

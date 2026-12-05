@@ -7587,6 +7587,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-39",
       "Artículo 39. Otros deberes."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-8",
+      "Artículo 8. Inadmisión de peticiones."
     ]
   ],
   "ampliara": [
@@ -12237,6 +12243,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-73",
+      "Artículo 73. Funciones de la Comisión Permanente."
     ]
   ],
   "ampliando": [
@@ -12505,6 +12517,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "ampliables": [
@@ -13029,6 +13047,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title5",
+      "art-9",
+      "Artículo 9. Suspensión de la relación laboral."
     ]
   ],
   "ampare": [
@@ -13307,6 +13331,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
     ]
   ],
   "ampliaciones": [
@@ -14709,6 +14739,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-de-financia",
+      "Artículo segundo. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "amarillo": [
@@ -14987,6 +15023,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Código de señales ópticas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "ampara": [
@@ -17955,6 +17997,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-77",
       "Artículo 77. Tramitación."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-13",
+      "Artículo 13. Reconocimiento de derechos pasivos."
     ]
   ],
   "amortizar": [
@@ -19319,6 +19367,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-49",
+      "Artículo 49. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficiente de corrección monetaria."
     ]
   ],
   "ampliada": [
@@ -20759,6 +20831,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales."
     ]
   ],
   "amplia": [
@@ -21643,6 +21721,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-3",
+      "Artículo 3. La Junta Consultiva en materia de conflicto"
     ]
   ],
   "amplie": [
@@ -21849,6 +21933,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-37",
       "Artículo 37. Retirada, limitación y modificación de la "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-23",
+      "Artículo 23. Retirada, limitación y modificación de la "
     ]
   ],
   "amortizada": [
@@ -22331,6 +22421,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen Presupuestario de las Entidades cr"
     ]
   ],
   "amparado": [
@@ -23303,6 +23399,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/1994, de 1 de ju"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title3",
+      "articulo-duodecimo-exclusiones",
+      "Artículo duodécimo. Exclusiones."
     ]
   ],
   "ampliatorio": [
@@ -25815,6 +25917,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "amparada": [
@@ -26381,6 +26489,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Inscripción y registro de los operadores."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y definición."
+    ],
+    [
+      "BOE-A-2001-21877",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad de la información."
+    ],
+    [
+      "BOE-A-2001-21877",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la autorización."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "amortizadas": [
@@ -27189,6 +27321,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Expulsión de gases residuales por chimenea."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de los Colegios Profesionales de"
     ]
   ],
   "amplios": [
@@ -30205,6 +30343,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-13",
       "Artículo 13. Caracterización de las demandas de agua."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-26",
+      "Artículo 26. Facultades patrimoniales."
     ]
   ],
   "amistosas": [
@@ -32613,6 +32757,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones eléctricas."
     ]
   ],
   "ambientacion": [
@@ -33315,6 +33465,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Dedicación del militar."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "amoneste": [

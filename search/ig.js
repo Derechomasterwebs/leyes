@@ -3939,6 +3939,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Propuesta y autorización de asistentes reli"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "iguale": [
@@ -5361,6 +5367,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-29",
+      "Artículo 29. Notificaciones."
     ]
   ],
   "ignorarse": [

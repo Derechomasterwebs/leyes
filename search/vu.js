@@ -3797,6 +3797,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-8",
+      "Artículo 8. Control de las compañías aéreas o de sus ag"
     ]
   ],
   "vuelo": [
@@ -5315,6 +5333,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-26",
       "Artículo 26. Normas particulares sobre traslados al ext"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
     ]
   ],
   "vulnerabilidad": [
@@ -6551,6 +6575,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de los árbitros."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
     ]
   ],
   "vuelvan": [
@@ -8001,6 +8031,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-38",
+      "Artículo 38. Imposición de la condecoración de la Medal"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "vuestro": [

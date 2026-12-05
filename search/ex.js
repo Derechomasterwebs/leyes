@@ -11181,6 +11181,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-23-sexies",
       "Artículo 23 sexies. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "extranjeros": [
@@ -34473,6 +34479,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-58",
       "Artículo 58. Zona de navegación 3."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "extremo": [
@@ -38497,6 +38509,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Validez de la inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
     ]
   ],
   "excepcionales": [
@@ -55167,6 +55185,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones eléctricas."
     ]
   ],
   "externos": [
@@ -61309,6 +61333,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias exclusivas del Estado."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-48",
+      "Artículo 48. Licencia."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "exijan": [
@@ -65447,6 +65489,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
     ]
   ],
   "extender": [
@@ -66869,6 +66917,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-10",
+      "Artículo 10. Consulta del Boletín."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
     ]
   ],
   "explotaciones": [
@@ -88145,6 +88211,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-99",
       "Artículo 99. Modificación de la Ley 26/2003, de 17 de j"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-9",
+      "Artículo 9. Selección de proyectos."
     ]
   ],
   "extraordinarias": [
@@ -97415,6 +97487,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "excluida": [
@@ -99815,6 +99893,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-8",
+      "Artículo 8. Denominación."
     ]
   ],
   "experiencias": [
@@ -103685,6 +103769,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "existe": [
@@ -112573,6 +112663,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-tercero-extincion-del-contrato",
+      "Artículo tercero. Extinción del contrato."
     ]
   ],
   "extinciones": [
@@ -113505,6 +113601,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-tercero-extincion-del-contrato",
+      "Artículo tercero. Extinción del contrato."
     ]
   ],
   "expresando": [
@@ -115715,6 +115823,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-39",
       "Artículo 39. Renovación de la autorización."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-9",
+      "Artículo 9. El Secretario de la Academia."
     ]
   ],
   "expondra": [
@@ -116317,6 +116431,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
       "Artículo primero. Efectos del concurso sobre derechos f"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-14",
+      "Artículo 14. Contraposición de intereses."
     ]
   ],
   "expresar": [
@@ -118423,6 +118543,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejecutividad de acuerdos y actas."
     ]
   ],
   "extenderan": [
@@ -124937,6 +125063,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "exigiran": [
@@ -126443,6 +126581,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-20",
       "Artículo 20. Información exigida sobre las comunicacion"
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "excepcionado": [
@@ -129493,6 +129637,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-72",
       "Artículo 72. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-69",
+      "Artículo 69. Responsabilidad disciplinaria."
     ]
   ],
   "extinguiran": [
@@ -129963,6 +130113,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de los planes de estudios."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title1",
+      "art-2",
+      "Artículo 2. Adquisición del derecho."
     ]
   ],
   "extiendan": [
@@ -130403,6 +130559,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios Jurídicos delegados centrales."
     ]
   ],
   "examinarse": [
@@ -134789,6 +134951,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
     ]
   ],
   "exporten": [
@@ -136997,6 +137165,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-45",
       "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2001-21877",
+      "title1",
+      "art-6",
+      "Artículo 6. Confidencialidad de la información."
     ]
   ],
   "exencion": [
@@ -140937,6 +141111,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "expropiaciones": [
@@ -142317,6 +142497,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-7",
+      "Artículo 7. Evaluación sanitaria de riesgos por emision"
     ]
   ],
   "excelencia": [
@@ -146075,6 +146267,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución de la solicitud."
     ]
   ],
   "extingan": [
@@ -146437,6 +146635,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-octavo-exclusiones",
+      "Artículo octavo. Exclusiones."
     ]
   ],
   "expedidas": [
@@ -148017,6 +148227,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución de la solicitud."
     ]
   ],
   "extinguida": [
@@ -150861,6 +151077,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-51",
       "Artículo 51. Devolución de la fianza."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-51",
+      "Artículo 51. Causas de nulidad absoluta."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-54",
+      "Artículo 54. Caducidad."
     ]
   ],
   "excusa": [
@@ -151349,6 +151577,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "exonerado": [
@@ -151549,6 +151783,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-segundo-garantias-por-cambio-de-empresario",
+      "Artículo segundo. Garantías por cambio de empresario."
     ]
   ],
   "excluyendo": [
@@ -153679,6 +153919,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-24",
       "Artículo 24. Excepciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-131",
+      "Artículo 131. Procedimiento de la moción."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "extrafinancieros": [
@@ -154321,6 +154573,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Crédito."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-76",
+      "Artículo 76. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes Directores de Telecomunicaciones."
     ]
   ],
   "excluyentes": [
@@ -155485,6 +155749,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Información general."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "explicaran": [
@@ -155601,6 +155871,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title15",
       "art-529-7",
       "Artículo 529 novodecies. Aprobación de la política de r"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
     ]
   ],
   "expresos": [
@@ -155735,6 +156011,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-36",
       "Artículo 36. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "extremaran": [
@@ -157575,6 +157857,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-38",
+      "Artículo 38. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades del Presidente."
     ]
   ],
   "eximan": [
@@ -162765,6 +163059,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-22",
       "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-3",
+      "Artículo 3. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-80",
+      "Artículo 80. Clases de recursos económicos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-115",
+      "Artículo 115. Régimen jurídico de los actos y acuerdos "
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-143",
+      "Artículo 143. Normas electorales generales."
     ]
   ],
   "extendido": [
@@ -164809,6 +165127,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Grados de la Orden."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-37",
+      "Artículo 37. Limitaciones del derecho de marca."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-2",
+      "Artículo 2. Reglas aplicables a las certificaciones, ap"
     ]
   ],
   "excediera": [
@@ -165261,6 +165591,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "excusion": [
@@ -166011,6 +166353,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-37",
       "Artículo 37. Responsables."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronato."
     ]
   ],
   "examinen": [
@@ -167061,6 +167409,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "excluyan": [
@@ -167659,6 +168013,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "explotados": [
@@ -168653,6 +169013,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Vicepresidente."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
     ]
   ],
   "exento": [
@@ -170357,6 +170723,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para la"
     ]
   ],
   "excluyente": [
@@ -171165,6 +171537,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-3",
+      "Artículo 3. La Junta Consultiva en materia de conflicto"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-59",
+      "Artículo 59. Examen de la solicitud de nulidad y caduci"
     ]
   ],
   "extraidos": [
@@ -172051,6 +172435,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-69",
       "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "expidieron": [
@@ -172775,6 +173165,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-44",
       "Artículo 44. Personas obligadas a someterse a las prueb"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros de reconocimiento."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "exportador": [
@@ -176215,6 +176617,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "excluirse": [
@@ -176753,6 +177161,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Aceptación del traslado."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa de publicación."
     ]
   ],
   "explanacion": [
@@ -179685,6 +180099,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para la habilitación."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title5",
+      "art-11",
+      "Artículo 11. Realizados con fondos del anticipo de caja"
     ]
   ],
   "excedentarias": [
@@ -181791,6 +182211,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones eléctricas."
     ]
   ],
   "extradicion": [
@@ -182221,6 +182647,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title5",
+      "art-9",
+      "Artículo 9. Suspensión de la relación laboral."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-26",
+      "Artículo 26. Caudales ambientales."
     ]
   ],
   "explotadores": [
@@ -183621,6 +184059,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Cartel informativo."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes de los colegiados."
     ]
   ],
   "exhibira": [
@@ -184329,6 +184773,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-33",
       "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-68",
+      "Artículo 68. Expedientes disciplinarios."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "expedientada": [
@@ -184957,6 +185419,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-43",
       "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-130",
+      "Artículo 130. Actos no censurables «abinitio»."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-21",
+      "Artículo 21. Suspensión de la solicitud y examen de la "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-59",
+      "Artículo 59. Examen de la solicitud de nulidad y caduci"
     ]
   ],
   "excarcelacion": [
@@ -185019,6 +185505,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-33",
       "Artículo 33. La Oficina de Información y Asistencia a l"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title5",
+      "art-10",
+      "Artículo 10. Extinción de la relación laboral."
     ]
   ],
   "expropiarse": [
@@ -186827,6 +187319,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de archivos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-41",
+      "Artículo 41. Comisiones Sectoriales."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-70",
+      "Artículo 70. Comisiones de trabajo."
     ]
   ],
   "exequatur": [
@@ -187401,6 +187905,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-18",
+      "Artículo 18. Expulsión."
     ]
   ],
   "expectativa": [
@@ -188247,6 +188757,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-76",
+      "Artículo 76. Funciones del Secretario."
     ]
   ],
   "exceptuen": [
@@ -189319,6 +189835,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-70",
+      "Artículo 70. Comisiones de trabajo."
+    ],
+    [
+      "BOE-A-2001-21877",
+      "title1",
+      "art-9",
+      "Artículo 9. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-octavo-exclusiones",
+      "Artículo octavo. Exclusiones."
     ]
   ],
   "expira": [
@@ -190243,6 +190777,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "exigiendo": [
@@ -190871,6 +191411,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-88",
       "Artículo 88. Condiciones para el ejercicio de la activi"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "exigirlos": [
@@ -192805,6 +193351,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-11",
       "Artículo 11. Control parlamentario."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-82",
+      "Artículo 82. Examen preliminar de la solicitud internac"
     ]
   ],
   "examinadas": [
@@ -193239,6 +193791,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-23",
       "Artículo 23. Retribuciones adicionales por méritos doce"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inspección y control."
     ]
   ],
   "explicaciones": [
@@ -194667,6 +195225,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-14",
+      "Artículo 14. Secretario general."
     ]
   ],
   "extinguiendose": [
@@ -194717,6 +195281,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "expresan": [
@@ -195259,6 +195829,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
     ]
   ],
   "explosion": [
@@ -195681,6 +196257,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Documento de protección contra explosiones."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "exotermica": [
@@ -196083,6 +196665,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-43",
       "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "examinando": [
@@ -197043,6 +197631,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-69",
       "Artículo 69. Publicidad."
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-2",
+      "Artículo 2. Redenominación de los instrumentos jurídico"
     ]
   ],
   "exhaustivos": [
@@ -197431,6 +198025,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-11",
       "Artículo 11. Relación no exhaustiva de medios de coordi"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-8",
+      "Artículo 8. Control de las compañías aéreas o de sus ag"
     ]
   ],
   "exceden": [
@@ -202529,6 +203129,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "examinarlos": [
@@ -204187,6 +204793,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "exponiendose": [
@@ -204609,6 +205221,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "exhaustividad": [
@@ -205629,6 +206247,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "excesivas": [
@@ -206431,6 +207061,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "expresivo": [
@@ -206979,6 +207615,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "exhortar": [
@@ -207199,6 +207841,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-6",
       "Artículo 6. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de colegiación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-133",
+      "Artículo 133. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-134",
+      "Artículo 134. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-28",
+      "Artículo 28. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
     ]
   ],
   "expresandose": [
@@ -208145,6 +208817,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud de colegiación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "expresivas": [
@@ -208409,6 +209093,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas administrativas de reacción para g"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-23",
+      "Artículo 23. Trámites especiales en los supuestos extra"
     ]
   ],
   "excepcionalidad": [
@@ -219445,6 +220135,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
     ]
   ],
   "extractivos": [
@@ -220083,6 +220785,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "extraidas": [
@@ -220975,6 +221683,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
     ]
   ],
   "experimentara": [
@@ -221661,6 +222375,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal de la Seguridad"
     ]
   ],
   "extensa": [
@@ -221977,6 +222703,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-73",
       "Artículo 73. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas de gestión presupuestaria de determ"
     ]
   ],
   "extrapresupuestarios": [
@@ -222661,6 +223393,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "excreciones": [
@@ -225081,6 +225819,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-44",
       "Artículo 44. Procedimiento Sancionador."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-67",
+      "Artículo 67. Derechos de los colegiados expedientados."
     ]
   ],
   "eximirlas": [
@@ -225729,6 +226473,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-54",
       "Artículo 54. Estructura temporal pertinente de tipos de"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inspección y control."
     ]
   ],
   "extensamente": [
@@ -226587,6 +227343,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-57",
       "Artículo 57. Prescripción de infracciones y sanciones. "
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-18",
+      "Artículo 18. Expulsión."
     ]
   ],
   "expulsar": [
@@ -226861,6 +227623,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title11",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-121",
+      "Artículo 121. Nulidad de los actos de los órganos de ge"
     ]
   ],
   "exacerbar": [
@@ -227859,6 +228627,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "exaccionada": [
@@ -228013,6 +228787,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-63",
       "Artículo 63. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
     ]
   ],
   "extremandose": [
@@ -229351,6 +230131,22 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-29",
       "Artículo 29. Gestión e inspección del Impuesto."
+    ]
+  ],
+  "expliciten": [
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-25",
+      "Artículo 25. Responsable administrativo y financiero."
+    ]
+  ],
+  "exalto": [
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ]
 };

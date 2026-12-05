@@ -2989,6 +2989,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-37",
       "Artículo 37. Reglas específicas para la graduación de l"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-14",
+      "Artículo 14. Recursos y fin de la vía administrativa."
     ]
   ],
   "agrupar": [
@@ -11291,6 +11297,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-118",
       "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "agrario": [
@@ -15335,6 +15347,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title6",
+      "art-14",
+      "Artículo 14. Agilidad en la tramitación."
     ]
   ],
   "agrupen": [
@@ -15877,6 +15895,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-10",
+      "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
     ]
   ],
   "agoten": [
@@ -17335,6 +17365,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-32",
       "Artículo 32. Regulación del régimen jurídico de los act"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "agrupacion": [
@@ -19049,6 +19085,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-85",
       "Artículo 85. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-cuarto-ambito-de-aplicacion",
+      "Artículo cuarto. Ámbito de aplicación."
     ]
   ],
   "agota": [
@@ -20049,6 +20097,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-18",
       "Artículo 18. Normas de asignación de la referencia cata"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "agregada": [
@@ -21495,6 +21549,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-36",
       "Artículo 36. Impuesto sobre Actividades de Juego."
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes Directores de Telecomunicaciones."
     ]
   ],
   "agravamiento": [
@@ -22965,6 +23025,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza jurídica del Consejo General."
     ]
   ],
   "agenda": [
@@ -27519,6 +27585,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Animales de la especie canina potencialment"
     ]
   ],
   "agotaren": [
@@ -28101,6 +28173,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. El Centro Nacional de Inteligencia."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-151",
+      "Artículo 151. Clases de faltas."
     ]
   ],
   "agrupado": [
@@ -29347,6 +29425,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-25",
       "Artículo 25. Preparación de las propuestas de concesión"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-7",
+      "Artículo 7. Colegiación."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-44",
+      "Artículo 44. Medios de gestión corporativa."
     ]
   ],
   "agregaciones": [
@@ -30553,6 +30643,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-36",
+      "Artículo 36. Agotamiento del derecho de marca."
     ]
   ],
   "agrarios": [
@@ -32271,6 +32367,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "agotar": [
@@ -32639,6 +32747,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-15",
+      "Artículo 15. Rehabilitación."
     ]
   ],
   "agricultora": [
@@ -33543,6 +33657,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de primeros transformadores."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-8",
+      "Artículo 8. Información que deberán presentar los prime"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos y compromisos de transformación."
     ]
   ],
   "agroturismo": [
@@ -35777,6 +35921,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Lista de productos y servicios."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito personal y territorial."
     ]
   ],
   "age": [
@@ -35857,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "agresoras": [
@@ -36005,6 +36161,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-154",
+      "Artículo 154. Graduación de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "agonistas": [
@@ -36173,6 +36341,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-50",
       "Artículo 50. Incorporación, modificación y bajas de dat"
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación y contestación de peticiones a"
     ]
   ],
   "agropecuarias": [
@@ -36467,6 +36641,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "agotase": [
@@ -37293,6 +37473,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-89",
+      "Artículo 89. Clasificación y tasas aplicables."
     ]
   ],
   "aglutina": [
@@ -37991,6 +38183,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "aglutine": [
@@ -39083,6 +39281,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-46",
       "Artículo 46. Permisos y licencias de conducción ordinar"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "agrado": [
@@ -39307,6 +39511,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Otras prácticas agresivas."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Animales de la especie canina potencialment"
     ]
   ],
   "agency": [
@@ -40261,6 +40471,28 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "agradecida": [
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-38",
+      "Artículo 38. Imposición de la condecoración de la Medal"
+    ]
+  ],
+  "agramizas": [
+    [
+      "BOE-A-2001-15377",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicaciones y suministro de información"
     ]
   ]
 };

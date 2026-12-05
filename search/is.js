@@ -3607,6 +3607,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-82",
       "Artículo 82. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-90",
+      "Artículo 90. Cotización a las Mutualidades Generales de"
     ]
   ],
   "isciii": [
@@ -4453,6 +4459,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-7",
       "Artículo 7. Adquisición y mantenimiento de la condición"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "isosceles": [

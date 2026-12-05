@@ -8523,6 +8523,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "utilizan": [
@@ -12375,6 +12381,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-26",
       "Artículo 26. Dotación de vestuario."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-90",
+      "Artículo 90. Derechos conferidos por el registro."
     ]
   ],
   "utilizadas": [
@@ -17263,6 +17275,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Destino de los recursos del fondo."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizable": [
@@ -17421,6 +17439,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizaciones": [
@@ -18019,6 +18043,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
     ]
   ],
   "uterinos": [

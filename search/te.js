@@ -27037,6 +27037,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "terminacion": [
@@ -29913,6 +29925,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-36",
+      "Artículo 36. Programación de inversiones."
     ]
   ],
   "terrorismo": [
@@ -34995,6 +35013,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "tendones": [
@@ -42499,6 +42523,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Carga lectiva y carga global."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-24",
+      "Artículo 24. Curso selectivo."
     ]
   ],
   "tematicamente": [
@@ -57887,6 +57917,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "telefericos": [
@@ -58347,6 +58383,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
       "Artículo primero. Efectos del concurso sobre derechos f"
+    ],
+    [
+      "BOE-A-2002-8627",
+      "title1",
+      "articulo-unico-control-judicial-previo-del-centro-nacional-d",
+      "Artículo único. Control judicial previo del Centro Naci"
     ]
   ],
   "terminando": [
@@ -59275,6 +59317,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-1",
+      "Artículo 1. Contenido."
     ]
   ],
   "termales": [
@@ -60871,6 +60919,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title4",
+      "art-19",
+      "Artículo 19. Organización territorial del Colegio."
     ]
   ],
   "termina": [
@@ -64127,6 +64181,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-21877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tenerse": [
@@ -65543,6 +65615,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
     ]
   ],
   "telematicamente": [
@@ -66103,6 +66181,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-59",
       "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-61-ter",
+      "Artículo 61 ter. Anotaciones registrales y comunicacion"
     ]
   ],
   "tendencia": [
@@ -67701,6 +67791,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Ponencias de trabajo."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "tendrian": [
@@ -67835,6 +67931,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title4",
+      "art-17",
+      "Artículo 17. Sanciones."
     ]
   ],
   "terreno": [
@@ -72303,6 +72405,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Plazo para la liquidación de los planes de"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "tenedores": [
@@ -75061,6 +75175,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Forma y contenido del convenio arbitral."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-6",
+      "Artículo 6. Transbordos."
     ]
   ],
   "textiles": [
@@ -78173,6 +78299,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Ocupación de cargos vacantes durante un ma"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-30",
+      "Artículo 30. El Consejo de Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-34",
+      "Artículo 34. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-51",
+      "Artículo 51. La Junta de Gobierno Territorial."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-34",
+      "Artículo 34. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-36",
+      "Artículo 36. Comisión Permanente y su composición."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-38",
+      "Artículo 38. Facultades del Presidente."
     ]
   ],
   "terdecies": [
@@ -81195,6 +81369,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-28",
       "Artículo 28. El Consejo General y sus funciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-78",
+      "Artículo 78. Convocatoria y composición."
     ]
   ],
   "temarios": [
@@ -81693,6 +81873,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Reivindicación de la titularidad del diseñ"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-83",
+      "Artículo 83. Transformación de un registro internaciona"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title9",
+      "art-86",
+      "Artículo 86. Transformación de la marca de la Unión."
     ]
   ],
   "templo": [
@@ -83671,6 +83863,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-20",
       "Artículo 20. Agrupaciones de interés económico y unione"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "testamentaria": [
@@ -84527,6 +84725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "terna": [
@@ -84673,6 +84877,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. El Consejo Científico."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
     ]
   ],
   "teniente": [
@@ -85467,6 +85677,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -85755,6 +85971,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "teletrabajo": [
@@ -86353,6 +86587,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Personas y entidades vinculadas a grupos u "
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
     ]
   ],
   "teatral": [
@@ -88125,6 +88377,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "testificales": [
@@ -88767,6 +89025,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Locales de características especiales."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "tenedora": [
@@ -89125,6 +89389,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-56",
       "Artículo 56. Redes temáticas, parcelas de seguimiento y"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "tenian": [
@@ -94369,6 +94645,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-37",
       "Artículo 37. Régimen general de funcionamiento de los ó"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-96",
+      "Artículo 96. Convocatorias de urgencia."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-107",
+      "Artículo 107. Reuniones de urgencia."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
     ]
   ],
   "testifical": [
@@ -94833,6 +95127,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-30",
       "Artículo 30. Acción de cesación."
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "testimoniarlos": [
@@ -95959,6 +96259,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-29",
+      "Artículo 29. Notificaciones."
     ]
   ],
   "terciarios": [
@@ -97693,6 +97999,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuerpo Superior de Letrados de la Administ"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-23",
+      "Artículo 23. Fase de oposición."
     ]
   ],
   "teleformacion": [
@@ -97993,6 +98311,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Desarrollo Industrial"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
     ]
   ],
   "tejas": [
@@ -99995,6 +100319,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-29",
       "Artículo 29. Personal."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "tempranamente": [
@@ -100589,6 +100919,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-27",
+      "Artículo 27. El Pleno."
     ]
   ],
   "tecnologos": [
@@ -101807,6 +102143,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2002-8627",
+      "title1",
+      "articulo-unico-control-judicial-previo-del-centro-nacional-d",
+      "Artículo único. Control judicial previo del Centro Naci"
     ]
   ],
   "tejados": [
@@ -102683,6 +103025,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tenazas": [
@@ -104111,6 +104459,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "telemandos": [
@@ -104227,6 +104581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "temporanea": [
@@ -105113,6 +105473,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-41",
       "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
     ]
   ],
   "testamentos": [
@@ -106533,6 +106899,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "tensoactivas": [
@@ -107305,6 +107683,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "testifiquen": [
@@ -107885,6 +108269,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "termofragmentable": [
@@ -108003,6 +108399,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-cuarto-morosidad-de-las-administraciones-publicas",
       "Artículo cuarto. Morosidad de las Administraciones Públ"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-49",
+      "Artículo 49. Bienes inmuebles."
     ]
   ],
   "temperature": [

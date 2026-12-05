@@ -3287,6 +3287,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-24",
       "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "glicidilicos": [
@@ -3303,6 +3315,26 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ]
+  ],
+  "globillos": [
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ]
 };

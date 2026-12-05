@@ -4383,6 +4383,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-120",
       "Artículo 120. De la Mutualidad de los Procuradores."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Letrado-Jefe."
     ]
   ],
   "equivalencia": [
@@ -5665,6 +5671,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito subjetivo y principio de reciprocida"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas comarcales."
     ]
   ],
   "equidad": [
@@ -6617,6 +6629,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo de Consumidores y Usu"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-20-bis",
+      "Artículo 20 bis. Desempeño de cargos académicos en la U"
     ]
   ],
   "equivalgan": [
@@ -9939,6 +9957,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios para el devengo y cálculo de las"
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas generales."
     ]
   ],
   "equipamiento": [
@@ -11227,6 +11251,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas de atención educativa."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
     ]
   ],
   "equilibrio": [
@@ -12607,6 +12643,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para la"
     ]
   ],
   "equitativo": [
@@ -13143,6 +13191,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
     ]
   ],
   "equiparada": [
@@ -15285,6 +15339,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-124",
       "Artículo 124. Régimen transitorio de la transferencia d"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "equitativos": [
@@ -15541,6 +15601,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-26",
       "Artículo 26. Causas de la revocación y sus efectos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "equiparados": [
@@ -16421,6 +16487,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-88",
       "Artículo 88. Responsabilidad de la empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas generales."
     ]
   ],
   "equipan": [
@@ -18915,6 +18993,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
     ]
   ],
   "equitacion": [

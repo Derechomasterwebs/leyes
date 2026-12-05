@@ -11955,6 +11955,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-39",
       "Artículo 39. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-50",
+      "Artículo 50. La Asamblea de la Demarcación territorial."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-61",
+      "Artículo 61. Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "volviendo": [
@@ -12275,6 +12293,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-80",
       "Artículo 80. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-156",
+      "Artículo 156. Prescripción de faltas y sanciones."
     ]
   ],
   "votado": [
@@ -12913,6 +12937,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-8",
       "Artículo 8. Del acuerdo de fundación."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-15",
+      "Artículo 15. Responsabilidad de las asociaciones inscri"
     ]
   ],
   "vote": [
@@ -14053,6 +14083,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-47",
       "Artículo 47. Modificación de la Ley Orgánica 1/2002, de"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-32",
+      "Artículo 32. Asociaciones de utilidad pública."
     ]
   ],
   "vocalias": [
@@ -16017,6 +16053,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-64",
+      "Artículo 64. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-65",
+      "Artículo 65. Impuesto sobre productos intermedios."
     ]
   ],
   "volvera": [
@@ -17903,6 +17951,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-34",
       "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-29",
+      "Artículo 29. Funcionamiento de la Asamblea General."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "votarse": [
@@ -18051,6 +18111,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "votara": [
@@ -20175,6 +20241,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-64",
+      "Artículo 64. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-65",
+      "Artículo 65. Impuesto sobre productos intermedios."
     ]
   ],
   "vocalia": [
@@ -21173,6 +21251,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-24",
       "Artículo 24. Votación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "voluntades": [

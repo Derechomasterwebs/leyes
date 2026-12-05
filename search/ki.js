@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-26",
       "Artículo 26. Normas particulares sobre traslados al ext"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte."
     ]
   ],
   "kilogramos": [
@@ -1963,6 +1969,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "kilogramo": [
@@ -2325,6 +2337,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas generales."
     ]
   ],
   "kioto": [
@@ -2925,6 +2943,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de las variables de distribución"
     ]
   ],
   "kilotoneladas": [

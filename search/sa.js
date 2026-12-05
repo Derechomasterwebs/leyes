@@ -13429,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28",
       "Artículo 28. Escrutinio y proclamación del resultado."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los primeros transformadore"
     ]
   ],
   "salvaguardar": [
@@ -24333,6 +24339,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
     ]
   ],
   "sanitaria": [
@@ -29591,6 +29603,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-99",
+      "Artículo 99. Votaciones."
     ]
   ],
   "salario": [
@@ -30891,6 +30909,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-80",
+      "Artículo 80. Clases de recursos económicos."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "satisfaga": [
@@ -31763,6 +31793,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal de la Seguridad"
     ]
   ],
   "satisfechas": [
@@ -34567,6 +34603,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-17",
+      "Artículo 17. Tiempo de trabajo."
     ]
   ],
   "sancionadores": [
@@ -36017,6 +36059,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-22",
       "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-5",
+      "Artículo 5. Primas del reaseguro."
     ]
   ],
   "sancionarse": [
@@ -39969,6 +40023,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura y relaciones de los planes de es"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-8",
+      "Artículo 8. Adscripción al Patronato."
     ]
   ],
   "satisfactorio": [
@@ -41339,6 +41405,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
     ]
   ],
   "saldos": [
@@ -45207,6 +45279,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
     ]
   ],
   "sanatorios": [
@@ -45379,6 +45457,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-58",
       "Artículo 58. Firma al solo efecto de la representación."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "salgan": [
@@ -46931,6 +47021,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-29",
       "Artículo 29. Ejercicio de la función disciplinaria."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "satisfara": [
@@ -47209,6 +47305,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-81",
+      "Artículo 81. Presentación de la solicitud de registro i"
     ]
   ],
   "sano": [
@@ -47741,6 +47849,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "salvoconductos": [
@@ -49547,6 +49667,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-59",
       "Artículo 59. Competencia."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-55",
+      "Artículo 55. Del Decano territorial."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-66",
+      "Artículo 66. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "sabados": [
@@ -51201,6 +51339,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-21",
       "Artículo 21. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-40",
+      "Artículo 40. Posibilidad de ejercitar acciones civiles "
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-12",
+      "Artículo 12. Cláusula de salvaguardia."
     ]
   ],
   "salubridad": [
@@ -52131,6 +52287,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "saludable": [
@@ -53077,6 +53239,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Vocales."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "saludables": [
@@ -53367,6 +53535,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "sancionen": [
@@ -53489,6 +53663,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title11",
+      "art-76",
+      "Artículo 76. Disolución del Colegio."
     ]
   ],
   "sad": [
@@ -54451,6 +54631,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-16",
+      "Artículo 16. Estructura."
     ]
   ],
   "santidad": [
@@ -54597,6 +54795,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-96",
       "Artículo 96. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los colegiados."
     ]
   ],
   "salvamentos": [
@@ -55391,6 +55595,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "saben": [
@@ -56371,6 +56587,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de riesgos y control interno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-54",
+      "Artículo 54. Cuidados de enfermería."
     ]
   ],
   "salvaguarde": [
@@ -59261,6 +59483,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "salpreso": [
@@ -59327,6 +59555,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "sastreria": [
@@ -60179,6 +60431,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración de participación de los establ"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
     ]
   ],
   "salieran": [
@@ -60604,6 +60862,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
@@ -63611,6 +63875,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-54",
       "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sacrificarlos": [
@@ -63867,6 +64137,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones del Ministerio de Defensa en el"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-8",
+      "Artículo 8. Ventas parciales y transferencias."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-9",
+      "Artículo 9. Comercialización."
     ]
   ],
   "salvaguardaran": [
@@ -65479,6 +65791,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ]
+  ],
+  "satinados": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "sacro": [
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ]
 };

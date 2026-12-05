@@ -2723,6 +2723,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones aplicables a los residuos de d"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-6",
+      "Artículo 6. El Servicio de Intervención Rápida."
     ]
   ],
   "zootecnica": [
@@ -2971,6 +2989,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "zootecnico": [
@@ -3069,6 +3099,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Excepciones por tratamiento zootécnico."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
     ]
   ],
   "zootecnicos": [
@@ -3191,6 +3227,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-7",
+      "Artículo 7. Libro de registro de explotación apícola."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
     ]
   ],
   "zootecnicas": [
@@ -3397,6 +3445,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-12",
+      "Artículo 12. Inspección."
     ]
   ],
   "zorro": [
@@ -4301,6 +4355,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-26",
       "Artículo 26. Secciones: número y contenido."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "zoosanitaria": [
@@ -4399,6 +4459,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligaciones de los titulares de las explot"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-10",
+      "Artículo 10. Control sanitario."
     ]
   ],
   "zoonoticos": [

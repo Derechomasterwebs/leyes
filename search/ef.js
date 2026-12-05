@@ -12297,6 +12297,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-28",
       "Artículo 28. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-85",
+      "Artículo 85. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "efectuara": [
@@ -22777,6 +22783,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-8",
       "Artículo 8. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title9",
+      "art-23",
+      "Artículo 23. Relaciones jurídicas de Seguridad Social."
     ]
   ],
   "efectuarla": [
@@ -24909,6 +24921,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
     ]
   ],
   "efectuarlas": [
@@ -25569,6 +25587,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-75",
       "Artículo 75. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-80",
+      "Artículo 80. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "efluente": [
@@ -26127,6 +26151,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "efc": [
@@ -26407,6 +26437,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "efp": [
@@ -26627,6 +26663,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-27",
       "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "efemerides": [

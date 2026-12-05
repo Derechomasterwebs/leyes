@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-26",
+      "Artículo 26. Transferencias de fondos."
     ]
   ],
   "cceguci": [

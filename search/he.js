@@ -769,6 +769,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-43",
       "Artículo 43. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
     ]
   ],
   "hecha": [
@@ -5317,6 +5323,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-45",
+      "Artículo 45. Clases de recursos económicos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-80",
+      "Artículo 80. Clases de recursos económicos."
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-5",
+      "Artículo 5. Patrimonio y recursos económicos."
     ]
   ],
   "helipuertos": [
@@ -9543,6 +9567,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
     ]
   ],
   "herbicidas": [
@@ -10329,6 +10371,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
     ]
   ],
   "hepatitis": [
@@ -10917,6 +10965,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-66",
+      "Artículo 66. Impuesto sobre el Alcohol y Bebidas Deriva"
     ]
   ],
   "hectolitro": [
@@ -11051,6 +11105,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-64",
+      "Artículo 64. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-65",
+      "Artículo 65. Impuesto sobre productos intermedios."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-66",
+      "Artículo 66. Impuesto sobre el Alcohol y Bebidas Deriva"
     ]
   ],
   "heredero": [
@@ -14101,6 +14173,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
     ]
   ],
   "helicopteros": [
@@ -14407,6 +14485,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Concesión extraordinaria de la medalla de c"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "heladas": [
@@ -14795,6 +14885,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "henares": [
@@ -15865,6 +15973,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-21",
       "Artículo 21. Tradición militar en los Ejércitos."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "hermeticidad": [
@@ -15989,6 +16109,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-2",
+      "Artículo 2. Reglas aplicables a las certificaciones, ap"
     ]
   ],
   "hemoderivados": [
@@ -16541,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligación de solicitar la clasificación de"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-14",
+      "Artículo 14. Previsión de transferencias de pequeña cua"
     ]
   ],
   "herbaceo": [
@@ -17157,6 +17295,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "herrumbres": [
@@ -17407,6 +17551,66 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-7",
       "Artículo 7. Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la Real y Militar"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
     ]
   ],
   "hemofilico": [
@@ -17429,6 +17633,38 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ]
+  ],
+  "heroicos": [
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ]
+  ],
+  "heroicamente": [
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ]
+  ],
+  "hebras": [
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "hectometros": [
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-14",
+      "Artículo 14. Previsión de transferencias de pequeña cua"
     ]
   ]
 };

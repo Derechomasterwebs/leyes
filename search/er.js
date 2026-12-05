@@ -4739,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-120",
+      "Artículo 120. Anulabilidad de los actos y acuerdos."
     ]
   ],
   "erupcion": [
@@ -5643,6 +5649,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-26",
       "Artículo 26. Correcciones."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicación de los originales."
     ]
   ],
   "errp": [
@@ -5945,6 +5957,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ernest": [
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-20-bis",
+      "Artículo 20 bis. Desempeño de cargos académicos en la U"
     ]
   ]
 };

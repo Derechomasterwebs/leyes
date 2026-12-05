@@ -21409,6 +21409,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-66",
+      "Artículo 66. Impuesto sobre el Alcohol y Bebidas Deriva"
     ]
   ],
   "publicitarias": [
@@ -25251,6 +25257,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-segundo-garantias-por-cambio-de-empresario",
+      "Artículo segundo. Garantías por cambio de empresario."
     ]
   ],
   "publicado": [
@@ -27945,6 +27957,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-28",
       "Artículo 28. Escrutinio y proclamación del resultado."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "publicitaria": [
@@ -28735,6 +28759,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
     ]
   ],
   "puntual": [
@@ -29445,6 +29505,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-102",
       "Artículo 102. Quórum y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos laborales."
     ]
   ],
   "puestas": [
@@ -31825,6 +31891,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de los árbitros."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
     ]
   ],
   "publicarlos": [
@@ -35091,6 +35163,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
     ]
   ],
   "pubica": [
@@ -37601,6 +37697,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-45",
+      "Artículo 45. Prescripción de acciones."
     ]
   ],
   "publicandolos": [
@@ -39075,6 +39183,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "puros": [
@@ -41891,6 +42005,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-35",
       "Artículo 35. Permiso retribuido para funcionarios que a"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos laborales."
     ]
   ],
   "publiquen": [
@@ -42379,6 +42499,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-107",
       "Artículo 107. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de abogados inscritos, información"
     ]
   ],
   "pudo": [
@@ -43987,6 +44113,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Utilización."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "publiciten": [
@@ -44357,6 +44501,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro General."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de información."
     ]
   ],
   "puntualmente": [
@@ -45777,6 +45939,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "pusieren": [
@@ -46475,6 +46643,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-31",
       "Artículo 31. Índice de tecnicidad."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "puntuen": [

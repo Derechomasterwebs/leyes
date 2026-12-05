@@ -2373,6 +2373,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-19",
       "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "rubrica": [
@@ -2939,6 +2945,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2001-12617",
+      "title1",
+      "art-83",
+      "Artículo primero. Modificación del artículo 83 de la Le"
     ]
   ],
   "rurales": [
@@ -4793,6 +4805,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-39",
       "Artículo 39. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-61",
+      "Artículo 61. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "rusticos": [
@@ -7441,6 +7465,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-15",
       "Artículo 15. Transferencias de crédito del Instituto Na"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
     ]
   ],
   "ruidos": [
@@ -7673,6 +7703,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-59",
       "Artículo 59. Derechos adquiridos específicos de las mat"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rumanos": [

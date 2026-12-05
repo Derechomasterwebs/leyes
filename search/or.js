@@ -22255,6 +22255,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Equivalencia."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-15",
+      "Artículo 15. Exposición y donación de los trabajos de l"
     ]
   ],
   "orientara": [
@@ -23293,6 +23305,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Datos disponibles para consulta."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "orientada": [
@@ -23883,6 +23907,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-56",
+      "Artículo 56. Ordenación de la actividad profesional hac"
     ]
   ],
   "organolepticas": [
@@ -24481,6 +24511,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza jurídica del Consejo General."
     ]
   ],
   "ordenados": [
@@ -25059,6 +25095,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
     ]
   ],
   "orientadores": [
@@ -26583,6 +26631,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-16",
+      "Artículo 16. Estructura."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title9",
+      "art-158",
+      "Artículo 158. Competencias del Centro de Estudios del C"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
     ]
   ],
   "organizativas": [
@@ -28731,6 +28803,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-22",
+      "Artículo 22. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-11",
+      "Artículo 11. Organización y dirección del trabajo."
     ]
   ],
   "organizarse": [
@@ -29009,6 +29093,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición de la organización colegial de "
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-11",
+      "Artículo 11. Organización y dirección del trabajo."
     ]
   ],
   "organizan": [
@@ -34527,6 +34623,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsabilidad de los operadores de redes"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "organizados": [
@@ -36163,6 +36271,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
     ]
   ],
   "ordinariamente": [
@@ -36393,6 +36507,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-31",
       "Artículo 31. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "ordenarle": [
@@ -37865,6 +37985,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title4",
+      "art-19",
+      "Artículo 19. Organización territorial del Colegio."
     ]
   ],
   "organicas": [
@@ -38761,6 +38887,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión de actos en vía administrativa."
     ]
   ],
   "organicamente": [
@@ -43779,6 +43911,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-21",
       "Artículo 21. Del Secretario general."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "originarios": [
@@ -44611,6 +44749,60 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-47",
+      "Artículo 47. Insignias de la Medalla Militar."
     ]
   ],
   "originen": [
@@ -45961,6 +46153,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento para la colegiación."
     ]
   ],
   "oral": [
@@ -47435,6 +47633,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-20",
       "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo de las recompensas."
     ]
   ],
   "organizativo": [
@@ -48971,6 +49181,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "organizado": [
@@ -52183,6 +52405,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-51",
       "Artículo 51. Impresos normalizados."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
     ]
   ],
   "ordenandose": [
@@ -52791,6 +53019,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificación."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de inscripción."
     ]
   ],
   "ordenaran": [
@@ -53249,6 +53489,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para la habilitación."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title7",
+      "art-41",
+      "Artículo 41. Comunicaciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimientos y pruebas no periódicas."
     ]
   ],
   "ornamentacion": [
@@ -54081,6 +54333,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "originan": [
@@ -57679,6 +57937,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-16",
       "Artículo 16. Instalaciones interiores o receptoras."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "orfebreria": [
@@ -59443,6 +59719,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Características y plazos."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ordenaciones": [
@@ -61431,6 +61713,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-29",
       "Artículo 29. Autorización de asistencias por la partici"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-23",
+      "Artículo 23. Fase de oposición."
     ]
   ],
   "originaron": [
@@ -61613,6 +61901,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-11",
       "Artículo 11. Pérdida del derecho a la recompensa."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-15",
+      "Artículo 15. Rehabilitación."
     ]
   ],
   "ordeno": [
@@ -61903,6 +62209,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "originaran": [
@@ -62313,6 +62631,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "ordenen": [
@@ -62501,6 +62831,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de las comisiones de servicio co"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
     ]
   ],
   "ordenare": [
@@ -62991,6 +63327,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "articulo-decimocuarto-fomento-del-aprovechamiento-termico-o-",
       "Artículo decimocuarto. Fomento del aprovechamiento térm"
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación de publicar."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa de publicación."
     ]
   ],
   "orienten": [
@@ -63225,6 +63579,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-13",
       "Artículo 13. Tipos de procesos de incapacidad temporal "
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "orquesta": [
@@ -63713,6 +64073,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-21",
       "Artículo 21. Iniciación."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciación del procedimiento."
     ]
   ],
   "orientativo": [
@@ -64189,6 +64555,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas sobre honorarios profesionales."
     ]
   ],
   "ornamentales": [
@@ -65841,6 +66219,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-25",
+      "Artículo 25. Funciones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-26",
+      "Artículo 26. Reuniones ordinarias de la Asamblea Genera"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-40",
+      "Artículo 40. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "origenes": [
@@ -66511,6 +66913,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
       "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-36",
+      "Artículo 36. Otros beneficios."
     ]
   ],
   "originador": [
@@ -69667,6 +70075,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-47",
+      "Artículo 47. Insignias de la Medalla Militar."
     ]
   ],
   "originare": [
@@ -70139,6 +70577,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-29",
       "Artículo 29. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-34",
+      "Artículo 34. La Junta de Gobierno."
     ]
   ],
   "organosconsultivos": [
@@ -70263,6 +70707,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones del Pleno."
     ]
   ],
   "organologicas": [
@@ -70469,6 +70919,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Calificación de países y territorios de aba"
+    ]
+  ],
+  "orlados": [
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

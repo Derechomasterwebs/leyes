@@ -6691,6 +6691,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-69",
       "Artículo 69. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración de las entidades aseguradoras."
     ]
   ],
   "otorgue": [
@@ -10933,6 +10945,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-9",
       "Artículo 9. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-6",
+      "Artículo 6. Acta fundacional."
     ]
   ],
   "otorgaran": [
@@ -13055,6 +13073,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -13519,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-13",
       "Artículo 13. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-38",
+      "Artículo 38. El Presidente."
     ]
   ],
   "otorgaren": [
@@ -14221,6 +14251,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8. Estado de salud de los buceadores."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "other": [

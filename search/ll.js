@@ -8431,6 +8431,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-97",
       "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "llevan": [
@@ -9977,6 +10007,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "llegue": [
@@ -10843,6 +10879,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-38",
       "Artículo 38. Deberes específicos."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
     ]
   ],
   "llevadas": [
@@ -14221,6 +14275,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-21",
       "Artículo 21. Aplazamiento de la publicación."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-organica-de-financia",
+      "Artículo tercero. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "llegado": [
@@ -15017,6 +15077,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title15",
       "art-529-bis",
       "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-22",
+      "Artículo 22. Trámites especiales para la concesión de l"
     ]
   ],
   "lleguen": [
@@ -15661,6 +15727,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-6",
       "Artículo 6. Financiación comunitaria."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-9",
+      "Artículo 9. Países terceros autorizados."
     ]
   ],
   "llegaren": [
@@ -15965,6 +16037,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "articulo-trigesimo-cuarto-modificacion-del-texto-refundido-d",
       "Artículo trigésimo cuarto. Modificación del texto refun"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-organica-de-financia",
+      "Artículo tercero. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "llengua": [
@@ -16847,6 +16925,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-6",
+      "Artículo 6. Transbordos."
     ]
   ],
   "llamamientos": [
@@ -18041,6 +18131,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-6",
       "Artículo 6. Retribuciones de los fiscales sustitutos."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "llamando": [
@@ -18647,6 +18743,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen general de los debates."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-79",
+      "Artículo 79. Solicitud de extensión territorial a Españ"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-80",
+      "Artículo 80. Denegación y concesión de la protección en"
     ]
   ],
   "llamaran": [
@@ -20029,6 +20137,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "llenadores": [
@@ -20197,6 +20311,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title15",
       "art-535-quater",
       "Artículo 535 quater. Especialidades de las sociedades c"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
     ]
   ],
   "llano": [
@@ -20279,6 +20399,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "llave": [
@@ -21307,6 +21433,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "llenada": [
@@ -22557,6 +22689,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-16",
+      "Artículo 16. Estructura."
     ]
   ],
   "llantas": [
@@ -23181,6 +23331,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "lluch": [
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-20-bis",
+      "Artículo 20 bis. Desempeño de cargos académicos en la U"
     ]
   ]
 };

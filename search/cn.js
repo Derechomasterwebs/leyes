@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title9",
+      "art-23",
+      "Artículo 23. Relaciones jurídicas de Seguridad Social."
     ]
   ],
   "cnig": [
@@ -1713,6 +1719,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "cnmc": [
@@ -1995,6 +2007,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "cni": [

@@ -4275,6 +4275,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-1",
       "Artículo 1. Competencias de las Instituciones de los Te"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección y seguimiento de las prestaciones"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
     ]
   ],
   "ostentada": [
@@ -4397,6 +4409,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-15",
       "Artículo 15. Mandato de los integrantes de los órganos "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
     ]
   ],
   "ostenta": [
@@ -6039,6 +6063,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza jurídica."
     ]
   ],
   "ostentando": [
@@ -6485,6 +6515,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades del Pleno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-6",
+      "Artículo 6. Adquisición de la condición de colegiado."
     ]
   ],
   "ostentaria": [
@@ -6801,6 +6849,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
     ]
   ],
   "oscilara": [
@@ -6871,6 +6925,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-188",
       "Artículo 188."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "ostensibles": [
@@ -7129,6 +7189,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-20",
       "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "ostentaban": [
@@ -7149,6 +7221,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-388",
       "Artículo 388. Datos relativos a actos posteriores de so"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "ostentados": [
@@ -7847,6 +7931,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-47",
       "Artículo 47. Derechos y distinciones comunes a todas la"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "osce": [
@@ -8093,6 +8213,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-57",
       "Artículo 57. Remoción."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-14",
+      "Artículo 14. Contraposición de intereses."
     ]
   ],
   "ostentarlo": [

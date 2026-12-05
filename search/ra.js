@@ -6413,6 +6413,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Animales de la especie canina potencialment"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro General."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-8",
+      "Artículo 8. Prototipo racial."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de información."
     ]
   ],
   "raza": [
@@ -10931,6 +10979,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
     ]
   ],
   "razonable": [
@@ -12479,6 +12545,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-21",
       "Artículo 21. Iniciación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title11",
+      "art-76",
+      "Artículo 76. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de colegiación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-14",
+      "Artículo 14. Baja colegial por morosidad."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciación del procedimiento."
     ]
   ],
   "racionalizacion": [
@@ -17659,6 +17749,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Legitimación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ratificar": [
@@ -23335,6 +23431,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-31",
+      "Artículo 31. Competencias del Consejo de Colegio."
     ]
   ],
   "radiofonicos": [
@@ -23571,6 +23673,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "radiofonica": [
@@ -24127,6 +24235,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-72",
       "Artículo 72. Conservación de eficacia de la licencia de"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "razonadamente": [
@@ -25094,6 +25220,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24964",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -29609,6 +29741,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-96",
+      "Artículo 96. Convocatorias de urgencia."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-107",
+      "Artículo 107. Reuniones de urgencia."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento sumarísimo para la concesión"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad disciplinaria."
     ]
   ],
   "racionales": [
@@ -30271,6 +30427,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-2",
+      "Artículo 2. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen disciplinario."
     ]
   ],
   "razonar": [
@@ -30649,6 +30829,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-68",
       "Artículo 68. Coordinación de los planes hidrológicos de"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-5",
+      "Artículo 5. De los principios rectores de las medidas d"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales."
     ]
   ],
   "radica": [
@@ -31211,6 +31403,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "radicado": [
@@ -31695,6 +31917,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-6",
       "Artículo 6. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-2",
+      "Artículo 2. Domicilio."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-22",
+      "Artículo 22. Denominación y domicilio."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza jurídica del Consejo General."
     ]
   ],
   "radioelectrico": [
@@ -33513,6 +33759,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-15",
       "Artículo 15. Estaciones que utilizan el dominio público"
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "raege": [
@@ -33945,6 +34197,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos especiales para la concesión de"
     ]
   ],
   "racionalmente": [
@@ -39565,6 +39823,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radican": [
@@ -40501,6 +40765,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title1",
+      "articulo-unico-objeto",
+      "Artículo único. Objeto."
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-6",
+      "Artículo 6. Límites de exposición a las emisiones radio"
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-7",
+      "Artículo 7. Evaluación sanitaria de riesgos por emision"
     ]
   ],
   "rasantes": [
@@ -40877,6 +41171,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-119",
+      "Artículo 119. Nulidad de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-121",
+      "Artículo 121. Nulidad de los actos de los órganos de ge"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-123",
+      "Artículo 123. Suspensión de actos o acuerdos."
     ]
   ],
   "radiograma": [
@@ -41049,6 +41361,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-50",
+      "Artículo 50. La Asamblea de la Demarcación territorial."
     ]
   ],
   "raspadura": [
@@ -41745,6 +42063,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "radiocomunicaciones": [
@@ -42479,6 +42803,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ralentizaran": [
@@ -42709,6 +43039,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Telecomunicaciones y T"
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "radioaficionado": [
@@ -42851,6 +43187,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "radiolocalizacion": [
@@ -42973,6 +43315,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "radioenlace": [
@@ -43363,6 +43711,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "radioenlaces": [
@@ -43607,6 +43961,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "ram": [
@@ -45907,6 +46267,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-28",
+      "Artículo 28. Protección del dominio público hidráulico "
     ]
   ],
   "radicular": [
@@ -47763,6 +48129,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-35",
       "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
     ]
   ],
   "raro": [
@@ -48217,6 +48589,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "radioactivo": [
@@ -48999,6 +49377,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rasve": [
@@ -50529,6 +50913,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones del titular del aparcamiento."
+    ]
+  ],
+  "rayado": [
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ]
+  ],
+  "radca": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

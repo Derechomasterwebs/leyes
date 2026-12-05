@@ -2573,6 +2573,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
     ]
   ],
   "aisladamente": [
@@ -2965,6 +2971,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-14",
       "Artículo 14. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-24",
+      "Artículo 24. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "aislada": [
@@ -5199,6 +5217,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
     ]
   ],
   "ain": [

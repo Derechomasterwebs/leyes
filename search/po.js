@@ -28419,6 +28419,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones del titular del aparcamiento."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-6",
+      "Artículo 6. De los criterios de coordinación de los Pla"
     ]
   ],
   "potenciales": [
@@ -30477,6 +30483,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "porcinos": [
@@ -31943,6 +31955,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "podido": [
@@ -33117,6 +33135,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
     ]
   ],
   "porcino": [
@@ -36217,6 +36241,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
     ]
   ],
   "pondran": [
@@ -39679,6 +39709,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "porcentajes": [
@@ -44613,6 +44655,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
       "Artículo segundo. Modificación de la Ley del Estatuto d"
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-6",
+      "Artículo 6. Menores."
     ]
   ],
   "portavoces": [
@@ -47737,6 +47785,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones del titular del aparcamiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "potenciara": [
@@ -55799,6 +55859,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-3",
+      "Artículo 3. Base de cálculo del Fondo de Compensación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "ponerse": [
@@ -60281,6 +60353,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-1",
       "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ponderado": [
@@ -60961,6 +61039,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de las variables de distribución"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "poliza": [
@@ -63091,6 +63181,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-71",
       "Artículo 71. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-76",
+      "Artículo 76. Otras subvenciones a las Entidades locales"
     ]
   ],
   "ponerlo": [
@@ -64451,6 +64547,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
     ]
   ],
   "postal": [
@@ -67033,6 +67135,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-15",
       "Artículo 15. Herramientas macroprudenciales."
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de distribución del Fondo de Comp"
     ]
   ],
   "posventa": [
@@ -67715,6 +67823,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-69",
       "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-61",
+      "Artículo 61. Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "pormenorizado": [
@@ -69095,6 +69221,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-14",
+      "Artículo 14. Movilidad."
     ]
   ],
   "postor": [
@@ -70507,6 +70639,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-70",
+      "Artículo 70. Comisiones de trabajo."
     ]
   ],
   "posponer": [
@@ -72185,6 +72323,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "portatiles": [
@@ -81551,6 +81695,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Enseñanzas de posgrado y líneas de investig"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
     ]
   ],
   "polos": [
@@ -81990,6 +82140,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24964",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -82771,6 +82927,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Directrices Estratégicas Territoriales de "
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
     ]
   ],
   "poseidos": [
@@ -83267,6 +83429,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
     ]
   ],
   "potenciados": [
@@ -83443,6 +83611,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
     ]
   ],
   "porosidad": [
@@ -85515,6 +85689,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-9",
       "Artículo 9. Conservación de las variedades comerciales."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-67",
+      "Artículo 67. Derechos de los colegiados expedientados."
     ]
   ],
   "ponerlos": [
@@ -87043,6 +87223,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo de las recompensas."
     ]
   ],
   "postores": [
@@ -87967,6 +88165,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-18",
       "Artículo 18. Determinación del límite del dominio públi"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-7",
+      "Artículo 7. Acuíferos compartidos."
     ]
   ],
   "politecnica": [
@@ -88419,6 +88623,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "polacos": [
@@ -89333,6 +89543,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
     ]
   ],
   "posteriori": [
@@ -90079,6 +90295,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2001-21877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "postautorizacion": [
@@ -96135,6 +96357,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-147",
+      "Artículo 147. Normas generales."
     ]
   ],
   "ponderables": [
@@ -96361,6 +96589,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "polideportivos": [
@@ -96551,6 +96785,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y finalidad del Patronato de Huérf"
     ]
   ],
   "pobla": [
@@ -98557,6 +98797,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "poderle": [
@@ -98871,6 +99129,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias de los cursos de formación pa"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de funciones de dirección y coord"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-14",
+      "Artículo 14. Contraposición de intereses."
     ]
   ],
   "portones": [
@@ -99059,6 +99329,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-8",
+      "Artículo 8. Implementación."
     ]
   ],
   "portan": [
@@ -100435,6 +100729,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
     ]
   ],
   "postlarvas": [
@@ -100905,6 +101205,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ]
+  ],
+  "pomos": [
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ]
 };

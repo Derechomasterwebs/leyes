@@ -4283,6 +4283,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Jubilación flexible."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
     ]
   ],
   "flora": [
@@ -5089,6 +5095,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flagrante": [
@@ -5897,6 +5909,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-59",
       "Artículo 59. Situaciones hidrológicas extremas."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-28",
+      "Artículo 28. Protección del dominio público hidráulico "
     ]
   ],
   "flujo": [
@@ -9483,6 +9501,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-16",
       "Artículo 16. Emisiones de dióxido de azufre de la regen"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "flexibilizarse": [
@@ -12079,6 +12103,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "flobert": [
@@ -12145,6 +12175,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "florones": [
@@ -12443,6 +12485,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-1",
       "Artículo 1. Ambito de aplicación."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento y registro de las agrupacion"
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro General de Agrupaciones de Product"
     ]
   ],
   "floricultor": [
@@ -12491,6 +12557,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ]
 };

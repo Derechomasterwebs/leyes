@@ -8338,5 +8338,13 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "art-1",
       "Artículo 1. Objeto."
     ]
+  ],
+  "eurogeologo": [
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-63",
+      "Artículo 63."
+    ]
   ]
 };

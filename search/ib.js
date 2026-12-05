@@ -1239,6 +1239,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-13",
+      "Artículo 13. Becarios."
     ]
   ],
   "iberoamerica": [
@@ -1463,6 +1475,66 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-2",
+      "Artículo 2. Dependencia orgánica y funcional."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración con instituciones."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-7",
+      "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-9",
+      "Artículo 9. El Secretario de la Academia."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes al Director y al Sec"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-13",
+      "Artículo 13. Becarios."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title5",
+      "art-17",
+      "Artículo 17. Residentes eventuales."
     ]
   ],
   "iberoamericana": [

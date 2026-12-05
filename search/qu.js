@@ -9025,6 +9025,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-17",
       "Artículo 17. Pensión de viudedad."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "quorum": [
@@ -13713,6 +13731,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-27-bis",
       "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronato."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title10",
+      "art-161",
+      "Artículo 161. Procedimiento."
     ]
   ],
   "queja": [
@@ -15731,6 +15761,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones del Pleno."
     ]
   ],
   "quintos": [
@@ -16701,6 +16737,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto del contrato."
     ]
   ],
   "quebrantos": [
@@ -20537,6 +20585,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-29",
       "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de actividades."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "quaterdecies": [
@@ -25413,6 +25473,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -25783,6 +25849,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen Presupuestario de las Entidades cr"
     ]
   ],
   "quirurgicas": [
@@ -27307,6 +27379,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-46",
       "Artículo 46. Producción de efectos y protección provisi"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección provisional."
     ]
   ],
   "quemar": [
@@ -28207,6 +28285,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-86",
+      "Artículo 86. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "quedasen": [
@@ -29085,6 +29175,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "quemados": [
@@ -29877,6 +29973,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-75",
       "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de funciones de dirección y coord"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-16",
+      "Artículo 16. Disposición de la acción procesal."
     ]
   ],
   "quem": [
@@ -29893,6 +30001,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "qualifies": [

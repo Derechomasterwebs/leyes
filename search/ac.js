@@ -63605,6 +63605,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-10",
       "Artículo 10. Cuantía de la pensión de jubilación para t"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "aceptado": [
@@ -77109,6 +77115,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Autorización de la nómina."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ],
   "academicos": [
@@ -80711,6 +80723,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-8",
+      "Artículo 8. Autentificación de documentos."
     ]
   ],
   "aceptada": [
@@ -88933,6 +88951,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-47",
+      "Artículo 47. Insignias de la Medalla Militar."
     ]
   ],
   "acumular": [
@@ -90689,6 +90731,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-65",
+      "Artículo 65. Administración del presupuesto."
     ]
   ],
   "acompanarla": [
@@ -96843,6 +96891,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-10",
+      "Artículo 10. Emisión del pasaje marítimo."
     ]
   ],
   "acomodar": [
@@ -105027,6 +105081,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de garantía de la solvencia futura"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-2",
+      "Artículo 2. Reglas aplicables a las certificaciones, ap"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para la emisión y modificaci"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de eficacia."
     ]
   ],
   "aceptara": [
@@ -109763,6 +109835,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-34",
       "Artículo 34. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
     ]
   ],
   "actuariales": [
@@ -112465,6 +112543,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-21",
+      "Artículo 21. Presupuesto."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "acompanando": [
@@ -118751,6 +118847,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-30",
+      "Artículo 30. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación y contestación de peticiones a"
     ]
   ],
   "acojan": [
@@ -122895,6 +123003,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-8",
       "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
     ]
   ],
   "acreditando": [
@@ -123773,6 +123893,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción de los coeficientes reductores en"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-5",
+      "Artículo 5. Miembros."
     ]
   ],
   "acogiendose": [
@@ -125183,6 +125309,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-29",
       "Artículo 29. Guía técnica."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento para la colegiación."
     ]
   ],
   "acaezcan": [
@@ -125793,6 +125925,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-44",
+      "Artículo 44. Delegaciones."
     ]
   ],
   "acreditarselo": [
@@ -127967,6 +128105,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-28",
       "Artículo 28. Información posterior a la celebración del"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-13",
+      "Artículo 13. Fecha de presentación de la solicitud."
     ]
   ],
   "acuda": [
@@ -128711,6 +128855,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-54",
       "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2002-8627",
+      "title1",
+      "articulo-unico-control-judicial-previo-del-centro-nacional-d",
+      "Artículo único. Control judicial previo del Centro Naci"
     ]
   ],
   "acudira": [
@@ -131711,6 +131861,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-16",
       "Artículo 16. Aceptación de los árbitros."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
     ]
   ],
   "acampamento": [
@@ -132161,6 +132317,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "acabado": [
@@ -138463,6 +138625,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-11",
       "Artículo 11. Carga lectiva y carga global."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title1",
+      "art-4",
+      "Artículo 4. Objeto y finalidad de la relación laboral."
     ]
   ],
   "acceden": [
@@ -138713,6 +138899,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-131",
       "Artículo 131. Tramitación y efectos."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-4",
+      "Artículo 4. Tiempo de presentación de la solicitud."
     ]
   ],
   "acordo": [
@@ -139123,6 +139315,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-14",
       "Artículo 14. Revocación y modificación de autorizacione"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title10",
+      "art-163",
+      "Artículo 163. Destino del patrimonio colegial."
     ]
   ],
   "acompanen": [
@@ -140459,6 +140657,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-61",
       "Artículo 61. Modificación de la Ley 17/1999, de 18 de m"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-31",
+      "Artículo 31. Régimen de funcionamiento del Pleno."
     ]
   ],
   "acumulando": [
@@ -140563,6 +140767,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title7",
+      "art-40",
+      "Artículo 40. Orden jurisdiccional civil."
     ]
   ],
   "acumulativa": [
@@ -141605,6 +141815,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-60",
       "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-61",
+      "Artículo 61. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "activaran": [
@@ -141785,6 +142007,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "accione": [
@@ -144565,6 +144793,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-45",
+      "Artículo 45. Aportaciones colegiales y otros ingresos d"
     ]
   ],
   "accedieran": [
@@ -145815,6 +146055,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Lista de productos y servicios."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "academia": [
@@ -147367,6 +147613,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones del titular del aparcamiento."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-47",
+      "Artículo 47. Transmisión de la marca."
     ]
   ],
   "acentuarse": [
@@ -148013,6 +148265,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Advertencia acústica."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "accidental": [
@@ -152645,6 +152903,54 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-7",
+      "Artículo 7. Acuíferos compartidos."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de los acuíferos compartid"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas sobre buen estado ecológico de las a"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-25",
+      "Artículo 25. Reservas hidrológicas por motivos ambienta"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-29",
+      "Artículo 29. Aguas subterráneas."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-33",
+      "Artículo 33. Información hidrológica."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-36",
+      "Artículo 36. Programación de inversiones."
     ]
   ],
   "acuifero": [
@@ -153085,6 +153391,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-7",
+      "Artículo 7. Acuíferos compartidos."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de los acuíferos compartid"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-29",
+      "Artículo 29. Aguas subterráneas."
     ]
   ],
   "acomodan": [
@@ -155571,6 +155895,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title9",
+      "art-86",
+      "Artículo 86. Transformación de la marca de la Unión."
     ]
   ],
   "acabados": [
@@ -155723,6 +156053,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-5",
       "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "accidentalmente": [
@@ -155839,6 +156175,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-11",
       "Artículo 11. Daños sufridos accidentalmente por los con"
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "acoplados": [
@@ -156011,6 +156353,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "acondicionen": [
@@ -159133,6 +159481,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-11",
       "Artículo 11. Deberes."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title4",
+      "art-22",
+      "Artículo 22. Deberes de los asociados."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-12",
+      "Artículo 12. Obligación general."
     ]
   ],
   "aconsejaran": [
@@ -160049,6 +160415,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-7",
       "Artículo 7. Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la Real y Militar"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "acometidas": [
@@ -162669,6 +163053,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-49",
       "Artículo 49. Notificaciones y comunicaciones de la Ofic"
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación de escritos."
     ]
   ],
   "accionariales": [
@@ -163737,6 +164127,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2010, de 22 de di"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "acumulativo": [
@@ -163937,6 +164333,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-8",
+      "Artículo 8. Información que deberán presentar los prime"
     ]
   ],
   "actitudes": [
@@ -164347,6 +164749,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "acertadas": [
@@ -165359,6 +165767,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "acarreara": [
@@ -165409,6 +165823,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-30",
       "Artículo 30. Suspensión de la tramitación: desistimient"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "acumulativas": [
@@ -167979,6 +168399,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-4",
       "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-15",
+      "Artículo 15. Régimen retributivo."
     ]
   ],
   "acedia": [
@@ -168591,6 +169017,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones previas en situaciones de emerg"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
     ]
   ],
   "acondiciona": [
@@ -168787,6 +169219,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-19",
       "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "actuare": [
@@ -170879,6 +171317,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-8",
+      "Artículo 8. Denominación."
     ]
   ],
   "acuiferas": [
@@ -171249,6 +171693,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-14",
       "Artículo 14. Interrupción y alteración del servicio."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-42",
+      "Artículo 42. Ponencias."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-129",
+      "Artículo 129. Requisitos de la moción."
     ]
   ],
   "acarreos": [
@@ -175033,6 +175489,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "acolado": [
@@ -175717,6 +176185,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades del beneficiario."
     ]
   ],
   "acoplador": [
@@ -175827,6 +176301,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "actualizandolos": [

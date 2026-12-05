@@ -267,6 +267,12 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title3",
       "art-15",
       "Artículo 15. Cambios en la prestación del servicio, el "
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "eafi": [

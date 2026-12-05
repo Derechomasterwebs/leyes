@@ -14129,6 +14129,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "formativas": [
@@ -27103,6 +27109,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Pérdida de beneficios."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "foro": [
@@ -34121,6 +34133,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "articulo-vigesimo-contratacion-a-plazo-de-energia-electrica",
       "Artículo vigésimo. Contratación a plazo de energía eléc"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "for": [
@@ -44515,6 +44533,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-68",
+      "Artículo 68. Expedientes disciplinarios."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades del Pleno."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalización."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-13",
+      "Artículo 13. Participación."
     ]
   ],
   "formadas": [
@@ -46411,6 +46459,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-20",
+      "Artículo 20. Efectos de la resolución."
     ]
   ],
   "formularan": [
@@ -51907,6 +51961,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-24",
+      "Artículo 24. Curso selectivo."
     ]
   ],
   "foros": [
@@ -56221,6 +56281,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title1",
+      "art-1",
+      "Artículo 1. Dependencia y funciones."
     ]
   ],
   "formalizaran": [
@@ -56769,6 +56835,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-sexto-incentivos",
+      "Artículo sexto. Incentivos."
     ]
   ],
   "formulasen": [
@@ -62747,6 +62819,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros de reconocimiento."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "formulase": [
@@ -65913,6 +65997,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-15",
       "Artículo 15. Comunicación de traslado."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-10",
+      "Artículo 10. Emisión del pasaje marítimo."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalidades de la inscripción."
     ]
   ],
   "fortalecimiento": [
@@ -66383,6 +66479,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Instrumentos de actuación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
     ]
   ],
   "fortalezas": [
@@ -67903,6 +68005,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-35",
       "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-36",
+      "Artículo 36. Contratación de personal laboral con cargo"
     ]
   ],
   "forestalmente": [
@@ -69229,6 +69337,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "formador": [
@@ -70557,6 +70671,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-31",
       "Artículo 31. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "foliados": [
@@ -71993,6 +72113,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
     ]
   ],
   "focit": [
@@ -72593,6 +72719,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "formalizarlos": [
@@ -74513,6 +74645,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "foie": [

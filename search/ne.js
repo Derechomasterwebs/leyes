@@ -11649,6 +11649,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-9",
       "Artículo 9. Colegiación única y ejercicio en territorio"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-73",
+      "Artículo 73. Faltas leves."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-19",
+      "Artículo 19. Faltas."
     ]
   ],
   "negra": [
@@ -13521,6 +13533,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-37",
       "Artículo 37. Régimen general de funcionamiento de los ó"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-98",
+      "Artículo 98. Constitución."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "negociados": [
@@ -15300,6 +15324,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24964",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -17799,6 +17829,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía de la indemnización por residencia"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "negociar": [
@@ -22367,6 +22403,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-66",
       "Artículo 66. Reordenación de efectivos."
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-6",
+      "Artículo 6. Calidad del servicio."
     ]
   ],
   "negociaran": [
@@ -23471,6 +23513,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-61",
       "Artículo 61. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-15",
+      "Artículo 15. Responsabilidad de las asociaciones inscri"
     ]
   ],
   "neutral": [
@@ -25929,6 +25977,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-7",
+      "Artículo 7. Instrucción."
     ]
   ],
   "netos": [
@@ -29813,6 +29873,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-23",
       "Artículo 23. Comunicación de los planes económico-finan"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-3",
+      "Artículo 3. Capacidad."
     ]
   ],
   "negar": [
@@ -32219,6 +32285,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-46",
       "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
     ]
   ],
   "necesitase": [
@@ -34215,6 +34287,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-66",
       "Artículo 66. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-61-bis",
+      "Artículo 61 bis. Normas en materia de conexión de causa"
     ]
   ],
   "nectar": [
@@ -34749,6 +34827,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "nefelometrica": [
@@ -35063,6 +35147,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "neurologico": [
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado de capacidad física."
     ]
   ]
 };

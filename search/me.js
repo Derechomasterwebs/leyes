@@ -21873,6 +21873,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-53",
       "Artículo 53. Trabajo."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
     ]
   ],
   "mecanismos": [
@@ -35729,6 +35735,66 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-17",
       "Artículo 17. Motivos de abstención y recusación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-10",
+      "Artículo 10. Colegiación como «no ejerciente»."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-71",
+      "Artículo 71. Secretario general y Servicios del Consejo"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades del Pleno."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-139",
+      "Artículo 139. Condiciones de elegibilidad de los miembr"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-151",
+      "Artículo 151. Clases de faltas."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title9",
+      "art-158",
+      "Artículo 158. Competencias del Centro de Estudios del C"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title1",
+      "art-1",
+      "Artículo 1. Dependencia y funciones."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title6",
+      "art-15",
+      "Artículo 15. Pagos por cuenta de Organismos autónomos."
     ]
   ],
   "mejorara": [
@@ -36537,6 +36603,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-87",
+      "Artículo 87. Concepto y normas aplicables."
     ]
   ],
   "metodos": [
@@ -40375,6 +40459,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "mensajes": [
@@ -43207,6 +43297,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-25",
+      "Artículo 25. Reservas hidrológicas por motivos ambienta"
     ]
   ],
   "mediacion": [
@@ -44711,6 +44807,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-81",
+      "Artículo 81. Presentación de la solicitud de registro i"
     ]
   ],
   "mensuales": [
@@ -50477,6 +50585,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-15",
       "Artículo 15. Revisión de las pensiones de incapacidad p"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "medie": [
@@ -52143,6 +52269,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-14",
       "Artículo 14. De la ordenación del ejercicio y la activi"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta de Gobierno Terri"
     ]
   ],
   "meteorologicos": [
@@ -53299,6 +53431,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. El Interventor."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-142",
+      "Artículo 142. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios Jurídicos delegados centrales."
     ]
   ],
   "mediara": [
@@ -58455,6 +58605,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Trabajadores destinados al enclave."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "metropolitanas": [
@@ -65563,6 +65719,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-1",
+      "Artículo 1. Puntos de conexión."
     ]
   ],
   "meramente": [
@@ -68139,6 +68301,96 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-76",
       "Artículo 76. Aseguramiento en terceros países."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito material."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-3",
+      "Artículo 3. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-6",
+      "Artículo 6. Colegiados ejercientes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-20",
+      "Artículo 20. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-22",
+      "Artículo 22. Denominación y domicilio."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-27",
+      "Artículo 27. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-41",
+      "Artículo 41. Comisiones Sectoriales."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-56",
+      "Artículo 56. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-59",
+      "Artículo 59. Fines."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-61",
+      "Artículo 61. Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-68",
+      "Artículo 68. Comisiones de Sector Profesional."
     ]
   ],
   "metricas": [
@@ -70839,6 +71091,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Clasificación e indicación de los productos"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-16",
+      "Artículo 16. Mención de la pertenencia a un grupo."
     ]
   ],
   "mensurables": [
@@ -71673,6 +71931,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title5",
+      "art-16",
+      "Artículo 16. Residencia de familiares de becarios."
     ]
   ],
   "mencionaran": [
@@ -75189,6 +75459,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "mentalmente": [
@@ -75655,6 +75931,72 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-83",
       "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-3",
+      "Artículo 3. Dignatarios de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-4",
+      "Artículo 4. Componentes de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-40",
+      "Artículo 40. Entrega de las Reales Cédulas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-41",
+      "Artículo 41. Depósito de las Laureadas y Medallas Milit"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-47",
+      "Artículo 47. Insignias de la Medalla Militar."
     ]
   ],
   "mecenazgo": [
@@ -76745,6 +77087,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-54",
       "Artículo 54. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-42",
+      "Artículo 42. Presupuestos de la indemnización de daños "
     ]
   ],
   "mentales": [
@@ -76903,6 +77251,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-5",
+      "Artículo 5. Certificado de aptitud psicológica."
     ]
   ],
   "mezclados": [
@@ -79865,6 +80219,78 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2002-6470",
+      "title1",
+      "art-1",
+      "Artículo 1. Distinciones."
+    ],
+    [
+      "BOE-A-2002-6470",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2002-6470",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2002-6470",
+      "title1",
+      "art-4",
+      "Artículo 4. Concesión."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-148",
+      "Artículo 148. Tipos de distinciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-3",
+      "Artículo 3. Dignatarios de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-4",
+      "Artículo 4. Componentes de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingreso de Caballeros y Damas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
     ]
   ],
   "merecer": [
@@ -79963,6 +80389,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Concurrencia de responsabilidad patrimonial"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos especiales para la concesión de"
     ]
   ],
   "merecen": [
@@ -81695,6 +82127,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
     ]
   ],
   "merman": [
@@ -81773,6 +82211,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-61",
       "Artículo 61. Procedimiento para la concesión de la reco"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "metropolitana": [
@@ -82021,6 +82471,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-69",
       "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "menosprecien": [
@@ -84209,6 +84671,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "metas": [
@@ -85801,6 +86269,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-6",
+      "Artículo 6. De los criterios de coordinación de los Pla"
     ]
   ],
   "medicas": [
@@ -89927,6 +90401,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "megavatio": [
@@ -95177,6 +95663,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-30",
       "Artículo 30. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
     ]
   ],
   "metropolitanos": [
@@ -95753,6 +96245,120 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 42/2006, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-universidad-int",
+      "Artículo único. Aprobación del Estatuto de la Universid"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronato."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-12",
+      "Artículo 12. Rector."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-13",
+      "Artículo 13. Vicerrectores."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-16",
+      "Artículo 16. Estructura."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-18",
+      "Artículo 18. Alumnos."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-19",
+      "Artículo 19. Certificados y diplomas."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-20",
+      "Artículo 20. Recursos humanos."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-20-bis",
+      "Artículo 20 bis. Desempeño de cargos académicos en la U"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos."
     ]
   ],
   "metilicos": [
@@ -96649,6 +97255,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "mecanizado": [
@@ -97113,6 +97737,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "mercadotecnia": [
@@ -98291,6 +98921,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsabilidad de los autores de las obra"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-147",
+      "Artículo 147. Normas generales."
     ]
   ],
   "mediatico": [
@@ -99241,6 +99877,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mejorante": [
@@ -101661,6 +102303,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
     ]
   ],
   "mento": [
@@ -101827,6 +102475,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title13",
       "art-56",
       "Artículo 56. Disposiciones colegiales y actas de las se"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "mediterr": [
@@ -101891,6 +102545,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ]
+  ],
+  "medirlo": [
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-53",
+      "Artículo 53. Misión de la enfermería."
     ]
   ]
 };

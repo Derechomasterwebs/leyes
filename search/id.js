@@ -3601,6 +3601,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-69",
       "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "identificara": [
@@ -10715,6 +10721,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-9",
       "Artículo 9. Asignación de fecha de presentación."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-34",
+      "Artículo 34. Investigación, desarrollo y conocimiento h"
     ]
   ],
   "idioma": [
@@ -14017,6 +14029,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción registral de las explotaciones "
     ]
   ],
   "ideas": [
@@ -14277,6 +14295,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos laborales."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-13",
+      "Artículo 13. Participación."
     ]
   ],
   "identificarse": [
@@ -15805,6 +15835,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-55",
       "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-73",
+      "Artículo 73. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-140",
+      "Artículo 140. Vacantes en los Órganos de Gobierno."
     ]
   ],
   "identica": [
@@ -17363,6 +17411,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Autorización de los materiales de base."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-42",
+      "Artículo 42. Presupuestos de la indemnización de daños "
     ]
   ],
   "identificativa": [
@@ -17881,6 +17935,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-13",
       "Artículo 13. Contraseña identificativa y registro de en"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte."
     ]
   ],
   "idoneo": [
@@ -18459,6 +18519,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-71",
+      "Artículo 71. Secretario general y Servicios del Consejo"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-29",
+      "Artículo 29. Notificaciones."
     ]
   ],
   "ideologicas": [
@@ -19231,6 +19303,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Guía de consumo de combustible y emisiones "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "idoneas": [
@@ -23841,6 +23919,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-26",
       "Artículo 26. Normas particulares sobre traslados al ext"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "idoneamente": [
@@ -25239,6 +25329,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Colaboración con los órganos competentes de"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-87",
+      "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
     ]
   ],
   "identificandose": [
@@ -25695,6 +25797,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-7",
       "Artículo 7. Expropiaciones."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-32",
+      "Artículo 32. Asociaciones de utilidad pública."
     ]
   ],
   "ideales": [
@@ -26915,6 +27023,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
     ]
   ],
   "identificadoras": [

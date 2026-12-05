@@ -13479,6 +13479,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title12",
+      "art-78",
+      "Artículo 78. De la segregación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos anteriores."
     ]
   ],
   "normalidad": [
@@ -18557,6 +18575,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-14",
+      "Artículo 14. Baja colegial por morosidad."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "notificacion": [
@@ -24559,6 +24589,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-22",
+      "Artículo 22. Trámites especiales para la concesión de l"
     ]
   ],
   "notaria": [
@@ -28009,6 +28045,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Determinación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title4",
+      "articulo-decimocuarto-infracciones-y-sanciones",
+      "Artículo decimocuarto. Infracciones y sanciones."
     ]
   ],
   "noche": [
@@ -35451,6 +35493,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-31",
       "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición de ingresos atípicos."
     ]
   ],
   "nombraran": [
@@ -35795,6 +35843,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de los árbitros."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-25",
+      "Artículo 25. Responsable administrativo y financiero."
     ]
   ],
   "nominativas": [
@@ -36473,6 +36533,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
     [
       "BOE-A-2002-18533",
       "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
     ]
@@ -38979,6 +39045,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-de-financia",
+      "Artículo primero. Modificación de la Ley Orgánica de Fi"
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-2",
+      "Artículo 2. Redenominación de los instrumentos jurídico"
     ]
   ],
   "nombrarle": [
@@ -42891,6 +42969,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "normalizados": [
@@ -44179,6 +44263,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. Especificaciones particulares y Proyectos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "nominados": [
@@ -44517,6 +44607,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación de peticiones. Subsanación."
     ]
   ],
   "notoriamente": [
@@ -44939,6 +45035,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcas anteriores."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos especiales para la concesión de"
     ]
   ],
   "notifican": [
@@ -45467,6 +45581,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-99",
+      "Artículo 99. Votaciones."
     ]
   ],
   "notificados": [
@@ -46615,6 +46735,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
     [
       "BOE-A-2002-18533",
       "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
     ]
@@ -48981,6 +49107,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-noveno-incompatibilidades",
+      "Artículo noveno. Incompatibilidades."
     ]
   ],
   "nonies": [
@@ -49923,6 +50055,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejercicio profesional ilegal o clandestino"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-8",
+      "Artículo 8. Denominación."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimientos y pruebas no periódicas."
     ]
   ],
   "nombrarse": [
@@ -51225,6 +51375,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Reglas generales del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "nombro": [
@@ -52337,6 +52493,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-35",
+      "Artículo 35. Composición de la Comisión Permanente."
     ]
   ],
   "notorios": [
@@ -53105,6 +53273,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-50",
+      "Artículo 50. Procedimiento de inscripción de las modifi"
     ]
   ],
   "nomenclator": [
@@ -53353,6 +53527,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-31",
       "Artículo 31. Transmisión parcial."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-18",
+      "Artículo 18. Publicación de la solicitud."
     ]
   ],
   "notificando": [
@@ -53745,6 +53931,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-34",
       "Artículo 34. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "notificarla": [
@@ -55289,6 +55481,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-19",
       "Artículo 19. Red de alerta."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-2",
+      "Artículo 2. Resolución de conflictos."
     ]
   ],
   "noalcanzara": [
@@ -55925,6 +56123,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-55",
       "Artículo 55. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "nobiliarios": [
@@ -56089,6 +56299,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-61",
       "Artículo 61. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
     ]
   ],
   "novaciones": [
@@ -56633,6 +56849,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "notifico": [
@@ -56997,6 +57225,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-37",
       "Artículo 37. Plazo, forma, contenido y notificación del"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title12",
+      "art-78",
+      "Artículo 78. De la segregación."
     ]
   ],
   "notificase": [
@@ -58471,6 +58705,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-17",
+      "Artículo 17. Tiempo de trabajo."
     ]
   ],
   "novatorios": [
@@ -59063,6 +59303,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "notificarselos": [
@@ -59429,6 +59681,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "noia": [
@@ -60517,6 +60775,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Adquisición y mantenimiento de la condición"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "norteamerica": [

@@ -6609,6 +6609,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. De la representación y defensa de la profe"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "sector": [
@@ -34129,6 +34135,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-10",
+      "Artículo 10. Marcas de agentes o representantes."
     ]
   ],
   "sexual": [
@@ -37983,6 +37995,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Secretario de Estado Director del Centro Na"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de funciones de dirección y coord"
     ]
   ],
   "semana": [
@@ -44005,6 +44023,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-13",
       "Artículo 13. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
     ]
   ],
   "separados": [
@@ -52105,6 +52135,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-33",
       "Artículo 33. Asistencias por la colaboración en activid"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-6",
+      "Artículo 6. El Servicio de Intervención Rápida."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución del procedimiento."
     ]
   ],
   "serie": [
@@ -56261,6 +56303,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. De los diferentes planes de estudios, segú"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "semestral": [
@@ -57675,6 +57723,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación de la solicitud."
     ]
   ],
   "sesgos": [
@@ -59529,6 +59583,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Base reguladora."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos laborales."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-15",
+      "Artículo 15. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-17",
+      "Artículo 17. Tiempo de trabajo."
     ]
   ],
   "senalar": [
@@ -62395,6 +62467,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-27",
       "Artículo 27. Obligaciones previas a la contratación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "secreto": [
@@ -66241,6 +66319,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-34",
       "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-34",
+      "Artículo 34. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-70",
+      "Artículo 70. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-131",
+      "Artículo 131. Procedimiento de la moción."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen de elección de los miembros del Pl"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
     ]
   ],
   "senale": [
@@ -67835,6 +67955,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-12",
       "Artículo 12. Ordenación de cargas."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcas anteriores."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-7",
+      "Artículo 7. Nombres comerciales anteriores."
     ]
   ],
   "seguros": [
@@ -70139,6 +70271,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-47",
       "Artículo 47. Financiación."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-40",
+      "Artículo 40. El Secretario General y el Vicesecretario "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-45",
+      "Artículo 45. Aportaciones colegiales y otros ingresos d"
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-5",
+      "Artículo 5. Patrimonio y recursos económicos."
     ]
   ],
   "sello": [
@@ -80347,6 +80497,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title4",
+      "art-23",
+      "Artículo 23. Separación voluntaria."
     ]
   ],
   "separase": [
@@ -81391,6 +81547,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-60",
       "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-61",
+      "Artículo 61. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos especiales para la concesión de"
     ]
   ],
   "sextuplo": [
@@ -88707,6 +88881,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección de las cogeneraciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-26",
+      "Artículo 26. Provisión de puestos."
     ]
   ],
   "severa": [
@@ -89589,6 +89775,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-94",
       "Artículo 94. Obligaciones de los pacientes."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "sensorial": [
@@ -90861,6 +91053,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-57",
       "Artículo 57. Indices de imputación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-143",
+      "Artículo 143. Normas electorales generales."
     ]
   ],
   "serian": [
@@ -91073,6 +91271,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Órgano gestor del Fondo."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-13",
+      "Artículo 13. Residencia y trabajo."
     ]
   ],
   "segregacion": [
@@ -91963,6 +92167,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title12",
+      "art-78",
+      "Artículo 78. De la segregación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-21",
+      "Artículo 21. Fusión, absorción y segregación."
     ]
   ],
   "secundario": [
@@ -93951,6 +94167,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-27",
       "Artículo 27. Normas generales sobre asistencias."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen Presupuestario de las Entidades cr"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la concesión de microcréditos p"
     ]
   ],
   "sensibles": [
@@ -94727,6 +94961,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas sobre buen estado ecológico de las a"
     ]
   ],
   "separables": [
@@ -96157,6 +96397,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-38",
       "Artículo 38. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-48",
+      "Artículo 48. Composición y competencias."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y principios."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-99",
+      "Artículo 99. Votaciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "senalamiento": [
@@ -99455,6 +99725,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-19",
+      "Artículo 19. Notificaciones, citaciones, emplazamientos"
     ]
   ],
   "serviran": [
@@ -99985,6 +100267,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-47",
       "Artículo 47. Fondos de reserva."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-79",
+      "Artículo 79. Conclusiones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ],
   "secuencia": [
@@ -101087,6 +101381,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-16",
       "Artículo 16. Recursos económicos."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "segundas": [
@@ -104981,6 +105281,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "sensoriales": [
@@ -106591,6 +106897,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-22",
       "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-32",
+      "Artículo 32. Duración del mandato de los consejeros y s"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
     ]
   ],
   "servi": [
@@ -108281,6 +108605,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. De los diferentes planes de estudios, segú"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte."
     ]
   ],
   "sentaran": [
@@ -108693,6 +109023,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
     ]
   ],
   "servidos": [
@@ -110749,6 +111085,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección individual."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-20",
+      "Artículo 20. Selección de los Grupos de Acción Local y "
     ]
   ],
   "senador": [
@@ -111219,6 +111561,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la condición de residente."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión del billete aéreo."
     ]
   ],
   "severidad": [
@@ -111989,6 +112349,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Notificaciones, comunicaciones y cómputo de"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos anteriores."
     ]
   ],
   "sectorialmente": [
@@ -115275,6 +115641,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-6",
+      "Artículo 6. De los criterios de coordinación de los Pla"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-27",
+      "Artículo 27. Gestión de las sequías."
     ]
   ],
   "sequia": [
@@ -116153,6 +116531,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-92",
       "Artículo 92. Declaración de situación excepcional por s"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-27",
+      "Artículo 27. Gestión de las sequías."
     ]
   ],
   "sebastian": [
@@ -121077,6 +121461,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sencillos": [
@@ -122117,6 +122507,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-56",
       "Artículo 56. Representación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación de la solicitud."
     ]
   ],
   "seriacion": [
@@ -122393,6 +122789,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Identificaciones de garantía."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-25",
+      "Artículo 25. Registro Nacional de Asociaciones."
     ]
   ],
   "seudonimo": [
@@ -122455,6 +122857,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos anteriores."
     ]
   ],
   "seudonimizacion": [
@@ -123049,6 +123457,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
     ]
   ],
   "senas": [
@@ -123575,6 +123989,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "secundara": [
@@ -124003,6 +124423,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-31",
       "Artículo 31. Planificación del control financiero."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-28",
+      "Artículo 28. Carácter público de los fondos."
     ]
   ],
   "seleccionandose": [
@@ -125515,6 +125941,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-59",
       "Artículo 59. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-60",
+      "Artículo 60. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "segrega": [
@@ -126733,6 +127165,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "sentarse": [
@@ -127837,6 +128311,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-56",
       "Artículo 56. Derechos de los menores internados."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title9",
+      "art-22",
+      "Artículo 22. Protección de la Seguridad Social."
     ]
   ],
   "sentenciadores": [
@@ -129373,6 +129853,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-13",
       "Artículo 13. Tratamiento de los miembros de la Orden."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "serral": [
@@ -130977,6 +131463,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "secularizado": [
@@ -132737,6 +133229,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "sepulcros": [
@@ -134001,6 +134499,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "sefardi": [
@@ -134417,6 +134921,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "senalizadores": [
@@ -134755,6 +135265,22 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "semiquimico": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "sensibilicen": [
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-32",
+      "Artículo 32. Formación, sensibilización y educación en "
     ]
   ]
 };

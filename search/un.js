@@ -2683,6 +2683,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de coordinación."
     ]
   ],
   "unicamente": [
@@ -14413,6 +14419,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -14731,6 +14743,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-27",
       "Artículo 27. Suspensión de derechos políticos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-144",
+      "Artículo 144. Elección de los cargos."
     ]
   ],
   "uniendose": [
@@ -14847,6 +14865,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "uniones": [
@@ -17263,6 +17287,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-61",
       "Artículo 61. Composición y acuerdos."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-37",
+      "Artículo 37. Acuerdos de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-40",
+      "Artículo 40. El Secretario General y el Vicesecretario "
     ]
   ],
   "unidas": [
@@ -19019,6 +19055,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "universalidad": [
@@ -22387,6 +22435,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-3",
       "Artículo 3. Calificación unitaria de la infracción."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
     ]
   ],
   "unida": [
@@ -23381,6 +23435,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unipersonales": [
@@ -24091,6 +24157,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-39",
       "Artículo 39. Ausencia y desplazamientos de los cargos d"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-20-bis",
+      "Artículo 20 bis. Desempeño de cargos académicos en la U"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización de los Colegios Oficiales de "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-25",
+      "Artículo 25. Órganos colegiados y órganos unipersonales"
     ]
   ],
   "unspsc": [
@@ -25519,6 +25609,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-9",
       "Artículo 9. Uso y empleo de las condecoraciones de la C"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "univoca": [
@@ -25895,6 +25991,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "articulo-undecimo-efecto-de-las-cotizaciones-superpuestas-en",
       "Artículo undécimo. Efecto de las cotizaciones superpues"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-undecimo-reintegro-de-los-beneficios",
+      "Artículo undécimo. Reintegro de los beneficios."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-undecimo-bis-mantenimiento-de-bonificaciones",
+      "Artículo undécimo bis. Mantenimiento de bonificaciones."
     ]
   ],
   "unifamiliares": [
@@ -28279,6 +28387,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "uniforme": [
@@ -30067,6 +30181,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-14",
       "Artículo 14. Especificaciones particulares y Proyectos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-11",
+      "Artículo 11. Alternativas propuestas y su solución."
     ]
   ],
   "unificar": [
@@ -30761,6 +30887,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-10",
+      "Artículo 10. Emisión del pasaje marítimo."
     ]
   ],
   "unidos": [
@@ -31321,6 +31453,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-71",
       "Artículo 71. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-76",
+      "Artículo 76. Otras subvenciones a las Entidades locales"
     ]
   ],
   "unificadas": [
@@ -31665,6 +31803,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-23",
       "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-38",
+      "Artículo 38. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades del Presidente."
     ]
   ],
   "unipersonal": [
@@ -32807,6 +32957,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
     ]
   ],
   "unifilar": [
@@ -32899,6 +33055,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-1",
+      "Artículo 1. Puntos de conexión."
     ]
   ],
   "uniformemente": [
@@ -33385,6 +33547,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "unifica": [
@@ -34027,6 +34195,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-52",
       "Artículo 52. Forma y contenido del Registro de Marcas."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho de prioridad unionista."
     ]
   ],
   "unionistas": [

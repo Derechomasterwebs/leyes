@@ -9651,6 +9651,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-54",
       "Artículo 54. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-2",
+      "Artículo 2. Administración del régimen de reaseguro."
     ]
   ],
   "genere": [
@@ -19929,6 +19941,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "genealogico": [
@@ -20123,6 +20141,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Control de la veracidad de los productos pr"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de inscripción."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-8",
+      "Artículo 8. Prototipo racial."
     ]
   ],
   "gestor": [
@@ -21961,6 +22003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-53",
+      "Artículo 53. Misión de la enfermería."
     ]
   ],
   "genericas": [
@@ -29121,6 +29169,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
     ]
   ],
   "generaus": [
@@ -33103,6 +33169,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-44",
+      "Artículo 44. Del Secretario."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title7",
+      "art-58",
+      "Artículo 58. Secretaría de las Demarcaciones territoria"
     ]
   ],
   "generica": [
@@ -35569,6 +35647,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-37",
       "Artículo 37. Responsables."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de las asociaciones."
     ]
   ],
   "generico": [
@@ -36309,6 +36393,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-35",
+      "Artículo 35. Reproducción de la marca en diccionarios."
     ]
   ],
   "geotecnico": [
@@ -40629,6 +40719,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de liquidación."
     ]
   ],
   "genital": [
@@ -41187,6 +41283,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos anteriores."
     ]
   ],
   "gerencias": [
@@ -41887,6 +41989,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-8",
       "Artículo 8. Cédula."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "gestoria": [
@@ -42781,6 +42889,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "geodesia": [
@@ -43653,6 +43767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "geologicos": [
@@ -44003,6 +44123,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "geologico": [
@@ -44485,6 +44611,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "generaran": [
@@ -46365,6 +46497,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Sistema de entrega de aceites usados."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-8",
+      "Artículo 8. Selección de los programas comarcales y de "
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-20",
+      "Artículo 20. Selección de los Grupos de Acción Local y "
     ]
   ],
   "generalist": [
@@ -46545,6 +46695,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-54",
       "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de inscripción."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de información."
     ]
   ],
   "gestionables": [
@@ -47155,6 +47341,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "ged": [
@@ -47491,6 +47719,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "geotermica": [
@@ -47591,6 +47825,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "geofisico": [
@@ -48357,6 +48597,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "geoespaciales": [
@@ -49173,6 +49419,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "gestcuotas": [
@@ -51205,6 +51475,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
     ]
   ],
   "genotipos": [
@@ -51349,6 +51625,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "geopolitica": [
@@ -52065,6 +52347,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title10",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "genio": [
@@ -52221,6 +52575,94 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "geologo": [
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
+    ]
+  ],
+  "geomineros": [
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ]
 };

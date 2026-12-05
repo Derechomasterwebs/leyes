@@ -1217,6 +1217,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "brecha": [
@@ -2569,6 +2581,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "bruselas": [
@@ -4727,6 +4745,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "bruta": [
@@ -5473,6 +5503,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-53",
       "Artículo 53. Ajuste a consumo en el Impuesto sobre el V"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-19",
+      "Artículo 19. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "brinda": [
@@ -8127,6 +8169,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-9",
       "Artículo 9. Proceso productivo."
+    ]
+  ],
+  "brillantez": [
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
     ]
   ]
 };

@@ -2321,6 +2321,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-1",
+      "Artículo 1. Contenido."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación de publicar."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa de publicación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-67",
+      "Artículo 67. Derechos de los colegiados expedientados."
     ]
   ],
   "edicto": [
@@ -8593,6 +8623,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-7",
       "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas físicas periódicas."
     ]
   ],
   "edificio": [
@@ -11825,6 +11861,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-35",
+      "Artículo 35. Reproducción de la marca en diccionarios."
     ]
   ],
   "edulcorantes": [
@@ -13013,6 +13055,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingresos por actividades."
     ]
   ],
   "edictal": [
@@ -14339,6 +14387,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-25",
       "Artículo 25. Solicitud de inscripción de variedades de "
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "editadas": [

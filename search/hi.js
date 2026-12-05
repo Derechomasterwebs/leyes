@@ -9807,6 +9807,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-26",
+      "Artículo 26. Caudales ambientales."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-34",
+      "Artículo 34. Investigación, desarrollo y conocimiento h"
     ]
   ],
   "hierbas": [
@@ -13815,6 +13833,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-6",
+      "Artículo 6. De los criterios de coordinación de los Pla"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas sobre buen estado ecológico de las a"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación con otras políticas sectorial"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-20",
+      "Artículo 20. Condiciones de ejecución y explotación."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-29",
+      "Artículo 29. Aguas subterráneas."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-36",
+      "Artículo 36. Programación de inversiones."
     ]
   ],
   "hidricos": [
@@ -14429,6 +14483,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-7",
+      "Artículo 7. Acuíferos compartidos."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-30",
+      "Artículo 30. Gestión eficaz de las aguas para abastecim"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-31",
+      "Artículo 31. Humedales."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-34",
+      "Artículo 34. Investigación, desarrollo y conocimiento h"
     ]
   ],
   "hidraulico": [
@@ -18861,6 +18957,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-5",
+      "Artículo 5. De los principios rectores de las medidas d"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-6",
+      "Artículo 6. De los criterios de coordinación de los Pla"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-7",
+      "Artículo 7. Acuíferos compartidos."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de los acuíferos compartid"
     ]
   ],
   "hicieron": [
@@ -23999,6 +24125,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-12",
+      "Artículo 12. De la dependencia, responsabilidad y deber"
     ]
   ],
   "hipotecarias": [
@@ -25501,6 +25633,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "hitos": [
@@ -29639,6 +29777,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-14",
       "Artículo 14. Atribuciones de la Presidencia de la Confe"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-29",
+      "Artículo 29. Aguas subterráneas."
     ]
   ],
   "hidro": [
@@ -29981,6 +30125,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hidrogeologico": [
@@ -30133,6 +30283,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-122",
       "Artículo 122. Estudio hidrogeológico del vertido."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-29",
+      "Artículo 29. Aguas subterráneas."
     ]
   ],
   "hidrologicas": [
@@ -30423,6 +30579,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-25",
+      "Artículo 25. Reservas hidrológicas por motivos ambienta"
     ]
   ],
   "hidroelectricas": [
@@ -31735,6 +31903,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-17996",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes en "
     ]
   ],
   "hibridada": [
@@ -33231,6 +33411,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "higienica": [
@@ -36637,6 +36829,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-26",
+      "Artículo 26. Caudales ambientales."
     ]
   ],
   "hidronivel": [

@@ -237,6 +237,18 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-20-bis",
+      "Artículo 20 bis. Desempeño de cargos académicos en la U"
     ]
   ],
   "uicn": [

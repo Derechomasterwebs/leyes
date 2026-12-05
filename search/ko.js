@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-4",
       "Artículo 4. Producción de patata de siembra."
     ]
+  ],
+  "komerc": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

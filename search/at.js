@@ -7117,6 +7117,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-54",
       "Artículo 54. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-19",
+      "Artículo 19. Faltas."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
     ]
   ],
   "ateniendose": [
@@ -7371,6 +7401,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-31",
       "Artículo 31. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes de los colegiados."
     ]
   ],
   "atribuciones": [
@@ -11603,6 +11645,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-27",
+      "Artículo 27. Gestión de las sequías."
     ]
   ],
   "atribucion": [
@@ -14915,6 +14963,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-16",
       "Artículo 16. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "atribuira": [
@@ -15553,6 +15607,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-23-ter",
       "Artículo 23 ter. Normativa aplicable y exacción del Imp"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "atribuyen": [
@@ -19259,6 +19319,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-33",
       "Artículo 33. Asistencias por la colaboración en activid"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
     ]
   ],
   "atribuirle": [
@@ -20723,6 +20789,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title15",
       "art-511",
       "Artículo 511. Delegación de la facultad de excluir el d"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-3",
+      "Artículo 3. Normativa reguladora."
     ]
   ],
   "atmosfera": [
@@ -23435,6 +23507,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-154",
+      "Artículo 154. Graduación de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
     ]
   ],
   "atribuible": [
@@ -24097,6 +24181,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "atribuyera": [
@@ -28025,6 +28115,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title7",
+      "art-57",
+      "Artículo 57. Servicios generales del Colegio."
     ]
   ],
   "atribuyendoles": [
@@ -28337,6 +28433,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones del Centro Nacional de Inteligenc"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los colegiados."
     ]
   ],
   "atendran": [
@@ -29413,6 +29515,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Áreas en las que pueden formarse atmósferas"
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones eléctricas."
     ]
   ],
   "atenerse": [
@@ -30279,6 +30387,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-3",
+      "Artículo 3. Capacidad."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de actividades."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "atentar": [
@@ -30551,6 +30677,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-1",
+      "Artículo 1. Puntos de conexión."
     ]
   ],
   "atane": [
@@ -33307,6 +33439,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo de las recompensas."
     ]
   ],
   "atributo": [
@@ -34283,6 +34421,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-151",
+      "Artículo 151. Clases de faltas."
     ]
   ],
   "atuneros": [
@@ -35425,6 +35569,60 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de control."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-3",
+      "Artículo 3. Formularios de Registro de Seguimiento del "
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-6",
+      "Artículo 6. Transbordos."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-8",
+      "Artículo 8. Ventas parciales y transferencias."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-9",
+      "Artículo 9. Comercialización."
     ]
   ],
   "atocha": [
@@ -35633,6 +35831,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
     ]
   ],
   "atacados": [
@@ -35943,6 +36147,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación y contestación de peticiones a"
     ]
   ],
   "atipicos": [
@@ -36119,6 +36329,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-31",
       "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición de ingresos atípicos."
     ]
   ],
   "atentados": [
@@ -38529,6 +38745,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Pesca deportiva y recreativa."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-9",
+      "Artículo 9. Comercialización."
     ]
   ],
   "atrapada": [
@@ -39427,6 +39655,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-17996",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes en "
     ]
   ],
   "atenuaciones": [
@@ -39513,6 +39747,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22. Rotación de los atriles y actuación de los"
+    ]
+  ],
+  "atornillada": [
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ]
 };

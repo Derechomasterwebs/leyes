@@ -403,6 +403,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-61",
       "Artículo 61. Acuerdos de suspensión y de expulsión."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-37",
+      "Artículo 37. Acuerdos de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "totalidad": [
@@ -2797,6 +2809,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title9",
+      "art-23",
+      "Artículo 23. Relaciones jurídicas de Seguridad Social."
     ]
   ],
   "toxicas": [
@@ -5767,6 +5803,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "tolerancia": [
@@ -6627,6 +6669,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-32",
+      "Artículo 32. Asociaciones de utilidad pública."
     ]
   ],
   "totalizara": [
@@ -7977,6 +8025,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-39",
       "Artículo 39. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-50",
+      "Artículo 50. La Asamblea de la Demarcación territorial."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación y contestación de peticiones a"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-segundo-garantias-por-cambio-de-empresario",
+      "Artículo segundo. Garantías por cambio de empresario."
     ]
   ],
   "tomo": [
@@ -8171,6 +8237,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-segundo-garantias-por-cambio-de-empresario",
+      "Artículo segundo. Garantías por cambio de empresario."
     ]
   ],
   "toxicomania": [
@@ -8227,6 +8299,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-19",
+      "Artículo 19. Faltas."
     ]
   ],
   "toma": [
@@ -17677,6 +17767,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Fianza."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
     ]
   ],
   "toxicomanos": [
@@ -18915,6 +19011,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerario de acogida."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia para la tenencia de animales poten"
     ]
   ],
   "toga": [
@@ -20323,6 +20425,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-10",
+      "Artículo 10. Cantidades nacionales garantizadas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía y límites de las ayudas."
     ]
   ],
   "toponimia": [
@@ -22039,6 +22153,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "toxicidad": [
@@ -22597,6 +22717,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "toldos": [
@@ -24155,6 +24281,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-15",
       "Artículo 15. Controles a efectuar por los servicios de "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-52",
+      "Artículo 52. Causas de nulidad relativa."
     ]
   ],
   "tornilleria": [
@@ -24413,6 +24545,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tomare": [
@@ -25203,6 +25341,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "tortugas": [
@@ -28587,6 +28731,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "tonalidad": [
@@ -28645,6 +28795,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "tolerandose": [
@@ -29227,6 +29383,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "totalizarse": [
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
+    ]
+  ],
+  "tono": [
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
+    ]
+  ],
+  "torica": [
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ]
 };

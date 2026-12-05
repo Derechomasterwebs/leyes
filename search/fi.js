@@ -46491,6 +46491,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de procurador."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones documentales y contables."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-34",
+      "Artículo 34. Obligaciones de las asociaciones de utilid"
     ]
   ],
   "finalizado": [
@@ -48909,6 +48921,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-131",
+      "Artículo 131. Procedimiento de la moción."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la condición de residente."
     ]
   ],
   "firmado": [
@@ -52103,6 +52133,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-5",
+      "Artículo 5. Organismo intermediario."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-8",
+      "Artículo 8. Ventas parciales y transferencias."
     ]
   ],
   "fijo": [
@@ -53181,6 +53223,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-39",
       "Artículo 39. Asistencia religiosa."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-50",
+      "Artículo 50. Fiestas y Patrón institucionales."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-17",
+      "Artículo 17. Tiempo de trabajo."
     ]
   ],
   "fijen": [
@@ -54277,6 +54331,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-50",
+      "Artículo 50. Fiestas y Patrón institucionales."
     ]
   ],
   "finalizara": [
@@ -56877,6 +56937,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Inspección técnica de las instalaciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "finiquito": [
@@ -57175,6 +57241,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-tercero-extincion-del-contrato",
+      "Artículo tercero. Extinción del contrato."
     ]
   ],
   "finalizo": [
@@ -58211,6 +58289,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-63",
       "Artículo 63. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-50",
+      "Artículo 50. Fondos de los Colegios."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-84",
+      "Artículo 84. Fondos del Consejo General."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-2",
+      "Artículo 2. Redenominación de los instrumentos jurídico"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
     ]
   ],
   "finaliza": [
@@ -59789,6 +59897,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "ficheros": [
@@ -62015,6 +62129,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Artículo 37. Deberes esenciales de los procuradores."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes de los colegiados."
     ]
   ],
   "financieramente": [
@@ -62275,6 +62395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras condiciones exigibles a los proyectos"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "firmante": [
@@ -64359,6 +64485,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-80",
       "Artículo 80. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-88",
+      "Artículo 88. Fondos de Compensación Interterritorial."
     ]
   ],
   "financie": [
@@ -65727,6 +65859,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
     ]
   ],
   "figuras": [
@@ -66605,6 +66743,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-42",
       "Artículo 42. Otros tributos locales."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-87",
+      "Artículo 87. Concepto y normas aplicables."
     ]
   ],
   "fiscalia": [
@@ -68175,6 +68319,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
     ]
   ],
   "firman": [
@@ -70407,6 +70557,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Autorización de los materiales de base."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-26",
+      "Artículo 26. Transferencias de fondos."
     ]
   ],
   "fiabilidad": [
@@ -72867,6 +73023,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-134",
       "Artículo 134. Modificación de la Ley 7/1995, de 23 de m"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-60",
+      "Artículo 60. Efectos de la caducidad y de la nulidad."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas sobre buen estado ecológico de las a"
     ]
   ],
   "financiado": [
@@ -73673,6 +73841,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-10",
+      "Artículo 10. Control parlamentario de los Fondos de Com"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "figurando": [
@@ -73945,6 +74125,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-52",
       "Artículo 52. Forma y contenido del Registro de Marcas."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "fidelizacion": [
@@ -75729,6 +75915,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de supervisar el cumplimiento de"
     ]
   ],
   "financien": [
@@ -80583,6 +80775,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "filantropica": [
@@ -83043,6 +83241,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title13",
       "art-56",
       "Artículo 56. Disposiciones colegiales y actas de las se"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-4",
+      "Artículo 4. Formalización."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejecutividad de acuerdos y actas."
     ]
   ],
   "filatelico": [
@@ -83375,6 +83597,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción y adiestramiento."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "finalizada": [
@@ -85137,6 +85365,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "finalizadora": [
@@ -85905,6 +86139,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones de los miembros de las Carre"
     ]
   ],
   "finalizare": [
@@ -87263,6 +87503,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-33",
       "Artículo 33. Obras autorizadas."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "fijase": [
@@ -87789,6 +88035,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-41",
       "Artículo 41. Plazo para la adjudicación de los proyecto"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-7",
+      "Artículo 7. Determinación de los proyectos de inversión"
     ]
   ],
   "figueres": [
@@ -88621,6 +88873,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "finalizando": [
@@ -89405,6 +89663,102 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Controles oficiales."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de primeros transformadores."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-6",
+      "Artículo 6. Limpieza por encargo."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los primeros transformadore"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-8",
+      "Artículo 8. Información que deberán presentar los prime"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos y compromisos de transformación."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-10",
+      "Artículo 10. Cantidades nacionales garantizadas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía y límites de las ayudas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-15",
+      "Artículo 15. Anticipos de la ayuda y garantías."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title4",
+      "art-17",
+      "Artículo 17. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicaciones y suministro de información"
     ]
   ],
   "finas": [
@@ -90225,6 +90579,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
     ]
   ],
   "figurativos": [
@@ -90295,6 +90655,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-9",
+      "Artículo 9. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-21",
+      "Artículo 21. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-29",
+      "Artículo 29. Control y reintegro de las ayudas."
     ]
   ],
   "fibra": [
@@ -90417,6 +90795,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de primeros transformadores."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-8",
+      "Artículo 8. Información que deberán presentar los prime"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-10",
+      "Artículo 10. Cantidades nacionales garantizadas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title4",
+      "art-17",
+      "Artículo 17. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicaciones y suministro de información"
     ]
   ],
   "fina": [
@@ -90705,6 +91143,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-13",
       "Artículo 13. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de protección animal."
     ]
   ],
   "fitogeneticos": [
@@ -91195,6 +91639,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "finalistas": [
@@ -91398,6 +91854,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-24964",
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
@@ -95293,6 +95755,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Expedición de títulos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones del Tesorero-Contador."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-90",
+      "Artículo 90. Funciones del Tesorero-Contador."
     ]
   ],
   "figuradas": [
@@ -97803,6 +98277,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-21",
       "Artículo 21. Financiación no reembolsable."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "fiaf": [
@@ -98207,6 +98687,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Art. 37."
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico aplicable."
     ]
   ],
   "fidi": [
@@ -98567,6 +99053,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "fisuras": [
@@ -98953,6 +99445,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ]
+  ],
+  "fijista": [
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

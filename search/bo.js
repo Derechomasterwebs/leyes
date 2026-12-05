@@ -3345,6 +3345,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado obligatorio."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
     ]
   ],
   "bonos": [
@@ -4849,6 +4855,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "bolsa": [
@@ -6221,6 +6239,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Representación y negociación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "bonificacion": [
@@ -9803,6 +9827,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-19",
       "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-5",
+      "Artículo 5. La Secretaría General."
     ]
   ],
   "bonificara": [
@@ -10653,6 +10683,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "bonificada": [
@@ -10955,6 +10997,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades del beneficiario."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inspección y control."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-octavo-exclusiones",
+      "Artículo octavo. Exclusiones."
     ]
   ],
   "bomberos": [
@@ -11709,6 +11775,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "bombas": [
@@ -12467,6 +12563,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-32",
       "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "bombeos": [
@@ -13347,6 +13449,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
     ]
   ],
   "bolsos": [
@@ -13569,6 +13689,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "boyas": [
@@ -14107,6 +14233,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-noveno-incompatibilidades",
+      "Artículo noveno. Incompatibilidades."
     ]
   ],
   "bonificado": [
@@ -14151,6 +14283,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades del beneficiario."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión del billete aéreo."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-10",
+      "Artículo 10. Emisión del pasaje marítimo."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inspección y control."
     ]
   ],
   "bolonia": [
@@ -14377,6 +14533,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-47",
+      "Artículo 47. Insignias de la Medalla Militar."
     ]
   ],
   "boinas": [
@@ -15033,6 +15201,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ],
   "bordes": [
@@ -15125,6 +15299,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "bordillo": [
@@ -16599,6 +16785,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-347",
       "Artículo 347."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
     ]
   ],
   "bolera": [
@@ -16841,6 +17033,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
     ]
   ],
   "bombon": [
@@ -16983,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "bocina": [
@@ -17041,6 +17245,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "bola": [
@@ -17105,6 +17333,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-47",
+      "Artículo 47. Insignias de la Medalla Militar."
     ]
   ],
   "book": [
@@ -17375,6 +17621,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "bocamanga": [
@@ -17383,6 +17647,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Uniforme profesional."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
     ]
   ],
   "botonadura": [

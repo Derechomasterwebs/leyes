@@ -63697,6 +63697,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-27",
       "Artículo 27. Duración y causas de cese de los cargos un"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title8",
+      "art-59",
+      "Artículo 59. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-32",
+      "Artículo 32. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento de declaración de utilidad p"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen económico del Consejo General."
     ]
   ],
   "esfuerzo": [
@@ -70331,6 +70361,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-50",
+      "Artículo 50. Fiestas y Patrón institucionales."
     ]
   ],
   "estima": [
@@ -71601,6 +71637,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "estimada": [
@@ -77835,6 +77877,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para la habilitación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-154",
+      "Artículo 154. Graduación de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos relativos al otorgamiento o "
     ]
   ],
   "especificara": [
@@ -79773,6 +79827,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "escalamiento": [
@@ -80071,6 +80131,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-40",
       "Artículo 40. Los servicios de la sede central."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title7",
+      "art-57",
+      "Artículo 57. Servicios generales del Colegio."
     ]
   ],
   "estudiantado": [
@@ -85123,6 +85189,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-15",
       "Artículo 15. Identificación del conglomerado financiero"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
     ]
   ],
   "estudiantil": [
@@ -95055,6 +95127,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza de la Orquesta Nacional de Españ"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "estricta": [
@@ -102387,6 +102465,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "especificadas": [
@@ -109111,6 +109195,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-38",
       "Artículo 38. Facultades de los cargos del Consejo Gener"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Agencia Española de Segurida"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "escrutinio": [
@@ -109737,6 +109833,42 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-35",
+      "Artículo 35. Miembros elegibles."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-142",
+      "Artículo 142. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-146",
+      "Artículo 146. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "estimase": [
@@ -110345,6 +110477,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-51",
       "Artículo 51. Devolución de la fianza."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title7",
+      "art-40",
+      "Artículo 40. Orden jurisdiccional civil."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "estimaciones": [
@@ -116413,6 +116557,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-24",
       "Artículo 24. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-51",
+      "Artículo 51. Presupuestos ordinarios."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-85",
+      "Artículo 85. Presupuestos ordinarios."
     ]
   ],
   "estatutario": [
@@ -122177,6 +122333,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ],
   "esmeralda": [
@@ -122631,6 +122793,48 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "estrellas": [
@@ -125573,6 +125777,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
     ]
   ],
   "escogido": [
@@ -125925,6 +126135,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Profesores asociados."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "escolarizacion": [
@@ -128499,6 +128715,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Categorías."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-67",
+      "Artículo 67. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-73",
+      "Artículo 73. Causas de caducidad."
     ]
   ],
   "estipulados": [
@@ -132315,6 +132543,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Prueba de uso."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-19",
+      "Artículo 19. Oposiciones y observaciones de terceros."
     ]
   ],
   "estructurara": [
@@ -132563,6 +132797,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-16",
+      "Artículo 16. Estructura."
     ]
   ],
   "estimarse": [
@@ -133555,6 +133795,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-32",
       "Artículo 32. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
     ]
   ],
   "especificada": [
@@ -134295,6 +134541,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title3",
+      "art-8",
+      "Artículo 8. Fondos del anticipo de caja fija."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "estructurados": [
@@ -139865,6 +140123,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-34",
       "Artículo 34. Normas aplicables al fondo de la controver"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-9",
+      "Artículo 9. Selección de proyectos."
     ]
   ],
   "estimativamente": [
@@ -141331,6 +141595,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-10",
       "Artículo 10. Concesión del título de Académico Correspo"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "estacionamientos": [
@@ -143765,6 +144035,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-41",
       "Artículo 41. Solicitud de transformación de un registro"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title4",
+      "art-9",
+      "Artículo 9. Realización de los pagos."
     ]
   ],
   "estimable": [
@@ -146761,6 +147037,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de incorporación de nuevos u "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalización."
     ]
   ],
   "esquejes": [
@@ -147047,6 +147329,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
     ]
   ],
   "esculturas": [
@@ -149093,6 +149381,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "escolarizados": [
@@ -151089,6 +151383,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-3",
+      "Artículo 3. De los beneficios fiscales."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
     ]
   ],
   "estampilla": [
@@ -153537,6 +153843,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-17996",
+      "title1",
+      "art-10",
+      "Artículo 10. Participación y colaboración con la Comisi"
     ]
   ],
   "estimaren": [
@@ -155769,6 +156081,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
     ]
   ],
   "estimulen": [
@@ -156447,6 +156765,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "espectro": [
@@ -157313,6 +157637,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "estamentos": [
@@ -158011,6 +158341,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-31",
       "Artículo 31. Transmisión parcial."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-89",
+      "Artículo 89. Clasificación y tasas aplicables."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
     ]
   ],
   "esporadicos": [
@@ -159529,6 +159871,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimientos y pruebas no periódicas."
     ]
   ],
   "estudiantiles": [
@@ -160115,6 +160463,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "espontanea": [
@@ -162241,6 +162595,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-67",
       "Artículo 67. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-72",
+      "Artículo 72. Entregas a cuenta de las participaciones a"
     ]
   ],
   "espumosas": [
@@ -162935,6 +163301,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-87",
       "Artículo 87. Presentación de declaraciones fuera de pla"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-23",
+      "Artículo 23. Retirada, limitación y modificación de la "
     ]
   ],
   "estimarla": [
@@ -163463,6 +163835,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-11",
       "Artículo 11. Desistimiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-22",
+      "Artículo 22. Trámites especiales para la concesión de l"
     ]
   ],
   "estorba": [
@@ -163567,6 +163945,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-25",
       "Artículo 25. Régimen de internado o externado."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones del Pleno."
     ]
   ],
   "esperado": [
@@ -165227,6 +165617,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "escapes": [
@@ -165643,6 +166039,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-9",
       "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "estanterias": [
@@ -165845,6 +166253,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eslovenia": [
@@ -165871,6 +166285,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estomatologia": [
@@ -165937,6 +166357,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estudiadas": [
@@ -167089,6 +167515,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "esporadicas": [
@@ -167547,6 +167985,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "esteticos": [
@@ -167797,6 +168241,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "escalafonal": [
@@ -169005,6 +169455,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de liquidación."
     ]
   ],
   "espan": [
@@ -169111,6 +169567,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-38",
       "Artículo 38. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "estipularse": [
@@ -169433,6 +169895,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "especificandose": [
@@ -169609,6 +170077,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los primeros transformadore"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicaciones y suministro de información"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
     ]
   ],
   "esporadica": [
@@ -170779,6 +171265,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-45",
       "Artículo 45. Finalización."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalización."
     ]
   ],
   "escenografia": [
@@ -171729,6 +172227,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-35",
       "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "estaria": [
@@ -172097,6 +172601,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "estornino": [
@@ -172303,6 +172813,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ],
   "espinel": [
@@ -172583,6 +173105,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-11",
+      "Artículo 11. Fase de instrucción."
     ]
   ],
   "escudos": [
@@ -172639,6 +173167,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Expedición del Suplemento Europeo al Título"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
     ]
   ],
   "esqueletos": [
@@ -174017,6 +174569,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-94",
       "Artículo 94. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "escorada": [
@@ -175553,6 +176111,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "escultores": [
@@ -176813,6 +177377,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. Microorganismos que pueden formar part"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
     ]
   ],
   "espirado": [
@@ -179045,6 +179615,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-2-10",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes Directores de Telecomunicaciones."
     ]
   ],
   "estuarios": [
@@ -181687,6 +182263,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción registral de las explotaciones "
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-7",
+      "Artículo 7. Libro de registro de explotación apícola."
     ]
   ],
   "estrangulamientos": [
@@ -181741,6 +182329,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-27",
       "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-142",
+      "Artículo 142. Votación y escrutinio."
     ]
   ],
   "escarola": [
@@ -182403,6 +182997,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "escrupulosa": [
@@ -182579,6 +183179,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimientos y pruebas no periódicas."
     ]
   ],
   "espumogeno": [
@@ -183151,6 +183757,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
     ]
   ],
   "espetaculo": [
@@ -183729,6 +184353,72 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-4",
+      "Artículo 4. Componentes de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-41",
+      "Artículo 41. Depósito de las Laureadas y Medallas Milit"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "estamos": [
@@ -183829,6 +184519,54 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "escuadrilla": [
@@ -184349,6 +185087,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "escamas": [
@@ -184407,6 +185151,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ],
   "escuchara": [
@@ -184859,6 +185609,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-22",
       "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "espesura": [
@@ -185123,6 +185879,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title5",
+      "art-18",
+      "Artículo 18. Pensionados eméritos."
     ]
   ],
   "estilistica": [
@@ -185761,6 +186523,88 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ]
+  ],
+  "estante": [
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción registral de las explotaciones "
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
+    ]
+  ],
+  "estucados": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "espectrograficos": [
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ]
+  ],
+  "estimables": [
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
+    ]
+  ],
+  "estadounidenses": [
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-5",
+      "Artículo 5. Primas del reaseguro."
+    ]
+  ],
+  "estambre": [
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ]
+  ],
+  "espadillado": [
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "especifidades": [
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-11",
+      "Artículo 11. Organización y dirección del trabajo."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-17",
+      "Artículo 17. Tiempo de trabajo."
     ]
   ]
 };

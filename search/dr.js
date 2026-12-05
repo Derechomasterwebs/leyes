@@ -2565,6 +2565,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-cuarto-ambito-de-aplicacion",
+      "Artículo cuarto. Ámbito de aplicación."
     ]
   ],
   "dragonera": [

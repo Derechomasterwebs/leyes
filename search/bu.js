@@ -10759,6 +10759,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title9",
       "art-49",
       "Artículo 49. Notificaciones y comunicaciones de la Ofic"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-29",
+      "Artículo 29. Notificaciones."
     ]
   ],
   "buscadores": [
@@ -10995,6 +11001,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-30",
       "Artículo 30. Reconocimiento automático de cualificacion"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "butirica": [

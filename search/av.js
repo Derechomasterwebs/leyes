@@ -4077,6 +4077,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-57",
       "Artículo 57. Ejecución del presupuesto."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-42",
+      "Artículo 42. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-53",
+      "Artículo 53. Atribuciones de la Junta de Gobierno Terri"
     ]
   ],
   "avocado": [
@@ -4733,6 +4751,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
     ]
   ],
   "avanza": [
@@ -5521,6 +5551,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
     ]
   ],
   "avalista": [
@@ -11545,6 +11581,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
     ]
   ],
   "avisar": [
@@ -15527,6 +15569,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "avise": [
@@ -16017,6 +16065,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-36",
+      "Artículo 36. Programación de inversiones."
     ]
   ],
   "averiados": [
@@ -17709,6 +17763,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Facultades de los inspectores."
+    ]
+  ],
+  "avocat": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "avukat": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "avvocato": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -7079,6 +7079,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de protección animal."
     ]
   ],
   "abandono": [
@@ -18497,6 +18509,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
     ]
   ],
   "abandonar": [
@@ -20671,6 +20689,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-52",
+      "Artículo 52. Ejercicio profesional y colegiación."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-4",
+      "Artículo 4. Campaña de comercialización."
     ]
   ],
   "abstenerse": [
@@ -22923,6 +22953,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-66",
       "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
+      "Artículo sexto. Modificación de la Ley Orgánica de Fina"
     ]
   ],
   "abonada": [
@@ -23753,6 +23789,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-62",
       "Artículo 62. Suspensión y sobreseimiento de solicitudes"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de la ayuda."
     ]
   ],
   "abogacia": [
@@ -24987,6 +25029,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación social."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
     ]
   ],
   "absorbido": [
@@ -27625,6 +27673,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-30",
       "Artículo 30. Hechos, actos o negocios objeto de comunic"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
     ]
   ],
   "abonado": [
@@ -30931,6 +30985,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-18",
       "Artículo 18. Procedimiento de obtención de autorización"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "abarcara": [
@@ -31605,6 +31665,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-23",
       "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "abran": [
@@ -32203,6 +32269,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
       "Artículo sexto. Modificación de la Ley de Procedimiento"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-14",
+      "Artículo 14. Baja colegial por morosidad."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-22",
+      "Artículo 22. Régimen económico y financiero."
     ]
   ],
   "abstractas": [
@@ -32441,6 +32519,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-15",
       "Artículo 15. Precintado."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-17",
+      "Artículo 17. Visado diferido y convenios de visado."
     ]
   ],
   "abonarsele": [
@@ -33141,6 +33225,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-27",
       "Artículo 27. Normas generales sobre asistencias."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "abonables": [
@@ -34759,6 +34849,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-68",
       "Artículo 68. Procedimientos especiales."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-68",
+      "Artículo 68. Expedientes disciplinarios."
     ]
   ],
   "abusivo": [
@@ -35745,6 +35841,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "abstendra": [
@@ -36317,6 +36419,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-38",
       "Artículo 38. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-80",
+      "Artículo 80. Clases de recursos económicos."
     ]
   ],
   "absolutoria": [
@@ -37967,6 +38075,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Concepto de las distintas clases de indemni"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-19",
+      "Artículo 19. Oposiciones y observaciones de terceros."
     ]
   ],
   "abonandose": [
@@ -39597,6 +39711,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "abastezca": [
@@ -40255,6 +40381,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
     ]
   ],
   "abastecimientos": [
@@ -40623,6 +40761,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-30",
+      "Artículo 30. Gestión eficaz de las aguas para abastecim"
     ]
   ],
   "absolviendo": [
@@ -41751,6 +41895,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-371",
       "Artículo 371. Sociedad en liquidación."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-18",
+      "Artículo 18. Liquidación de la asociación."
     ]
   ],
   "abastecerse": [
@@ -43527,6 +43677,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "abandonaron": [
@@ -44521,6 +44683,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-5",
+      "Artículo 5. Primas del reaseguro."
     ]
   ],
   "abogacias": [
@@ -44699,6 +44867,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración para el acceso a la"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-28",
+      "Artículo 28. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-83",
+      "Artículo 83. Transformación de un registro internaciona"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title9",
+      "art-86",
+      "Artículo 86. Transformación de la marca de la Unión."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-88",
+      "Artículo 88. Prohibiciones de registro."
     ]
   ],
   "abriendo": [
@@ -44767,6 +44965,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-21",
       "Artículo 21. Del Presidente."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "abrirlo": [
@@ -45295,6 +45499,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "abasto": [
@@ -45333,6 +45543,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
     ]
   ],
   "abandonada": [
@@ -46019,6 +46235,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
     ]
   ],
   "abocadas": [
@@ -46315,6 +46537,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-34",
       "Artículo 34. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de protección animal."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-10",
+      "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
     ]
   ],
   "abordado": [
@@ -47479,6 +47737,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la Real y Militar"
     ]
   ],
   "abonare": [
@@ -48213,6 +48477,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "abrazo": [
@@ -48877,6 +49147,22 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ]
+  ],
+  "abinitio": [
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-130",
+      "Artículo 130. Actos no censurables «abinitio»."
+    ]
+  ],
+  "abonandolas": [
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-22",
+      "Artículo 22. Régimen económico y financiero."
     ]
   ]
 };

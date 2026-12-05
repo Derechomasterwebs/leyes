@@ -15553,6 +15553,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -17989,6 +17995,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-18",
+      "Artículo 18. Alumnos."
     ]
   ],
   "grabarse": [
@@ -21453,6 +21465,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-9",
       "Artículo 9. Conservación de las variedades comerciales."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-15",
+      "Artículo 15. Exposición y donación de los trabajos de l"
     ]
   ],
   "granel": [
@@ -23539,6 +23557,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title9",
+      "art-86",
+      "Artículo 86. Transformación de la marca de la Unión."
     ]
   ],
   "gratuitos": [
@@ -25527,6 +25551,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
     ]
   ],
   "gravados": [
@@ -28293,6 +28323,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-de-financia",
+      "Artículo primero. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "granalla": [
@@ -29043,6 +29079,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-61",
       "Artículo 61. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
     ]
   ],
   "gravoso": [
@@ -29289,6 +29331,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
     ]
   ],
   "graduara": [
@@ -29657,6 +29711,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-40",
       "Artículo 40. Graduación de la cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-154",
+      "Artículo 154. Graduación de faltas y sanciones."
     ]
   ],
   "grabado": [
@@ -29899,6 +29959,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "graduandose": [
@@ -30227,6 +30299,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades del Pleno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de los Colegios Profesionales de"
     ]
   ],
   "gravimetrica": [
@@ -30339,6 +30429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-39",
       "Artículo 39. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
     ]
   ],
   "grandezas": [
@@ -30533,6 +30629,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-61",
       "Artículo 61. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
     ]
   ],
   "gravaran": [
@@ -30941,6 +31043,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "gravan": [
@@ -32551,6 +32659,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
     ]
   ],
   "graciable": [
@@ -35467,6 +35581,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
     ]
   ],
   "grises": [
@@ -36203,6 +36323,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gradue": [

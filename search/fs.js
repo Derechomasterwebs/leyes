@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title2",
       "art-23",
       "Artículo 23. Base liquidable en el almacenamiento centr"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-82",
+      "Artículo 82. Aplicación para las Comunidades Autónomas "
     ]
   ],
   "fsp": [

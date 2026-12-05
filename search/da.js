@@ -11045,6 +11045,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title7",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "dada": [
@@ -12255,6 +12267,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-54",
       "Artículo 54. Baja."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "danoso": [
@@ -14131,6 +14149,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-35",
+      "Artículo 35. Miembros elegibles."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-8",
+      "Artículo 8. Información que deberán presentar los prime"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-cuarto-ambito-de-aplicacion",
+      "Artículo cuarto. Ámbito de aplicación."
     ]
   ],
   "darles": [
@@ -18047,6 +18095,66 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Gran Canciller de la Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-3",
+      "Artículo 3. Dignatarios de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-28",
+      "Artículo 28. Ventajas de régimen personal."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-29",
+      "Artículo 29. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-33",
+      "Artículo 33. Ventajas de régimen personal."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-34",
+      "Artículo 34. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-38",
+      "Artículo 38. Imposición de la condecoración de la Medal"
     ]
   ],
   "dactiloscopicos": [
@@ -18123,6 +18231,84 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-13",
       "Artículo 13. Tratamiento de los miembros de la Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-4",
+      "Artículo 4. Componentes de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingreso de Caballeros y Damas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-28",
+      "Artículo 28. Ventajas de régimen personal."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-33",
+      "Artículo 33. Ventajas de régimen personal."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-40",
+      "Artículo 40. Entrega de las Reales Cédulas."
     ]
   ],
   "damasco": [
@@ -18137,6 +18323,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "dasocratico": [

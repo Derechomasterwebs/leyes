@@ -6813,6 +6813,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-25",
       "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuantía y destino del Fondo de Compensación"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "ultrarrapida": [
@@ -7697,6 +7709,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ulm": [
@@ -7813,6 +7831,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-39",
       "Artículo 39. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ultraligero": [

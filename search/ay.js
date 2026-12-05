@@ -3357,6 +3357,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-39",
       "Artículo 39. Las instituciones del colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title7",
+      "art-56",
+      "Artículo 56. Instituciones del Colegio."
     ]
   ],
   "ayuntamiento": [
@@ -4705,6 +4711,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "ayudarse": [
@@ -5103,6 +5115,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y finalidad del Patronato de Huérf"
     ]
   ],
   "ayudando": [
@@ -5147,6 +5165,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "ayamonte": [
@@ -5265,6 +5289,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-41",
       "Artículo 41. Del Tesorero."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
     ]
   ],
   "ayudados": [

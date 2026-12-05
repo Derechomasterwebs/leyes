@@ -36813,6 +36813,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
     ]
   ],
   "solidarias": [
@@ -38567,6 +38573,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-46",
       "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
     ]
   ],
   "solicitaran": [
@@ -44083,6 +44101,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-41",
       "Artículo 41. Liquidación de bienes."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-18",
+      "Artículo 18. Liquidación de la asociación."
     ]
   ],
   "sola": [
@@ -45701,6 +45725,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo Asesor de las Telecom"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución del procedimiento."
     ]
   ],
   "solucionado": [
@@ -57051,6 +57093,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de declaración de utilidad pú"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-40",
+      "Artículo 40. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-76",
+      "Artículo 76. Funciones del Secretario."
     ]
   ],
   "societaria": [
@@ -63089,6 +63143,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-20",
       "Artículo 20. Fusión de la producción de isoglucosa."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "soportado": [
@@ -65913,6 +65973,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "solicito": [
@@ -66727,6 +66793,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "solicitase": [
@@ -69297,6 +69369,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de Marca."
     ]
   ],
   "solidarios": [
@@ -71463,6 +71541,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-49",
       "Artículo 49. Apertura de curso académico."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
     ]
   ],
   "solemnes": [
@@ -71717,6 +71801,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-83",
       "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-14",
+      "Artículo 14. Secretario general."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "sometiendo": [
@@ -71893,6 +72013,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-41",
       "Artículo 41. Liquidación de bienes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-38",
+      "Artículo 38. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades del Presidente."
     ]
   ],
   "sostuvieren": [
@@ -73211,6 +73343,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-19",
       "Artículo 19. Convivencia con otra persona, familia o gr"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el reconocimiento oficial d"
     ]
   ],
   "societario": [
@@ -73441,6 +73579,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-39",
       "Artículo 39. La junta directiva: composición y facultad"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-20",
+      "Artículo 20. Condiciones de ejecución y explotación."
     ]
   ],
   "soberana": [
@@ -73679,6 +73823,84 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-154",
       "Artículo 154. Autorización de tránsito de origen comuni"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-2",
+      "Artículo 2. Soberano de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-3",
+      "Artículo 3. Dignatarios de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-18",
+      "Artículo 18. Concesión de las recompensas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalización."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-38",
+      "Artículo 38. Imposición de la condecoración de la Medal"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "soberanas": [
@@ -76459,6 +76681,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-28",
       "Artículo 28. Información y participación social."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "sobreexplotados": [
@@ -77547,6 +77781,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "solemnidades": [
@@ -77669,6 +77909,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-2",
+      "Artículo 2. Soberano de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-3",
+      "Artículo 3. Dignatarios de la Real y Militar Orden."
     ]
   ],
   "solventado": [
@@ -78831,6 +79089,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "sobrare": [
@@ -79909,6 +80173,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-41",
+      "Artículo 41. Comisiones Sectoriales."
     ]
   ],
   "sospechas": [
@@ -80623,6 +80893,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-23",
+      "Artículo 23. Trámites especiales en los supuestos extra"
     ]
   ],
   "solemnidad": [
@@ -82117,6 +82399,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Advertencia acústica."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "sostenido": [
@@ -82179,6 +82467,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas comarcales."
     ]
   ],
   "sociosanitaria": [
@@ -83971,6 +84271,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
     ]
   ],
   "solados": [
@@ -85003,6 +85309,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición y funciones de la Comisión Eje"
     ]
   ],
   "solventes": [
@@ -86605,6 +86917,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias de la Asamblea General."
     ]
   ],
   "solucione": [
@@ -86697,6 +87015,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "sospechoso": [
@@ -87727,6 +88051,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "solicitandolo": [
@@ -89359,6 +89695,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-12",
       "Artículo 12. Planteamiento del conflicto por la Comunid"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
+      "Artículo sexto. Modificación de la Ley Orgánica de Fina"
     ]
   ],
   "solidificado": [
@@ -90181,6 +90523,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-7",
       "Artículo 7. Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
     ]
   ],
   "sobreanchos": [
@@ -91779,6 +92127,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Juramento o promesa de acatamiento a la Co"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "solitud": [
@@ -92789,6 +93149,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "sobresea": [
@@ -92849,6 +93215,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-62",
       "Artículo 62. Suspensión y sobreseimiento de solicitudes"
+    ]
+  ],
+  "solicitor": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

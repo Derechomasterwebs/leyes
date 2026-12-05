@@ -7011,6 +7011,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "fechadas": [
@@ -12451,6 +12457,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Servicios esenciales de la comunidad."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "fedatarios": [
@@ -15275,6 +15293,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-40",
+      "Artículo 40. Funciones del Secretario."
     ]
   ],
   "federal": [
@@ -16429,6 +16453,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-21",
+      "Artículo 21. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-26",
+      "Artículo 26. Transferencias de fondos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-29",
+      "Artículo 29. Control y reintegro de las ayudas."
     ]
   ],
   "fermentadas": [
@@ -16977,6 +17019,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-76",
       "Artículo 76. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-82",
+      "Artículo 82. Aplicación para las Comunidades Autónomas "
     ]
   ],
   "feto": [
@@ -18425,6 +18473,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-cuarto-ambito-de-aplicacion",
+      "Artículo cuarto. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-sexto-incentivos",
+      "Artículo sexto. Incentivos."
     ]
   ],
   "fehacientes": [
@@ -18843,6 +18903,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Notificaciones, comunicaciones y cómputo de"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
     ]
   ],
   "ferreas": [
@@ -19847,6 +19913,204 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title1",
+      "articulo-unico-aprobacion-del-real-decreto",
+      "Artículo único. Aprobación del Real Decreto."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la Real y Militar"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-2",
+      "Artículo 2. Soberano de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-3",
+      "Artículo 3. Dignatarios de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-4",
+      "Artículo 4. Componentes de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-5",
+      "Artículo 5. Ingreso de Caballeros y Damas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-18",
+      "Artículo 18. Concesión de las recompensas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalización."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-28",
+      "Artículo 28. Ventajas de régimen personal."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-29",
+      "Artículo 29. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-38",
+      "Artículo 38. Imposición de la condecoración de la Medal"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-44",
+      "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-3",
+      "Artículo 3. Relaciones institucionales."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "feminista": [
@@ -22513,6 +22777,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-50",
+      "Artículo 50. Procedimiento de inscripción de las modifi"
     ]
   ],
   "femp": [
@@ -23193,6 +23463,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
     ]
   ],
   "fedes": [
@@ -23501,6 +23777,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-14",
       "Artículo 14. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-9",
+      "Artículo 9. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-17",
+      "Artículo 17. Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-21",
+      "Artículo 21. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-26",
+      "Artículo 26. Transferencias de fondos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-29",
+      "Artículo 29. Control y reintegro de las ayudas."
     ]
   ],
   "fepyme": [
@@ -24165,6 +24489,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "ferratas": [
@@ -24695,6 +25025,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "federation": [
@@ -25101,6 +25437,20 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-9",
       "Artículo 9. Actuaciones subvencionables."
+    ]
+  ],
+  "feg": [
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-63",
+      "Artículo 63."
     ]
   ]
 };

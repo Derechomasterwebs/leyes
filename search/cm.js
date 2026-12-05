@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cmt": [

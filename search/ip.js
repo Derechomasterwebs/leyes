@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-13",
       "Artículo 13. Exoneración de cuotas de Seguridad Social "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "iprem": [

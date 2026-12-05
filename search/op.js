@@ -17465,6 +17465,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Estabilidad y francobordo."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title5",
+      "art-10",
+      "Artículo 10. Extinción de la relación laboral."
     ]
   ],
   "operara": [
@@ -17923,6 +17929,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-56",
       "Artículo 56. Compensaciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-26",
+      "Artículo 26. Caudales ambientales."
     ]
   ],
   "optara": [
@@ -21413,6 +21431,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "opte": [
@@ -26603,6 +26627,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-29",
       "Artículo 29. Autorización de asistencias por la partici"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-19",
+      "Artículo 19. Oposiciones y observaciones de terceros."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-21",
+      "Artículo 21. Suspensión de la solicitud y examen de la "
     ]
   ],
   "operaran": [
@@ -32329,6 +32365,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-142",
+      "Artículo 142. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-82",
+      "Artículo 82. Examen preliminar de la solicitud internac"
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de supervisar el cumplimiento de"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-13",
+      "Artículo 13. Becarios."
     ]
   ],
   "optase": [
@@ -33655,6 +33721,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-49",
       "Artículo 49. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatutos."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
     ]
   ],
   "oponga": [
@@ -34455,6 +34533,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-36",
+      "Artículo 36. Agotamiento del derecho de marca."
     ]
   ],
   "oponen": [
@@ -34693,6 +34783,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Tramitación."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-24",
+      "Artículo 24. Normas generales sobre usos."
     ]
   ],
   "optaran": [
@@ -35987,6 +36083,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
     ]
   ],
   "operatividad": [
@@ -38141,6 +38249,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-237",
       "Artículo 237. Carácter solidario de la responsabilidad."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-15",
+      "Artículo 15. Responsabilidad de las asociaciones inscri"
     ]
   ],
   "optasen": [
@@ -38833,6 +38947,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-120",
+      "Artículo 120. Anulabilidad de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "opuestas": [
@@ -38883,6 +39009,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-22",
       "Artículo 22. Potestad de los árbitros para decidir sobr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
     ]
   ],
   "opone": [
@@ -40465,6 +40609,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Prueba de uso."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-21",
+      "Artículo 21. Suspensión de la solicitud y examen de la "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-26",
+      "Artículo 26. Suspensión de procedimientos de tramitació"
     ]
   ],
   "operabilidad": [
@@ -40909,6 +41065,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title4",
+      "art-8",
+      "Artículo 8. Promoción en el trabajo."
     ]
   ],
   "opinar": [
@@ -42281,6 +42443,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "ope": [

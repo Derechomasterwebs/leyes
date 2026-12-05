@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title9",
       "art-46",
       "Artículo 46. Carácter extranjero del laudo. Normas apli"
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title2",
+      "art-1",
+      "Artículo 1. Reconocimiento del estatuto de apátrida."
     ]
   ],
   "yodada": [

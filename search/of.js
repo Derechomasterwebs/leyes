@@ -13799,6 +13799,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-28",
       "Artículo 28. Asignación inicial de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-5",
+      "Artículo 5. La Secretaría General."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos laborales."
     ]
   ],
   "ofrecido": [
@@ -14533,6 +14545,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "ofensas": [
@@ -14637,6 +14667,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-43",
       "Artículo 43. Faltas."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-151",
+      "Artículo 151. Clases de faltas."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos laborales."
     ]
   ],
   "ofrezca": [
@@ -17135,6 +17177,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-11",
+      "Artículo 11. Seguridad y confidencialidad."
     ]
   ],
   "ofrecera": [
@@ -17815,6 +17863,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Procedimiento de consulta del censo elector"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "ofertado": [
@@ -18623,6 +18677,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. El compromiso de actividad."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-31",
+      "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-13",
+      "Artículo 13. Becarios."
     ]
   ],
   "ofreciera": [
@@ -19355,6 +19421,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-10",
       "Artículo 10. Tramitación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
     ]
   ],
   "oficinales": [
@@ -20865,6 +20937,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-6",
       "Artículo 6. Acciones de inserción laboral."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "ofimaticos": [
@@ -23031,6 +23109,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-151",
+      "Artículo 151. Clases de faltas."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-19",
+      "Artículo 19. Faltas."
     ]
   ],
   "oftalmologo": [
@@ -23625,6 +23721,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-10",
       "Artículo 10. Acreditación de los centros de reconocimie"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "oftalmologica": [
@@ -23649,6 +23751,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ]
+  ],
+  "ofrendando": [
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ]
 };

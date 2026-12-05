@@ -2477,6 +2477,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-cuenta-ahorro-empresa",
       "Artículo primero. Cuenta ahorro-empresa."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-47",
+      "Artículo 47. Administración y disposición."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-81",
+      "Artículo 81. Administración y disposición."
     ]
   ],
   "afectos": [
@@ -15317,6 +15329,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-9",
+      "Artículo 9. Proyectos conjuntos con otras Administracio"
     ]
   ],
   "afiliado": [
@@ -17197,6 +17215,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-18",
       "Artículo 18. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "afronta": [
@@ -17235,6 +17259,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-11",
+      "Artículo 11. Alternativas propuestas y su solución."
     ]
   ],
   "afirmen": [
@@ -18477,6 +18507,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-48",
       "Artículo 48. Atribución y ejercicio de las funciones in"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas generales."
     ]
   ],
   "afectiva": [
@@ -18941,6 +18983,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "aforamiento": [
@@ -20887,6 +20935,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines y contenido de los planes."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title12",
+      "art-78",
+      "Artículo 78. De la segregación."
     ]
   ],
   "afirmativos": [
@@ -20967,6 +21021,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen general y competencias."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen interno."
     ]
   ],
   "aforo": [
@@ -22785,6 +22845,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "afectarla": [
@@ -23807,6 +23873,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de coordinación."
     ]
   ],
   "afianzar": [
@@ -23971,6 +24043,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "afinidades": [
@@ -26493,6 +26577,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Violín-Concertino."
+    ]
+  ],
+  "afectantes": [
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones ambientales."
     ]
   ]
 };

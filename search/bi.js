@@ -6025,6 +6025,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilaterales": [
@@ -8257,6 +8263,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-24",
       "Artículo 24. Otras normas generales sobre traslados al "
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidades del beneficiario."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión del billete aéreo."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-8",
+      "Artículo 8. Control de las compañías aéreas o de sus ag"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-10",
+      "Artículo 10. Emisión del pasaje marítimo."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidades de las empresas navieras"
     ]
   ],
   "billetes": [
@@ -8949,6 +8997,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Servicios esenciales de la comunidad."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-8",
+      "Artículo 8. Control de las compañías aéreas o de sus ag"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inspección y control."
     ]
   ],
   "bienal": [
@@ -14963,6 +15041,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
     ]
   ],
   "bibliotecaria": [
@@ -15439,6 +15523,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -18913,6 +19003,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Información a las menores de 16 años."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-53",
+      "Artículo 53. Misión de la enfermería."
     ]
   ],
   "biotecnologico": [
@@ -23033,6 +23129,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-26",
+      "Artículo 26. Caudales ambientales."
     ]
   ],
   "bigamia": [

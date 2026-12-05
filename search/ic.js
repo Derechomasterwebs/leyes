@@ -791,6 +791,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "icom": [
@@ -1218,6 +1224,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2001-24964",
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
@@ -2543,6 +2555,20 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de la señal óptica"
+    ]
+  ],
+  "icog": [
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-63",
+      "Artículo 63."
     ]
   ]
 };

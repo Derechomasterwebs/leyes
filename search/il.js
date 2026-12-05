@@ -2445,6 +2445,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-17",
       "Artículo 17. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title7",
+      "art-38",
+      "Artículo 38. Suspensión y disolución judicial."
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "ilicito": [
@@ -3299,6 +3311,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title8",
+      "art-151",
+      "Artículo 151. Clases de faltas."
     ]
   ],
   "ilegalidad": [
@@ -3511,6 +3529,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-4",
+      "Artículo 4. Tiempo de presentación de la solicitud."
     ]
   ],
   "ilimitada": [
@@ -3651,6 +3675,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-32",
       "Artículo 32. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "ilegalidades": [
@@ -5835,6 +5865,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Mantenimiento de servicios esenciales."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y principios."
     ]
   ],
   "ilegitimamente": [
@@ -6049,6 +6085,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-17",
       "Artículo 17. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
     ]
   ],
   "ilegitimos": [
@@ -6087,6 +6129,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-13",
       "Artículo 13. Modos del ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-14",
+      "Artículo 14. Formas de ejercicio profesional."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "ilustrado": [
@@ -6347,6 +6401,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-55",
       "Artículo 55. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-42",
+      "Artículo 42. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-43",
+      "Artículo 43. Cálculo de la indemnización de daños y per"
     ]
   ],
   "ilustrada": [
@@ -6411,6 +6483,48 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-5",
       "Artículo 5. Tratamiento."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title10",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "ilustrativa": [
@@ -7437,6 +7551,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-7",
+      "Artículo 7. Capítulo."
     ]
   ],
   "ilustrar": [

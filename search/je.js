@@ -6675,6 +6675,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
     ]
   ],
   "jerarquizados": [
@@ -6705,6 +6711,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
     ]
   ],
   "jerarquicas": [

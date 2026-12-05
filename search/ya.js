@@ -1045,6 +1045,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "yabuuchi": [

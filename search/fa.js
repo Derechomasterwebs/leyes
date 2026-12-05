@@ -8829,6 +8829,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-8",
+      "Artículo 8. Autentificación de documentos."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-19",
+      "Artículo 19. Oposiciones y observaciones de terceros."
     ]
   ],
   "facultada": [
@@ -9419,6 +9437,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-58",
       "Artículo 58. Contenido de la solicitud de nulidad o cad"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-39",
+      "Artículo 39. Comisiones de trabajo."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-44",
+      "Artículo 44. Del Secretario."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-75",
+      "Artículo 75. Uso de la marca."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-76",
+      "Artículo 76. Ejercicio de la acción por violación de ma"
     ]
   ],
   "facturar": [
@@ -31789,6 +31831,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los colegiados."
     ]
   ],
   "facultativa": [
@@ -33053,6 +33101,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-8",
+      "Artículo 8. Autentificación de documentos."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-19",
+      "Artículo 19. Oposiciones y observaciones de terceros."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-76",
+      "Artículo 76. Ejercicio de la acción por violación de ma"
     ]
   ],
   "fabricacion": [
@@ -35231,6 +35297,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title4",
+      "art-17",
+      "Artículo 17. Sanciones."
     ]
   ],
   "falseados": [
@@ -41969,6 +42041,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
     ]
   ],
   "facilitarles": [
@@ -44097,6 +44175,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-6",
+      "Artículo 6. Transbordos."
     ]
   ],
   "favoritismo": [
@@ -52051,6 +52141,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación anticipada."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguro de responsabilidad profesional."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "facture": [
@@ -60421,6 +60523,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-9",
+      "Artículo 9. Maestranza."
     ]
   ],
   "falsedades": [
@@ -65605,6 +65725,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-66",
+      "Artículo 66. Impuesto sobre el Alcohol y Bebidas Deriva"
     ]
   ],
   "fallido": [
@@ -69565,6 +69691,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-69",
       "Artículo 69. Presentación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-87",
+      "Artículo 87. Concepto y normas aplicables."
     ]
   ],
   "facturarse": [
@@ -71335,6 +71467,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-6",
+      "Artículo 6. Limpieza por encargo."
     ]
   ],
   "falsamente": [
@@ -71955,6 +72093,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
     ]
   ],
   "favorecerse": [
@@ -76258,6 +76402,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-12626",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

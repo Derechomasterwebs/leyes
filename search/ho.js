@@ -3009,6 +3009,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-6",
+      "Artículo 6. Adquisición de la condición de colegiado."
     ]
   ],
   "hospital": [
@@ -3425,6 +3431,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "hora": [
@@ -6499,6 +6511,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas comarcales."
     ]
   ],
   "homogeneidad": [
@@ -7799,6 +7823,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "homologado": [
@@ -15415,6 +15451,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen Presupuestario de las Entidades cr"
     ]
   ],
   "hospitalizados": [
@@ -16953,6 +16995,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de este Real Decreto."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
     ]
   ],
   "homogenea": [
@@ -17705,6 +17759,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Advertencia acústica."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-59",
+      "Artículo 59. Fines."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen económico del Consejo General."
     ]
   ],
   "homogeneizar": [
@@ -26211,6 +26283,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia para la tenencia de animales poten"
     ]
   ],
   "honores": [
@@ -26711,6 +26789,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-14",
       "Artículo 14. Separación de la Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "horarias": [
@@ -27277,6 +27379,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-33",
       "Artículo 33. Asistencias por la colaboración en activid"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "honorifica": [
@@ -27423,6 +27531,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Orden."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-25",
+      "Artículo 25. Funciones de la Asamblea General."
     ]
   ],
   "honradez": [
@@ -27931,6 +28045,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-53",
       "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "honorario": [
@@ -29201,6 +29327,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "hospederia": [
@@ -30713,6 +30851,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-83",
       "Artículo 83. Previsiones honoríficas y protocolarias."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "honorifico": [
@@ -30913,6 +31057,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6470",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-27",
+      "Artículo 27. Ascensos."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-32",
+      "Artículo 32. Ascensos."
     ]
   ],
   "horquillas": [
@@ -31739,6 +31907,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-19",
+      "Artículo 19. Faltas."
     ]
   ],
   "hollin": [
@@ -32667,6 +32841,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-24",
       "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la Real y Militar"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "hoya": [
@@ -33391,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-119",
       "Artículo 119. Competencias."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-19",
+      "Artículo 19. Certificados y diplomas."
     ]
   ],
   "horeca": [
@@ -33865,6 +34063,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "holistica": [
@@ -34197,6 +34401,28 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ]
+  ],
+  "homologan": [
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ]
+  ],
+  "honro": [
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ]
 };

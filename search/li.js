@@ -21703,6 +21703,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "licito": [
@@ -26635,6 +26641,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-segundo-garantias-por-cambio-de-empresario",
+      "Artículo segundo. Garantías por cambio de empresario."
     ]
   ],
   "limitrofes": [
@@ -28545,6 +28557,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuerpo Superior de Letrados de la Administ"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-25",
+      "Artículo 25. Tribunal."
     ]
   ],
   "limiten": [
@@ -31333,6 +31375,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
     ]
   ],
   "limitara": [
@@ -32531,6 +32579,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-21",
       "Artículo 21. Prohibición de comunicaciones comerciales "
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-45",
+      "Artículo 45. Clases de recursos económicos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-80",
+      "Artículo 80. Clases de recursos económicos."
     ]
   ],
   "liquidar": [
@@ -35163,6 +35223,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-5",
+      "Artículo 5. Utilización de lenguas cooficiales."
     ]
   ],
   "linguisticos": [
@@ -37145,6 +37211,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "literarias": [
@@ -38863,6 +38935,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "liquidadores": [
@@ -40867,6 +40945,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas administrativas de reacción para g"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
     ]
   ],
   "licitacion": [
@@ -42419,6 +42503,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-86",
+      "Artículo 86. Canon de los Colegios."
     ]
   ],
   "liquidativo": [
@@ -43803,6 +43893,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-19",
       "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-14",
+      "Artículo 14. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración entre los órganos interesados"
     ]
   ],
   "ligada": [
@@ -44725,6 +44827,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-18",
       "Artículo 18. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title2",
+      "art-11",
+      "Artículo 11. Tasa de publicación."
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes Directores de Telecomunicaciones."
     ]
   ],
   "licitadores": [
@@ -46027,6 +46141,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-42",
       "Artículo 42. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-28",
+      "Artículo 28. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-10",
+      "Artículo 10. Servicios Jurídicos delegados provinciales"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación y exclusiones."
     ]
   ],
   "licitadoras": [
@@ -46273,6 +46405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-15",
+      "Artículo 15. Anticipos de la ayuda y garantías."
     ]
   ],
   "listados": [
@@ -46755,6 +46893,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-53",
       "Artículo 53. Publicidad."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "licitante": [
@@ -47509,6 +47653,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-39",
       "Artículo 39. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title11",
+      "art-76",
+      "Artículo 76. Disolución del Colegio."
     ]
   ],
   "liberales": [
@@ -49645,6 +49795,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lingotes": [
@@ -51375,6 +51531,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "lienzos": [
@@ -52601,6 +52763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "licitos": [
@@ -52771,6 +52939,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-72",
       "Artículo 72. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y principios."
     ]
   ],
   "liquidadoras": [
@@ -54051,6 +54225,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "liquidatorios": [
@@ -54613,6 +54799,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-61-bis",
+      "Artículo 61 bis. Normas en materia de conexión de causa"
     ]
   ],
   "liberadas": [
@@ -56375,6 +56567,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-26",
+      "Artículo 26. Transferencias de fondos."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ],
   "liquidas": [
@@ -57025,6 +57229,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-62",
       "Artículo 62. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
+      "Artículo sexto. Modificación de la Ley Orgánica de Fina"
     ]
   ],
   "liberado": [
@@ -58043,6 +58253,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-38",
+      "Artículo 38. El Presidente."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title1",
+      "art-1",
+      "Artículo 1. Dependencia y funciones."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title3",
+      "art-7",
+      "Artículo 7. Fondos a justificar."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title3",
+      "art-8",
+      "Artículo 8. Fondos del anticipo de caja fija."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title5",
+      "art-10",
+      "Artículo 10. Realizados con fondos librados a justifica"
     ]
   ],
   "librados": [
@@ -58237,6 +58489,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title1",
+      "art-1",
+      "Artículo 1. Dependencia y funciones."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title5",
+      "art-10",
+      "Artículo 10. Realizados con fondos librados a justifica"
     ]
   ],
   "limita": [
@@ -60479,6 +60743,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-63",
+      "Artículo 63. Actualización de las tarifas por transmisi"
     ]
   ],
   "liquidable": [
@@ -62755,6 +63025,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y definición."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "liquidatoria": [
@@ -63785,6 +64073,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-46",
       "Artículo 46. Régimen especial de los miembros de la Jun"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-cuarto-ambito-de-aplicacion",
+      "Artículo cuarto. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title8",
+      "art-19",
+      "Artículo 19. Acción protectora de la Seguridad Social."
     ]
   ],
   "limito": [
@@ -65389,6 +65689,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "licuado": [
@@ -67693,6 +67999,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-57",
       "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title1",
+      "art-1",
+      "Artículo 1. Dependencia y funciones."
     ]
   ],
   "liberaliza": [
@@ -68233,6 +68551,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "liceos": [
@@ -68703,6 +69027,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-58",
       "Artículo 58. Contenido de la solicitud de nulidad o cad"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-48",
+      "Artículo 48. Licencia."
     ]
   ],
   "licenciada": [
@@ -69003,6 +69333,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-17",
       "Artículo 17. Disposiciones generales sobre la campaña e"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-5",
+      "Artículo 5. Acuerdo de constitución."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatutos."
     ]
   ],
   "libranza": [
@@ -69729,6 +70071,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-97-ter",
       "Artículo 97 ter. Fomento de la competencia y la competi"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-5",
+      "Artículo 5. Certificado de aptitud psicológica."
     ]
   ],
   "li2i": [
@@ -69909,6 +70257,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
       "Artículo trigésimo segundo. Regulación de cambio de sum"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de este Real Decreto."
     ]
   ],
   "litorales": [
@@ -70355,6 +70709,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-73",
       "Artículo 73. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-78",
+      "Artículo 78. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "libretas": [
@@ -71503,6 +71863,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-13",
       "Artículo 13. Modos del ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-55",
+      "Artículo 55. Ejercicio liberal."
     ]
   ],
   "liquidando": [
@@ -71867,6 +72233,90 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de primeros transformadores."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-6",
+      "Artículo 6. Limpieza por encargo."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los primeros transformadore"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-8",
+      "Artículo 8. Información que deberán presentar los prime"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos y compromisos de transformación."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-10",
+      "Artículo 10. Cantidades nacionales garantizadas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-12",
+      "Artículo 12. Cuantía y límites de las ayudas."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title4",
+      "art-17",
+      "Artículo 17. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicaciones y suministro de información"
     ]
   ],
   "lictador": [
@@ -72155,6 +72605,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-19",
+      "Artículo 19. Oposiciones y observaciones de terceros."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-28",
+      "Artículo 28. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-76",
+      "Artículo 76. Ejercicio de la acción por violación de ma"
     ]
   ],
   "lineamientos": [
@@ -73763,6 +74231,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-32",
       "Artículo 32. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-48",
+      "Artículo 48. Licencia."
     ]
   ],
   "litografia": [
@@ -73971,6 +74445,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Adquisición y mantenimiento de la condición"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lisa": [
@@ -74951,6 +75431,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto del contrato."
     ]
   ],
   "linterna": [
@@ -75005,6 +75491,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "litio": [
@@ -75375,6 +75873,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "linden": [
@@ -75407,6 +75911,22 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-17",
       "Artículo 17. Indemnizaciones por gastos de viaje."
+    ]
+  ],
+  "litigasen": [
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-14",
+      "Artículo 14. Contraposición de intereses."
+    ]
+  ],
+  "limpiadoras": [
+    [
+      "BOE-A-2001-15377",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicaciones y suministro de información"
     ]
   ]
 };

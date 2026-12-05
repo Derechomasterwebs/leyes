@@ -23875,6 +23875,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-36",
       "Artículo 36. Impuesto sobre Actividades de Juego."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "jugada": [
@@ -24661,6 +24667,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-1",
+      "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "justifican": [
@@ -26851,6 +26869,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho a determinadas prestaciones de los"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "justifique": [
@@ -30545,6 +30569,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-63",
       "Artículo 63. Prueba de uso en las solicitudes de nulida"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-21",
+      "Artículo 21. Suspensión de la solicitud y examen de la "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-39",
+      "Artículo 39. Uso de la marca."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-57",
+      "Artículo 57. Caducidad por falta de uso de la marca."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-59",
+      "Artículo 59. Examen de la solicitud de nulidad y caduci"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title5",
+      "art-11",
+      "Artículo 11. Realizados con fondos del anticipo de caja"
     ]
   ],
   "juntas": [
@@ -34795,6 +34855,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud de inclusión en el censo."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "justificados": [
@@ -38687,6 +38753,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-9",
       "Artículo 9. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-11",
+      "Artículo 11. Tramitación y contestación de peticiones a"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-3",
+      "Artículo 3. Relaciones institucionales."
     ]
   ],
   "juvenil": [
@@ -43865,6 +43943,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-72",
       "Artículo 72. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas de gestión presupuestaria de determ"
     ]
   ],
   "justificandose": [
@@ -46581,6 +46665,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección y seguimiento de las prestaciones"
     ]
   ],
   "jurado": [
@@ -48327,6 +48417,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-39",
       "Artículo 39. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-25",
+      "Artículo 25. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-9",
+      "Artículo 9. Trámite de audiencia."
     ]
   ],
   "justificase": [
@@ -48795,6 +48897,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-50",
       "Artículo 50. Actos emanados del Consejo General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de los Colegios Profesionales de"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de los Procedimientos Contenciosos d"
     ]
   ],
   "juveniles": [
@@ -48929,6 +49043,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-23",
       "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-3",
+      "Artículo 3. Capacidad."
     ]
   ],
   "juridic": [
@@ -51085,6 +51205,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-27",
+      "Artículo 27. El Pleno."
     ]
   ],
   "jurista": [
@@ -51189,6 +51315,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de los árbitros."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
+      "Artículo sexto. Modificación de la Ley Orgánica de Fina"
     ]
   ],
   "juro": [
@@ -52317,6 +52449,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-17",
       "Artículo 17. Información de riesgos y derecho a la info"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-40",
+      "Artículo 40. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "jurados": [
@@ -52655,6 +52793,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "juan": [
@@ -52753,6 +52903,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-50",
+      "Artículo 50. Fiestas y Patrón institucionales."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
     ]
   ],
   "jubilaciones": [
@@ -53297,6 +53459,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-70",
       "Artículo 70. Extensión de la cosa juzgada."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-28",
+      "Artículo 28. Arbitraje."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-60",
+      "Artículo 60. Efectos de la caducidad y de la nulidad."
     ]
   ],
   "juzgador": [
@@ -53411,6 +53585,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para la emisión y modificaci"
     ]
   ],
   "justificasen": [
@@ -54237,6 +54417,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "justificaren": [
@@ -55777,6 +55963,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "juzgarse": [
@@ -55995,6 +56187,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de los Procedimientos Contenciosos d"
     ]
   ],
   "juntarse": [
@@ -56241,6 +56439,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "justicables": [
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
     ]
   ]
 };

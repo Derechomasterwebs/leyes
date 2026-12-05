@@ -102,5 +102,49 @@ window.BOE_SEARCH_SHARDS["rs"] = {
       "art-21-7",
       "Artículo 21. Productos inflamables."
     ]
+  ],
+  "rsa": [
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-3",
+      "Artículo 3. Formularios de Registro de Seguimiento del "
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-8",
+      "Artículo 8. Ventas parciales y transferencias."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-9",
+      "Artículo 9. Comercialización."
+    ]
   ]
 };

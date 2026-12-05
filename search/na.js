@@ -6119,6 +6119,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de inspección y control."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidades de las empresas navieras"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "naviera": [
@@ -6427,6 +6451,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-28",
       "Artículo 28. Inspecciones, sanciones y transmisión de l"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-10",
+      "Artículo 10. Emisión del pasaje marítimo."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
     ]
   ],
   "navales": [
@@ -6921,6 +6957,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-22",
+      "Artículo 22. Trámites especiales para la concesión de l"
     ]
   ],
   "naturaleza": [
@@ -15029,6 +15071,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Prestadores de servicios establecidos en ot"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-segundo-garantias-por-cambio-de-empresario",
+      "Artículo segundo. Garantías por cambio de empresario."
     ]
   ],
   "nacido": [
@@ -17105,6 +17153,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "nauticos": [
@@ -20385,6 +20439,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-56",
       "Artículo 56. Representación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-29",
+      "Artículo 29. Funcionamiento de la Asamblea General."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y principios."
     ]
   ],
   "nace": [
@@ -21063,6 +21129,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-22",
       "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-80",
+      "Artículo 80. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "nave": [
@@ -21805,6 +21877,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
     ]
   ],
   "nacionalizado": [
@@ -23515,6 +23593,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-23",
       "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "narrajera": [
@@ -24867,6 +24951,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-24",
       "Artículo 24. Empleos."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-9",
+      "Artículo 9. Evaluación extraordinaria para determinar l"
     ]
   ],
   "navios": [
@@ -25585,6 +25675,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "navegan": [
@@ -25661,6 +25757,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios y beneficiarios."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia para la tenencia de animales poten"
     ]
   ],
   "nas": [
@@ -25811,6 +25913,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "napa": [
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

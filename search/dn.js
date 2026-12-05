@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title6",
       "art-137",
       "Artículo 137. Sección de centros de mantenimiento de ma"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión del billete aéreo."
     ]
   ],
   "dnsh": [

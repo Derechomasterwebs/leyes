@@ -6391,6 +6391,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Equivalencia."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-organica-de-financia",
+      "Artículo tercero. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "niquel": [
@@ -7415,6 +7421,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción registral de las explotaciones "
     ]
   ],
   "nie": [
@@ -11729,6 +11741,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nitarias": [
@@ -11775,6 +11793,28 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-3",
       "Artículo 3. Lista de productos y servicios."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de la solicitud."
+    ]
+  ],
+  "nidal": [
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "nistrativa": [
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
     ]
   ]
 };

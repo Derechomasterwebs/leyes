@@ -9779,6 +9779,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Cuantía de la pensión de jubilación parcia"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificación."
     ]
   ],
   "motor": [
@@ -29507,6 +29513,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-60-bis",
       "Artículo 60 bis. Actuaciones específicas."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
     ]
   ],
   "motivaron": [
@@ -33897,6 +33909,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-33",
       "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-8627",
+      "title1",
+      "articulo-unico-control-judicial-previo-del-centro-nacional-d",
+      "Artículo único. Control judicial previo del Centro Naci"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-22",
+      "Artículo 22. Trámites especiales para la concesión de l"
     ]
   ],
   "moderar": [
@@ -36317,6 +36347,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-25",
+      "Artículo 25. Restablecimiento de derechos."
     ]
   ],
   "montante": [
@@ -37093,6 +37129,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-9",
+      "Artículo 9. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-21",
+      "Artículo 21. Selección de proyectos."
     ]
   ],
   "modificarse": [
@@ -38423,6 +38471,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "motivarlo": [
@@ -40295,6 +40349,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-31",
       "Artículo 31. Censura."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronato."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-128",
+      "Artículo 128. Presentación de la moción."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-129",
+      "Artículo 129. Requisitos de la moción."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-130",
+      "Artículo 130. Actos no censurables «abinitio»."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-131",
+      "Artículo 131. Procedimiento de la moción."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-132",
+      "Artículo 132. Repetición de la moción."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "mociones": [
@@ -40813,6 +40921,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-30",
       "Artículo 30. Reprobación."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-128",
+      "Artículo 128. Presentación de la moción."
     ]
   ],
   "monumental": [
@@ -43131,6 +43245,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-2",
+      "Artículo 2. Redenominación de los instrumentos jurídico"
     ]
   ],
   "moral": [
@@ -44027,6 +44159,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-53",
       "Artículo 53. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "movimiento": [
@@ -47671,6 +47809,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-14",
+      "Artículo 14. Movilidad."
     ]
   ],
   "motivara": [
@@ -50645,6 +50795,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-14",
+      "Artículo 14. Baja colegial por morosidad."
     ]
   ],
   "motiven": [
@@ -51055,6 +51211,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimientos y pruebas no periódicas."
     ]
   ],
   "motivando": [
@@ -56859,6 +57021,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. Comisiones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "modernos": [
@@ -57907,6 +58075,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
   ],
   "motivaba": [
@@ -60005,6 +60179,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
     ]
   ],
   "modernizar": [
@@ -60085,6 +60265,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, conceptos y finalidad."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-41",
+      "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-44",
+      "Artículo 44. Medios de gestión corporativa."
     ]
   ],
   "moratorias": [
@@ -60377,6 +60569,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-45",
+      "Artículo 45. Aportaciones colegiales y otros ingresos d"
     ]
   ],
   "motu": [
@@ -60669,6 +60867,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
     ]
   ],
   "modificandola": [
@@ -63329,6 +63533,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-55",
+      "Artículo 55. Caducidad por falta de renovación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-61-ter",
+      "Artículo 61 ter. Anotaciones registrales y comunicacion"
     ]
   ],
   "molestia": [
@@ -63403,6 +63631,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-29",
       "Artículo 29. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "molestias": [
@@ -64265,6 +64499,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-37",
       "Artículo 37. Responsables."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
+    ],
+    [
+      "BOE-A-2001-11957",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines del sistema de información contable."
     ]
   ],
   "monodosis": [
@@ -66121,6 +66367,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Supervisión de la actividad de la AECT."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "modularan": [
@@ -66521,6 +66773,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de supervisar el cumplimiento de"
     ]
   ],
   "monitorizables": [
@@ -68471,6 +68729,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de la subcontratación."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "modificare": [
@@ -68995,6 +69259,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-40",
       "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-41",
+      "Artículo 41. Revalorización y modificación de los valor"
     ]
   ],
   "monofonicos": [
@@ -72377,6 +72647,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "moderna": [
@@ -74943,6 +75219,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-31",
       "Artículo 31. La Junta de Delegaciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-30",
+      "Artículo 30. El Consejo de Colegio."
     ]
   ],
   "mojada": [
@@ -75127,6 +75409,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "morfologias": [
@@ -76117,6 +76417,38 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "movilizan": [
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ]
+  ],
+  "motoras": [
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado de capacidad física."
+    ]
+  ],
+  "movilista": [
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "moldeada": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ]
 };

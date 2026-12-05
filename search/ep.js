@@ -567,6 +567,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-37",
+      "Artículo 37. Limitaciones del derecho de marca."
     ]
   ],
   "epidemiologica": [
@@ -965,6 +977,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-18",
       "Artículo 18. Intercambio de información con las comunid"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
     ]
   ],
   "epigrafes": [
@@ -3109,6 +3139,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-2",
       "Artículo 2. Vigilancia sanitaria en el ganado porcino."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-7",
+      "Artículo 7. Evaluación sanitaria de riesgos por emision"
     ]
   ],
   "epidemiologicos": [
@@ -3279,6 +3321,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de datos del Sistema de alerta sanitar"
     ]
   ],
   "epizootias": [
@@ -3557,6 +3605,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-39",
       "Artículo 39. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-6",
+      "Artículo 6. El Servicio de Intervención Rápida."
     ]
   ],
   "episiotomia": [
@@ -4715,6 +4781,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-4",
       "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-6",
+      "Artículo 6. El Servicio de Intervención Rápida."
     ]
   ],
   "epizootiologicas": [
@@ -4999,6 +5071,22 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "epizootiologias": [
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ]
+  ],
+  "epizootologica": [
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-6",
+      "Artículo 6. El Servicio de Intervención Rápida."
     ]
   ]
 };

@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-31",
       "Artículo 31. Régimen de personal."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-82",
+      "Artículo 82. Aplicación para las Comunidades Autónomas "
     ]
   ],
   "doce": [
@@ -8117,6 +8123,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-25",
       "Artículo 25. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title8",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "donaciones": [
@@ -12513,6 +12525,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Condiciones para el ejercicio de la ac"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "domicilio": [
@@ -14149,6 +14179,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuantía y destino del Fondo de Compensación"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía y destino del Fondo Complementario."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "dotaran": [
@@ -14577,6 +14631,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-79",
       "Artículo 79. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-1",
+      "Artículo 1. Fundamento."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "doctorado": [
@@ -15401,6 +15467,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-23",
       "Artículo 23. Retribuciones adicionales por méritos doce"
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-19",
+      "Artículo 19. Certificados y diplomas."
     ]
   ],
   "dominar": [
@@ -16485,6 +16563,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-15",
+      "Artículo 15. Gerente."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-16",
+      "Artículo 16. Estructura."
     ]
   ],
   "doctora": [
@@ -19887,6 +19983,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
       "Artículo sexto. Modalidades de operaciones de garantía "
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-30",
+      "Artículo 30. Gestión eficaz de las aguas para abastecim"
     ]
   ],
   "documental": [
@@ -22645,6 +22747,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-17",
+      "Artículo 17. Tiempo de trabajo."
     ]
   ],
   "domiciliario": [
@@ -24415,6 +24523,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
     ]
   ],
   "dota": [
@@ -24747,6 +24861,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-78",
       "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-75",
+      "Artículo 75. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-81",
+      "Artículo 81. Dotación presupuestaria de la financiación"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-86",
+      "Artículo 86. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "dotada": [
@@ -26741,6 +26873,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsabilidad de los autores de las obra"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de funciones de dirección y coord"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios Jurídicos delegados centrales."
     ]
   ],
   "documentales": [
@@ -28651,6 +28795,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-36",
       "Artículo 36. Asamblea general: composición y facultades"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
     ]
   ],
   "domiciliado": [
@@ -29801,6 +29951,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación de la solicitud."
     ]
   ],
   "dolencia": [
@@ -32037,6 +32193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "dominadas": [
@@ -34723,6 +34885,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-19",
+      "Artículo 19. Oposiciones y observaciones de terceros."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-58",
+      "Artículo 58. Solicitud de nulidad o caducidad."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-16",
+      "Artículo 16. Cese del estatuto."
     ]
   ],
   "documentada": [
@@ -36313,6 +36493,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-47",
       "Artículo 47. Financiación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title8",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-45",
+      "Artículo 45. Aportaciones colegiales y otros ingresos d"
     ]
   ],
   "documenten": [
@@ -38511,6 +38709,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "domicilios": [
@@ -41681,6 +41891,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-19",
       "Artículo 19. Retribuciones de los profesores contratado"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "doctoras": [
@@ -41937,6 +42159,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-15",
+      "Artículo 15. Responsabilidad de las asociaciones inscri"
     ]
   ],
   "domesticos": [
@@ -43755,6 +43989,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-21",
       "Artículo 21. Consentimiento del interesado a efectos de"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "dominicales": [
@@ -46701,6 +46941,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-102",
       "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración con instituciones."
     ]
   ],
   "dor": [
@@ -47129,6 +47375,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "doradas": [
@@ -49323,6 +49587,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "domicliaria": [
@@ -49633,6 +49903,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-67",
       "Artículo 67. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-72",
+      "Artículo 72. Entregas a cuenta de las participaciones a"
     ]
   ],
   "dotan": [
@@ -49761,6 +50037,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-80",
       "Artículo 80. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-5",
+      "Artículo 5. Acuerdo de constitución."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-88",
+      "Artículo 88. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -50809,6 +51097,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "dotes": [
@@ -50871,6 +51165,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-41",
       "Artículo 41. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos especiales para la concesión de"
     ]
   ],
   "dosimetricos": [
@@ -51641,6 +51947,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-81",
+      "Artículo 81. Dotación presupuestaria de la financiación"
     ]
   ],
   "dosificaciones": [
@@ -52117,6 +52429,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-78",
       "Artículo 78. Anticipos de Tesorería."
+    ],
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-5",
+      "Artículo 5. Primas del reaseguro."
     ]
   ],
   "dolar": [
@@ -52803,6 +53121,58 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ]
+  ],
+  "dolphin": [
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-8",
+      "Artículo 8. Ventas parciales y transferencias."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-9",
+      "Artículo 9. Comercialización."
+    ]
+  ],
+  "donara": [
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-15",
+      "Artículo 15. Exposición y donación de los trabajos de l"
     ]
   ]
 };

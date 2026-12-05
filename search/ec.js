@@ -8595,6 +8595,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción registral de las explotaciones "
     ]
   ],
   "ecologicos": [
@@ -10649,6 +10655,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la Ley."
     ]
   ],
   "ecorregiones": [
@@ -14685,6 +14697,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ],
   "ecogeograficos": [
@@ -14889,6 +14907,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación de los peligros para el medio am"
+    ]
+  ],
+  "ectafsi": [
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-82",
+      "Artículo 82. Aplicación para las Comunidades Autónomas "
     ]
   ]
 };

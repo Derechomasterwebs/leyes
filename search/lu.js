@@ -2357,6 +2357,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-21",
       "Artículo 21. De los colegios."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatutos."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de actividades."
     ]
   ],
   "lugares": [
@@ -4169,6 +4181,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "lunes": [
@@ -6815,6 +6833,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "lucrativas": [
@@ -7897,6 +7921,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-30",
+      "Artículo 30. Gestión eficaz de las aguas para abastecim"
     ]
   ],
   "lusitania": [
@@ -8161,6 +8191,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-10",
       "Artículo 10. Políticas de memoria democrática."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "ludico": [
@@ -8520,6 +8562,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
     ],
     [
       "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15216",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -9143,6 +9191,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-6",
       "Artículo 6. Consejo de la Orden."
+    ]
+  ],
+  "lumbo": [
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ]
 };

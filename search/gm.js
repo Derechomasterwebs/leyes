@@ -80,5 +80,21 @@ window.BOE_SEARCH_SHARDS["gm"] = {
       "art-6",
       "Artículo 6. Solicitud de cambio de espacio aéreo perman"
     ]
+  ],
+  "gmt": [
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "gmaour": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

@@ -16599,6 +16599,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "climatica": [
@@ -20021,6 +20027,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "clemencia": [
@@ -20985,6 +20997,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-11",
       "Artículo 11. Control parlamentario."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "clasificado": [
@@ -23461,6 +23479,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-72",
       "Artículo 72. Instrucción y pliego de cargos."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de Marca."
     ]
   ],
   "clinicos": [
@@ -29139,6 +29163,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-18",
       "Artículo 18. Directores de centros docentes."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-8",
+      "Artículo 8. Órganos colegiados y unipersonales."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-10",
+      "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos."
     ]
   ],
   "clasico": [
@@ -29663,6 +29705,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "climaticos": [

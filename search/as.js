@@ -6825,6 +6825,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Valoración del tiempo de servicios como mil"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asistencia": [
@@ -9507,6 +9513,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido de los planes de estudios."
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de distribución del Fondo de Comp"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-72",
+      "Artículo 72. Entregas a cuenta de las participaciones a"
     ]
   ],
   "asignados": [
@@ -26047,6 +26071,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Importe de la compensación económica."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-13",
+      "Artículo 13. Vicerrectores."
     ]
   ],
   "asistencial": [
@@ -44461,6 +44491,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-27",
+      "Artículo 27. Ascensos."
     ]
   ],
   "asumira": [
@@ -49705,6 +49741,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-97",
       "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-12",
+      "Artículo 12. Rector."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-44",
+      "Artículo 44. Del Secretario."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title1",
+      "art-2",
+      "Artículo 2. Adquisición del derecho."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciación del procedimiento."
     ]
   ],
   "asunto": [
@@ -61009,6 +61081,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-66",
       "Artículo 66. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio general de asimilación con el abo"
     ]
   ],
   "ascensores": [
@@ -62491,6 +62587,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-42",
       "Artículo 42. Asesoría Jurídica."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-44",
+      "Artículo 44. Del Secretario."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
     ]
   ],
   "aspira": [
@@ -62733,6 +62841,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asignen": [
@@ -65139,6 +65253,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-55",
+      "Artículo 55. Del Decano territorial."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-38",
+      "Artículo 38. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title3",
+      "art-20",
+      "Artículo 20. Efectos de la resolución."
     ]
   ],
   "asociativas": [
@@ -65897,6 +66035,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Beneficiarios."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-9",
+      "Artículo 9. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-17",
+      "Artículo 17. Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-21",
+      "Artículo 21. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-31",
+      "Artículo 31. Medidas de fomento."
     ]
   ],
   "asociativa": [
@@ -66445,6 +66613,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos y órganos competentes para la au"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-3",
+      "Artículo 3. Capacidad."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-8",
+      "Artículo 8. Denominación."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
     ]
   ],
   "asesora": [
@@ -67223,6 +67409,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-66",
       "Artículo 66. Organización del biobanco."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y principios."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title4",
+      "art-19",
+      "Artículo 19. Derecho a asociarse."
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-8",
+      "Artículo 8. Adscripción al Patronato."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejercicio de la profesión en grupo."
     ]
   ],
   "asume": [
@@ -69789,6 +69999,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "asamblearios": [
@@ -75847,6 +76063,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "asignarsele": [
@@ -75885,6 +76107,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "asegurase": [
@@ -77153,6 +77381,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-7",
+      "Artículo 7. Instrucción."
     ]
   ],
   "asegurables": [
@@ -77293,6 +77527,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "asimilaran": [
@@ -79145,6 +79385,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la concesión de microcréditos p"
     ]
   ],
   "astillado": [
@@ -79779,6 +80025,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-33",
       "Artículo 33. Asistencias por la colaboración en activid"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección y seguimiento de las prestaciones"
     ]
   ],
   "asentadas": [
@@ -79951,6 +80203,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-30",
       "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-43",
+      "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-46",
+      "Artículo 46. Condecoraciones de la Medalla Militar Cole"
     ]
   ],
   "asumirlas": [
@@ -80105,6 +80375,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asilo": [
@@ -80695,6 +80977,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-25",
       "Artículo 25. Revocación del beneficio de protección tem"
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-2",
+      "Artículo 2. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-3",
+      "Artículo 3. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-7",
+      "Artículo 7. Instrucción."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-8",
+      "Artículo 8. Pruebas, alegaciones e informes."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-10",
+      "Artículo 10. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-13",
+      "Artículo 13. Residencia y trabajo."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-15",
+      "Artículo 15. Revocación."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-16",
+      "Artículo 16. Cese del estatuto."
     ]
   ],
   "ascendiente": [
@@ -82675,6 +83005,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Los agregados."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-64",
+      "Artículo 64. Otros miembros del Pleno."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-110",
+      "Artículo 110. Representaciones."
     ]
   ],
   "asistieren": [
@@ -83179,6 +83521,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Del Secretario general."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-17",
+      "Artículo 17. Centros docentes y de investigación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-63",
+      "Artículo 63. Recaudación de los recursos económicos."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title8",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-2001-21090",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación de peticiones. Subsanación."
     ]
   ],
   "ascienda": [
@@ -83669,6 +84041,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-27",
+      "Artículo 27. Ascensos."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-32",
+      "Artículo 32. Ascensos."
     ]
   ],
   "asciendan": [
@@ -85169,6 +85553,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "asumiendolas": [
@@ -86323,6 +86713,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatutos."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-31",
+      "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen de impugnación de actos del Consej"
     ]
   ],
   "aseguramientos": [
@@ -86705,6 +87125,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-11",
       "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-29",
+      "Artículo 29. Funcionamiento de la Asamblea General."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-50",
+      "Artículo 50. La Asamblea de la Demarcación territorial."
     ]
   ],
   "asemejaran": [
@@ -86973,6 +87405,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-182",
       "Artículo 182. Asistencia telemática."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "asegurandose": [
@@ -87323,6 +87761,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones a las medidas obligatorias."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
     ]
   ],
   "asalariado": [
@@ -87783,6 +88233,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "asistiese": [
@@ -88005,6 +88461,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Del Secretario general."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-40",
+      "Artículo 40. El Secretario General y el Vicesecretario "
     ]
   ],
   "aseos": [
@@ -89485,6 +89947,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
     ]
   ],
   "asemejarse": [
@@ -89511,6 +89979,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-8",
+      "Artículo 8. Denominación."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-11",
+      "Artículo 11. Organización y dirección del trabajo."
     ]
   ],
   "asemeja": [
@@ -89887,6 +90367,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-29",
       "Artículo 29. Obligación de llevar y conservar los libro"
+    ],
+    [
+      "BOE-A-2001-11957",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización contable."
     ]
   ],
   "asociandolos": [
@@ -91058,6 +91544,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2001-24964",
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
@@ -92277,6 +92769,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "asimilar": [
@@ -92617,6 +93115,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "asociativos": [
@@ -92691,6 +93195,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "aspiracion": [
@@ -93247,6 +93757,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "asimilen": [
@@ -93715,6 +94231,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los colegiados."
     ]
   ],
   "ason": [
@@ -94277,6 +94799,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-12",
+      "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "asegurable": [
@@ -94481,6 +95033,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-24",
+      "Artículo 24. Curso selectivo."
     ]
   ],
   "asentir": [
@@ -94741,6 +95299,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-7",
+      "Artículo 7. División de los libros genealógicos."
     ]
   ],
   "asistieron": [
@@ -94787,6 +95351,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
     ]
   ],
   "ascenciendo": [
@@ -95059,6 +95629,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Retribuciones durante la realización del cu"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
     ]
   ],
   "asumirlo": [
@@ -95515,6 +96091,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-75",
       "Artículo 75. Secretaría."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-7",
+      "Artículo 7. Libro de registro de explotación apícola."
     ]
   ],
   "asnos": [
@@ -95755,6 +96337,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-76",
       "Artículo 76. Convocatoria y finalidad."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-53",
+      "Artículo 53. Publicidad de los Presupuestos."
     ]
   ],
   "asistirla": [
@@ -96059,6 +96647,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "asig": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuantificación de los coeficientes de la t"
+    ]
+  ],
+  "astil": [
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
+    ]
+  ],
+  "asianajaja": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

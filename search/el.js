@@ -6833,6 +6833,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición y funciones de la Comisión Eje"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-10",
+      "Artículo 10. Servicios Jurídicos delegados provinciales"
     ]
   ],
   "elaboracion": [
@@ -27795,6 +27807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-33",
+      "Artículo 33. Mesa del Consejo."
     ]
   ],
   "electorales": [
@@ -33329,6 +33347,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-138",
+      "Artículo 138. Electores."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-143",
+      "Artículo 143. Normas electorales generales."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "elige": [
@@ -34227,6 +34281,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-30",
+      "Artículo 30. El Consejo de Colegio."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-31",
+      "Artículo 31. Régimen de funcionamiento del Pleno."
     ]
   ],
   "electronicamente": [
@@ -37483,6 +37561,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-17",
       "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-63",
+      "Artículo 63. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-140",
+      "Artículo 140. Vacantes en los Órganos de Gobierno."
     ]
   ],
   "els": [
@@ -39491,6 +39581,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Aplicación de remanentes de tesorería en e"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title2",
+      "art-17",
+      "Artículo 17. Aplicación de Remanentes de Tesorería en e"
     ]
   ],
   "eleven": [
@@ -40263,6 +40359,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "elevaran": [
@@ -42739,6 +42847,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "elaborarlo": [
@@ -43015,6 +43135,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "electrica": [
@@ -46401,6 +46527,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Destino de los recursos del fondo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
     ]
   ],
   "elevando": [
@@ -46691,6 +46823,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas comarcales."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "electas": [
@@ -47073,6 +47217,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la condición de residente."
     ]
   ],
   "eliminatorias": [
@@ -50343,6 +50499,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-34",
       "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-9",
+      "Artículo 9. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-21",
+      "Artículo 21. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-139",
+      "Artículo 139. Condiciones de elegibilidad de los miembr"
     ]
   ],
   "elusion": [
@@ -50489,6 +50663,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-39",
       "Artículo 39. Elusión fiscal mediante sociedades."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-63",
+      "Artículo 63. Recaudación de los recursos económicos."
     ]
   ],
   "elevadas": [
@@ -50923,6 +51103,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "eliminarse": [
@@ -51069,6 +51255,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-23",
+      "Artículo 23. Retirada, limitación y modificación de la "
     ]
   ],
   "elevandose": [
@@ -53617,6 +53809,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-62",
       "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "electromagneticas": [
@@ -53763,6 +53961,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2001-18256",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "elaboradores": [
@@ -54091,6 +54295,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades del Pleno."
     ]
   ],
   "eludiendo": [
@@ -55169,6 +55379,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Prescripciones técnicas para las líneas elé"
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones eléctricas."
     ]
   ],
   "elenco": [
@@ -56013,6 +56229,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "elincs": [
@@ -57059,6 +57281,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Sistema de selección."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-23",
+      "Artículo 23. Fase de oposición."
     ]
   ],
   "electrificada": [

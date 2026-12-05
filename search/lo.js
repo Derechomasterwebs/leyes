@@ -2719,6 +2719,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos de funcionamiento."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
     ]
   ],
   "localizada": [
@@ -6127,6 +6133,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title10",
+      "art-87",
+      "Artículo 87. Concepto y normas aplicables."
     ]
   ],
   "lotes": [
@@ -7507,6 +7519,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
     ]
   ],
   "localizara": [
@@ -12155,6 +12173,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-23",
       "Artículo 23. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "logopedas": [
@@ -14071,6 +14095,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición y funciones de la Comisión Eje"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-36",
+      "Artículo 36. Funciones de la Comisión Permanente."
     ]
   ],
   "localizado": [
@@ -19339,6 +19381,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado de capacidad física."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-4",
+      "Artículo 4. Reconocimientos médicos periódicos."
     ]
   ],
   "losdocumentos": [

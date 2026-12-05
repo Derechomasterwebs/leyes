@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T23:05:12.982433+00:00",
-  "totalNormas": 2930,
+  "actualizado": "2026-12-05T23:35:53.529950+00:00",
+  "totalNormas": 2980,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -359883,6 +359883,5956 @@ window.BOE_CATALOGO = {
       "relevancia": 3,
       "alias": [
         "11/2002"
+      ]
+    },
+    "BOE-A-2002-8627": {
+      "idBoe": "BOE-A-2002-8627",
+      "titulo": "Ley Orgánica 2/2002, de 6 de mayo, reguladora del control judicial previo del Centro Nacional de Inteligencia.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020506",
+      "fechaPublicacion": "20020507",
+      "fechaActualizacionBoe": "20251218T194052Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020507",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+      "indiceScript": "leyes/BOE-A-2002-8627/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-control-judicial-previo-del-centro-nacional-d",
+          "titulo": "Artículo único. Control judicial previo del Centro Nacional de Inteligencia.",
+          "nota": "Ref. BOE-A-2002-8627 (vigencia 2002-05-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2002"
+      ]
+    },
+    "BOE-A-2002-6467": {
+      "idBoe": "BOE-A-2002-6467",
+      "titulo": "Ley 5/2002, de 4 de abril, reguladora de los Boletines Oficiales de las Provincias.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020404",
+      "fechaPublicacion": "20020405",
+      "fechaActualizacionBoe": "20251218T194047Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020425",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2002/04/04/5",
+      "indiceScript": "leyes/BOE-A-2002-6467/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Contenido.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencia.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Suscripción.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Periodicidad.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Lengua de publicación.",
+          "nota": "Este artículo entra en vigor según lo establecido en la disposición transitoria 2.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de publicar.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Publicación de los originales.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autentificación de documentos.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Incorporación de medios técnicos.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consulta del Boletín.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tasa de publicación.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Convenios de colaboración.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cooperación interadministrativa.",
+          "nota": "Ref. BOE-A-2002-6467 (vigencia 2002-04-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2002"
+      ]
+    },
+    "BOE-A-2002-3591": {
+      "idBoe": "BOE-A-2002-3591",
+      "titulo": "Ley 2/2002, de 21 de febrero, por la que se crea el Consejo General de los Colegios Oficiales de Decoradores.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020221",
+      "fechaPublicacion": "20020222",
+      "fechaActualizacionBoe": "20251218T194044Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2002/02/21/2",
+      "indiceScript": "leyes/BOE-A-2002-3591/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2002-3591 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relaciones con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2002-3591 (vigencia 2002-02-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2002"
+      ]
+    },
+    "BOE-A-2002-799": {
+      "idBoe": "BOE-A-2002-799",
+      "titulo": "Real Decreto 1440/2001, de 21 de diciembre, por el que se establece el sistema de alerta sanitaria veterinaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011221",
+      "fechaPublicacion": "20020114",
+      "fechaActualizacionBoe": "20251218T194037Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/12/21/1440",
+      "indiceScript": "leyes/BOE-A-2002-799/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines.",
+          "nota": "Ref. BOE-A-2002-799 (vigencia 2002-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Comité Nacional del Sistema de Alerta Sanitaria Veterinaria.",
+          "nota": "Se modifica por la disposición final 4.1 del Real Decreto 577/2014, de 4 de julio. Ref. BOE-A-2014-8061#dfcuaa.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Ref. BOE-A-2002-799 (vigencia 2002-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funcionamiento.",
+          "nota": "Ref. BOE-A-2002-799 (vigencia 2002-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Se modifica por la disposición final 4.2 del Real Decreto 577/2014, de 4 de julio. Ref. BOE-A-2014-8061#dfcuaa.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Servicio de Intervención Rápida.",
+          "nota": "Ref. BOE-A-2002-799 (vigencia 2002-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Base de datos del Sistema de alerta sanitaria veterinaria.",
+          "nota": "Ref. BOE-A-2002-799 (vigencia 2002-01-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1440/2001"
+      ]
+    },
+    "BOE-A-2002-831": {
+      "idBoe": "BOE-A-2002-831",
+      "titulo": "Real Decreto 3/2002, de 11 de enero, por el que se establecen las normas mínimas de protección de las gallinas ponedoras.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020111",
+      "fechaPublicacion": "20020115",
+      "fechaActualizacionBoe": "20251218T194037Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/01/11/3",
+      "indiceScript": "leyes/BOE-A-2002-831/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-831 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica la letra f) por la disposición final 3.1 del Real Decreto 159/2023, de 7 de marzo. Ref. BOE-A-2023-6083#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos.",
+          "nota": "Se modifica el apartado 1 por la disposición final 2 del Real Decreto 637/2021, de 27 de julio. Ref. BOE-A-2021-12609#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registro.",
+          "nota": "Ref. BOE-A-2002-831 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Control.",
+          "nota": "Se modifica por la disposición final 3.2 del Real Decreto 159/2023, de 7 de marzo. Ref. BOE-A-2023-6083#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inspecciones de la Unión Europea.",
+          "nota": "Se modifica por la disposición final 3.3 del Real Decreto 159/2023, de 7 de marzo. Ref. BOE-A-2023-6083#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Infracciones y sanciones.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 773/2011, de 3 de junio. Ref. BOE-A-2011-9733.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Implementación.",
+          "nota": "Se añade por el art. único.2 del Real Decreto 773/2011, de 3 de junio. Ref. BOE-A-2011-9733.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2002"
+      ]
+    },
+    "BOE-A-2002-690": {
+      "idBoe": "BOE-A-2002-690",
+      "titulo": "Real Decreto 2/2002, de 11 de enero, por el que se regula la aplicación de la iniciativa comunitaria \"Leader Plus\" y los programas de desarrollo endógeno de grupos de acción local, incluidos en los Programas Operativos Integrados y en los Programas de Desarrollo Rural (PRODER).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020111",
+      "fechaPublicacion": "20020112",
+      "fechaActualizacionBoe": "20251218T194036Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/01/11/2",
+      "indiceScript": "leyes/BOE-A-2002-690/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Financiación.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficiarios: Grupos de Acción Local.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organismo intermediario.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Programas nacional y regionales",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Programas comarcales.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Selección de los programas comarcales y de los Grupos de Acción Local.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Selección de proyectos.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Selección de proyectos de cooperación intercomarcal y transnacional.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Seguimiento.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comité de Coordinación.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Puesta en red.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Definición.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Financiación.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Beneficiarios.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Grupos de Acción Local.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. «Organismo intermediario».",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Programas comarcales.",
+          "nota": "Se modifica el apartado 3 por el art. único.1 del Real Decreto 394/2006, de 31 de marzo. Ref. BOE-A-2006-7027.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Selección de los Grupos de Acción Local y de los programas comarcales.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Selección de proyectos.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Seguimiento.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cumplimiento de obligaciones fiscales y con la Seguridad Social.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Responsable administrativo y financiero.",
+          "nota": "Ref. BOE-A-2002-690 (vigencia 2002-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2002",
+        "proder"
+      ]
+    },
+    "BOE-A-2002-6956": {
+      "idBoe": "BOE-A-2002-6956",
+      "titulo": "Real Decreto 331/2002, de 5 de abril, por el que se aprueba el Estatuto de la Universidad Internacional Menéndez Pelayo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020405",
+      "fechaPublicacion": "20020412",
+      "fechaActualizacionBoe": "20251218T194033Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/04/05/331",
+      "indiceScript": "leyes/BOE-A-2002-6956/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-la-universidad-int",
+          "titulo": "Artículo único. Aprobación del Estatuto de la Universidad Internacional Menéndez Pelayo.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza jurídica.",
+          "nota": "Se modifica por la disposición final 1.1 del Real Decreto 291/2023, de 18 de abril. Ref. BOE-A-2023-9554",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 291/2023, de 18 de abril. Ref. BOE-A-2023-9554",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sede.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actividades.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto 291/2023, de 18 de abril. Ref. BOE-A-2023-9554",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estructura.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos colegiados y unipersonales.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Patronato.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Claustro.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Rector.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Vicerrectores.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Secretario general.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Gerente.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Estructura.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Centros docentes y de investigación.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Alumnos.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Certificados y diplomas.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Recursos humanos.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20-bis",
+          "titulo": "Artículo 20 bis. Desempeño de cargos académicos en la Universidad Internacional Menéndez Pelayo.",
+          "nota": "Se añade por el art. único.1 del Real Decreto 389/2025, de 13 de mayo. Ref. BOE-A-2025-9385",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Presupuesto.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recursos económicos y patrimonio.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.4 del Real Decreto 291/2023, de 18 de abril. Ref. BOE-A-2023-9554",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen económico-financiero.",
+          "nota": "Ref. BOE-A-2002-6956 (vigencia 2002-04-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "331/2002"
+      ]
+    },
+    "BOE-A-2002-6390": {
+      "idBoe": "BOE-A-2002-6390",
+      "titulo": "Real Decreto 261/2002, de 8 de marzo, por el que se aprueban los Estatutos Generales del Colegio Oficial de Ingenieros de Telecomunicación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020308",
+      "fechaPublicacion": "20020404",
+      "fechaActualizacionBoe": "20251218T194032Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020405",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/03/08/261",
+      "indiceScript": "leyes/BOE-A-2002-6390/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 79,
+      "totalBloques": 12,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 79,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y definición.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Domicilio.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal y territorial.",
+          "nota": "Se modifica por el art. 2.1 del Real Decreto 232/2015, de 27 de marzo. Ref. BOE-A-2015-4026",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines y funciones del Colegio.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Miembros.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Colegiación. Requisitos para el ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Solicitud de colegiación.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Pérdida de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de los colegiados.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de los colegiados.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Listado de colegiados.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Bajas y reincorporaciones.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Formas de ejercicio profesional.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Defensa de los colegiados.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Visado.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Visado diferido y convenios de visado.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos para la realización del visado.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Organización territorial del Colegio.",
+          "nota": "Se modifica el apartado 1 por el art. 2.2 del Real Decreto 232/2015, de 27 de marzo. Ref. BOE-A-2015-4026",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Denominación y Sede de las Demarcaciones territoriales.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Regulación de las Demarcaciones territoriales.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Constitución del Colegio.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Órganos generales de gobierno.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La Asamblea General.",
+          "nota": "Ref. BOE-A-2002-6390 (vigencia 2002-04-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "261/2002"
+      ]
+    },
+    "BOE-A-2002-6470": {
+      "idBoe": "BOE-A-2002-6470",
+      "titulo": "Real Decreto 283/2002, de 22 de marzo, por el que se crean la Medalla y la Placa al Mérito de la Marina Mercante.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020322",
+      "fechaPublicacion": "20020405",
+      "fechaActualizacionBoe": "20251218T194032Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020406",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/03/22/283",
+      "indiceScript": "leyes/BOE-A-2002-6470/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Distinciones.",
+          "nota": "Ref. BOE-A-2002-6470 (vigencia 2002-04-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto.",
+          "nota": "Ref. BOE-A-2002-6470 (vigencia 2002-04-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos inherentes.",
+          "nota": "Ref. BOE-A-2002-6470 (vigencia 2002-04-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concesión.",
+          "nota": "Ref. BOE-A-2002-6470 (vigencia 2002-04-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "283/2002"
+      ]
+    },
+    "BOE-A-2002-5852": {
+      "idBoe": "BOE-A-2002-5852",
+      "titulo": "Ley Orgánica 1/2002, de 22 de marzo, reguladora del Derecho de Asociación.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020322",
+      "fechaPublicacion": "20020326",
+      "fechaActualizacionBoe": "20251218T194031Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020526",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2002/03/22/1",
+      "indiceScript": "leyes/BOE-A-2002-5852/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 8,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contenido y principios.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Capacidad.",
+          "nota": "Se modifica la letra c) por la disposición final 4 de la Ley Orgánica 9/2011, de 27 de julio. Ref. BOE-A-2011-12961.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acuerdo de constitución.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acta fundacional.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estatutos.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Denominación.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Domicilio.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inscripción en el Registro.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen de las asociaciones.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen interno.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de actividades.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones documentales y contables.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Responsabilidad de las asociaciones inscritas.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación de los Estatutos.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Disolución.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Liquidación de la asociación.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho a asociarse.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sucesión en la condición de asociado.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derechos de los asociados.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Deberes de los asociados.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Separación voluntaria.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derecho de inscripción.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Registro Nacional de Asociaciones.",
+          "nota": "Ref. BOE-A-2002-5852 (vigencia 2002-05-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2002"
+      ]
+    },
+    "BOE-A-2002-6016": {
+      "idBoe": "BOE-A-2002-6016",
+      "titulo": "Real Decreto 287/2002, de 22 de marzo, por el que se desarrolla la Ley 50/1999, de 23 de diciembre, sobre el régimen jurídico de la tenencia de animales potencialmente peligrosos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020322",
+      "fechaPublicacion": "20020327",
+      "fechaActualizacionBoe": "20251218T194031Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020328",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/03/22/287",
+      "indiceScript": "leyes/BOE-A-2002-6016/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Animales de la especie canina potencialmente peligrosos.",
+          "nota": "Se modifica el apartado 1 por el art. único del Real Decreto 1570/2007, de 30 de noviembre. Ref. BOE-A-2007-21322.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Licencia para la tenencia de animales potencialmente peligrosos.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Certificado de capacidad física.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Certificado de aptitud psicológica.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Centros de reconocimiento.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Vigencia de los informes de capacidad física y de aptitud psicológica.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas de seguridad.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Identificación de los animales potencialmente peligrosos de la especie canina.",
+          "nota": "Ref. BOE-A-2002-6016 (vigencia 2002-03-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "287/2002",
+        "50/1999"
+      ]
+    },
+    "BOE-A-2002-4920": {
+      "idBoe": "BOE-A-2002-4920",
+      "titulo": "Real Decreto 233/2002, de 1 de marzo, por el que se regula el reconocimiento de las agrupaciones de productores de plantas vivas y productos de la floricultura y se establecen medidas de apoyo a su constitución y funcionamiento.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020301",
+      "fechaPublicacion": "20020312",
+      "fechaActualizacionBoe": "20251218T194029Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020313",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/03/01/233",
+      "indiceScript": "leyes/BOE-A-2002-4920/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-4920 (vigencia 2002-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos para el reconocimiento.",
+          "nota": "Ref. BOE-A-2002-4920 (vigencia 2002-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reconocimiento y registro de las agrupaciones.",
+          "nota": "Ref. BOE-A-2002-4920 (vigencia 2002-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registro General de Agrupaciones de Productores de plantas vivas y productos de la floricultura.",
+          "nota": "Ref. BOE-A-2002-4920 (vigencia 2002-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ayudas destinadas a la constitución y funcionamiento administrativo de las agrupaciones.",
+          "nota": "Téngase en cuenta que este artículo queda derogado a partir del 1 de enero de 2016, por la disposición final 1 del Real Decreto 419/2015, de 29 de mayo. Ref. BOE-A-2015-6940., según establece la disposición final 2 del citado del Real Decreto.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Financiación de las ayudas.",
+          "nota": "Téngase en cuenta que este artículo queda derogado a partir del 1 de enero de 2016, por la disposición final 1 del Real Decreto 419/2015, de 29 de mayo. Ref. BOE-A-2015-6940., según establece la disposición final 2 del citado del Real Decreto.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Gestión de las ayudas.",
+          "nota": "Téngase en cuenta que este artículo queda derogado a partir del 1 de enero de 2016, por la disposición final 1 del Real Decreto 419/2015, de 29 de mayo. Ref. BOE-A-2015-6940., según establece la disposición final 2 del citado del Real Decreto.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicaciones.",
+          "nota": "Téngase en cuenta que este artículo queda derogado a partir del 1 de enero de 2016, por la disposición final 1 del Real Decreto 419/2015, de 29 de mayo. Ref. BOE-A-2015-6940., según establece la disposición final 2 del citado del Real Decreto.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "233/2002"
+      ]
+    },
+    "BOE-A-2002-5016": {
+      "idBoe": "BOE-A-2002-5016",
+      "titulo": "Real Decreto 209/2002, de 22 de febrero, por el que se establecen normas de ordenación de las explotaciones apícolas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020222",
+      "fechaPublicacion": "20020313",
+      "fechaActualizacionBoe": "20251218T194029Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2002/02/22/209",
+      "indiceScript": "leyes/BOE-A-2002-5016/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-5016 (vigencia 2002-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifican los apartados d) y g) por el art. 2.1 del Real Decreto 448/2005, de 22 de abril. Ref. BOE-A-2005-7427.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación zootécnica de las explotaciones apícolas.",
+          "nota": "Ref. BOE-A-2002-5016 (vigencia 2002-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Código de identificación de las colmenas y asignación del código de explotación.",
+          "nota": "Téngase en cuenta que esta derogación establecida por la disposición derogatoria única.i) del Real Decreto 787/2023, de 17 de octubre, Ref. BOE-A-2023-22499#dd, entra en vigor el 2 de enero de 2024, según determina su disposición final 8.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Inscripción registral de las explotaciones apícolas.",
+          "nota": "Se modifica por el art. 2.3 del Real Decreto 448/2005, de 22 de abril. Ref. BOE-A-2005-7427.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro general de las explotaciones apícolas.",
+          "nota": "Se modifica por el art. 2.4 del Real Decreto 448/2005, de 22 de abril. Ref. BOE-A-2005-7427.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Libro de registro de explotación apícola.",
+          "nota": "Téngase en cuenta que esta modificación del apartado 2, establecida por la disposición final 1 del Real Decreto 787/2023, de 17 de octubre, Ref. BOE-A-2023-22499#df, entra en vigor el 2 de enero de 2024, según determina su disposición final 8.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones mínimas de las explotaciones apícolas.",
+          "nota": "Se añade el párrafo último al apartado 2 por el art. 2.6 del Real Decreto 448/2005, de 22 de abril. Ref. BOE-A-2005-7427.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de protección animal.",
+          "nota": "Se modifica por el art. 2.7 del Real Decreto 448/2005, de 22 de abril. Ref. BOE-A-2005-7427.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Control sanitario.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Trashumancia.",
+          "nota": "Se modifica por el art. 2.8 del Real Decreto 448/2005, de 22 de abril. Ref. BOE-A-2005-7427.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inspección.",
+          "nota": "Ref. BOE-A-2002-5016 (vigencia 2002-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incumplimientos.",
+          "nota": "Se modifica por el art. 2.9 del Real Decreto 448/2005, de 22 de abril. Ref. BOE-A-2005-7427.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "209/2002"
+      ]
+    },
+    "BOE-A-2002-3590": {
+      "idBoe": "BOE-A-2002-3590",
+      "titulo": "Ley 1/2002, de 21 de febrero, de Coordinación de las Competencias del Estado y las Comunidades Autónomas en materia de Defensa de la Competencia.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20020221",
+      "fechaPublicacion": "20020222",
+      "fechaActualizacionBoe": "20251218T194026Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020522",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2002/02/21/1",
+      "indiceScript": "leyes/BOE-A-2002-3590/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Puntos de conexión.",
+          "nota": "Se modifica el apartado 5.d) por el art. 96 de la Ley 62/2003, de 30 de diciembre. Ref. BOE-A-2003-23936",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Resolución de conflictos.",
+          "nota": "Ref. BOE-A-2002-3590 (vigencia 2002-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La Junta Consultiva en materia de conflictos.",
+          "nota": "Ref. BOE-A-2002-3590 (vigencia 2002-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aspectos institucionales de la ejecución por parte de las Comunidades Autónomas de la Ley 16/1989, de 17 de julio, de Defensa de la Competencia.",
+          "nota": "Ref. BOE-A-2002-3590 (vigencia 2002-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mecanismos de coordinación.",
+          "nota": "Se modifican los apartados 1.3, 2.b) y 4 por la disposición final 10 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2002"
+      ]
+    },
+    "BOE-A-2002-1370": {
+      "idBoe": "BOE-A-2002-1370",
+      "titulo": "Real Decreto 1482/2001, de 27 de diciembre, por el que se aprueban los Estatutos generales de los Colegios de Mediadores de Seguros Titulados y de su Consejo General.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011227",
+      "fechaPublicacion": "20020124",
+      "fechaActualizacionBoe": "20251218T194015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/12/27/1482",
+      "indiceScript": "leyes/BOE-A-2002-1370/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 164,
+      "totalBloques": 10,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 164,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito material.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normas particulares.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clases de colegiados.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Colegiados ejercientes.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Colegiados no ejercientes.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos generales para la colegiación.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Colegiación de los agentes y corredores.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Colegiación como «no ejerciente».",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento de colegiación.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Pérdida de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Baja colegial por sanción.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Baja colegial por morosidad.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Censo de bajas y modificaciones.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recuperación de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derechos de los colegiados.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones de los colegiados.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Fusión, absorción y segregación.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Denominación y domicilio.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Adquisición de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Funciones.",
+          "nota": "Ref. BOE-A-2002-1370 (vigencia 2002-01-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1482/2001"
+      ]
+    },
+    "BOE-A-2001-23786": {
+      "idBoe": "BOE-A-2001-23786",
+      "titulo": "Real Decreto 1316/2001, de 30 de noviembre, por el que se regula la bonificación en las tarifas de los servicios regulares de transporte aéreo y marítimo para los residentes en las Comunidades Autónomas de Canarias y las Illes Balears y en las Ciudades de Ceuta y Melilla.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011130",
+      "fechaPublicacion": "20011215",
+      "fechaActualizacionBoe": "20251218T190614Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020104",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/11/30/1316",
+      "indiceScript": "leyes/BOE-A-2001-23786/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 3,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 2.b) y se añade el apartado 3 por el art. único.1.1 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Importe de la bonificación.",
+          "nota": "Se modifica por el art. único.1.2 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acreditación de la condición de residente.",
+          "nota": "Se modifican los apartados 1 y 2 y se añade el apartado 4 por el art. único.1.3 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos competentes y control de la Administración.",
+          "nota": "Ref. BOE-A-2001-23786 (vigencia 2002-01-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidades del beneficiario.",
+          "nota": "Se modifica el apartado 1 por el art. único.1.4 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Emisión del billete aéreo.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de liquidación.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Control de las compañías aéreas o de sus agentes y comprobaciones de identidad.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento de inspección y control.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Emisión del pasaje marítimo.",
+          "nota": "Se modifican los apartados 2.b) y 3 por el art. único.3 del Real Decreto 1340/2007, de 11 de octubre. Ref. BOE-A-2007-18085.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento de liquidación.",
+          "nota": "Ref. BOE-A-2001-23786 (vigencia 2002-01-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimiento de inspección y control.",
+          "nota": "Ref. BOE-A-2001-23786 (vigencia 2002-01-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Responsabilidades de las empresas navieras.",
+          "nota": "Ref. BOE-A-2001-23786 (vigencia 2002-01-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1316/2001"
+      ]
+    },
+    "BOE-A-2001-21877": {
+      "idBoe": "BOE-A-2001-21877",
+      "titulo": "Real Decreto 1232/2001, de 12 de noviembre, por el que se aprueba el Reglamento del procedimiento de autorización previsto en el artículo 34 del Real Decreto-ley 6/2000, de 23 de junio, de medidas urgentes de intensificación de la competencia en mercados de bienes y servicios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011112",
+      "fechaPublicacion": "20011123",
+      "fechaActualizacionBoe": "20251218T190612Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/11/12/1232",
+      "indiceScript": "leyes/BOE-A-2001-21877/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-34",
+          "titulo": "Artículo único. Aprobación del Reglamento del procedimiento de autorización previsto en el artículo 34 del Real Decreto-ley 6/2000.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencia.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relación de operadores principales.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento administrativo.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de autorización.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Confidencialidad de la información.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Resolución.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de la autorización.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Extinción de la autorización.",
+          "nota": "Ref. BOE-A-2001-21877 (vigencia 2001-11-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1232/2001",
+        "6/2000"
+      ]
+    },
+    "BOE-A-2001-24963": {
+      "idBoe": "BOE-A-2001-24963",
+      "titulo": "Ley 22/2001, de 27 de diciembre, reguladora de los Fondos de Compensación Interterritorial.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011227",
+      "fechaPublicacion": "20011231",
+      "fechaActualizacionBoe": "20251218T190610Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2001/12/27/22",
+      "indiceScript": "leyes/BOE-A-2001-24963/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Fundamento.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Cuantía y destino del Fondo de Compensación.",
+          "nota": "Se añade el apartado 1.c) por el art. único de la Ley 23/2009, de 18 de diciembre. Ref. BOE-A-2009-20376",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Base de cálculo del Fondo de Compensación.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios de distribución del Fondo de Compensación.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definición de las variables de distribución.",
+          "nota": "Redactado el apartado 1.e) conforme a la corrección de errores publicada en BOE núm. 123, de 23 de mayo de 2002. Ref. BOE-A-2002-9849",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantía y destino del Fondo Complementario.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Determinación de los proyectos de inversión financiables con los Fondos.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Percepción de las dotaciones de los Fondos por los beneficiarios.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Proyectos conjuntos con otras Administraciones públicas.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Control parlamentario de los Fondos de Compensación Interterritorial.",
+          "nota": "Ref. BOE-A-2001-24963 (vigencia 2002-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "22/2001"
+      ]
+    },
+    "BOE-A-2001-24964": {
+      "idBoe": "BOE-A-2001-24964",
+      "titulo": "Ley 23/2001, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2002.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011227",
+      "fechaPublicacion": "20011231",
+      "fechaActualizacionBoe": "20251218T190610Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2001/12/27/23",
+      "indiceScript": "leyes/BOE-A-2001-24964/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 90,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 90,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de los Presupuestos Generales del Estado.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De la aprobación de los estados de gastos e ingresos de los Entes referidos en las letras a) a d) del artículo 1 de la presente Ley.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De los beneficios fiscales.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la financiación de los créditos aprobados en el artículo 2 de la presente Ley.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De la cuenta de operaciones comerciales.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De los presupuestos de los Entes referidos en las letras e), f), g) y h) del artículo 1 de esta Ley.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presupuesto del Banco de España.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios generales.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Créditos vinculantes.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias específicas en materia de modificaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De las limitaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Módulo económico de distribución de fondos públicos para sostenimiento de centros concertados.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Autorización de los costes de personal de la Universidad Nacional de Educación a Distancia (UNED).",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Transferencias de crédito del Instituto Nacional de la Salud (INSALUD) y del Instituto de Migraciones y Servicios Sociales (IMSERSO).",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Generaciones de créditos en los Presupuestos del Instituto Nacional de la Salud (INSALUD) y del Instituto de Migraciones y Servicios Sociales (IMSERSO).",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Aplicación de Remanentes de Tesorería en el Presupuesto del Instituto de Migraciones y Servicios Sociales (IMSERSO).",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen Presupuestario de las Entidades creadas al amparo de la Ley 15/1997, de 25 de abril, en el ámbito del Instituto Nacional de la Salud (INSALUD).",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Agencia Estatal de Administración Tributaria.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Bases y coordinación de la planificación general de la actividad económica en materia de gastos de personal al servicio del sector público.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Oferta de empleo público.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 124, de 24 de mayo de 2004. Ref. BOE-A-2002-9971.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Personal del sector público estatal sometido a régimen administrativo y estatutario.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Personal laboral del sector público estatal.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Retribuciones de los Altos Cargos del Gobierno de la Nación, de sus Órganos consultivos y de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Retribuciones de los altos cargos de los órganos constitucionales.",
+          "nota": "Ref. BOE-A-2001-24964 (vigencia 2002-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "23/2001"
+      ]
+    },
+    "BOE-A-2001-24961": {
+      "idBoe": "BOE-A-2001-24961",
+      "titulo": "Ley Orgánica 7/2001, de 27 de diciembre, de modificación de la Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas (LOFCA).",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011227",
+      "fechaPublicacion": "20011231",
+      "fechaActualizacionBoe": "20251218T190609Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2001/12/27/7",
+      "indiceScript": "leyes/BOE-A-2001-24961/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-organica-de-financia",
+          "titulo": "Artículo primero. Modificación de la Ley Orgánica de Financiación de las Comunidades Autónomas en materia de tributos del Estado susceptibles de cesión a las Comunidades Autónomas.",
+          "nota": "Ref. BOE-A-2001-24961 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-organica-de-financia",
+          "titulo": "Artículo segundo. Modificación de la Ley Orgánica de Financiación de las Comunidades Autónomas en materia de participación en los ingresos del Estado.",
+          "nota": "Ref. BOE-A-2001-24961 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-organica-de-financia",
+          "titulo": "Artículo tercero. Modificación de la Ley Orgánica de Financiación de las Comunidades Autónomas en materia de Asignaciones de Nivelación.",
+          "nota": "Ref. BOE-A-2001-24961 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+          "titulo": "Artículo cuarto. Modificación de la Ley Orgánica de Financiación de las Comunidades Autónomas en materia del Fondo de Compensación Interterritorial.",
+          "nota": "Ref. BOE-A-2001-24961 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-de-la-ley-organica-de-financiac",
+          "titulo": "Artículo quinto. Modificación de la Ley Orgánica de Financiación de las Comunidades Autónomas en materia de participación de las Comunidades Autónomas en los Tribunales Económico-Administrativos.",
+          "nota": "Ref. BOE-A-2001-24961 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
+          "titulo": "Artículo sexto. Modificación de la Ley Orgánica de Financiación de las Comunidades Autónomas en materia de resolución de conflictos.",
+          "nota": "Ref. BOE-A-2001-24961 (vigencia 2002-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-septimo-modificacion-de-la-ley-organica-de-financia",
+          "titulo": "Artículo séptimo. Modificación de la Ley Orgánica de Financiación de las Comunidades Autónomas en materia de principios generales.",
+          "nota": "Ref. BOE-A-2001-24961 (vigencia 2002-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "7/2001",
+        "8/1980",
+        "lofca"
+      ]
+    },
+    "BOE-A-2001-24079": {
+      "idBoe": "BOE-A-2001-24079",
+      "titulo": "Real Decreto 1378/2001, de 7 de diciembre, por el que se aprueban los Estatutos del Colegio Oficial de Geólogos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011207",
+      "fechaPublicacion": "20011219",
+      "fechaActualizacionBoe": "20251218T190606Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/12/07/1378",
+      "indiceScript": "leyes/BOE-A-2001-24079/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 93,
+      "totalBloques": 10,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 93,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se declara la nulidad de los apartados 7, 8, 10, 11 y 25 por Sentencia del TS de 18 de noviembre de 2004. Ref. BOE-A-2005-3358.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2001-24079 (vigencia 2001-12-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1378/2001"
+      ]
+    },
+    "BOE-A-2001-23093": {
+      "idBoe": "BOE-A-2001-23093",
+      "titulo": "Ley 17/2001, de 7 de diciembre, de Marcas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011207",
+      "fechaPublicacion": "20011208",
+      "fechaActualizacionBoe": "20251218T190604Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020731",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2001/12/07/17",
+      "indiceScript": "leyes/BOE-A-2001-23093/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 94,
+      "totalBloques": 10,
+      "articulosConHistorial": 49,
+      "modificadosUltimaPasada": 94,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Adquisición del derecho.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Legitimación.",
+          "nota": "Se modifica por el art. 1.1 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de Marca.",
+          "nota": "Se modifica por el art. 1.2 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prohibiciones absolutas.",
+          "nota": "Se modifica por el art. 1.3 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Marcas anteriores.",
+          "nota": "Se modifica el apartado 2.a) y b) por el art. 1.4 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Nombres comerciales anteriores.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Marcas y nombres comerciales renombrados",
+          "nota": "Se modifica por el art. 1.5 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Otros derechos anteriores.",
+          "nota": "Se añade el apartado 3 por el art. 1.6 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Marcas de agentes o representantes.",
+          "nota": "Se modifica el apartado 1 por el art. 1.7 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Presentación de la solicitud.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos de la solicitud.",
+          "nota": "Se modifica el apartado 1.b) y c) por el art. 1.8 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fecha de presentación de la solicitud.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derecho de prioridad unionista.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Prioridad de exposición.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Examen de admisibilidad y de forma.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Remisión de la solicitud.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Publicación de la solicitud.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Oposiciones y observaciones de terceros.",
+          "nota": "Se modifican los apartados 1 y 3 y se añade el 4 por el art. 1.9 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Examen de fondo.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Suspensión de la solicitud y examen de la oposición.",
+          "nota": "Se modifica por el art. 1.10 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Resolución de la solicitud.",
+          "nota": "Se modifican los apartados 1 y 4 por el art. 1.11 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Retirada, limitación y modificación de la solicitud.",
+          "nota": "Se modifica el apartado 3 por el art. 1.12 del Real Decreto-ley 23/2018, de 21 de diciembre. Ref. BOE-A-2018-17769",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. División de la solicitud o del registro de la marca.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Restablecimiento de derechos.",
+          "nota": "Ref. BOE-A-2001-23093 (vigencia 2002-07-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/2001"
+      ]
+    },
+    "BOE-A-2001-22488": {
+      "idBoe": "BOE-A-2001-22488",
+      "titulo": "Real Decreto 1322/2001, de 30 de noviembre, por el que se establecen las reglas para la constancia en la unidad de cuenta euro de los asientos que se practiquen en los registros públicos administrativos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011130",
+      "fechaPublicacion": "20011201",
+      "fechaActualizacionBoe": "20251218T190602Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/11/30/1322",
+      "indiceScript": "leyes/BOE-A-2001-22488/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-22488 (vigencia 2001-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Redenominación de los instrumentos jurídicos.",
+          "nota": "Redactado el apartado 4 conforme a la corrección de errores publicada en BOE núm 299, de 14 de diciembre de 2001. Ref. BOE-A-2001-23637.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Depósito de cuentas anuales.",
+          "nota": "Ref. BOE-A-2001-22488 (vigencia 2001-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligación de supervisar el cumplimiento de las obligaciones previstas en el presente Real Decreto.",
+          "nota": "Ref. BOE-A-2001-22488 (vigencia 2001-12-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1322/2001"
+      ]
+    },
+    "BOE-A-2001-11051": {
+      "idBoe": "BOE-A-2001-11051",
+      "titulo": "Real Decreto 541/2001, de 18 de mayo, por el que se establecen determinadas especialidades para la contratación de servicios de telecomunicación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010518",
+      "fechaPublicacion": "20010609",
+      "fechaActualizacionBoe": "20251218T190547Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010909",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/05/18/541",
+      "indiceScript": "leyes/BOE-A-2001-11051/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de este Real Decreto.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento y forma de adjudicación.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Información al Registro Público de Contratos.",
+          "nota": "Este art. entra en vigor el 10 de junio de 2001, según establece la disposición final única.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objeto del contrato.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Calidad del servicio.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adaptación del contrato por causas técnicas u otras.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dirección y seguimiento de las prestaciones.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reducciones en el precio.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pago del precio.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Seguridad y confidencialidad.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contratación centralizada de servicios de telecomunicaciones.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes Directores de Telecomunicaciones.",
+          "nota": "Ref. BOE-A-2001-11051 (vigencia 2001-09-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "541/2001"
+      ]
+    },
+    "BOE-A-2001-21090": {
+      "idBoe": "BOE-A-2001-21090",
+      "titulo": "Ley Orgánica 4/2001, de 12 de noviembre, reguladora del Derecho de Petición.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011112",
+      "fechaPublicacion": "20011113",
+      "fechaActualizacionBoe": "20251218T190546Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011114",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2001/11/12/4",
+      "indiceScript": "leyes/BOE-A-2001-21090/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Titulares del derecho de petición.",
+          "nota": "Se deja sin contenido el apartado 2 por la disposición final 3 de la Ley Orgánica 9/2011, de 27 de julio. Ref. BOE-A-2011-12961.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Destinatarios.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto de las peticiones.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Formalización.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Utilización de lenguas cooficiales.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Presentación de escritos.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tramitación de peticiones. Subsanación.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inadmisión de peticiones.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Declaración de inadmisibilidad. Plazo.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Decisiones sobre competencia.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación y contestación de peticiones admitidas.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Protección jurisdiccional.",
+          "nota": "Ref. BOE-A-2001-21090 (vigencia 2001-11-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2001"
+      ]
+    },
+    "BOE-A-2001-20934": {
+      "idBoe": "BOE-A-2001-20934",
+      "titulo": "Real Decreto 1231/2001, de 8 de noviembre, por el que se aprueban los Estatutos generales de la Organización Colegial de Enfermería de España, del Consejo General y de Ordenación de la actividad profesional de enfermería.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011108",
+      "fechaPublicacion": "20011109",
+      "fechaActualizacionBoe": "20251218T190545Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/11/08/1231",
+      "indiceScript": "leyes/BOE-A-2001-20934/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 58,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 58,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza de los Colegios Profesionales de Enfermería.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines de los Colegios Profesionales de Enfermería.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito funcional.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normas sobre honorarios profesionales.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Habilitación profesional.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Adquisición de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Colegiación.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pérdida de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de los colegiados.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes de los colegiados.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Organización de los Colegios Oficiales de Enfermería.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Consejos Autonómicos.",
+          "nota": "Téngase en cuenta la declaración de nulidad de los párrafos primero y segundo e inciso destacado del párrafo tercero por Sentencia del TS de 4 de febrero de 2004. Ref. BOE-A-2004-14703.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Defensa de las funciones colegiales.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ejecutividad e impugnabilidad de acuerdos colegiales.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Nulidad y anulabilidad.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Premios, recompensas y condecoraciones.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen disciplinario.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Faltas.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento disciplinario.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen económico y financiero.",
+          "nota": "Téngase en cuenta la declaración de nulidad del inciso destacado del apartado 4 por Sentencia del TS de 4 de febrero de 2004. Ref. BOE-A-2004-14703.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Naturaleza jurídica del Consejo General.",
+          "nota": "Ref. BOE-A-2001-20934 (vigencia 2001-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Funciones del Consejo General.",
+          "nota": "Téngase en cuenta la declaración de nulidad de los incisos destacados de los apartados 7 y 19 por Sentencia del TS de 4 de febrero de 2004. Ref. BOE-A-2004-14703.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1231/2001"
+      ]
+    },
+    "BOE-A-2001-19546": {
+      "idBoe": "BOE-A-2001-19546",
+      "titulo": "Real Decreto 1081/2001, de 5 de octubre, por el que se refunden la Asociación Benéfica para Huérfanos de los Cuerpos Patentados de la Armada y la Institución Benéfica para Huérfanos del Cuerpo de Suboficiales de la Armada, y se extiende su cobertura a los huérfanos de los militares profesionales permanentes de tropa y marinería de la Armada.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20011005",
+      "fechaPublicacion": "20011020",
+      "fechaActualizacionBoe": "20251218T190543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011021",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/10/05/1081",
+      "indiceScript": "leyes/BOE-A-2001-19546/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y finalidad del Patronato de Huérfanos de la Armada.",
+          "nota": "Ref. BOE-A-2001-19546 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Carácter social.",
+          "nota": "Ref. BOE-A-2001-19546 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Dependencia orgánica.",
+          "nota": "Ref. BOE-A-2001-19546 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Atribuciones.",
+          "nota": "Ref. BOE-A-2001-19546 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Patrimonio y recursos económicos.",
+          "nota": "Ref. BOE-A-2001-19546 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Organización básica del Patronato.",
+          "nota": "Ref. BOE-A-2001-19546 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Titularidad de la Presidencia del Patronato.",
+          "nota": "Se modifica por la disposición final 1 del Real Decreto 1095/2011, de 22 de julio. Ref. BOE-A-2011-12866.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Adscripción al Patronato.",
+          "nota": "Se modifica por el art. único del Real Decreto 269/2013, de 19 de abril. Ref. BOE-A-2013-4537.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Personal beneficiario.",
+          "nota": "Ref. BOE-A-2001-19546 (vigencia 2001-10-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1081/2001"
+      ]
+    },
+    "BOE-A-2001-18255": {
+      "idBoe": "BOE-A-2001-18255",
+      "titulo": "Real Decreto-ley 14/2001, de 28 de septiembre, por el que se establece el régimen del reaseguro por cuenta del Estado de los riesgos de guerra y terrorismo que puedan afectar a la navegación aérea.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010928",
+      "fechaPublicacion": "20010929",
+      "fechaActualizacionBoe": "20251218T190539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010929",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2001/09/28/14",
+      "indiceScript": "leyes/BOE-A-2001-18255/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-18255 (vigencia 2001-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Administración del régimen de reaseguro.",
+          "nota": "Ref. BOE-A-2001-18255 (vigencia 2001-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Duración del reaseguro.",
+          "nota": "Ref. BOE-A-2001-18255 (vigencia 2001-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cobertura del reaseguro.",
+          "nota": "Ref. BOE-A-2001-18255 (vigencia 2001-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Primas del reaseguro.",
+          "nota": "Ref. BOE-A-2001-18255 (vigencia 2001-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Autorización de anticipos de tesorería.",
+          "nota": "Ref. BOE-A-2001-18255 (vigencia 2001-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Colaboración de las entidades aseguradoras.",
+          "nota": "Ref. BOE-A-2001-18255 (vigencia 2001-09-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2001"
+      ]
+    },
+    "BOE-A-2001-18256": {
+      "idBoe": "BOE-A-2001-18256",
+      "titulo": "Real Decreto 1066/2001, de 28 de septiembre, por el que se aprueba el Reglamento que establece condiciones de protección del dominio público radioeléctrico, restricciones a las emisiones radioeléctricas y medidas de protección sanitaria frente a emisiones radioeléctricas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010928",
+      "fechaPublicacion": "20010929",
+      "fechaActualizacionBoe": "20251218T190539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010930",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/09/28/1066",
+      "indiceScript": "leyes/BOE-A-2001-18256/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 2,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-objeto",
+          "titulo": "Artículo único. Objeto.",
+          "nota": "Ref. BOE-A-2001-18256 (vigencia 2001-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-18256 (vigencia 2001-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-18256 (vigencia 2001-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Limitaciones y servidumbres para la protección de determinadas instalaciones radioeléctricas.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de limitaciones a la propiedad y servidumbres para la protección de determinadas instalaciones radioeléctricas.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Constitución de limitaciones y servidumbres",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Límites de exposición a las emisiones radioeléctricas. Restricciones básicas y niveles de referencia.",
+          "nota": "Ref. BOE-A-2001-18256 (vigencia 2001-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Evaluación sanitaria de riesgos por emisiones radioeléctricas.",
+          "nota": "Ref. BOE-A-2001-18256 (vigencia 2001-09-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Determinados requisitos para la autorización, criterios de planificación e instalación de estaciones radioeléctricas.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Inspección y certificación de las instalaciones radioeléctricas.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Otras restricciones a los niveles de emisiones radioeléctricas.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Equipos y aparatos.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Instalación de estaciones radioeléctricas en un mismo emplazamiento.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen sancionador.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 123/2017, de 24 de febrero. Ref. BOE-A-2017-2460#dd.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1066/2001"
+      ]
+    },
+    "BOE-A-2001-17996": {
+      "idBoe": "BOE-A-2001-17996",
+      "titulo": "Real Decreto 1010/2001, de 14 de septiembre, por el que se determinan las autoridades competentes en materia de transporte de mercancías perecederas y se constituye y regula la Comisión para la Coordinación de dicho transporte.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010914",
+      "fechaPublicacion": "20010925",
+      "fechaActualizacionBoe": "20251218T190538Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010926",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/09/14/1010",
+      "indiceScript": "leyes/BOE-A-2001-17996/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Departamentos ministeriales competentes en materia de transporte de mercancías perecederas.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. La Comisión para la Coordinación del Transporte de Mercancías Perecederas. Constitución y fines.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones de la Comisión.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos de la Comisión.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Pleno de la Comisión.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Comisión Permanente.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Subcomisiones y grupos de trabajo.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Secretario.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Apoyo administrativo y técnico a la Comisión y a sus órganos.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Participación y colaboración con la Comisión.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funcionamiento de la Comisión.",
+          "nota": "Ref. BOE-A-2001-17996 (vigencia 2001-09-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1010/2001"
+      ]
+    },
+    "BOE-A-2001-17026": {
+      "idBoe": "BOE-A-2001-17026",
+      "titulo": "Real Decreto 947/2001, de 3 de agosto, por el que se aprueba el Reglamento del Servicio Jurídico de la Administración de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010803",
+      "fechaPublicacion": "20010907",
+      "fechaActualizacionBoe": "20251218T190536Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011007",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/08/03/947",
+      "indiceScript": "leyes/BOE-A-2001-17026/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. De la asistencia jurídica.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Del Servicio Jurídico de la Administración de la Seguridad Social. Naturaleza y funciones.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Dirección del Servicio Jurídico de la Administración de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ejercicio de funciones de dirección y coordinación.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La Secretaría General.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Unidad de los Procedimientos Contenciosos de la Administración de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Unidad de Asesoramiento Jurídico de la Administración de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estructura delegada y periférica.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Servicios Jurídicos delegados centrales.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Servicios Jurídicos delegados provinciales.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones del Letrado-Jefe.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la dependencia, responsabilidad y deber de auxilio.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Habilitación para el ejercicio de funciones.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contraposición de intereses.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Colaboración entre los órganos interesados y el Servicio Jurídico de la Administración de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Disposición de la acción procesal.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actuaciones ante el Tribunal Constitucional y Tribunal de Cuentas.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actuaciones en procedimientos arbitrales.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Notificaciones, citaciones, emplazamientos y demás actos de comunicación procesal.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Exención de depósitos y cauciones. Costas.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Suspensión del curso de los autos.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cuerpo Superior de Letrados de la Administración de la Seguridad Social. Ingreso.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Fase de oposición.",
+          "nota": "Ref. BOE-A-2001-17026 (vigencia 2001-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Curso selectivo.",
+          "nota": "Se modifica el apartado 3 por el art. único del Real Decreto 670/2014, de 1 de agosto. Ref. BOE-A-2014-8363.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "947/2001"
+      ]
+    },
+    "BOE-A-2001-16974": {
+      "idBoe": "BOE-A-2001-16974",
+      "titulo": "Real Decreto 945/2001, de 3 de agosto, sobre la gestión financiera de determinados fondos destinados al pago de las adquisiciones de material militar y servicios en el extranjero y Acuerdos internacionales suscritos por España en el ámbito de las competencias del Ministerio de Defensa.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010803",
+      "fechaPublicacion": "20010906",
+      "fechaActualizacionBoe": "20251218T190535Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010907",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/08/03/945",
+      "indiceScript": "leyes/BOE-A-2001-16974/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Dependencia y funciones.",
+          "nota": "Se añade la letra g) al apartado 1 por la disposición final 1 del Real Decreto 33/2014, de 24 de enero. Ref. BOE-A-2014-876.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios de actuación.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Naturaleza de los fondos.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuantía de los fondos.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informes preceptivos.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Fondos a justificar.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fondos del anticipo de caja fija.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Realización de los pagos.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Realizados con fondos librados a justificar.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Realizados con fondos del anticipo de caja fija.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Justificación de la inversión en acuerdos y contratos incluidos en el párrafo b) del apartado 3 del artículo 1 de este Real Decreto.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Justificación de la inversión en acuerdos y contratos incluidos en los párrafos a) y c) del apartado 3 del artículo 1 de este Real Decreto.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Agilidad en la tramitación.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Pagos por cuenta de Organismos autónomos.",
+          "nota": "Ref. BOE-A-2001-16974 (vigencia 2001-09-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "945/2001"
+      ]
+    },
+    "BOE-A-2001-15950": {
+      "idBoe": "BOE-A-2001-15950",
+      "titulo": "Real Decreto 899/2001, de 27 de julio, por el que se aprueba el Reglamento de la Real y Militar Orden de San Fernando.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010727",
+      "fechaPublicacion": "20010814",
+      "fechaActualizacionBoe": "20251218T190532Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010815",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/07/27/899",
+      "indiceScript": "leyes/BOE-A-2001-15950/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 48,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 48,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-real-decreto",
+          "titulo": "Artículo único. Aprobación del Real Decreto.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y finalidad de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Soberano de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Dignatarios de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Componentes de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ingreso de Caballeros y Damas.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Capítulo.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Asamblea.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Maestranza.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Escudos de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estandarte de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Insignias de la Real y Militar Orden.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ámbito objetivo y naturaleza de las recompensas.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ámbito subjetivo de las recompensas.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos y condiciones para la concesión de la Cruz Laureada de San Fernando.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos especiales para la concesión de la Gran Cruz Laureada.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos para la concesión de la Medalla Militar.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Concesión de las recompensas.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Iniciación del procedimiento.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Finalización.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Trámites especiales para la concesión de la Laureada y Medalla Militar Colectivas.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Trámites especiales en los supuestos extraordinarios para la concesión de las recompensas.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento para la concesión de la Gran Cruz Laureada.",
+          "nota": "Ref. BOE-A-2001-15950 (vigencia 2001-08-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "899/2001"
+      ]
+    },
+    "BOE-A-2001-15377": {
+      "idBoe": "BOE-A-2001-15377",
+      "titulo": "Real Decreto 940/2001, de 3 de agosto, por el que se establecen normas reguladoras de la ayuda a la transformación en el sector del lino y el cáñamo destinados a la producción de fibras.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010803",
+      "fechaPublicacion": "20010807",
+      "fechaActualizacionBoe": "20251218T190528Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010808",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/08/03/940",
+      "indiceScript": "leyes/BOE-A-2001-15377/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Campaña de comercialización.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autorización de primeros transformadores.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Limpieza por encargo.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de los primeros transformadores autorizados y de los transformadores asimilados.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información que deberán presentar los primeros transformadores autorizados y asimilados.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contratos y compromisos de transformación.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cantidades nacionales garantizadas.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cantidades unitarias.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cuantía y límites de las ayudas.",
+          "nota": "Se modifica por el art. único del Real Decreto 974/2009, de 12 de junio. Ref. BOE-A-2009-11033.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos exigidos para la concesión de la ayuda.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gestión de la ayuda.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Anticipos de la ayuda y garantías.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Controles.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sanciones.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actuaciones de coordinación técnica.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comunicaciones y suministro de información.",
+          "nota": "Ref. BOE-A-2001-15377 (vigencia 2001-08-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "940/2001"
+      ]
+    },
+    "BOE-A-2001-15378": {
+      "idBoe": "BOE-A-2001-15378",
+      "titulo": "Real Decreto 942/2001, de 3 de agosto, por el que se establece el programa de seguimiento y verificación del atún capturado en el Área del Acuerdo relativo al Programa Internacional para la Conservación de los Delfines (APICD).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010803",
+      "fechaPublicacion": "20010807",
+      "fechaActualizacionBoe": "20251218T190528Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010808",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/08/03/942",
+      "indiceScript": "leyes/BOE-A-2001-15378/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definiciones.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Formularios de Registro de Seguimiento del Atún.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cumplimentación de los formularios RSA.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Desembarques.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 243, de 10 de octubre de 2001. Ref. BOE-A-2001-18796",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Transbordos.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transporte.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 243, de 10 de octubre de 2001. Ref. BOE-A-2001-18796",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ventas parciales y transferencias.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comercialización.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2001-15378 (vigencia 2001-08-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "942/2001",
+        "apicd"
+      ]
+    },
+    "BOE-A-2001-15219": {
+      "idBoe": "BOE-A-2001-15219",
+      "titulo": "Real Decreto 944/2001, de 3 de agosto, por el que se aprueba el Reglamento para la determinación de la aptitud psicofísica del personal de las Fuerzas Armadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010803",
+      "fechaPublicacion": "20010804",
+      "fechaActualizacionBoe": "20251218T190527Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010805",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/08/03/944",
+      "indiceScript": "leyes/BOE-A-2001-15219/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones psicofísicas.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimientos médicos periódicos.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Pruebas psicológicas periódicas.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Pruebas físicas periódicas.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reconocimientos y pruebas no periódicas.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Efectos de los reconocimientos médicos y de las pruebas psicológicas y físicas.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Evaluación extraordinaria para determinar la insuficiencia de condiciones psicofísicas.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Expediente de evaluación extraordinaria y plazo de resolución.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Fase de instrucción.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Fase de resolución.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Reconocimiento de derechos pasivos.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Recursos y fin de la vía administrativa.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Rehabilitación.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Dictamen médico.",
+          "nota": "Se modifica por la disposición final 1.1 del Real Decreto 71/2019, de 15 de febrero. Ref. BOE-A-2019-2147#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Áreas funcionales.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Valoración de las áreas funcionales.",
+          "nota": "Ref. BOE-A-2001-15219 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Condición psicofísica global.",
+          "nota": "Se modifica la letra b) del apartado 4 por la disposición final 1.2 del Real Decreto 71/2019, de 15 de febrero. Ref. BOE-A-2019-2147#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "944/2001"
+      ]
+    },
+    "BOE-A-2001-15216": {
+      "idBoe": "BOE-A-2001-15216",
+      "titulo": "Real Decreto 936/2001, de 3 de agosto, por el que se regula el ejercicio permanente en España de la profesión de abogado con título profesional obtenido en otro estado miembro de la Unión Europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010803",
+      "fechaPublicacion": "20010804",
+      "fechaActualizacionBoe": "20251218T190526Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010805",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/08/03/936",
+      "indiceScript": "leyes/BOE-A-2001-15216/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica la letra a) por el art. 2 del Real Decreto 103/2014, de 21 de febrero. Ref. BOE-A-2014-2523.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derecho a ejercer con el título profesional de origen.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligación de inscripción en un Colegio de Abogados.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formalidades de la inscripción.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuotas de inscripción.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la inscripción.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro de abogados inscritos, información y publicidad.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Principio general de asimilación con el abogado local.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligación de ejercer con expresa mención del título profesional de origen.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito de actividad.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho de voto.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Seguro de responsabilidad profesional.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Responsabilidad disciplinaria.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ejercicio de la profesión en grupo.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Mención de la pertenencia a un grupo.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho a la integración en la Abogacía española.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 220, de 13 de septiembre de 2001. Ref. BOE-A-2001-17314.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento para la colegiación.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Resolución del procedimiento.",
+          "nota": "Redactado el apartado 1.b) conforme a la corrección de errores publicada en BOE núm. 220, de 13 de septiembre de 2001. Ref. BOE-A-2001-17314.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Efectos de la resolución.",
+          "nota": "Redactados los apartados 1 y 2 conforme a la corrección de errores publicada en BOE núm. 220, de 13 de septiembre de 2001. Ref. BOE-A-2001-17314.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comunicación de la resolución adoptada y de las colegiaciones.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Confidencialidad de la información.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Autoridad competente para certificar la condición de abogado.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Información relativa a los abogados con título español que se inscriban en otros Estados miembros.",
+          "nota": "Ref. BOE-A-2001-15216 (vigencia 2001-08-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "936/2001"
+      ]
+    },
+    "BOE-A-2001-14166": {
+      "idBoe": "BOE-A-2001-14166",
+      "titulo": "Real Decreto 865/2001, de 20 de julio, por el que se aprueba el Reglamento de reconocimiento del estatuto de apátrida.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010720",
+      "fechaPublicacion": "20010721",
+      "fechaActualizacionBoe": "20251218T190521Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010801",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/07/20/865",
+      "indiceScript": "leyes/BOE-A-2001-14166/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion",
+          "titulo": "Artículo único. Aprobación.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reconocimiento del estatuto de apátrida.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Iniciación del procedimiento.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 276, de 17 de noviembre de 2001. Ref. BOE-A-2001-21492.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de la solicitud.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tiempo de presentación de la solicitud.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autorización de permanencia provisional.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Menores.",
+          "nota": "Redactado el apartado 2 conforme corrección de errores publicada en BOE núm. 276, de 17 de noviembre de 2001. Ref. BOE-A-2001-21492.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Instrucción.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 276, de 17 de noviembre de 2001. Ref. BOE-A-2001-21492.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pruebas, alegaciones e informes.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Trámite de audiencia.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Propuesta de resolución.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Resolución.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligación general.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Residencia y trabajo.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reagrupación familiar.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Revocación.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cese del estatuto.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Registro Central de Extranjeros.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Expulsión.",
+          "nota": "Ref. BOE-A-2001-14166 (vigencia 2001-08-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "865/2001"
+      ]
+    },
+    "BOE-A-2001-13622": {
+      "idBoe": "BOE-A-2001-13622",
+      "titulo": "Real Decreto 813/2001, de 13 de julio, por el que se aprueba el Reglamento de la Academia de España en Roma.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010713",
+      "fechaPublicacion": "20010714",
+      "fechaActualizacionBoe": "20251218T190519Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010715",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/07/13/813",
+      "indiceScript": "leyes/BOE-A-2001-13622/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, objeto y finalidad.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Dependencia orgánica y funcional.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones institucionales.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Colaboración con instituciones.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ingresos por actividades.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Patronato.",
+          "nota": "Redactado el apartado 1.c) conforme a la corrección de errores publicada en BOE núm. 183, de 1 de agosto de 2001. Ref. BOE-A-2001-14973.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Director de la Academia.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Secretario de la Academia.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Disposiciones comunes al Director y al Secretario.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Consejo de Dirección.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Becas.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Becarios.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Comisiones calificadoras.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exposición y donación de los trabajos de los becarios.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Residencia de familiares de becarios.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Residentes eventuales.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Pensionados eméritos.",
+          "nota": "Ref. BOE-A-2001-13622 (vigencia 2001-07-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "813/2001"
+      ]
+    },
+    "BOE-A-2001-13868": {
+      "idBoe": "BOE-A-2001-13868",
+      "titulo": "Real Decreto 749/2001, de 29 de junio, por el que se establecen las características mínimas que deben cumplir las bocas de hombre e inspección de las cisternas de carburantes (gasolinas, gasóleos y fuel-oils ligeros), así como combustibles de calefacción doméstica u otros combustibles de uso industrial que estén clasificados en el ADR como materias de la clase 3, y que además tengan una presión de cálculo de la cisterna de menos de 0,75 kg/cm2 de presión manométrica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010629",
+      "fechaPublicacion": "20010718",
+      "fechaActualizacionBoe": "20251218T190519Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/06/29/749",
+      "indiceScript": "leyes/BOE-A-2001-13868/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-13868 (vigencia 2002-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Características mínimas de las bocas de hombre y de inspección.",
+          "nota": "Ref. BOE-A-2001-13868 (vigencia 2002-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reconocimiento de normas técnicas equivalentes.",
+          "nota": "Ref. BOE-A-2001-13868 (vigencia 2002-01-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "749/2001"
+      ]
+    },
+    "BOE-A-2001-13265": {
+      "idBoe": "BOE-A-2001-13265",
+      "titulo": "Ley 12/2001, de 9 de julio, de medidas urgentes de reforma del mercado de trabajo para el incremento del empleo y la mejora de su calidad.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010709",
+      "fechaPublicacion": "20010710",
+      "fechaActualizacionBoe": "20251218T190518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2001/07/09/12",
+      "indiceScript": "leyes/BOE-A-2001-13265/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+          "titulo": "Artículo primero. Forma, duración y modalidades del contrato de trabajo.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-garantias-por-cambio-de-empresario",
+          "titulo": "Artículo segundo. Garantías por cambio de empresario.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-extincion-del-contrato",
+          "titulo": "Artículo tercero. Extinción del contrato.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-ambito-de-aplicacion",
+          "titulo": "Artículo cuarto. Ámbito de aplicación.",
+          "nota": "Se modifican los apartados 1.1.i) y 1.2 y se añade el 1.4 por las disposiciones adicionales 5.2 y 8.1 de la Ley 45/2002, de 12 de diciembre. Ref. BOE-A-2002-24244.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-requisitos-de-los-beneficiarios",
+          "titulo": "Artículo quinto. Requisitos de los beneficiarios.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-incentivos",
+          "titulo": "Artículo sexto. Incentivos.",
+          "nota": "Se modifican los apartados 1.h) e i) y se añade el 8 por la disposición adicional 5.3 y 8.3 de la Ley 45/2002, de 12 de diciembre. Ref. BOE-A-2002-24244.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-septimo-concurrencia-de-bonificaciones",
+          "titulo": "Artículo séptimo. Concurrencia de bonificaciones.",
+          "nota": "Se modifica por la disposición adicional 8.3 de la Ley 45/2002, de 12 de diciembre. Ref. BOE-A-2002-24244.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-octavo-exclusiones",
+          "titulo": "Artículo octavo. Exclusiones.",
+          "nota": "Se añade el apartado 3 por el art. 14.4 de la Ley 35/2002, de 12 de julio. Ref. BOE-A-2002-13972.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-noveno-incompatibilidades",
+          "titulo": "Artículo noveno. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimo-financiacion-y-control-de-los-incentivos",
+          "titulo": "Artículo décimo. Financiación y control de los incentivos.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-undecimo-reintegro-de-los-beneficios",
+          "titulo": "Artículo undécimo. Reintegro de los beneficios.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-undecimo-bis-mantenimiento-de-bonificaciones",
+          "titulo": "Artículo undécimo bis. Mantenimiento de bonificaciones.",
+          "nota": "Se añade por la disposición adicional 4.2.5 de la Ley 24/2001, de 27 de diciembre. Ref. BOE-A-2001-24965.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-duodecimo-exclusiones",
+          "titulo": "Artículo duodécimo. Exclusiones.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimotercero-forma-y-duracion-del-contrato-de-trab",
+          "titulo": "Artículo decimotercero. Forma y duración del contrato de trabajo temporal.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimocuarto-infracciones-y-sanciones",
+          "titulo": "Artículo decimocuarto. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2001-13265 (vigencia 2001-07-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "12/2001"
+      ]
+    },
+    "BOE-A-2001-13367": {
+      "idBoe": "BOE-A-2001-13367",
+      "titulo": "Real Decreto 660/2001, de 22 de junio, por el que se regula la certificación de las aeronaves civiles y de los productos y piezas relacionados con ellas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010622",
+      "fechaPublicacion": "20010711",
+      "fechaActualizacionBoe": "20251218T190518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010811",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/06/22/660",
+      "indiceScript": "leyes/BOE-A-2001-13367/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica por la disposición final 1.1 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reglas aplicables a las certificaciones, aprobaciones, autorizaciones y aceptaciones.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia de la Agencia Estatal de Seguridad Aérea.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimientos para la emisión y modificación de certificados, aprobaciones, autorizaciones y aprobaciones y aceptaciones que se refieran a productos aeronáuticos, piezas e instrumentos.",
+          "nota": "Ref. BOE-A-2001-13367 (vigencia 2001-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimientos relativos al otorgamiento o modificación de la aprobación de organizaciones dedicadas a la producción y diseño de productos aeronáuticos, piezas e instrumentos.",
+          "nota": "Ref. BOE-A-2001-13367 (vigencia 2001-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de eficacia.",
+          "nota": "Ref. BOE-A-2001-13367 (vigencia 2001-08-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Aceptación de los documentos emitidos por otros Estados.",
+          "nota": "Se modifica por la disposición final 1.4 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Directivas de aeronavegabilidad.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.5 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "660/2001"
+      ]
+    },
+    "BOE-A-2001-13171": {
+      "idBoe": "BOE-A-2001-13171",
+      "titulo": "Real Decreto 782/2001, de 6 de julio, por el que se regula la relación laboral de carácter especial de los penados que realicen actividades laborales en talleres penitenciarios y la protección de Seguridad Social de los sometidos a penas de trabajo en beneficio de la comunidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010706",
+      "fechaPublicacion": "20010707",
+      "fechaActualizacionBoe": "20251218T190517Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010708",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/07/06/782",
+      "indiceScript": "leyes/BOE-A-2001-13171/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 9,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación y exclusiones.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sujetos de la relación laboral.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acceso a los puestos de trabajo.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objeto y finalidad de la relación laboral.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos laborales.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deberes laborales.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Inicio y duración de la relación laboral.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Promoción en el trabajo.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Suspensión de la relación laboral.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Extinción de la relación laboral.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Organización y dirección del trabajo.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Control de la actividad laboral.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Participación.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Movilidad.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen retributivo.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Pago de las retribuciones.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Tiempo de trabajo.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Permisos e interrupciones.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Acción protectora de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Afiliación, altas, bajas y cotización.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligación de cotizar.",
+          "nota": "Ref. BOE-A-2001-13171 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Protección de la Seguridad Social.",
+          "nota": "Se modifica por el art. único del Real Decreto 2131/2008, de 26 de diciembre. Ref. BOE-A-2009-869",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Relaciones jurídicas de Seguridad Social.",
+          "nota": "Se modifica por el art. único del Real Decreto 2131/2008, de 26 de diciembre. Ref. BOE-A-2009-869",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "782/2001"
+      ]
+    },
+    "BOE-A-2001-13042": {
+      "idBoe": "BOE-A-2001-13042",
+      "titulo": "Ley 10/2001, de 5 de julio, del Plan Hidrológico Nacional.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010705",
+      "fechaPublicacion": "20010706",
+      "fechaActualizacionBoe": "20251218T190515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010726",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2001/07/05/10",
+      "indiceScript": "leyes/BOE-A-2001-13042/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 36,
+      "totalBloques": 3,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 36,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos de la Ley.",
+          "nota": "Se modifica el apartado 1.d) y se suprime el 2.e) por el art. único.1 y 2 de la Ley 11/2005, de 22 de junio. Ref. BOE-A-2005-10622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De los principios rectores de las medidas de coordinación.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De los criterios de coordinación de los Planes Hidrológicos de cuenca.",
+          "nota": "Se modifica el apartado c) y d) por el art. único.3 y 4 de la Ley 11/2005, de 22 de junio. Ref. BOE-A-2005-10622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acuíferos compartidos.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen jurídico de los acuíferos compartidos.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normas sobre buen estado ecológico de las aguas.",
+          "nota": "Se añade el segundo párrafo al apartado 2 por el art. único.5 de la Ley 11/2005, de 22 de junio. Ref. BOE-A-2005-10622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Coordinación con otras políticas sectoriales.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Alternativas propuestas y su solución.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Principios generales.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Previsión de nuevas transferencias ordinarias.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Previsión de transferencias de pequeña cuantía.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Condiciones ambientales.",
+          "nota": "Se modifica por el art. único.6 de la Ley 11/2005, de 22 de junio. Ref. BOE-A-2005-10622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Condiciones de ejecución y explotación.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Efectos de las autorizaciones de transferencias.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto-Ley 2/2004, de 18 de junio. Ref. BOE-A-2004-11438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Normas generales sobre usos.",
+          "nota": "Ref. BOE-A-2001-13042 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reservas hidrológicas por motivos ambientales.",
+          "nota": "Se modifica el párrafo 3 por el art. único.7 de la Ley 11/2005, de 22 de junio. Ref. BOE-A-2005-10622.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2001"
+      ]
+    },
+    "BOE-A-2001-13043": {
+      "idBoe": "BOE-A-2001-13043",
+      "titulo": "Ley 11/2001, de 5 de julio, por la que se crea la Agencia Española de Seguridad Alimentaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010705",
+      "fechaPublicacion": "20010706",
+      "fechaActualizacionBoe": "20251218T190515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2001/07/05/11",
+      "indiceScript": "leyes/BOE-A-2001-13043/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de la Agencia Española de Seguridad Alimentaria y Nutrición.",
+          "nota": "Se modifica por la disposición final 1.1 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines generales, objetivos y ámbito de actuación.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos de gobierno y órganos ejecutivos de la Agencia.",
+          "nota": "Se modifica por la disposición final 1.3 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación de la Agencia.",
+          "nota": "Se modifica por la disposición final 1.4 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico aplicable.",
+          "nota": "Se modifica por la disposición final 1.5 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estatuto de la Agencia.",
+          "nota": "Se renumera y se modifica por la disposición final 1.6 y 7 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de contratación.",
+          "nota": "Se suprime por la disposición final 1.6 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen presupuestario.",
+          "nota": "Se suprime por la disposición final 1.6 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Intervención y contabilidad.",
+          "nota": "Se suprime por la disposición final 1.6 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estatuto y constitución de la Agencia.",
+          "nota": "Se supime por la disposición final 1.6 de la Ley 16/2021, de 14 de diciembre de 2021. Ref. BOE-A-2021-20630#df",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2001"
+      ]
+    },
+    "BOE-A-2001-12626": {
+      "idBoe": "BOE-A-2001-12626",
+      "titulo": "Real Decreto 746/2001, de 29 de junio, por el que se establecen las condiciones de sanidad animal aplicables a los intercambios intracomunitarios y las importaciones de carnes frescas de aves de corral procedentes de terceros países.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010629",
+      "fechaPublicacion": "20010630",
+      "fechaActualizacionBoe": "20251218T190514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/06/29/746",
+      "indiceScript": "leyes/BOE-A-2001-12626/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-12626 (vigencia 2001-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2001-12626 (vigencia 2001-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normas generales.",
+          "nota": "Se derogan los apartados 1.b).2º, c) y d) por la disposición derogatoria única.c) del Real Decreto 1976/2004, de 1 de octubre. Ref. BOE-A-2004-17702.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Marcado.",
+          "nota": "Se deroga por la disposición derogatoria única.c) del Real Decreto 1976/2004, de 1 de octubre. Ref. BOE-A-2004-17702.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Excepciones.",
+          "nota": "Se deroga por la disposición derogatoria única.c) del Real Decreto 1976/2004, de 1 de octubre. Ref. BOE-A-2004-17702.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Controles.",
+          "nota": "Ref. BOE-A-2001-12626 (vigencia 2001-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Inspecciones comunitarias.",
+          "nota": "Ref. BOE-A-2001-12626 (vigencia 2001-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Normas generales.",
+          "nota": "Ref. BOE-A-2001-12626 (vigencia 2001-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Países terceros autorizados.",
+          "nota": "Se derogan los apartados 1 y 2 por la disposición derogatoria única.c) del Real Decreto 1976/2004, de 1 de octubre. Ref. BOE-A-2004-17702.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios de autorización.",
+          "nota": "Se deroga por la disposición derogatoria única.c) del Real Decreto 1976/2004, de 1 de octubre. Ref. BOE-A-2004-17702.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Certificación.",
+          "nota": "Se deroga por la disposición derogatoria única.c) del Real Decreto 1976/2004, de 1 de octubre. Ref. BOE-A-2004-17702.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cláusula de salvaguardia.",
+          "nota": "Ref. BOE-A-2001-12626 (vigencia 2001-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Inspecciones.",
+          "nota": "Ref. BOE-A-2001-12626 (vigencia 2001-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "746/2001"
+      ]
+    },
+    "BOE-A-2001-12617": {
+      "idBoe": "BOE-A-2001-12617",
+      "titulo": "Real Decreto-ley 12/2001, de 29 de junio, por el que se aprueban medidas fiscales urgentes en materia de retenciones e ingresos a cuenta del Impuesto sobre la Renta de las Personas Físicas y del Impuesto sobre Sociedades.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010629",
+      "fechaPublicacion": "20010630",
+      "fechaActualizacionBoe": "20251218T190513Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2001/06/29/12",
+      "indiceScript": "leyes/BOE-A-2001-12617/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-83",
+          "titulo": "Artículo primero. Modificación del artículo 83 de la Ley 40/1998, de 9 de diciembre, del Impuesto sobre la Renta de las Personas Físicas y otras Normas Tributarias.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 176, de 24 de julio de 2001. Ref. BOE-A-2001-14274.",
+          "derogado": false
+        },
+        {
+          "slug": "art-146",
+          "titulo": "Artículo segundo. Modificación del artículo 146 de la Ley 43/1995, de 27 de diciembre, del Impuesto sobre Sociedades.",
+          "nota": "Ref. BOE-A-2001-12617 (vigencia 2001-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2001"
+      ]
+    },
+    "BOE-A-2001-11957": {
+      "idBoe": "BOE-A-2001-11957",
+      "titulo": "Real Decreto 578/2001, de 1 de junio, por el que se regulan los principios generales del sistema de información contable de la Administración General del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010601",
+      "fechaPublicacion": "20010622",
+      "fechaActualizacionBoe": "20251218T190509Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/06/01/578",
+      "indiceScript": "leyes/BOE-A-2001-11957/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-11957 (vigencia 2001-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines del sistema de información contable.",
+          "nota": "Ref. BOE-A-2001-11957 (vigencia 2001-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios del sistema de información contable.",
+          "nota": "Ref. BOE-A-2001-11957 (vigencia 2001-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organización contable.",
+          "nota": "Ref. BOE-A-2001-11957 (vigencia 2001-06-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "578/2001"
+      ]
+    },
+    "BOE-A-2001-11881": {
+      "idBoe": "BOE-A-2001-11881",
+      "titulo": "Real Decreto 614/2001, de 8 de junio, sobre disposiciones mínimas para la protección de la salud y seguridad de los trabajadores frente al riesgo eléctrico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010608",
+      "fechaPublicacion": "20010621",
+      "fechaActualizacionBoe": "20251218T190508Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010821",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/06/08/614",
+      "indiceScript": "leyes/BOE-A-2001-11881/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto, ámbito de aplicación y definiciones.",
+          "nota": "Ref. BOE-A-2001-11881 (vigencia 2001-08-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Obligaciones del empresario.",
+          "nota": "Ref. BOE-A-2001-11881 (vigencia 2001-08-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Instalaciones eléctricas.",
+          "nota": "Ref. BOE-A-2001-11881 (vigencia 2001-08-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Técnicas y procedimientos de trabajo.",
+          "nota": "Ref. BOE-A-2001-11881 (vigencia 2001-08-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formación e información de los trabajadores.",
+          "nota": "Ref. BOE-A-2001-11881 (vigencia 2001-08-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consulta y participación de los trabajadores.",
+          "nota": "Ref. BOE-A-2001-11881 (vigencia 2001-08-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "614/2001"
+      ]
+    },
+    "BOE-A-2001-11347": {
+      "idBoe": "BOE-A-2001-11347",
+      "titulo": "Real Decreto 558/2001, de 25 de mayo, por el que se regula el reconocimiento oficial de las organizaciones o asociaciones de criadores de perros de raza pura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20010525",
+      "fechaPublicacion": "20010614",
+      "fechaActualizacionBoe": "20251218T190505Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010704",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2001/05/25/558",
+      "indiceScript": "leyes/BOE-A-2001-11347/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-11347 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2001-11347 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia y efectos del reconocimiento.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 1557/2005, de 23 de diciembre. Ref. BOE-A-2006-415.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para el reconocimiento oficial de las organizaciones o asociaciones de criadores de perros de pura raza.",
+          "nota": "Ref. BOE-A-2001-11347 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios de inscripción.",
+          "nota": "Ref. BOE-A-2001-11347 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro General.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 1557/2005, de 23 de diciembre. Ref. BOE-A-2006-415.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. División de los libros genealógicos.",
+          "nota": "Ref. BOE-A-2001-11347 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prototipo racial.",
+          "nota": "Se añade por el art. único.3 del Real Decreto 1557/2005, de 23 de diciembre. Ref. BOE-A-2006-415.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Deber de información.",
+          "nota": "Se añade por el art. único.4 del Real Decreto 1557/2005, de 23 de diciembre. Ref. BOE-A-2006-415.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "558/2001"
       ]
     }
   }

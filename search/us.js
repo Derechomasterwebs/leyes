@@ -2051,6 +2051,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "uso": [
@@ -10255,6 +10261,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-34",
       "Artículo 34. Recursos extraordinarios."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
     ]
   ],
   "usan": [
@@ -10697,6 +10709,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "usual": [
@@ -10903,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-1",
       "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-54",
+      "Artículo 54. Caducidad."
     ]
   ],
   "usura": [
@@ -11137,6 +11161,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuantía de la ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-39",
+      "Artículo 39. Uso de la marca."
     ]
   ],
   "usa": [
@@ -11615,6 +11645,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-7",
       "Artículo 7. Reivindicación del derecho de prioridad de "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-54",
+      "Artículo 54. Caducidad."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-57",
+      "Artículo 57. Caducidad por falta de uso de la marca."
     ]
   ],
   "usb": [

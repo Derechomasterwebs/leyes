@@ -7947,6 +7947,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
       "Artículo segundo. Modificación de la Ley del Estatuto d"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-51",
+      "Artículo 51. Causas de nulidad absoluta."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-52",
+      "Artículo 52. Causas de nulidad relativa."
     ]
   ],
   "nula": [
@@ -8657,6 +8675,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title7",
+      "art-38",
+      "Artículo 38. Suspensión y disolución judicial."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41-bis",
+      "Artículo 41 bis. Protección del derecho del titular de "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-52",
+      "Artículo 52. Causas de nulidad relativa."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-53",
+      "Artículo 53. Ausencia de carácter distintivo o de renom"
     ]
   ],
   "nulas": [
@@ -9247,6 +9289,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-50",
       "Artículo 50. Suspensión de los actos de los órganos col"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-19",
+      "Artículo 19. Notificaciones, citaciones, emplazamientos"
     ]
   ],
   "nulos": [
@@ -13211,6 +13259,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "nucleo": [
@@ -14481,6 +14535,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "numismatico": [
@@ -15985,6 +16045,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "numericas": [
@@ -16849,6 +16915,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title2",
+      "art-7",
+      "Artículo 7. Inspecciones comunitarias."
     ]
   ],
   "nucleares": [
@@ -18713,6 +18785,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Registro General de agrupaciones de product"
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro General de Agrupaciones de Product"
     ]
   ],
   "nuda": [
@@ -19981,6 +20059,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "nube": [
@@ -20917,6 +21001,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "numerarios": [
@@ -21239,6 +21329,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-50",
+      "Artículo 50. Procedimiento de inscripción de las modifi"
     ]
   ],
   "numerandolos": [
@@ -21927,6 +22023,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Condiciones de uso."
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "nutritivas": [
@@ -22309,6 +22411,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-11",
       "Artículo 11. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-22",
+      "Artículo 22. Régimen económico y financiero."
     ]
   ],
   "numerarias": [

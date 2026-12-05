@@ -624,5 +624,13 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-9",
       "Artículo 9. Seguimiento."
     ]
+  ],
+  "fci": [
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-8",
+      "Artículo 8. Percepción de las dotaciones de los Fondos "
+    ]
   ]
 };

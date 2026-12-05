@@ -20365,6 +20365,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-54",
+      "Artículo 54. Presupuestos especiales."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-89",
+      "Artículo 89. Presupuestos especiales."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-2",
+      "Artículo 2. Reglas aplicables a las certificaciones, ap"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para la emisión y modificaci"
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de eficacia."
     ]
   ],
   "aprobara": [
@@ -35143,6 +35173,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-11",
+      "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "apertura": [
@@ -37761,6 +37809,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-37",
       "Artículo 37. Otros tributos sobre el juego."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "apuesta": [
@@ -40879,6 +40939,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Código de señales ópticas."
+    ],
+    [
+      "BOE-A-2002-6467",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicación de los originales."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejercicio de la profesión en grupo."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title4",
+      "art-23",
+      "Artículo 23. Autoridad competente para certificar la co"
     ]
   ],
   "aparejada": [
@@ -44897,6 +44987,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "aprendizajes": [
@@ -53305,6 +53401,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "aplicativa": [
@@ -54421,6 +54523,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-33",
       "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "aplicarse": [
@@ -64317,6 +64425,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2002-8627",
+      "title1",
+      "articulo-unico-control-judicial-previo-del-centro-nacional-d",
+      "Artículo único. Control judicial previo del Centro Naci"
     ]
   ],
   "aportandose": [
@@ -69197,6 +69311,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
     ]
   ],
   "apta": [
@@ -70149,6 +70269,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-19",
       "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Animales de la especie canina potencialment"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos de los reconocimientos médicos y de"
     ]
   ],
   "aplazadas": [
@@ -72685,6 +72817,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de los particulares y entes pú"
+    ],
+    [
+      "BOE-A-2002-799",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "aprobando": [
@@ -72951,6 +73089,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-73",
+      "Artículo 73. Funciones de la Comisión Permanente."
     ]
   ],
   "aproximado": [
@@ -73109,6 +73259,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho de anticipo y justificación de la "
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-5",
+      "Artículo 5. Desembarques."
     ]
   ],
   "aparecido": [
@@ -73745,6 +73901,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-38",
+      "Artículo 38. El Presidente."
     ]
   ],
   "aparejador": [
@@ -74233,6 +74395,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión de actos en vía administrativa."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title5",
+      "art-9",
+      "Artículo 9. Suspensión de la relación laboral."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title5",
+      "art-10",
+      "Artículo 10. Extinción de la relación laboral."
     ]
   ],
   "aprovisionamiento": [
@@ -77843,6 +78029,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "apreciados": [
@@ -78019,6 +78211,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-41",
       "Artículo 41. Motivos."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-27",
+      "Artículo 27. Efectividad de servicios y méritos."
     ]
   ],
   "aparentemente": [
@@ -78233,6 +78431,90 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title1",
+      "articulo-unico-aprobacion",
+      "Artículo único. Aprobación."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title2",
+      "art-1",
+      "Artículo 1. Reconocimiento del estatuto de apátrida."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-2",
+      "Artículo 2. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-4",
+      "Artículo 4. Tiempo de presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title3",
+      "art-6",
+      "Artículo 6. Menores."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-7",
+      "Artículo 7. Instrucción."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-8",
+      "Artículo 8. Pruebas, alegaciones e informes."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-11",
+      "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-12",
+      "Artículo 12. Obligación general."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-13",
+      "Artículo 13. Residencia y trabajo."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-14",
+      "Artículo 14. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-15",
+      "Artículo 15. Revocación."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-16",
+      "Artículo 16. Cese del estatuto."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-17",
+      "Artículo 17. Registro Central de Extranjeros."
     ]
   ],
   "apoye": [
@@ -78579,6 +78861,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-9",
       "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-16",
+      "Artículo 16. Disposición de la acción procesal."
     ]
   ],
   "aparatado": [
@@ -78975,6 +79263,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Actividades del Centro Nacional de Intelige"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-16",
+      "Artículo 16. Visado."
     ]
   ],
   "aporten": [
@@ -80017,6 +80311,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Calificación de países y territorios de aba"
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title2",
+      "art-1",
+      "Artículo 1. Reconocimiento del estatuto de apátrida."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title4",
+      "art-11",
+      "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-13",
+      "Artículo 13. Residencia y trabajo."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-15",
+      "Artículo 15. Revocación."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-16",
+      "Artículo 16. Cese del estatuto."
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-18",
+      "Artículo 18. Expulsión."
     ]
   ],
   "apud": [
@@ -81593,6 +81923,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "apartandose": [
@@ -84043,6 +84385,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-74",
       "Artículo 74. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-79",
+      "Artículo 79. Información a suministrar por las Corporac"
     ]
   ],
   "apoyaran": [
@@ -84357,6 +84705,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-57",
+      "Artículo 57. Calidad sanitaria."
     ]
   ],
   "aportarlo": [
@@ -85427,6 +85781,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
     ]
   ],
   "aproxime": [
@@ -85795,6 +86155,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "aplicarsela": [
@@ -91737,6 +92103,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-39-ter",
       "Artículo 39 ter. Apercibimiento."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-66",
+      "Artículo 66. Régimen disciplinario."
     ]
   ],
   "apremie": [
@@ -92339,6 +92711,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Listas de votación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos anteriores."
     ]
   ],
   "aparente": [
@@ -92777,6 +93155,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title5",
+      "art-11",
+      "Artículo 11. Realizados con fondos del anticipo de caja"
     ]
   ],
   "aprehendidas": [
@@ -93107,6 +93491,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-13",
       "Artículo 13. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-83",
+      "Artículo 83. Transformación de un registro internaciona"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title9",
+      "art-86",
+      "Artículo 86. Transformación de la marca de la Unión."
     ]
   ],
   "apicultura": [
@@ -94485,6 +94881,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-54",
       "Artículo 54. Reducciones de la ayuda en las intervencio"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-7",
+      "Artículo 7. Libro de registro de explotación apícola."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
     ]
   ],
   "aps": [
@@ -94555,6 +94981,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-7",
+      "Artículo 7. Libro de registro de explotación apícola."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-10",
+      "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
     ]
   ],
   "apicolas": [
@@ -94677,6 +95121,54 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones a las medidas obligatorias."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción registral de las explotaciones "
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro general de las explotaciones apíco"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-7",
+      "Artículo 7. Libro de registro de explotación apícola."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-10",
+      "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-12",
+      "Artículo 12. Inspección."
     ]
   ],
   "apicultoras": [
@@ -95821,6 +96313,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-septimo-concurrencia-de-bonificaciones",
+      "Artículo séptimo. Concurrencia de bonificaciones."
     ]
   ],
   "aprovecharse": [
@@ -96059,6 +96557,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-17",
       "Artículo 17. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-5",
+      "Artículo 5. Organismo intermediario."
     ]
   ],
   "apele": [
@@ -96139,6 +96643,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de funciones de dirección y coord"
     ]
   ],
   "apu": [
@@ -96969,6 +97479,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-10",
       "Artículo 10. Enajenación de especímenes CITES."
+    ],
+    [
+      "BOE-A-2001-13367",
+      "title1",
+      "art-2",
+      "Artículo 2. Reglas aplicables a las certificaciones, ap"
     ]
   ],
   "aplanados": [
@@ -99629,6 +100145,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-38",
+      "Artículo 38. El Presidente."
     ]
   ],
   "apilarse": [
@@ -100393,6 +100915,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "apicultor": [
@@ -100425,6 +100953,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de protección animal."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
     ]
   ],
   "apoyarlos": [
@@ -102017,6 +102557,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-85",
       "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-70",
+      "Artículo 70. Clasificación de las faltas."
     ]
   ],
   "apagallamas": [
@@ -102593,6 +103139,34 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ]
+  ],
+  "apicd": [
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimentación de los formularios RSA."
+    ]
+  ],
+  "apriete": [
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ]
 };

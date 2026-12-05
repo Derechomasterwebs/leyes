@@ -10923,6 +10923,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Reuniones."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades del Presidente."
     ]
   ],
   "emergencias": [
@@ -15861,6 +15867,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-50",
       "Artículo 50. Actos emanados del Consejo General."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen de impugnación de actos del Consej"
     ]
   ],
   "emanadas": [
@@ -21295,6 +21313,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-8",
       "Artículo 8. Definición de empresa obligada a llevar cue"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title6",
+      "art-31",
+      "Artículo 31. Medidas de fomento."
     ]
   ],
   "empleabilidad": [
@@ -24191,6 +24215,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "empresarios": [
@@ -38049,6 +38079,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title10",
+      "art-72",
+      "Artículo 72. Faltas graves."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-19",
+      "Artículo 19. Faltas."
     ]
   ],
   "empate": [
@@ -41065,6 +41119,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de liquidación."
     ]
   ],
   "emita": [
@@ -47051,6 +47111,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-15",
       "Artículo 15. Precintado."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "emplazamientos": [
@@ -47827,6 +47899,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-11",
       "Artículo 11. Locales de características especiales."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title3",
+      "art-19",
+      "Artículo 19. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "empieza": [
@@ -48247,6 +48331,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title7",
+      "art-16",
+      "Artículo 16. Pago de las retribuciones."
     ]
   ],
   "emergentes": [
@@ -49793,6 +49883,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-98",
       "Artículo 98. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de liquidación."
     ]
   ],
   "emisor": [
@@ -53861,6 +53957,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "emitirlo": [
@@ -54231,6 +54333,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Concesiones a ciudadanos extranjeros."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes al Director y al Sec"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-11",
+      "Artículo 11. El Consejo de Dirección."
     ]
   ],
   "emanen": [
@@ -55373,6 +55493,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-44",
       "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-57",
+      "Artículo 57. Caducidad por falta de uso de la marca."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-80",
+      "Artículo 80. Denegación y concesión de la protección en"
     ]
   ],
   "emitiendose": [
@@ -55665,6 +55797,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "emana": [
@@ -55697,6 +55835,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-32",
       "Artículo 32. Regulación del régimen jurídico de los act"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "embajadas": [
@@ -56511,6 +56655,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-33",
       "Artículo 33. Inscripción de otros derechos."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-55",
+      "Artículo 55. Caducidad por falta de renovación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-56",
+      "Artículo 56. Renuncia de la marca."
     ]
   ],
   "empezando": [
@@ -57279,6 +57447,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-cuarto-ambito-de-aplicacion",
+      "Artículo cuarto. Ámbito de aplicación."
     ]
   ],
   "empadronada": [
@@ -57355,6 +57529,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión del billete aéreo."
     ]
   ],
   "emanar": [
@@ -57413,6 +57593,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios Jurídicos delegados centrales."
     ]
   ],
   "emitiera": [
@@ -58107,6 +58293,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Causas de denegación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-51",
+      "Artículo 51. Colores y emblemas institucionales."
     ]
   ],
   "emblema": [
@@ -58307,6 +58505,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Uniforme profesional."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades del Pleno."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "emprestito": [
@@ -58491,6 +58707,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-21",
       "Artículo 21. Retribuciones de los profesores eméritos."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title5",
+      "art-17",
+      "Artículo 17. Residentes eventuales."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title5",
+      "art-18",
+      "Artículo 18. Pensionados eméritos."
     ]
   ],
   "embalses": [
@@ -59993,6 +60221,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-33",
+      "Artículo 33. Información hidrológica."
     ]
   ],
   "embalsada": [
@@ -61367,6 +61601,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-35",
       "Artículo 35. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-53",
+      "Artículo 53. Atribuciones de la Junta de Gobierno Terri"
     ]
   ],
   "emplazaran": [
@@ -62087,6 +62327,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-55",
+      "Artículo 55. Caducidad por falta de renovación."
     ]
   ],
   "embargantes": [
@@ -62377,6 +62623,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-3",
+      "Artículo 3. Capacidad."
     ]
   ],
   "emplazando": [
@@ -63555,6 +63807,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-5",
+      "Artículo 5. Definición de las variables de distribución"
     ]
   ],
   "ema": [
@@ -63905,6 +64163,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-12",
       "Artículo 12. Los Consejeros de Educación de las Represe"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-2",
+      "Artículo 2. Dependencia orgánica y funcional."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-7",
+      "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
     ]
   ],
   "empatia": [
@@ -64939,6 +65215,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-63",
       "Artículo 63. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
     ]
   ],
   "emitiesen": [
@@ -67681,6 +67963,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "empeoran": [
@@ -68771,6 +69059,20 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ]
+  ],
+  "empunando": [
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
     ]
   ]
 };

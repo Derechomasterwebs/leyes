@@ -1909,6 +1909,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, objeto y finalidad."
     ]
   ],
   "italiana": [
@@ -1953,6 +1965,42 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-2",
+      "Artículo 2. Dependencia orgánica y funcional."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-7",
+      "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes al Director y al Sec"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-11",
+      "Artículo 11. El Consejo de Dirección."
     ]
   ],
   "italiano": [
@@ -3077,6 +3125,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title2",
+      "art-3",
+      "Artículo 3. Relaciones institucionales."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title3",
+      "art-8",
+      "Artículo 8. El Director de la Academia."
     ]
   ],
   "itinerancias": [
@@ -4015,6 +4075,14 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "iten": [
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-82",
+      "Artículo 82. Aplicación para las Comunidades Autónomas "
     ]
   ]
 };

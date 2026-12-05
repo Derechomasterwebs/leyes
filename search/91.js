@@ -57,6 +57,18 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-72",
       "Artículo 72. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-76",
+      "Artículo 76. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas de gestión presupuestaria de determ"
     ]
   ],
   "912a": [
@@ -89,6 +101,12 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-65",
       "Artículo 65. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-70",
+      "Artículo 70. Participación de los municipios en los tri"
     ]
   ],
   "911b": [
@@ -109,6 +127,12 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-76",
       "Artículo 76. Entregas a cuenta del Fondo de suficiencia"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-71",
+      "Artículo 71. Participación de las provincias, Comunidad"
     ]
   ]
 };

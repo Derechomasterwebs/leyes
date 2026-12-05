@@ -3261,6 +3261,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-40",
+      "Artículo 40. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title2",
+      "art-8",
+      "Artículo 8. Control de las compañías aéreas o de sus ag"
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-38",
+      "Artículo 38. El Presidente."
     ]
   ],
   "legales": [
@@ -15947,6 +15965,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-42",
+      "Artículo 42. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-49",
+      "Artículo 49. Solicitud de inscripción de las modificaci"
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "lesiona": [
@@ -16245,6 +16287,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-30",
       "Artículo 30. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
     ]
   ],
   "legitimados": [
@@ -20931,6 +20979,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-117",
       "Artículo 117. Especialidades en materia de recursos adm"
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-2",
+      "Artículo 2. Redenominación de los instrumentos jurídico"
     ]
   ],
   "legitima": [
@@ -22645,6 +22699,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-organica-de-financia",
+      "Artículo séptimo. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "legislativas": [
@@ -23945,6 +24005,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo Asesor de las Telecom"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "legislador": [
@@ -23965,6 +24031,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-2",
       "Artículo 2. Concesión de una ampliación de crédito dest"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-organica-de-financia",
+      "Artículo séptimo. Modificación de la Ley Orgánica de Fi"
     ]
   ],
   "lesiones": [
@@ -31927,6 +31999,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia para la tenencia de animales poten"
     ]
   ],
   "levantarse": [
@@ -32201,6 +32279,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-64",
       "Artículo 64. Votaciones."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "lenas": [
@@ -32925,6 +33015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-16",
+      "Artículo 16. Examen de admisibilidad y de forma."
     ]
   ],
   "leyendas": [
@@ -34589,6 +34685,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Actas de inspección."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "letrada": [
@@ -35733,6 +35835,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-84",
       "Artículo 84. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "lesa": [
@@ -38561,6 +38669,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-30",
       "Artículo 30. Acción de cesación."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title6",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-40",
+      "Artículo 40. Posibilidad de ejercitar acciones civiles "
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "legitime": [
@@ -39171,6 +39297,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-106",
       "Artículo 106. Ingresos ordinarios y extraordinarios."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-46",
+      "Artículo 46. Distribución de los recursos colegiales."
     ]
   ],
   "lectivo": [
@@ -41098,6 +41230,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2002-25411",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-24964",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -43121,6 +43259,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-44",
       "Artículo 44. Paquetes y encargos."
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-5",
+      "Artículo 5. Patrimonio y recursos económicos."
     ]
   ],
   "legitiman": [
@@ -44147,6 +44291,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalización."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-22",
+      "Artículo 22. Trámites especiales para la concesión de l"
     ]
   ],
   "ler": [
@@ -44265,6 +44421,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lenosos": [
@@ -44497,6 +44659,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos exigidos para la concesión de l"
     ]
   ],
   "legibles": [
@@ -45607,6 +45781,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuación específica de los miembros de la"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-38",
+      "Artículo 38. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-74",
+      "Artículo 74. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-76",
+      "Artículo 76. Funciones del Secretario."
     ]
   ],
   "leader": [
@@ -45627,6 +45819,72 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-13",
+      "Artículo 13. Puesta en red."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-19",
+      "Artículo 19. Programas comarcales."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-28",
+      "Artículo 28. Carácter público de los fondos."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-30",
+      "Artículo 30. Evaluación."
     ]
   ],
   "legislacio": [
@@ -46891,6 +47149,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "letreros": [
@@ -47897,6 +48161,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "legitimaban": [
@@ -48365,6 +48635,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-48",
       "Artículo 48. Excepciones a los derechos conferidos por "
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-37",
+      "Artículo 37. Limitaciones del derecho de marca."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-62",
+      "Artículo 62. Concepto y titularidad."
     ]
   ],
   "leporidos": [
@@ -49689,6 +49977,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-45",
+      "Artículo 45. Condecoración de la Medalla Militar Indivi"
     ]
   ],
   "leoneses": [
@@ -50157,6 +50451,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "legali": [
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

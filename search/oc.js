@@ -8043,6 +8043,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-27",
       "Artículo 27. Accidentes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-94",
+      "Artículo 94. Gastos de asistencia a Órganos de Gobierno"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-105",
+      "Artículo 105. Gastos de asistencia."
     ]
   ],
   "ocupabilidad": [
@@ -8219,6 +8231,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
+      "Artículo primero. Forma, duración y modalidades del con"
     ]
   ],
   "ocupacional": [
@@ -8629,6 +8647,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "articulo-quinto-modificacion-de-la-ley-sobre-infracciones-y-",
       "Artículo quinto. Modificación de la Ley sobre Infraccio"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title1",
+      "art-4",
+      "Artículo 4. Objeto y finalidad de la relación laboral."
     ]
   ],
   "ocupaciones": [
@@ -10205,6 +10235,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-8",
       "Artículo 8. Académicos de Número por sección."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-13",
+      "Artículo 13. Becarios."
     ]
   ],
   "octies": [
@@ -12865,6 +12901,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-31",
       "Artículo 31. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronato."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "ocupe": [
@@ -19525,6 +19579,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-55",
       "Artículo 55. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-43",
+      "Artículo 43. Cálculo de la indemnización de daños y per"
     ]
   ],
   "ocasionaron": [
@@ -22689,6 +22749,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación y exclusiones."
     ]
   ],
   "occitano": [
@@ -23313,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-1",
+      "Artículo 1. Puntos de conexión."
     ]
   ],
   "ocurrencia": [
@@ -24005,6 +24077,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-33",
       "Artículo 33. Asistencias por la colaboración en activid"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-7",
+      "Artículo 7. Colegiación."
     ]
   ],
   "octiesdecies": [
@@ -25117,6 +25201,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-12",
       "Artículo 12. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-8",
+      "Artículo 8. Asamblea."
     ]
   ],
   "ocuparen": [
@@ -28597,6 +28687,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ochoa": [
@@ -28753,6 +28849,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Servicios de Prevención."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2001-11881",
+      "title1",
+      "art-4",
+      "Artículo 4. Técnicas y procedimientos de trabajo."
     ]
   ],
   "ocvv": [
@@ -29649,6 +29757,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-76",
+      "Artículo 76. Funciones del Secretario."
     ]
   ],
   "ocurre": [
@@ -30119,6 +30233,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-220",
       "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "ocultaciones": [

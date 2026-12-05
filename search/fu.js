@@ -6771,6 +6771,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title12",
+      "art-78",
+      "Artículo 78. De la segregación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "futuro": [
@@ -22955,6 +22967,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-41",
       "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-20",
+      "Artículo 20. Instrucción del procedimiento."
     ]
   ],
   "fundamentada": [
@@ -23209,6 +23227,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-52",
       "Artículo 52. Resolución y certificación administrativa."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimientos y pruebas no periódicas."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos de los reconocimientos médicos y de"
     ]
   ],
   "fundamento": [
@@ -25445,6 +25475,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-22",
       "Artículo 22. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-22",
+      "Artículo 22. Resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión de actos en vía administrativa."
     ]
   ],
   "funcionalmente": [
@@ -28509,6 +28551,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
     ]
   ],
   "futura": [
@@ -31877,6 +31925,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto del contrato."
     ]
   ],
   "funcionar": [
@@ -32437,6 +32491,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "fumando": [
@@ -33013,6 +33073,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "funiculares": [
@@ -33919,6 +33985,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Pleno, Comisión Permanente y ponencias."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-61",
+      "Artículo 61. Pleno del Consejo General."
     ]
   ],
   "fuesen": [
@@ -35793,6 +35865,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-5",
+      "Artículo 5. Acuerdo de constitución."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-6",
+      "Artículo 6. Acta fundacional."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-28",
+      "Artículo 28. Actos inscribibles y depósito de documenta"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen jurídico de la inscripción."
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-2",
+      "Artículo 2. Redenominación de los instrumentos jurídico"
     ]
   ],
   "fundar": [
@@ -37553,6 +37655,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-93",
+      "Artículo 93. Convocatorias a petición de miembros de un"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-104",
+      "Artículo 104. Convocatorias a petición de miembro de Ór"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-53",
+      "Artículo 53. Ausencia de carácter distintivo o de renom"
     ]
   ],
   "funde": [
@@ -38215,6 +38335,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-31",
       "Artículo 31. Censura."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-26",
+      "Artículo 26. Suspensión de procedimientos de tramitació"
     ]
   ],
   "fundadamente": [
@@ -38921,6 +39053,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
       "Artículo sexto. Modificación de la Ley de Procedimiento"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de colegiación."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
     ]
   ],
   "fundacionales": [
@@ -41685,6 +41829,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "fumigacion": [
@@ -42845,6 +42995,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-12",
       "Artículo 12. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-68",
+      "Artículo 68. Comisiones de Sector Profesional."
     ]
   ],
   "fundamentaran": [
@@ -44389,6 +44545,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-6",
+      "Artículo 6. Colegiación. Requisitos para el ejercicio d"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines de los Colegios Profesionales de Enfe"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-29",
+      "Artículo 29. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-34",
+      "Artículo 34. Ventajas económicas."
     ]
   ],
   "fundarse": [
@@ -44853,6 +45045,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-49",
       "Artículo 49. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-83",
+      "Artículo 83. Transformación de un registro internaciona"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title9",
+      "art-86",
+      "Artículo 86. Transformación de la marca de la Unión."
     ]
   ],
   "funcionado": [
@@ -45001,6 +45205,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-35",
       "Artículo 35. Traslados."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-16",
+      "Artículo 16. Dictamen médico."
     ]
   ],
   "fusionado": [
@@ -46717,6 +46927,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y deberes de los miembros de los "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title4",
+      "art-53",
+      "Artículo 53. Misión de la enfermería."
     ]
   ],
   "funebres": [
@@ -46821,6 +47037,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la asistencia religiosa."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
     ]
   ],
   "fueloleos": [
@@ -47545,6 +47773,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-21",
+      "Artículo 21. Suspensión de la solicitud y examen de la "
     ]
   ],
   "fundamentarse": [
@@ -47745,6 +47979,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-43",
       "Artículo 43. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "funerarios": [
@@ -50475,6 +50715,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fueleu": [
@@ -52093,6 +52339,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-30",
+      "Artículo 30. Gestión eficaz de las aguas para abastecim"
     ]
   ],
   "fumigenos": [

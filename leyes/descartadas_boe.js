@@ -2851,5 +2851,97 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2002-12018": {
     "fechaAct": "20251218T194101Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-8738": {
+    "fechaAct": "20251218T194053Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-9157": {
+    "fechaAct": "20251218T194053Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-7587": {
+    "fechaAct": "20251218T194049Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-6579": {
+    "fechaAct": "20251218T194048Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-5205": {
+    "fechaAct": "20251218T194030Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-5333": {
+    "fechaAct": "20251218T194030Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-3366": {
+    "fechaAct": "20251218T194024Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-1697": {
+    "fechaAct": "20251218T194017Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-1215": {
+    "fechaAct": "20251218T194015Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2002-800": {
+    "fechaAct": "20251218T194010Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-24748": {
+    "fechaAct": "20251218T190608Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-23632": {
+    "fechaAct": "20251218T190605Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-22360": {
+    "fechaAct": "20251218T190602Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-22623": {
+    "fechaAct": "20251218T190602Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-21784": {
+    "fechaAct": "20251218T190601Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-21717": {
+    "fechaAct": "20251218T190600Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-14833": {
+    "fechaAct": "20251218T190552Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-13270": {
+    "fechaAct": "20251218T190549Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-20091": {
+    "fechaAct": "20251218T190544Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-20480": {
+    "fechaAct": "20251218T190544Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-18493": {
+    "fechaAct": "20251218T190540Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-17164": {
+    "fechaAct": "20251218T190537Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2001-13626": {
+    "fechaAct": "20251218T190519Z",
+    "motivo": "sin fecha informada"
   }
 };

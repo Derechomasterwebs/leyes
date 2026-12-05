@@ -3073,6 +3073,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-27",
       "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-25",
+      "Artículo 25. Registro Nacional de Asociaciones."
     ]
   ],
   "duplicidades": [
@@ -3369,6 +3375,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-11",
       "Artículo 11. Colaboración en la elaboración de mapas es"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-143",
+      "Artículo 143. Normas electorales generales."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-12",
+      "Artículo 12. Becas."
     ]
   ],
   "duplo": [
@@ -8729,6 +8747,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-10",
       "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-7",
+      "Artículo 7. Vigencia de los informes de capacidad físic"
     ]
   ],
   "duodecimo": [
@@ -8917,6 +8941,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo-procedimiento-de-ejecucion-de-las-garanti",
       "Artículo duodécimo. Procedimiento de ejecución de las g"
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title3",
+      "articulo-duodecimo-exclusiones",
+      "Artículo duodécimo. Exclusiones."
     ]
   ],
   "duraran": [
@@ -10139,6 +10169,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-9",
+      "Artículo 9. Domicilio."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title5",
+      "art-25",
+      "Artículo 25. Registro Nacional de Asociaciones."
     ]
   ],
   "dudar": [
@@ -10261,6 +10303,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-64",
       "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-50",
+      "Artículo 50. Procedimiento de inscripción de las modifi"
     ]
   ],
   "dulce": [

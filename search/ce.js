@@ -10609,6 +10609,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-31",
       "Artículo 31. Legitimación activa."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-10",
+      "Artículo 10. Marcas de agentes o representantes."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-44",
+      "Artículo 44. Indemnizaciones coercitivas."
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines generales, objetivos y ámbito de actu"
     ]
   ],
   "certificado": [
@@ -13213,6 +13237,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-43",
       "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2001-11051",
+      "title1",
+      "art-12",
+      "Artículo 12. Contratación centralizada de servicios de "
     ]
   ],
   "cerdas": [
@@ -18657,6 +18687,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-14",
       "Artículo 14. Especificaciones particulares y Proyectos "
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title9",
+      "art-23",
+      "Artículo 23. Relaciones jurídicas de Seguridad Social."
     ]
   ],
   "certificar": [
@@ -20589,6 +20625,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los primeros transformadore"
     ]
   ],
   "celebrar": [
@@ -26105,6 +26147,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-67",
       "Artículo 67. Acuerdos de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
+      "Artículo sexto. Modificación de la Ley Orgánica de Fina"
     ]
   ],
   "cesionaria": [
@@ -28983,6 +29031,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title2",
+      "articulo-septimo-concurrencia-de-bonificaciones",
+      "Artículo séptimo. Concurrencia de bonificaciones."
     ]
   ],
   "cesar": [
@@ -30711,6 +30777,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "cerrado": [
@@ -32895,6 +32967,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-18",
       "Artículo 18. Directores de centros docentes."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-33",
+      "Artículo 33. Composición y funciones de la Comisión Eje"
+    ],
+    [
+      "BOE-A-2001-14166",
+      "title5",
+      "art-16",
+      "Artículo 16. Cese del estatuto."
     ]
   ],
   "cesado": [
@@ -34039,6 +34123,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-88",
       "Artículo 88. Condiciones para el ejercicio de la activi"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones ambientales."
     ]
   ],
   "cesionarias": [
@@ -34823,6 +34913,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-28",
       "Artículo 28. Escrutinio y proclamación del resultado."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-11",
+      "Artículo 11. Trashumancia."
+    ],
+    [
+      "BOE-A-2001-23786",
+      "title1",
+      "art-2",
+      "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "celebra": [
@@ -42021,6 +42129,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-69",
       "Artículo 69. Obtención y cesión de muestras."
+    ],
+    [
+      "BOE-A-2001-13622",
+      "title4",
+      "art-15",
+      "Artículo 15. Exposición y donación de los trabajos de l"
     ]
   ],
   "ceder": [
@@ -43917,6 +44031,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-26",
       "Artículo 26. La oficina de recepción de denuncias."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad disciplinaria."
     ]
   ],
   "centralizacion": [
@@ -44987,6 +45107,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-8",
       "Artículo 8. Cédula."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-2",
+      "Artículo 2. Soberano de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-40",
+      "Artículo 40. Entrega de las Reales Cédulas."
     ]
   ],
   "cedula": [
@@ -45661,6 +45793,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-10",
       "Artículo 10. Imposición."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-26",
+      "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-31",
+      "Artículo 31. Honores y distinciones."
     ]
   ],
   "cesen": [
@@ -46329,6 +46473,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-43",
       "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2002-3590",
+      "title1",
+      "art-2",
+      "Artículo 2. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-42",
+      "Artículo 42. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-8",
+      "Artículo 8. Adscripción al Patronato."
     ]
   ],
   "cerramientos": [
@@ -47461,6 +47623,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Ajuste a consumo en los Impuestos Especial"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-64",
+      "Artículo 64. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-82",
+      "Artículo 82. Aplicación para las Comunidades Autónomas "
     ]
   ],
   "ceremonias": [
@@ -51723,6 +51897,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-10",
+      "Artículo 10. Selección de proyectos de cooperación inte"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-26",
+      "Artículo 26. Reuniones ordinarias de la Asamblea Genera"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-142",
+      "Artículo 142. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title4",
+      "art-25",
+      "Artículo 25. Tribunal."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos, honores y distinciones."
     ]
   ],
   "censal": [
@@ -52307,6 +52535,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "centrara": [
@@ -53621,6 +53855,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Colaboración con universidades y otras inst"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
     ]
   ],
   "certificando": [
@@ -53731,6 +53977,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-110",
+      "Artículo 110. Representaciones."
     ]
   ],
   "cesare": [
@@ -54135,6 +54387,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28",
       "Artículo 28. Procedimientos y efectos de la abstención."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title6",
+      "art-54",
+      "Artículo 54. Miembros de la Junta de Gobierno Territori"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-72",
+      "Artículo 72. Facultades del Pleno."
     ]
   ],
   "cesaron": [
@@ -54795,6 +55059,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión de Vigilancia de Actividades de Fi"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-18",
+      "Artículo 18. Valoración de las áreas funcionales."
     ]
   ],
   "censales": [
@@ -55349,6 +55619,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-85",
       "Artículo 85. Suspensión y revocación de la habilitación"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-32",
+      "Artículo 32. Duración del mandato de los consejeros y s"
     ]
   ],
   "centralizara": [
@@ -56755,6 +57031,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-47",
       "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de las marcas colectivas o de garan"
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratos y compromisos de transformación."
     ]
   ],
   "cercanas": [
@@ -57543,6 +57831,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-81",
       "Artículo 81. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title8",
+      "art-89",
+      "Artículo 89. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "cercas": [
@@ -58015,6 +58309,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-11",
+      "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cervezas": [
@@ -58689,6 +59001,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones mínimas de las explotaciones ap"
     ]
   ],
   "cercarlo": [
@@ -58783,6 +59101,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-60",
       "Artículo 60. Licencias."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-48",
+      "Artículo 48. Licencia."
     ]
   ],
   "centralizado": [
@@ -59085,6 +59409,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Ley aplicable. Reglas especiales."
+    ],
+    [
+      "BOE-A-2001-11957",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema de información conta"
     ]
   ],
   "celestes": [
@@ -59347,6 +59677,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2001-22488",
+      "title1",
+      "art-3",
+      "Artículo 3. Depósito de cuentas anuales."
     ]
   ],
   "centrada": [
@@ -59935,6 +60271,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2002-6016",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de seguridad."
     ]
   ],
   "certificadoras": [
@@ -60119,6 +60461,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title7",
+      "art-68",
+      "Artículo 68. Concepto."
     ]
   ],
   "certificat": [
@@ -60459,6 +60807,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-62",
       "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "certificable": [
@@ -61811,6 +62165,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-62",
       "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasas."
     ]
   ],
   "centralizando": [
@@ -62339,6 +62699,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "centrado": [
@@ -62611,6 +62977,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-7",
+      "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-13",
+      "Artículo 13. Puesta en red."
     ]
   ],
   "centradas": [
@@ -62773,6 +63157,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Articulo 2. Márgenes y deducciones correspondientes a l"
+    ],
+    [
+      "BOE-A-2001-11347",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia y efectos del reconocimiento."
     ]
   ],
   "cerqueros": [
@@ -63857,6 +64247,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "certifican": [
@@ -64701,6 +65097,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-31",
       "Artículo 31. Censura."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-131",
+      "Artículo 131. Procedimiento de la moción."
     ]
   ],
   "cenelec": [
@@ -65627,6 +66029,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-69",
       "Artículo 69. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-74",
+      "Artículo 74. Subvenciones a las Entidades locales por s"
     ]
   ],
   "cerradura": [
@@ -65985,6 +66393,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "cercados": [
@@ -66175,6 +66589,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Condiciones para el ejercicio de la ac"
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-31",
+      "Artículo 31. Competencias del Consejo de Colegio."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "cesase": [
@@ -67831,6 +68257,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-46",
       "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-36",
+      "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-37",
+      "Artículo 37. Imposición de las condecoraciones de la La"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-38",
+      "Artículo 38. Imposición de la condecoración de la Medal"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title6",
+      "art-39",
+      "Artículo 39. Imposición de las condecoraciones de la Me"
     ]
   ],
   "ceseden": [
@@ -67873,6 +68323,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-49",
       "Artículo 49. Estatutos."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatutos."
     ]
   ],
   "ceden": [
@@ -68309,6 +68765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejecución presupuestaria y control de cuen"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "cecina": [
@@ -69541,6 +70003,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-135",
       "Artículo 135. Indemnización por traumatismos menores de"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ],
   "cervicales": [
@@ -69875,6 +70343,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
     ]
   ],
   "ceoe": [
@@ -69889,6 +70363,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Consejo Asesor de TURESPAÑA."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-12",
+      "Artículo 12. Comité de Coordinación."
     ]
   ],
   "cet": [
@@ -70839,6 +71319,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "cehopu": [
@@ -70861,6 +71347,62 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "censurables": [
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-130",
+      "Artículo 130. Actos no censurables «abinitio»."
+    ]
+  ],
+  "cerificado": [
+    [
+      "BOE-A-2001-23786",
+      "title3",
+      "art-10",
+      "Artículo 10. Emisión del pasaje marítimo."
+    ]
+  ],
+  "celofan": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "censurable": [
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-14",
+      "Artículo 14. Defensa de las funciones colegiales."
+    ]
+  ],
+  "censurantes": [
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-26",
+      "Artículo 26. La Asamblea General."
+    ]
+  ],
+  "centavos": [
+    [
+      "BOE-A-2001-18255",
+      "title1",
+      "art-5",
+      "Artículo 5. Primas del reaseguro."
+    ]
+  ],
+  "cerquero": [
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ]
 };

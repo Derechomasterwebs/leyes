@@ -7623,6 +7623,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-9",
+      "Artículo 9. Países terceros autorizados."
     ]
   ],
   "fraudulentas": [
@@ -10029,6 +10035,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "franceses": [
@@ -10923,6 +10935,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2001-15378",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fronteriza": [
@@ -11165,6 +11189,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-68",
       "Artículo 68. Exenciones de las prestaciones de servicio"
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "franca": [
@@ -13569,6 +13599,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2001-17996",
+      "title1",
+      "art-7",
+      "Artículo 7. Subcomisiones y grupos de trabajo."
     ]
   ],
   "franco": [
@@ -16735,6 +16771,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-60",
+      "Artículo 60. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "frustrado": [
@@ -17369,6 +17411,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-20-ter",
       "Artículo 20 ter. Impuesto sobre el margen de intereses "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-60",
+      "Artículo 60. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "franjas": [
@@ -18721,6 +18769,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "fraccionara": [
@@ -21731,6 +21785,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas generales."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas generales."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-9",
+      "Artículo 9. Países terceros autorizados."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-12",
+      "Artículo 12. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2001-12626",
+      "title3",
+      "art-13",
+      "Artículo 13. Inspecciones."
     ]
   ],
   "frustracion": [
@@ -22431,6 +22527,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes de trabajo."
+    ],
+    [
+      "BOE-A-2002-831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fragmento": [
@@ -23485,6 +23587,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     [
       "BOE-A-2002-18533",
       "title2",
+      "art-2",
+      "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2002-4920",
+      "title1",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
     ]
@@ -24589,6 +24697,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title2",
+      "art-10",
+      "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title7",
+      "art-42",
+      "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
     ]
   ],
   "fragmentadoras": [

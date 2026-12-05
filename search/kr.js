@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["kr"] = {
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
+  ],
+  "kraft": [
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
+    ]
   ]
 };

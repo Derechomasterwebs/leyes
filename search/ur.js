@@ -5539,6 +5539,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "urbano": [
@@ -12937,6 +12943,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "urgencias": [
@@ -13961,6 +13979,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-19",
       "Artículo 19. Evaluación del sistema de prevención."
+    ],
+    [
+      "BOE-A-2002-5016",
+      "title1",
+      "art-10",
+      "Artículo 10. Control sanitario."
     ]
   ],
   "urda": [
@@ -14565,6 +14589,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "urogenital": [
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-17",
+      "Artículo 17. Áreas funcionales."
     ]
   ]
 };

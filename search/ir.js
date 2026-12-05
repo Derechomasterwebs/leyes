@@ -5009,6 +5009,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-48",
       "Artículo 48. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-16",
+      "Artículo 16. Examen de admisibilidad y de forma."
+    ],
+    [
+      "BOE-A-2001-15377",
+      "title3",
+      "art-15",
+      "Artículo 15. Anticipos de la ayuda y garantías."
     ]
   ],
   "irrevocable": [
@@ -6339,6 +6351,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras condiciones exigibles a los proyectos"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos de los reconocimientos médicos y de"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title4",
+      "art-12",
+      "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "irrogarian": [
@@ -6513,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-8",
       "Artículo 8. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title3",
+      "art-3",
+      "Artículo 3. Condiciones psicofísicas."
     ]
   ],
   "irrenunciables": [
@@ -6605,6 +6641,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-53",
       "Artículo 53. Destinos."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito objetivo y naturaleza de las recomp"
     ]
   ],
   "irrelevantes": [
@@ -7201,6 +7243,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-15",
       "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2001-15219",
+      "title5",
+      "art-19",
+      "Artículo 19. Condición psicofísica global."
     ]
   ],
   "irrecuperable": [
@@ -8032,6 +8080,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
     ],
     [
       "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15216",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

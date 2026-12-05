@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-36",
+      "Artículo 36. Programación de inversiones."
     ]
   ],
   "rias": [
@@ -1633,6 +1639,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas sobre buen estado ecológico de las a"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-25",
+      "Artículo 25. Reservas hidrológicas por motivos ambienta"
     ]
   ],
   "riesgo": [
@@ -3025,6 +3049,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-110",
       "Artículo 110. Naturaleza y órganos que lo integran."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title6",
+      "art-61",
+      "Artículo 61. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-13265",
+      "title1",
+      "articulo-segundo-garantias-por-cambio-de-empresario",
+      "Artículo segundo. Garantías por cambio de empresario."
     ]
   ],
   "rinones": [
@@ -7059,6 +7095,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión de actos en vía administrativa."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio general de asimilación con el abo"
     ]
   ],
   "riego": [
@@ -8445,6 +8499,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejercicio de la profesión en grupo."
     ]
   ],
   "rite": [
@@ -9049,6 +9109,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2001-13171",
+      "title6",
+      "art-11",
+      "Artículo 11. Organización y dirección del trabajo."
     ]
   ],
   "rigiendo": [
@@ -9147,6 +9213,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. El contrato en prácticas."
+    ],
+    [
+      "BOE-A-2002-5852",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de los Estatutos."
     ]
   ],
   "rigurosa": [
@@ -9721,6 +9793,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-2",
+      "Artículo 2. Cuantía y destino del Fondo de Compensación"
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía y destino del Fondo Complementario."
+    ],
+    [
+      "BOE-A-2001-24961",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
+      "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
     ]
   ],
   "riadas": [
@@ -10071,6 +10161,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Trabajos de restauración forestal y me"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-36",
+      "Artículo 36. Programación de inversiones."
     ]
   ],
   "rio": [
@@ -10865,6 +10961,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-26",
+      "Artículo 26. Caudales ambientales."
     ]
   ],
   "riberenos": [
@@ -11683,6 +11791,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-8",
+      "Artículo 8. Selección de los programas comarcales y de "
     ]
   ],
   "ritmos": [
@@ -12505,6 +12619,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rioja": [
@@ -14601,6 +14721,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-35",
       "Artículo 35. Decano provincial."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-46",
+      "Artículo 46. Del Tesorero."
     ]
   ],
   "rigidizadas": [

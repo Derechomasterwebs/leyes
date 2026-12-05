@@ -2869,6 +2869,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-6",
+      "Artículo 6. Colegiados ejercientes."
     ]
   ],
   "gozar": [
@@ -3953,6 +3959,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-16974",
+      "title1",
+      "art-1",
+      "Artículo 1. Dependencia y funciones."
+    ],
+    [
+      "BOE-A-2001-13043",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación de la Agencia."
     ]
   ],
   "goce": [
@@ -4525,6 +4543,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y contenido del escrito de op"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title2",
+      "art-8",
+      "Artículo 8. Marcas y nombres comerciales renombrados"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos conferidos por la marca."
     ]
   ],
   "gozara": [
@@ -5283,6 +5325,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-16",
       "Artículo 16. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title3",
+      "art-15",
+      "Artículo 15. Prioridad de exposición."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title8",
+      "art-83",
+      "Artículo 83. Transformación de un registro internaciona"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title9",
+      "art-86",
+      "Artículo 86. Transformación de la marca de la Unión."
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-2",
+      "Artículo 2. Carácter social."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalización."
     ]
   ],
   "gozan": [
@@ -6187,6 +6277,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title5",
+      "art-48",
+      "Artículo 48. Composición y competencias."
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "gocen": [
@@ -6909,6 +7017,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Legitimación."
+    ],
+    [
+      "BOE-A-2002-6956",
+      "title4",
+      "art-19",
+      "Artículo 19. Certificados y diplomas."
     ]
   ],
   "gob": [
@@ -10129,6 +10243,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2001-19546",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización básica del Patronato."
     ]
   ],
   "gomez": [
@@ -10189,6 +10309,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes de los colegiados."
     ]
   ],
   "gonadal": [

@@ -1847,6 +1847,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title11",
       "art-72",
       "Artículo 72. Planes de gestión de la demanda. Directric"
+    ],
+    [
+      "BOE-A-2001-13042",
+      "title3",
+      "art-30",
+      "Artículo 30. Gestión eficaz de las aguas para abastecim"
     ]
   ],
   "ahogamiento": [

@@ -11159,6 +11159,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Ejecución del acuerdo."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
     ]
   ],
   "ejecuta": [
@@ -12821,6 +12833,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-77",
       "Artículo 77. Ejecutividad de la resolución de suspensió"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title6",
+      "art-117",
+      "Artículo 117. Ejecutividad."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejecutividad de acuerdos y actas."
     ]
   ],
   "ejes": [
@@ -13159,6 +13189,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Identificación de los mapas de ruido."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2002-690",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas nacional y regionales"
     ]
   ],
   "eje": [
@@ -13635,6 +13677,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-31",
       "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2001-13868",
+      "title1",
+      "art-2",
+      "Artículo 2. Características mínimas de las bocas de hom"
     ]
   ],
   "ejecutiva": [
@@ -21471,6 +21519,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-78",
       "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title7",
+      "art-86",
+      "Artículo 86. Aplicación del Fondo de Garantía del siste"
     ]
   ],
   "ejercitarse": [
@@ -22507,6 +22561,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title1",
+      "art-2",
+      "Artículo 2. Adquisición del derecho."
     ]
   ],
   "ejercerlos": [
@@ -23569,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación previa a la Administración."
+    ],
+    [
+      "BOE-A-2001-24963",
+      "title1",
+      "art-7",
+      "Artículo 7. Determinación de los proyectos de inversión"
     ]
   ],
   "ejecutivos": [
@@ -26125,6 +26191,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-45",
+      "Artículo 45. Prescripción de acciones."
     ]
   ],
   "ejemplo": [
@@ -32937,6 +33009,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Fianza."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-37",
+      "Artículo 37. Facultades de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title5",
+      "art-73",
+      "Artículo 73. Funciones de la Comisión Permanente."
     ]
   ],
   "ejecutarla": [
@@ -33965,6 +34049,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-22",
       "Artículo 22. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-41",
+      "Artículo 41. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "ejecutarlas": [
@@ -35845,6 +35935,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-35",
       "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2002-690",
+      "title3",
+      "art-15",
+      "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-2002-6390",
+      "title3",
+      "art-16",
+      "Artículo 16. Visado."
+    ],
+    [
+      "BOE-A-2001-24964",
+      "title3",
+      "art-36",
+      "Artículo 36. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title6",
+      "art-60",
+      "Artículo 60. Efectos de la caducidad y de la nulidad."
     ]
   ],
   "ejercitadas": [
@@ -36189,6 +36309,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de funciones de dirección y coord"
     ]
   ],
   "ejercio": [
@@ -38021,6 +38147,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-61",
       "Artículo 61. Reducción de plazos."
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-2001-15950",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciación del procedimiento."
     ]
   ],
   "ejercientes": [
@@ -38635,6 +38779,84 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-104",
       "Artículo 104. Voto de censura."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-6",
+      "Artículo 6. Colegiados ejercientes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-7",
+      "Artículo 7. Colegiados no ejercientes."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-9",
+      "Artículo 9. Colegiación de los agentes y corredores."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-139",
+      "Artículo 139. Condiciones de elegibilidad de los miembr"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-143",
+      "Artículo 143. Normas electorales generales."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-6",
+      "Artículo 6. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio general de asimilación con el abo"
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actividad."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2001-15216",
+      "title2",
+      "art-15",
+      "Artículo 15. Ejercicio de la profesión en grupo."
     ]
   ],
   "ejerciente": [
@@ -39039,6 +39261,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-120",
       "Artículo 120. De la Mutualidad de los Procuradores."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title3",
+      "art-10",
+      "Artículo 10. Colegiación como «no ejerciente»."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-23",
+      "Artículo 23. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title7",
+      "art-143",
+      "Artículo 143. Normas electorales generales."
     ]
   ],
   "ejercitando": [
@@ -39215,6 +39455,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-47-ter",
       "Artículo 47 ter. Coordinación de competencias exacciona"
+    ],
+    [
+      "BOE-A-2002-1370",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "ejercitasen": [
@@ -39631,6 +39877,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejercicio profesional ilegal o clandestino"
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios Jurídicos delegados centrales."
+    ],
+    [
+      "BOE-A-2001-17026",
+      "title2",
+      "art-10",
+      "Artículo 10. Servicios Jurídicos delegados provinciales"
     ]
   ],
   "ejecutoriados": [
@@ -40785,6 +41043,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-60",
       "Artículo 60. Licencias."
+    ],
+    [
+      "BOE-A-2001-23093",
+      "title5",
+      "art-48",
+      "Artículo 48. Licencia."
     ]
   ],
   "ejercitandose": [
@@ -41213,6 +41477,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-23",
       "Artículo 23. Suspensión de la ejecución de la resolució"
+    ],
+    [
+      "BOE-A-2001-24079",
+      "title9",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "ejemplos": [
@@ -41523,6 +41793,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-21",
       "Artículo 21. Comunicación telemática del expediente de "
+    ],
+    [
+      "BOE-A-2002-690",
+      "title4",
+      "art-28",
+      "Artículo 28. Carácter público de los fondos."
     ]
   ],
   "ejerciere": [
@@ -44365,6 +44641,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2001-20934",
+      "title3",
+      "art-38",
+      "Artículo 38. El Presidente."
     ]
   ],
   "ejemplificativo": [
