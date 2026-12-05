@@ -5765,6 +5765,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-24",
       "Artículo 24. Mecanismos de retribución de la energía el"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-5",
+      "Artículo 5. Fechas de aplicación."
     ]
   ],
   "europa": [

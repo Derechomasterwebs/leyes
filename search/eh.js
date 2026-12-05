@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-8",
       "Artículo 8. Reducciones fiscales especiales para las ac"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-79",
+      "Artículo 79. Documentación catastral."
     ]
   ],
   "ehm": [

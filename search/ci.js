@@ -22361,6 +22361,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. El pacto de permanencia."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
     ]
   ],
   "citara": [
@@ -24579,6 +24585,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-7",
       "Artículo 7. El Secretario de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title4",
+      "art-7",
+      "Artículo 7. La Secretaría de la Junta Arbitral."
     ]
   ],
   "ciencia": [
@@ -27371,6 +27383,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-5",
       "Artículo 5. Fases preliminares de actuación al tratamie"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "cine": [
@@ -27895,6 +27913,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-37",
       "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "cigarritos": [
@@ -28065,6 +28089,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-19",
       "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "cigarros": [
@@ -28301,6 +28343,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "circunscripciones": [
@@ -30821,6 +30875,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Valoración y selección del trabajo."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-77",
+      "Artículo 77. Régimen de cesiones y autorizaciones."
     ]
   ],
   "circular": [
@@ -33923,6 +33983,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
     ]
   ],
   "citan": [
@@ -34591,6 +34657,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-100",
+      "Artículo 100. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cinematograficas": [
@@ -36351,6 +36429,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "cientificos": [
@@ -39465,6 +39555,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-18",
       "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "cinegeticas": [
@@ -41645,6 +41747,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-89",
       "Artículo 89. Presupuestos."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-56",
+      "Artículo 56. Sistema de planificación del Ayuntamiento "
     ]
   ],
   "circulo": [
@@ -41869,6 +41977,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "cinematografia": [
@@ -42441,6 +42555,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-38",
       "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
     ]
   ],
   "circunscriban": [
@@ -42887,6 +43007,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "circunscribiran": [
@@ -43635,6 +43773,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-19",
       "Artículo 19. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-19",
+      "Artículo 19. Ordenación, vigilancia y control del tráfi"
     ]
   ],
   "circenses": [
@@ -45949,6 +46093,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title14",
       "art-2-10",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-22",
+      "Artículo 22. Retirada de los vehículos."
     ]
   ],
   "cimentaciones": [
@@ -47361,6 +47511,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-69",
       "Artículo 69. Obtención y cesión de muestras."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "cin": [
@@ -48193,6 +48349,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "circunscrito": [
@@ -50189,6 +50351,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-42",
       "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-14",
+      "Artículo 14. Cómputo de los ingresos."
     ]
   ],
   "cinturones": [
@@ -51341,6 +51509,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-10",
+      "Artículo 10. Exigencias básicas de seguridad estructura"
     ]
   ],
   "cito": [
@@ -52225,6 +52399,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-18",
       "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "cinemometros": [
@@ -52563,6 +52749,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-53",
       "Artículo 53. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la importación y exportació"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución sobre la inscripción en el Regis"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ],
   "circunscribirse": [
@@ -53339,6 +53555,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-14",
       "Artículo 14. Subsidiación de préstamos convenidos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
     ]
   ],
   "civismo": [
@@ -53637,6 +53859,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
     ]
   ],
   "cilindricos": [
@@ -53939,6 +54167,38 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "citen": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
+    ]
+  ],
+  "cido": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución sobre la inscripción en el Regis"
+    ]
+  ],
+  "citud": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "cida": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ]
 };

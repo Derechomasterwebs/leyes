@@ -1591,6 +1591,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "riesgo": [
@@ -2935,6 +2941,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "rinones": [
@@ -8241,6 +8253,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
     ]
   ],
   "rite": [
@@ -8531,6 +8549,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "riegos": [
@@ -8827,6 +8851,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-22",
       "Artículo 22. Estructura de los servicios de prevención."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de riesgos y control interno."
     ]
   ],
   "rigiendo": [
@@ -9507,6 +9537,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "rivales": [
@@ -9694,6 +9730,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     ],
     [
       "BOE-A-2010-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-4414",
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
@@ -12909,6 +12951,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "rico": [
@@ -13377,6 +13425,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la asistencia religiosa."
     ]
   ],
   "riola": [
@@ -13749,6 +13803,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Sacrificio o matanza de animales."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la asistencia religiosa."
     ]
   ],
   "rizado": [
@@ -14195,6 +14255,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ridad": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la importación y exportació"
     ]
   ]
 };

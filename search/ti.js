@@ -12297,6 +12297,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
     ]
   ],
   "tiempos": [
@@ -15365,6 +15377,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "tir": [
@@ -15921,6 +15945,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso al Registro nacional de instruccione"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "tiendas": [
@@ -16193,6 +16235,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
     ]
   ],
   "tiendan": [
@@ -20691,6 +20739,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "tirada": [
@@ -20987,6 +21041,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Responsabilidad del órgano de gobierno."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-21",
+      "Artículo 21. Anuncio de celebración de las pruebas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-72",
+      "Artículo 72. Reingreso de los rehabilitados."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
     ]
   ],
   "tinta": [
@@ -21843,6 +21915,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-29",
       "Artículo 29. Registro de sanciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
     ]
   ],
   "tie": [
@@ -22417,6 +22507,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipografico": [
@@ -23143,6 +23239,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "ticket": [
@@ -24061,6 +24163,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-288",
       "Artículo 288. Menciones del billete de pasaje."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "tickets": [
@@ -24697,6 +24805,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "tirajana": [
@@ -24815,6 +24929,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-57",
       "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "tintes": [
@@ -25095,6 +25215,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-34-ter",
       "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tio": [
@@ -25247,6 +25373,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-3",
+      "Artículo 3. El Comité de Honor."
     ]
   ],
   "tivenys": [
@@ -25993,6 +26125,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-30",
       "Artículo 30. Instrumentos de medida."
+    ]
+  ],
+  "tificado": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro voluntario de importadores y expor"
     ]
   ]
 };

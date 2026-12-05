@@ -11533,6 +11533,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title7",
+      "art-23",
+      "Artículo 23. Incidente de ejecución."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección individual."
     ]
   ],
   "ejecutar": [
@@ -13069,6 +13081,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayuda a la diversificación."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-4",
+      "Artículo 4. Información al público."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-8",
+      "Artículo 8. Identificación y elaboración de mapas estra"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-9",
+      "Artículo 9. Delimitación del ámbito territorial de los "
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes de acción."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración en la elaboración de mapas es"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-14",
+      "Artículo 14. Información a la Comisión Europea."
     ]
   ],
   "eje": [
@@ -21273,6 +21321,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-105",
+      "Artículo 105. Aplicación de la garantía de financiación"
     ]
   ],
   "ejercitarse": [
@@ -23323,6 +23377,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-15",
       "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes empresariales de prevención de los e"
     ]
   ],
   "ejecutivos": [
@@ -29125,6 +29185,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-106",
       "Artículo 106. Acción de cesación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-30",
+      "Artículo 30. Incompatibilidades."
     ]
   ],
   "ejecuten": [
@@ -32511,6 +32577,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "ejecutarla": [
@@ -35269,6 +35347,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición de las sociedades profesionales."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
     ]
   ],
   "ejercitadas": [
@@ -36061,6 +36145,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-75",
       "Artículo 75. Efecto de las resoluciones de las autorida"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title4",
+      "art-21",
+      "Artículo 21. Reclamaciones y ejecución forzosa."
     ]
   ],
   "ejerciten": [
@@ -36645,6 +36735,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ejercerlo": [
@@ -40403,6 +40499,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Vicepresidente."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-6",
+      "Artículo 6. La Comisión de laboratorios asociados."
     ]
   ],
   "ejecutor": [
@@ -41755,6 +41857,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-10",
+      "Artículo 10. Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-13",
+      "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
     ]
   ],
   "ejercieren": [

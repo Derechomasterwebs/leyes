@@ -803,6 +803,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "azucares": [
@@ -1425,6 +1431,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title8",
       "art-47",
       "Artículo 47. Emblema de los Agentes de la Propiedad Inm"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-21",
+      "Artículo 21. Identificación del material de multiplicac"
     ]
   ],
   "azudes": [
@@ -1881,6 +1899,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "azulejos": [
@@ -1975,6 +1999,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title28",
       "art-10-10",
       "Artículo 10. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "azur": [

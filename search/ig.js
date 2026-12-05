@@ -3933,6 +3933,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-58",
       "Artículo 58. Régimen de los reservistas obligatorios qu"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-3",
+      "Artículo 3. Propuesta y autorización de asistentes reli"
     ]
   ],
   "iguale": [
@@ -4521,6 +4527,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede del Museo Nacional Colegio de San Greg"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-3",
+      "Artículo 3. Propuesta y autorización de asistentes reli"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la autorización."
     ]
   ],
   "ignorancia": [

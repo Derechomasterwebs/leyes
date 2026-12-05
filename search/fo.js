@@ -14087,6 +14087,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Cancelación de la inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
     ]
   ],
   "formativas": [
@@ -26145,6 +26151,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-9",
       "Artículo 9. El precio fijo."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58-bis",
+      "Artículo 58 bis. Composición integra del expediente adm"
     ]
   ],
   "folletos": [
@@ -26507,6 +26525,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-22",
       "Artículo 22. Publicación de la oferta por el oferente."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-6",
+      "Artículo 6. Equipos de trabajo."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title4",
+      "articulo-cuarto-modificacion-de-la-ley-22-1993-de-29-de-dici",
+      "Artículo cuarto. Modificación de la Ley 22/1993, de 29 "
     ]
   ],
   "formados": [
@@ -26971,6 +27001,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-13",
+      "Artículo 13. Reglas adicionales sobre su composición y "
     ]
   ],
   "foro": [
@@ -27747,6 +27795,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-6",
+      "Artículo 6. La Comisión de laboratorios asociados."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
     ]
   ],
   "fomentaran": [
@@ -33911,6 +33971,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Oferta de canales."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos Reconocidos y Registro General d"
     ]
   ],
   "for": [
@@ -39331,6 +39397,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Transporte ferroviario."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-28",
+      "Artículo 28. Lugar y plazo de presentación de las decla"
     ]
   ],
   "formalizarse": [
@@ -44685,6 +44757,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "formal": [
@@ -46947,6 +47031,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Solicitudes."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-60",
+      "Artículo 60. Planificación de las actuaciones de inspec"
     ]
   ],
   "formulan": [
@@ -47853,6 +47943,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación con otros organismos y entidad"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "foral": [
@@ -51463,6 +51559,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Laboratorios acreditados."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-12",
+      "Artículo 12. Tribunales."
     ]
   ],
   "foros": [
@@ -55759,6 +55861,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficios generales en materia de viviend"
     ]
   ],
   "formalizaran": [
@@ -56893,6 +57001,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación requerida."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-22",
+      "Artículo 22. Retirada de los vehículos."
     ]
   ],
   "formularse": [
@@ -60597,6 +60723,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones generales de participación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-65",
+      "Artículo 65. Redistribución de efectivos."
     ]
   ],
   "fotocopias": [
@@ -60809,6 +60947,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Del abanderamiento y matriculación de las e"
+    ],
+    [
+      "BOE-A-2006-8148",
+      "title1",
+      "articulo-unico-comprobacion-de-datos-de-identidad-en-los-pro",
+      "Artículo único. Comprobación de datos de identidad en l"
     ]
   ],
   "formaciones": [
@@ -62051,6 +62195,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-44",
+      "Artículo 44. Personal auxiliar de la policía municipal."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-24",
+      "Artículo 24. Personal auxiliar de la guardia urbana."
     ]
   ],
   "formulase": [
@@ -63373,6 +63529,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición de la Subcomisión contra el Do"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-9",
+      "Artículo 9. Comisión de Selección de Personal."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-38",
+      "Artículo 38. Promoción interna para acceso a diferente "
     ]
   ],
   "formasen": [
@@ -64595,6 +64769,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección individual."
     ]
   ],
   "formulo": [
@@ -65061,6 +65247,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2006-8148",
+      "title1",
+      "articulo-unico-comprobacion-de-datos-de-identidad-en-los-pro",
+      "Artículo único. Comprobación de datos de identidad en l"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-48",
+      "Artículo 48. Méritos."
     ]
   ],
   "fortalecimiento": [
@@ -65513,6 +65717,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
       "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2005-19785",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "fortalezas": [
@@ -66967,6 +67177,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-38",
       "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-34",
+      "Artículo 34. Competencias delegadas y encomienda de ges"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
     ]
   ],
   "forestalmente": [
@@ -67899,6 +68121,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-55",
       "Artículo 55. Tasa por la realización del ensayo de valo"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-9",
+      "Artículo 9. Pequeños agricultores."
     ]
   ],
   "fosil": [
@@ -70469,6 +70697,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4-10",
       "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes empresariales de prevención de los e"
     ]
   ],
   "fondee": [
@@ -70735,6 +70969,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fonograficas": [
@@ -70943,6 +71183,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "focit": [
@@ -71507,6 +71753,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "formalizarlos": [
@@ -73491,6 +73743,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-122",
       "Artículo 122. Audiencia preliminar."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Delegados de prevención."
     ]
   ],
   "forjas": [

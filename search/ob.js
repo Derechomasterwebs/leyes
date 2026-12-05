@@ -17095,6 +17095,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-86",
+      "Artículo 86. Falta de presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-90",
+      "Artículo 90. Incumplimiento del deber de comunicación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-91",
+      "Artículo 91. Incumplimiento del deber de suministrar al"
     ]
   ],
   "obstaculizacion": [
@@ -17765,6 +17795,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-22",
       "Artículo 22. Confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
     ]
   ],
   "obligacion": [
@@ -30381,6 +30417,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Eficacia jurídica del acuerdo."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "observados": [
@@ -30809,6 +30851,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Comprobaciones e inspecciones de la Comisió"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-8",
+      "Artículo 8. Contratos."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-54",
+      "Artículo 54. Ensayos de identificación."
     ]
   ],
   "obrantes": [
@@ -40253,6 +40307,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "obsta": [
@@ -42631,6 +42691,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-46",
       "Artículo 46. Eficacia jurídica en España de las disposi"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "observado": [
@@ -43065,6 +43131,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-17",
       "Artículo 17. Garantías de control y seguimiento."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-61",
+      "Artículo 61. Tramitación de las actuaciones."
     ]
   ],
   "obren": [
@@ -44425,6 +44497,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-70",
+      "Artículo 70. Aprobación."
     ]
   ],
   "obligarse": [
@@ -44673,6 +44751,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de la identidad de los ciudada"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-4",
+      "Artículo 4. Las Cortes Generales."
     ]
   ],
   "objeciones": [
@@ -45359,6 +45443,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Protección de las personas que no tengan c"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-73",
+      "Artículo 73. Funciones de la Intervención General del A"
     ]
   ],
   "observaciones": [
@@ -46569,6 +46659,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-10",
+      "Artículo 10. Presidente del Pleno."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-69",
+      "Artículo 69. Reingreso al servicio activo."
     ]
   ],
   "obtenerla": [
@@ -47781,6 +47883,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-18",
       "Artículo 18. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-50",
+      "Artículo 50. Examen de fondo."
     ]
   ],
   "observara": [
@@ -48763,6 +48877,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-17",
+      "Artículo 17. Planes y programas relacionados con el med"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "obli": [
@@ -49301,6 +49427,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
     ]
   ],
   "observen": [
@@ -49687,6 +49819,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-18",
+      "Artículo 18. Normas relacionadas con el medio ambiente."
     ]
   ],
   "obre": [
@@ -50319,6 +50457,54 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-33",
       "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales en materia de inform"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-9",
+      "Artículo 9. Amenaza inminente para la salud humana o el"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-11",
+      "Artículo 11. Forma o formato de la información."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-13",
+      "Artículo 13. Excepciones a la obligación de facilitar l"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-14",
+      "Artículo 14. Suministro parcial de la información."
     ]
   ],
   "obstara": [
@@ -51031,6 +51217,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-19",
       "Artículo 19. Suspensión, limitación y revocación del ce"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-27",
+      "Artículo 27. Órgano para la defensa de los derechos de "
+    ],
+    [
+      "BOE-A-2006-624",
+      "title5",
+      "art-19",
+      "Artículo 19. Evaluación del sistema de prevención."
     ]
   ],
   "objetivamente": [
@@ -51837,6 +52035,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-49",
       "Artículo 49. Situación protegida."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido del CTE."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-80",
+      "Artículo 80. Criterios para la formulación de la propue"
     ]
   ],
   "obtenerlos": [
@@ -54303,6 +54513,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-19",
+      "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-22",
+      "Artículo 22. Retirada de los vehículos."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "obtuvo": [
@@ -54557,6 +54791,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-62",
       "Artículo 62. Informe del Comité de Ética de la Investig"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos y condiciones de participación "
     ]
   ],
   "obteniendo": [
@@ -55133,6 +55373,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-47",
       "Artículo 47. Constitución de la Junta de Gobierno elect"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title5",
+      "art-20",
+      "Artículo 20. Reglas esenciales del comportamiento de lo"
     ]
   ],
   "obtuviere": [
@@ -56797,6 +57043,126 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-11",
       "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-proteccion-de-ob",
+      "Artículo único. Aprobación del Reglamento de protección"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-3",
+      "Artículo 3. Novedad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-8",
+      "Artículo 8. Vulneración de derechos en relación con var"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-15",
+      "Artículo 15. Expediente de extinción."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-30",
+      "Artículo 30. Órgano colegiado."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-32",
+      "Artículo 32. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-35",
+      "Artículo 35. Validez de la constitución de la Comisión "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-38",
+      "Artículo 38. Solicitud."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-44",
+      "Artículo 44. Publicidad de las solicitudes."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-46",
+      "Artículo 46. Derecho de prioridad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-54",
+      "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-61",
+      "Artículo 61. Información y pruebas."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-65",
+      "Artículo 65. Resolución."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-66",
+      "Artículo 66. Duración del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-73",
+      "Artículo 73. Procedimiento de extinción."
     ]
   ],
   "obligaran": [
@@ -56895,6 +57261,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-39",
       "Artículo 39. Deberes de colaboración e información."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-66",
+      "Artículo 66. Eficacia."
     ]
   ],
   "obtienen": [
@@ -57479,6 +57851,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-6",
+      "Artículo 6. Métodos de evaluación de los índices de rui"
     ]
   ],
   "obrante": [
@@ -58455,6 +58839,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-25",
       "Artículo 25. Comprobaciones sobre el curso de la invest"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-78",
+      "Artículo 78. Uso indebido de la información catastral."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones del edificio."
     ]
   ],
   "obtendria": [
@@ -58697,6 +59093,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-93",
       "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "obedeciere": [
@@ -59425,6 +59827,138 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-5",
+      "Artículo 5. Estabilidad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-7",
+      "Artículo 7. Extensión del derecho de obtentor."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-10",
+      "Artículo 10. Nivel de remuneración."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-11",
+      "Artículo 11. Renuncia del derecho."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-14",
+      "Artículo 14. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-16",
+      "Artículo 16. Presunciones legales."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-26",
+      "Artículo 26. Órgano competente."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-27",
+      "Artículo 27. Libro registro de títulos de obtención veg"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-32",
+      "Artículo 32. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-35",
+      "Artículo 35. Validez de la constitución de la Comisión "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-37",
+      "Artículo 37. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-38",
+      "Artículo 38. Solicitud."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-41",
+      "Artículo 41. Documentos que deben acompañar la solicitu"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-45",
+      "Artículo 45. Estructura y contenido del boletín."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-47",
+      "Artículo 47. Examen de forma."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-50",
+      "Artículo 50. Examen de fondo."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58",
+      "Artículo 58. Informe técnico sobre el resultado de los "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-69",
+      "Artículo 69. Presentación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-70",
+      "Artículo 70. Aprobación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-73",
+      "Artículo 73. Procedimiento de extinción."
     ]
   ],
   "obtentores": [
@@ -59439,6 +59973,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-61",
       "Artículo 61. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-17",
+      "Artículo 17. Cotitularidad."
     ]
   ],
   "obtendrian": [
@@ -59471,6 +60011,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento de solicitud de excepción."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
     ]
   ],
   "observatorios": [
@@ -60033,6 +60585,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-10",
+      "Artículo 10. Ingresos específicos en el orden penal."
     ]
   ],
   "observandose": [
@@ -62551,6 +63109,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación de unidad en casos de cambio de p"
+    ]
+  ],
+  "obten": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ]
 };

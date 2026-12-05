@@ -4813,6 +4813,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-44",
+      "Artículo 44. Publicidad de las solicitudes."
     ]
   ],
   "bolsa": [
@@ -6161,6 +6167,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-38",
       "Artículo 38. Reglas de distribución y prorrateo."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-21",
+      "Artículo 21. Identificación del material de multiplicac"
     ]
   ],
   "bonificacion": [
@@ -8547,6 +8559,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-10",
       "Artículo 10. Enajenación de especímenes CITES."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "botanica": [
@@ -8609,6 +8627,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "botellas": [
@@ -9211,6 +9235,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-71",
       "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-8",
+      "Artículo 8. La Secretaría Técnica."
     ]
   ],
   "borrara": [
@@ -9671,6 +9701,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-42",
       "Artículo 42. Tratamiento de la información confidencial"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-12",
+      "Artículo 12. Mapas estratégicos de ruido limítrofes."
     ]
   ],
   "bonificara": [
@@ -10605,6 +10641,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bolsitas": [
@@ -10775,6 +10817,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title5",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
     ]
   ],
   "bomberos": [
@@ -11125,6 +11179,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-11",
+      "Artículo 11. Exigencias básicas de seguridad en caso de"
     ]
   ],
   "borde": [
@@ -12051,6 +12117,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "boca": [
@@ -13467,6 +13539,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Depósito de especímenes CITES en caso de ap"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-21",
+      "Artículo 21. Identificación del material de multiplicac"
     ]
   ],
   "botanicas": [
@@ -13771,6 +13855,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-7",
       "Artículo 7. Concurrencia, cuantía máxima e incompatibil"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "bonificado": [
@@ -14897,6 +14987,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "bombeadas": [

@@ -15207,6 +15207,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Verificación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "organizativos": [
@@ -22189,6 +22201,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Organización de la gestión."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Mesa general: composición y funciones."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-12",
+      "Artículo 12. El Estado Mayor de la Defensa."
     ]
   ],
   "orientara": [
@@ -22467,6 +22497,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-25",
       "Artículo 25. El punto de información."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de las Consejerías de Turismo."
     ]
   ],
   "ordenadora": [
@@ -23197,6 +23233,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
     ]
   ],
   "orientada": [
@@ -23775,6 +23817,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-7",
       "Artículo 7. Servidumbre acústica."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de las campañas institucionales "
     ]
   ],
   "organolepticas": [
@@ -24355,6 +24403,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-14",
       "Artículo 14. Guardias de seguridad."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido del CTE."
     ]
   ],
   "ordenados": [
@@ -24825,6 +24879,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura del registro."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-15",
+      "Artículo 15. Declaraciones y estadísticas."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones."
     ]
   ],
   "orientadores": [
@@ -25001,6 +25079,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Articulo 9. Subvenciones durante el proceso de búsqueda"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-80",
+      "Artículo 80. Criterios para la formulación de la propue"
     ]
   ],
   "ordenara": [
@@ -29077,6 +29161,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-13",
+      "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
     ]
   ],
   "ordenando": [
@@ -29619,6 +29715,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-14",
+      "Artículo 14. Alcalde."
     ]
   ],
   "ordenado": [
@@ -35821,6 +35923,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-77",
       "Artículo 77. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-13",
+      "Artículo 13. Adopción de medidas."
     ]
   ],
   "ordinariamente": [
@@ -37397,6 +37505,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Costes con destinos específicos."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "organicas": [
@@ -38215,6 +38329,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Subdelegado de Defensa."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-14",
+      "Artículo 14. Alcalde."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-65",
+      "Artículo 65. Redistribución de efectivos."
     ]
   ],
   "organicamente": [
@@ -40129,6 +40267,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
     ]
   ],
   "originaria": [
@@ -43113,6 +43263,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-37",
       "Artículo 37. Creación de la Comisión."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title6",
+      "art-20",
+      "Artículo 20. Objeto, composición y funciones."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-12",
+      "Artículo 12. El Estado Mayor de la Defensa."
     ]
   ],
   "originarios": [
@@ -47371,6 +47539,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Apoyo organizativo."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-18",
+      "Artículo 18. Normas relacionadas con el medio ambiente."
     ]
   ],
   "ordenadores": [
@@ -47577,6 +47751,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39. Deberes de colaboración e información."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "originar": [
@@ -48059,6 +48239,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-43",
       "Artículo 43. Programas de medidas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-14",
+      "Artículo 14. Utilización de gametos con fines de invest"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-47",
+      "Artículo 47. Definición y funciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "organizado": [
@@ -49761,6 +49959,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación del concepto de hijo o menor a"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-14",
+      "Artículo 14. Cómputo de los ingresos."
     ]
   ],
   "ordene": [
@@ -51121,6 +51349,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-76",
+      "Artículo 76. Tesorería Municipal."
     ]
   ],
   "ordenandose": [
@@ -51475,6 +51709,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-8",
       "Artículo 8. Registro administrativo."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-13",
+      "Artículo 13. Contraseña identificativa y registro de en"
     ]
   ],
   "originariamente": [
@@ -52127,6 +52367,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios objetivos de otorgamiento de la s"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-71",
+      "Artículo 71. Verificación de la variedad."
     ]
   ],
   "ornamentacion": [
@@ -52899,6 +53145,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-94",
+      "Artículo 94. Procedimiento sancionador."
     ]
   ],
   "originan": [
@@ -55315,6 +55567,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Descanso adicional por efecto de las difere"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-40",
+      "Artículo 40. Contenido de la información."
     ]
   ],
   "originarian": [
@@ -56329,6 +56587,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "orfebreria": [
@@ -57247,6 +57523,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos formales de las operaciones."
     ]
   ],
   "ordinales": [
@@ -60723,6 +61005,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "ordenen": [
@@ -61299,6 +61593,90 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-43",
+      "Artículo 43. Distintivos de los vehículos."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-52",
+      "Artículo 52. Medidas para el cumplimiento de la legalid"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-30",
+      "Artículo 30. Hechos, actos o negocios objeto de comunic"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-33",
+      "Artículo 33. Renuncia y suspensión del procedimiento de"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-11",
+      "Artículo 11. Instalación subterránea de las redes de se"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-19",
+      "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-22",
+      "Artículo 22. Retirada de los vehículos."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-23",
+      "Artículo 23. Distintivos de los vehículos."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-41",
+      "Artículo 41. Bonificaciones en tributos locales."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-43",
+      "Artículo 43. Especialidades en la recaudación de los tr"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-51",
+      "Artículo 51. Impuesto sobre el Incremento del Valor de "
     ]
   ],
   "orienten": [
@@ -62553,6 +62931,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "orientarse": [
@@ -64411,6 +64795,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-64",
+      "Artículo 64. Régimen jurídico de los convenios."
     ]
   ],
   "ortofotografia": [
@@ -67331,6 +67721,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ],
   "oratorio": [

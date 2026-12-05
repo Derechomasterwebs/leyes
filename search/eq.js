@@ -5629,6 +5629,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-22",
       "Artículo 22. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de las Unidades de Apoyo a la A"
     ]
   ],
   "equidad": [
@@ -12421,6 +12427,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "equitativo": [
@@ -15675,6 +15693,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-121",
       "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
     ]
   ],
   "equiparadas": [
@@ -16377,6 +16401,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
     ]
   ],
   "equipar": [

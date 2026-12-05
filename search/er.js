@@ -2989,6 +2989,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-15",
       "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "erradicar": [
@@ -5451,6 +5457,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "erradicarlas": [
@@ -5785,6 +5797,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "eringii": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

@@ -747,6 +747,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-113",
       "Artículo 113. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-102",
+      "Artículo 102. Financiación de instituciones del Municip"
     ]
   ],
   "941m": [
@@ -983,6 +995,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-104",
+      "Artículo 104. Liquidación definitiva del Fondo de Sufic"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-105",
+      "Artículo 105. Aplicación de la garantía de financiación"
     ]
   ],
   "941o": [
@@ -1075,6 +1099,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-121",
       "Artículo 121. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-108",
+      "Artículo 108. Dotación Complementaria para la Financiac"
     ]
   ],
   "942a": [

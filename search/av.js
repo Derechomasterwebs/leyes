@@ -3949,6 +3949,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-48",
       "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos Reconocidos y Registro General d"
     ]
   ],
   "avocacion": [
@@ -4053,6 +4059,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-27",
       "Artículo 27. Junta Rectora Autonómica o Territorial."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-64",
+      "Artículo 64. Régimen jurídico de los convenios."
     ]
   ],
   "avocado": [
@@ -4419,6 +4431,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-9",
       "Artículo 9. Escuelas de Doctorado."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-12",
+      "Artículo 12. De los programas de deshabituación tabáqui"
     ]
   ],
   "avalados": [
@@ -5105,6 +5129,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-44",
+      "Artículo 44. Personal auxiliar de la policía municipal."
     ]
   ],
   "avanzadas": [
@@ -5416,6 +5446,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
     ],
     [
       "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-19004",
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
@@ -9251,6 +9287,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "averiguacion": [
@@ -9871,6 +9913,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-44",
       "Artículo 44. Facultades de la Dirección General de Fond"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-14",
+      "Artículo 14. Transferencias a la Cuenta de Fondos Provi"
     ]
   ],
   "avenidas": [
@@ -10967,6 +11015,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-27",
       "Artículo 27. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "avanzados": [
@@ -11275,6 +11329,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso por los ciudadanos a los servicios "
     ]
   ],
   "avisar": [
@@ -12949,6 +13009,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-25",
       "Artículo 25. Documentos de servicio."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación del público en la elaboració"
     ]
   ],
   "avisado": [
@@ -15101,6 +15167,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "avise": [

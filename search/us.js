@@ -5089,6 +5089,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficios generales en materia de viviend"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "usados": [
@@ -8189,6 +8201,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-5",
       "Artículo 5. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de las comunicaciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-37",
+      "Artículo 37. Alcance y contenido de la obligación de co"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-86",
+      "Artículo 86. Falta de presentación de declaraciones."
     ]
   ],
   "usualmente": [
@@ -9223,6 +9253,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-6",
+      "Artículo 6. Usuarios de las técnicas."
     ]
   ],
   "usen": [
@@ -9459,6 +9501,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección individual."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-5",
+      "Artículo 5. Índices de ruido y su aplicación."
     ]
   ],
   "usufructuario": [
@@ -10493,6 +10547,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones en relación con el almacenamie"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de entrega de aceites usados."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistemas integrados de gestión de aceites "
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación de los sistemas integrados de"
     ]
   ],
   "usual": [
@@ -10681,6 +10765,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-30",
       "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "usura": [
@@ -11351,6 +11441,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-50",
       "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficios generales en materia de viviend"
     ]
   ],
   "usb": [

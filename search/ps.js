@@ -607,6 +607,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-40",
+      "Artículo 40. Competencias en materia de seguridad vial."
     ]
   ],
   "psicologicos": [
@@ -1881,6 +1887,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-624",
+      "title3",
+      "art-15",
+      "Artículo 15. De la Comisión de seguridad y salud labora"
     ]
   ],
   "psicologos": [
@@ -2997,6 +3015,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-19",
+      "Artículo 19. Discapacidades."
     ]
   ],
   "psiquicos": [
@@ -3413,6 +3437,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
     ]
   ],
   "psicofisica": [
@@ -3943,6 +3973,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
     ]
   ],
   "psicofisicas": [
@@ -5021,6 +5057,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-101",
       "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -5277,6 +5319,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
     ]
   ],
   "psicoactivas": [
@@ -5521,6 +5569,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-19",
+      "Artículo 19. Ordenación, vigilancia y control del tráfi"
     ]
   ],
   "psicologicas": [
@@ -5685,6 +5745,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-13",
       "Artículo 13. Evaluaciones extraordinarias para determin"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
     ]
   ],
   "psicopedagogia": [

@@ -10537,6 +10537,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-106",
       "Artículo 106. Acción de cesación."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantías."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-23",
+      "Artículo 23. Ejercicio de acciones individuales y colec"
     ]
   ],
   "certificado": [
@@ -13099,6 +13111,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Gestión del Registro de Contratos de Seguro"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-2",
+      "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
     ]
   ],
   "cerdas": [
@@ -14771,6 +14801,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-103",
       "Artículo 103. Compatibilidad de los regímenes de ayuda "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-9",
+      "Artículo 9. Pequeños agricultores."
     ]
   ],
   "cebo": [
@@ -18471,6 +18507,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-67",
       "Artículo 67. Registro Nacional de Biobancos."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-16",
+      "Artículo 16. Junta de Gobierno."
     ]
   ],
   "certificar": [
@@ -25811,6 +25853,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-53",
       "Artículo 53. Farmacovigilancia y obligación de declarar"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-25",
+      "Artículo 25. Tribunal Económico-Administrativo Municipa"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-47",
+      "Artículo 47. Consejo Tributario."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-30",
+      "Artículo 30. Selección y nombramiento."
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación y pago de la ayuda."
     ]
   ],
   "cesionaria": [
@@ -28617,6 +28683,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-121",
       "Artículo 121. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-108",
+      "Artículo 108. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-109",
+      "Artículo 109. Dotación de Compensación de Insularidad."
     ]
   ],
   "cesar": [
@@ -29905,6 +29983,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-9",
       "Artículo 9. Comunicación, incorporación y actualización"
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Asesora de Destinos en el Exterior"
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Técnica de Valoración de las Cons"
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-12",
+      "Artículo 12. Tomas de posesión y ceses."
     ]
   ],
   "cerradas": [
@@ -30291,6 +30387,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "cerrado": [
@@ -32451,6 +32553,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-30",
+      "Artículo 30. Selección y nombramiento."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-62",
+      "Artículo 62. Cese."
     ]
   ],
   "cesado": [
@@ -33577,6 +33691,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-14",
       "Artículo 14. Relación de titulares."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-17",
+      "Artículo 17. Cotitularidad."
     ]
   ],
   "cesionarias": [
@@ -35419,6 +35539,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-66",
       "Artículo 66. Moción de censura."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
     ]
   ],
   "cesara": [
@@ -45603,6 +45729,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Cancelación de la inscripción."
+    ],
+    [
+      "BOE-A-2006-12790",
+      "title1",
+      "art-2",
+      "Artículo 2. Protección por desempleo de los trabajadore"
     ]
   ],
   "cerramientos": [
@@ -45899,6 +46031,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "cerveza": [
@@ -46645,6 +46789,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-15",
       "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-105",
+      "Artículo 105. Aplicación de la garantía de financiación"
     ]
   ],
   "ceremonias": [
@@ -47537,6 +47699,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-20",
+      "Artículo 20. Listas de admitidos y excluidos."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "cesionarios": [
@@ -47857,6 +48031,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-78",
       "Artículo 78. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-77",
+      "Artículo 77. Régimen de cesiones y autorizaciones."
     ]
   ],
   "cedan": [
@@ -49069,6 +49249,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "certifiquen": [
@@ -49775,6 +49961,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-3",
+      "Artículo 3. Propuesta y autorización de asistentes reli"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ],
   "centesima": [
@@ -51319,6 +51517,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de las Consejerías de Turismo."
     ]
   ],
   "cesaran": [
@@ -52161,6 +52365,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-80",
       "Artículo 80. Duración del mandato y ejercicio del cargo"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-25",
+      "Artículo 25. Tribunal Económico-Administrativo Municipa"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-7",
+      "Artículo 7. Cese, revocación y suspensión de la autoriz"
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-5",
+      "Artículo 5. Cese de los titulares de las vocalías."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-24",
+      "Artículo 24. Periodo de prácticas o curso selectivo."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-17",
+      "Artículo 17. Efectos económicos, nacimiento, modificaci"
     ]
   ],
   "cervantes": [
@@ -52385,6 +52631,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
     ]
   ],
   "certificando": [
@@ -53511,6 +53769,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "censales": [
@@ -54261,6 +54525,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
     ]
   ],
   "cesce": [
@@ -55493,6 +55763,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y dependencia orgánica."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias del Pleno."
     ]
   ],
   "cerebral": [
@@ -55687,6 +55969,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios finales."
     ]
   ],
   "ceso": [
@@ -55965,6 +56253,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-12790",
+      "title1",
+      "art-1",
+      "Artículo 1. Cálculo del período de ocupación cotizada."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -55991,6 +56291,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "centimetros": [
@@ -56413,6 +56719,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
     ]
   ],
   "cervezas": [
@@ -57453,6 +57765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-2",
+      "Artículo 2. El sistema de información del Ministerio Fi"
     ]
   ],
   "celestes": [
@@ -58743,6 +59061,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "certificable": [
@@ -60011,6 +60335,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Mecanismos de retribución de la energía el"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "centralizando": [
@@ -60645,6 +60981,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "cediendo": [
@@ -61711,6 +62053,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ceguera": [
@@ -61889,6 +62261,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "certifican": [
@@ -62435,6 +62813,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     [
       "BOE-A-2014-8495",
       "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
       "art-4",
       "Artículo 4. Beneficiarios."
     ]
@@ -63139,6 +63523,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro voluntario de importadores y expor"
     ]
   ],
   "celebraciones": [
@@ -63545,6 +63935,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-106",
       "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "cerradura": [
@@ -63625,6 +64021,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "cena": [
@@ -64427,6 +64829,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "cebra": [
@@ -65447,6 +65855,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones de material de multiplicación."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-5",
+      "Artículo 5. Categorías."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-15",
+      "Artículo 15. Declaraciones y estadísticas."
     ]
   ],
   "cercioraran": [
@@ -68363,6 +68789,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los colegiados."
+    ]
+  ],
+  "cerceda": [
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ]
+  ],
+  "cementeras": [
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "centrifugas": [
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "cedimiento": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la importación y exportació"
+    ]
+  ],
+  "certificacio": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "cercenen": [
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ]
 };

@@ -2711,6 +2711,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-8",
+      "Artículo 8. Exenciones y bonificaciones en tasas o prec"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de adecuación de capital adicion"
     ]
   ],
   "duplicidad": [
@@ -3327,6 +3339,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración en la elaboración de mapas es"
     ]
   ],
   "duplo": [
@@ -6501,6 +6525,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-5",
+      "Artículo 5. Estabilidad."
     ]
   ],
   "duren": [
@@ -8591,6 +8621,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-51",
       "Artículo 51. Prescripciones funcionales."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-3",
+      "Artículo 3. Renovación, modificación o pérdida del títu"
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones comunes."
     ]
   ],
   "duodecimo": [
@@ -9917,6 +9959,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
     ]
   ],
   "dudar": [
@@ -12303,6 +12351,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-16",
       "Artículo 16. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "duelas": [
@@ -13307,6 +13367,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "dup": [

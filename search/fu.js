@@ -2699,6 +2699,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de la subcontratación."
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-5",
+      "Artículo 5. El Informe del Servicio Público de Empleo."
     ]
   ],
   "fuera": [
@@ -6741,6 +6747,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Resolución."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-40",
+      "Artículo 40. Contenido de la información."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58",
+      "Artículo 58. Informe técnico sobre el resultado de los "
     ]
   ],
   "futuro": [
@@ -7879,6 +7897,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title3",
+      "art-10",
+      "Artículo 10. Inspecciones con informe desfavorable."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "funcionarios": [
@@ -22865,6 +22895,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-18",
       "Artículo 18. Contenido del folleto."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-84",
+      "Artículo 84. Efectos de los certificados catastrales."
     ]
   ],
   "fundamentada": [
@@ -31715,6 +31751,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-2",
+      "Artículo 2. El sistema de información del Ministerio Fi"
     ]
   ],
   "funcionar": [
@@ -32251,6 +32293,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalación y comprobación del funcionamien"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Defensa Nacional."
     ]
   ],
   "fumando": [
@@ -32259,6 +32319,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
     ]
   ],
   "fumadores": [
@@ -32303,6 +32369,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-8",
+      "Artículo 8. Habilitación de zonas para fumar."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-13",
+      "Artículo 13. Adopción de medidas."
     ]
   ],
   "fumar": [
@@ -32767,6 +32851,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-7-2",
       "Artículo 7. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-8",
+      "Artículo 8. Habilitación de zonas para fumar."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "funiculares": [
@@ -32793,6 +32913,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "fuero": [
@@ -32933,6 +33059,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-72",
       "Artículo 72. Fuero territorial del Estado."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-8",
+      "Artículo 8. Fuero."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-16",
+      "Artículo 16. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "funcionara": [
@@ -33571,6 +33715,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-8",
+      "Artículo 8. Pleno, Comisión Permanente, subcomisiones y"
     ]
   ],
   "fuesen": [
@@ -34691,6 +34841,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-23",
       "Artículo 23. Plazo de aceptación."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "funciona": [
@@ -36589,6 +36745,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-63",
+      "Artículo 63. Traslado por causa de violencia sobre la m"
     ]
   ],
   "funerario": [
@@ -40471,6 +40633,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-9",
+      "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
     ]
   ],
   "fundamentara": [
@@ -42251,6 +42437,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-12",
       "Artículo 12. Declaración responsable para la apertura e"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución, cometidos y funcionamiento de"
     ]
   ],
   "fundamentaran": [
@@ -43385,6 +43577,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ],
   "funcionarial": [
@@ -43723,6 +43921,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-39-bis",
+      "Artículo 39 bis. Relaciones de puestos de los servicios"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-80",
+      "Artículo 80. Criterios para la formulación de la propue"
     ]
   ],
   "fundarse": [
@@ -45811,6 +46027,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-41",
       "Artículo 41. Aplicación de las disposiciones subsidiari"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "funcionariado": [
@@ -45943,6 +46171,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de los demandantes de"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y deberes de los miembros de los "
     ]
   ],
   "funebres": [
@@ -46041,6 +46275,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-44",
       "Artículo 44. Honores fúnebres a los Infantes de España."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la asistencia religiosa."
     ]
   ],
   "fueloleos": [
@@ -46397,6 +46637,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "fueloleo": [
@@ -46465,6 +46717,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
     ]
   ],
   "fumado": [
@@ -46893,6 +47151,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-23",
       "Artículo 23. Plazo de aceptación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-59",
+      "Artículo 59. Oposiciones a la concesión del título de o"
     ]
   ],
   "funerarios": [
@@ -49395,6 +49659,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalación y comprobación del funcionamien"
     ]
   ],
   "fusiona": [
@@ -50679,6 +50949,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones de material de multiplicación."
     ]
   ],
   "fumen": [

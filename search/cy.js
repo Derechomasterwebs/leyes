@@ -80,5 +80,13 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
+  ],
+  "cylindraea": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
   ]
 };

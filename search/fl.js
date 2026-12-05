@@ -4945,6 +4945,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-12",
       "Artículo 12. Intercambio y suministro de información."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "flagrante": [
@@ -6975,6 +6981,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "fletamento": [
@@ -7585,6 +7597,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fletamiento": [
@@ -10155,6 +10173,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-42",
       "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "flamenco": [

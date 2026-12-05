@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["kh"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Sistema de modulación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ]
 };

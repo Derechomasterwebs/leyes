@@ -18917,6 +18917,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title4",
+      "art-16",
+      "Artículo 16. Tipos de operaciones."
     ]
   ],
   "termino": [
@@ -26977,6 +27001,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Zonificación acústica y planeamiento."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-22",
+      "Artículo 22. Relación de aprobados."
     ]
   ],
   "terminacion": [
@@ -31441,6 +31477,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "ter": [
@@ -34857,6 +34899,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-quinto-la-conversion-de-deuda",
       "Artículo quinto. La conversión de deuda."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
     ]
   ],
   "tendones": [
@@ -40849,6 +40897,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento registral."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-74",
+      "Artículo 74. Empleo de medios electrónicos, informático"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligatoriedad de la utilización de los sis"
     ]
   ],
   "temporalidad": [
@@ -41423,6 +41489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-69",
       "Artículo 69. Duración de las pruebas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los funcionarios en "
     ]
   ],
   "teorica": [
@@ -42199,6 +42271,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-70",
       "Artículo 70. Exenciones."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de los funcionarios."
     ]
   ],
   "tematicamente": [
@@ -47479,6 +47557,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2006-12790",
+      "title1",
+      "art-2",
+      "Artículo 2. Protección por desempleo de los trabajadore"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "tenidas": [
@@ -51533,6 +51623,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-99",
       "Artículo 99. Supuestos de cancelación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones generales de participación."
     ]
   ],
   "temas": [
@@ -53585,6 +53681,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-8",
+      "Artículo 8. Características de las pruebas selectivas."
     ]
   ],
   "testigo": [
@@ -57395,6 +57503,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "telefericos": [
@@ -57421,6 +57535,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "telefonicas": [
@@ -57813,6 +57933,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "terminando": [
@@ -58723,6 +58849,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de la información objeto d"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-2",
+      "Artículo 2. El sistema de información del Ministerio Fi"
     ]
   ],
   "termales": [
@@ -60295,6 +60433,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Competencia objetiva y territorial del órg"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-11",
+      "Artículo 11. Ingresos específicos en el orden social."
     ]
   ],
   "termina": [
@@ -63521,6 +63665,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "tenerse": [
@@ -64859,6 +65009,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento telemático de remisión de la "
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-74",
+      "Artículo 74. Empleo de medios electrónicos, informático"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-23",
+      "Artículo 23. Aportación de documentación."
     ]
   ],
   "telematicamente": [
@@ -65401,6 +65569,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Registro."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-3",
+      "Artículo 3. Control del estado de tramitación de los di"
     ]
   ],
   "tendencia": [
@@ -65655,6 +65829,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-33",
       "Artículo 33. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "tendranla": [
@@ -66927,6 +67107,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-64",
+      "Artículo 64. Acceso a la información de expedientes ter"
     ]
   ],
   "tendrian": [
@@ -71463,6 +71649,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
     ]
   ],
   "tenedores": [
@@ -73557,6 +73749,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-46",
       "Artículo 46. Instalaciones de co-combustión de biomasa "
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "terapeuticas": [
@@ -74075,6 +74279,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-12",
+      "Artículo 12. Diagnóstico preimplantacional."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-13",
+      "Artículo 13. Técnicas terapéuticas en el preembrión."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title6",
+      "art-20",
+      "Artículo 20. Objeto, composición y funciones."
     ]
   ],
   "telex": [
@@ -74355,6 +74583,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-9",
+      "Artículo 9. Pequeños agricultores."
     ]
   ],
   "tema": [
@@ -75589,6 +75829,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "termico": [
@@ -76257,6 +76503,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-48",
       "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "tesorero": [
@@ -77521,6 +77779,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-122",
       "Artículo 122. Venta y puesta a disposición de artículos"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
     ]
   ],
   "tervicies": [
@@ -77915,6 +78179,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y evaluación de los riesgos."
     ]
   ],
   "temperatura": [
@@ -78945,6 +79215,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización municipal para la construcció"
     ]
   ],
   "terminal": [
@@ -79731,6 +80007,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-8",
+      "Artículo 8. Características de las pruebas selectivas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-37",
+      "Artículo 37. Fases del proceso selectivo."
     ]
   ],
   "temarios": [
@@ -79799,6 +80093,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de la Comisión de Selección."
     ]
   ],
   "termalismo": [
@@ -79807,6 +80107,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. La Subdirección General de Gestión."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos de preferencia en el acceso a act"
     ]
   ],
   "tenia": [
@@ -80181,6 +80487,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-12",
       "Artículo 12. Solicitud de certificado."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
     ]
   ],
   "templo": [
@@ -83793,6 +84105,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -83851,6 +84169,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-32",
+      "Artículo 32. Sistema de selección."
     ]
   ],
   "telegrafos": [
@@ -83997,6 +84321,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title3",
+      "art-6",
+      "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "teletrabajo": [
@@ -84887,6 +85235,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-7",
+      "Artículo 7. Organización."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-8",
+      "Artículo 8. Fuero."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-14",
+      "Artículo 14. Alcalde."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-15",
+      "Artículo 15. Los Tenientes de Alcalde."
     ]
   ],
   "teruel": [
@@ -85329,6 +85701,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-68",
       "Artículo 68. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación de solicitudes."
     ]
   ],
   "terrenales": [
@@ -86933,6 +87311,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de adecuación de capital adicion"
     ]
   ],
   "tematicas": [
@@ -87423,6 +87807,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
     ]
   ],
   "tenderse": [
@@ -88699,6 +89089,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-89-bis",
       "Artículo 89 bis. Criterios fundamentales de inclusión e"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-12",
+      "Artículo 12. Diagnóstico preimplantacional."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-13",
+      "Artículo 13. Técnicas terapéuticas en el preembrión."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "telefonico": [
@@ -89965,6 +90373,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "terrazas": [
@@ -98103,6 +98517,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de menores y otras medidas de a"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-23",
+      "Artículo 23. Ejercicio de acciones individuales y colec"
     ]
   ],
   "terapias": [
@@ -99531,6 +99957,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-72",
       "Artículo 72. Causas de intervención o sustitución."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "teneduria": [
@@ -101053,6 +101491,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-109",
       "Artículo 109. Exenciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-13",
+      "Artículo 13. Técnicas terapéuticas en el preembrión."
     ]
   ],
   "terremoto": [
@@ -101651,6 +102095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "telemandos": [
@@ -101743,6 +102193,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "temporanea": [

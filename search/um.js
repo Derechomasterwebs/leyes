@@ -1853,6 +1853,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "ume": [
@@ -1959,6 +1965,18 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ],
   "umbilicales": [

@@ -14225,6 +14225,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-32",
       "Artículo 32. Producción."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
     ]
   ],
   "valorada": [
@@ -19153,6 +19159,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Idoneidad de los adoptantes."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
     ]
   ],
   "variables": [
@@ -23363,6 +23375,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-16",
       "Artículo 16. Solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidad contributiva."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
     ]
   ],
   "valoraciones": [
@@ -25715,6 +25739,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración para el acceso a la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-31",
+      "Artículo 31. Cultura de Defensa."
     ]
   ],
   "valorando": [
@@ -26557,6 +26593,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-12",
+      "Artículo 12. De los programas de deshabituación tabáqui"
     ]
   ],
   "vagones": [
@@ -26991,6 +27039,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-178",
       "Artículo 178. Competencias."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "vascuence": [
@@ -27207,6 +27261,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para la creación de las Capitaní"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-32",
+      "Artículo 32. Sistema de selección."
     ]
   ],
   "vasco": [
@@ -29719,6 +29779,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-44",
+      "Artículo 44. Publicidad de las solicitudes."
     ]
   ],
   "valorativas": [
@@ -30775,6 +30847,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-13",
       "Artículo 13. Abstención y recusación de los árbitros."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-24",
+      "Artículo 24. Medios de prueba."
     ]
   ],
   "varien": [
@@ -30957,6 +31035,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-81",
+      "Artículo 81. Terminación."
     ]
   ],
   "validas": [
@@ -32179,6 +32263,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación de los sistemas integrados de"
     ]
   ],
   "variaran": [
@@ -32627,6 +32717,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito y forma de ejercicio de sus funcione"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-6",
+      "Artículo 6. Condiciones del proyecto."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-36",
+      "Artículo 36. Características de las pruebas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
     ]
   ],
   "valorados": [
@@ -33319,6 +33427,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-93-bis",
       "Artículo 93 bis. Sistema de precios seleccionados."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "valorizacion": [
@@ -35295,6 +35409,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-107",
+      "Artículo 107. Fondos de Compensación Interterritorial."
     ]
   ],
   "valenciana": [
@@ -38025,6 +38145,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-21",
+      "Artículo 21. Inmovilización de los vehículos."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-3",
+      "Artículo 3. Renovación, modificación o pérdida del títu"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
     ]
   ],
   "variara": [
@@ -38709,6 +38853,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18",
       "Artículo 18. Aprobación y asignación del número de regi"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-86",
+      "Artículo 86. Falta de presentación de declaraciones."
     ]
   ],
   "variedades": [
@@ -40111,6 +40261,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variante": [
@@ -41979,6 +42135,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión de aceites usados mediante regenera"
     ]
   ],
   "valorizables": [
@@ -42061,6 +42223,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-10",
+      "Artículo 10. Valorización energética de aceites usados."
     ]
   ],
   "variedad": [
@@ -43013,6 +43181,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18",
       "Artículo 18. Oposición."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-59",
+      "Artículo 59. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-70",
+      "Artículo 70. Aprobación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-72",
+      "Artículo 72. Procedimiento de comprobación."
     ]
   ],
   "varietal": [
@@ -43081,6 +43267,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-70",
+      "Artículo 70. Aprobación."
     ]
   ],
   "vacacion": [
@@ -43427,6 +43625,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "variados": [
@@ -45427,6 +45631,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Valoración de las construcciones de los inm"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "varilla": [
@@ -45623,6 +45833,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-20",
       "Artículo 20. Libro de contabilidad de estupefacientes."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "vanguardia": [
@@ -46933,6 +47149,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "vano": [
@@ -47037,6 +47259,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "varones": [
@@ -47623,6 +47851,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación legal de la filiación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Premoriencia del marido."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
     ]
   ],
   "vasca": [
@@ -50013,6 +50259,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-33",
       "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vandellos": [

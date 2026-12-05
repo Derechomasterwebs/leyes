@@ -811,6 +811,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title2",
       "art-27",
       "Artículo 27. Obligaciones del Jefe de Servicio."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "ion": [

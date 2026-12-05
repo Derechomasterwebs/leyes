@@ -8093,6 +8093,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "crean": [
@@ -8923,6 +8929,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos Reconocidos y Registro General d"
     ]
   ],
   "crudo": [
@@ -10305,6 +10323,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "cria": [
@@ -12243,6 +12267,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales del sistema de calidad"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
     ]
   ],
   "creadas": [
@@ -16057,6 +16087,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-31",
       "Artículo 31. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-45",
+      "Artículo 45. Ordenación del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-25",
+      "Artículo 25. Ordenación del tráfico."
     ]
   ],
   "creen": [
@@ -16815,6 +16857,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Miembros."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-39",
+      "Artículo 39. Centros de destino."
     ]
   ],
   "cree": [
@@ -22319,6 +22367,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "criados": [
@@ -26453,6 +26507,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-83-ter",
       "Artículo 83 ter. Notificación de los planes hidrológico"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-72",
+      "Artículo 72. Control de legalidad."
     ]
   ],
   "crecidas": [
@@ -26763,6 +26823,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "crediticio": [
@@ -27221,6 +27287,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-28",
       "Artículo 28. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de salidas."
     ]
   ],
   "cruzado": [
@@ -28043,6 +28115,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -28221,6 +28311,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en materia de difu"
     ]
   ],
   "creativa": [
@@ -34135,6 +34231,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-16",
+      "Artículo 16. Conservación y utilización de los preembri"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title7",
+      "art-22",
+      "Artículo 22. Registro nacional de actividad y resultado"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ]
+  ],
+  "crioconservacion": [
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ]
+  ],
+  "crioconservarse": [
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ]
+  ],
+  "crioconservado": [
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
     ]
   ]
 };

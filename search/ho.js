@@ -2949,6 +2949,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-18",
       "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades y talleres que pueden ser autori"
     ]
   ],
   "hospital": [
@@ -6409,6 +6421,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-14",
+      "Artículo 14. Información a la Comisión Europea."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-52",
+      "Artículo 52. Examen técnico."
     ]
   ],
   "homogeneidad": [
@@ -7691,6 +7715,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
     ]
   ],
   "homologado": [
@@ -16809,6 +16839,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Junta Técnica Territorial."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del ponente."
     ]
   ],
   "homogenea": [
@@ -17513,6 +17555,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-86",
       "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-41",
+      "Artículo 41. Documentos que deben acompañar la solicitu"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58",
+      "Artículo 58. Informe técnico sobre el resultado de los "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-71",
+      "Artículo 71. Verificación de la variedad."
     ]
   ],
   "homogeneizar": [
@@ -17653,6 +17725,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title3",
+      "art-15",
+      "Artículo 15. De la Comisión de seguridad y salud labora"
     ]
   ],
   "hoteles": [
@@ -17841,6 +17919,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "hostales": [
@@ -17891,6 +17975,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "hosteleria": [
@@ -18409,6 +18499,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homofobia": [
@@ -21999,6 +22095,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-97",
       "Artículo 97. Gestión de información sobre recetas."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "horizontal": [
@@ -24229,6 +24331,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
     ]
   ],
   "horticolas": [
@@ -24387,6 +24495,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-9",
+      "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-68",
+      "Artículo 68. Denominaciones."
     ]
   ],
   "homenaje": [
@@ -24503,6 +24629,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-41",
       "Artículo 41. Homenaje anual a los miembros de las Fuerz"
+    ],
+    [
+      "BOE-A-2006-12309",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "hoteleras": [
@@ -26803,6 +26935,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "honorifica": [
@@ -27397,6 +27535,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-13",
       "Artículo 13. Estructura básica."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Mesa general: composición y funciones."
     ]
   ],
   "honorario": [
@@ -27659,6 +27803,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-37",
       "Artículo 37. Creación de la Comisión."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title6",
+      "art-20",
+      "Artículo 20. Objeto, composición y funciones."
     ]
   ],
   "hoc": [
@@ -28547,6 +28697,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-95",
       "Artículo 95. Valoración de la prescripción."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
     ]
   ],
   "hospederia": [
@@ -29265,6 +29433,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "homologa": [
@@ -29845,6 +30019,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-10",
+      "Artículo 10. Exigencias básicas de seguridad estructura"
     ]
   ],
   "homopolar": [
@@ -30115,6 +30295,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-40",
       "Artículo 40. Ejercicio de los cargos."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-12",
+      "Artículo 12. Medios personales y materiales."
     ]
   ],
   "horquillas": [
@@ -31515,6 +31701,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones de material de multiplicación."
     ]
   ],
   "homenajear": [
@@ -31693,6 +31891,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-5",
+      "Artículo 5. Categorías."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-16",
+      "Artículo 16. Productores."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de autorización y registro de un"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-20",
+      "Artículo 20. Relación nacional de productores y laborat"
     ]
   ],
   "homologandolo": [
@@ -32173,6 +32407,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-40",
       "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la asistencia religiosa."
     ]
   ],
   "hortaliza": [

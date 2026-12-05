@@ -33,6 +33,18 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title1",
       "art-4",
       "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión de aceites usados mediante regenera"
     ]
   ],
   "ppg": [

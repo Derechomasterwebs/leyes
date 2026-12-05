@@ -6463,6 +6463,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title6",
+      "art-20",
+      "Artículo 20. Objeto, composición y funciones."
     ]
   ],
   "etiquetas": [
@@ -7209,6 +7221,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-4",
+      "Artículo 4. Otras definiciones."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-15",
+      "Artículo 15. Declaraciones y estadísticas."
     ]
   ],
   "etico": [
@@ -10443,6 +10473,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "etologicas": [

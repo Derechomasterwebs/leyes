@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2005-18934 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2005-18934"] = {
+  "idBoe": "BOE-A-2005-18934",
+  "titulo": "Ley 21/2005, de 17 de noviembre, de restitución a la Generalidad de Cataluña de los documentos incautados con motivo de la Guerra Civil custodiados en el Archivo General de la Guerra Civil Española y de creación del Centro Documental de la Memoria Histórica.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20051117",
+  "fechaPublicacion": "20051118",
+  "fechaVigencia": "20051119",
+  "fechaActualizacionBoe": "20251218T210608Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2005/11/17/21",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-18934/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito subjetivo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-18934/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Disposiciones comunes.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-18934/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Restitución a la Generalidad de Cataluña.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-18934/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Requisitos y procedimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-18934/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Exenciones tributarias.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-18934/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

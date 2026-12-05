@@ -6767,6 +6767,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
     ]
   ],
   "elaboracion": [
@@ -19615,6 +19621,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-11",
+      "Artículo 11. Subcomisiones y grupos de trabajo."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "elaborada": [
@@ -25749,6 +25767,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "elegir": [
@@ -27133,6 +27157,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title1",
+      "art-4",
+      "Artículo 4. Reglas aplicables a los cálculos necesarios"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de adecuación de capital adicion"
     ]
   ],
   "elegiran": [
@@ -27597,6 +27639,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. El Consejo Científico."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "electorales": [
@@ -28897,6 +28945,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes empresariales de prevención de los e"
     ]
   ],
   "electoral": [
@@ -33825,6 +33879,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-22",
       "Artículo 22. Finalización del mandato del Consejo y de "
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-7",
+      "Artículo 7. Organización."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-9",
+      "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-13",
+      "Artículo 13. Secretaría General del Pleno."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen especial de Barcelona."
     ]
   ],
   "electronicamente": [
@@ -35221,6 +35299,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "elabora": [
@@ -38939,6 +39023,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-90",
       "Artículo 90. Fijación de precios."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title5",
+      "art-19",
+      "Artículo 19. Evaluación del sistema de prevención."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-17",
+      "Artículo 17. Aplicación de remanentes de tesorería en e"
     ]
   ],
   "eleven": [
@@ -40295,6 +40391,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisiones técnicas y grupos de trabajo."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-11",
+      "Artículo 11. Subcomisiones y grupos de trabajo."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-22",
+      "Artículo 22. Relación de aprobados."
     ]
   ],
   "elevado": [
@@ -42007,6 +42115,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencias y obligaciones de sus miembro"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
     ]
   ],
   "elaborarlo": [
@@ -45013,6 +45127,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-69",
       "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "elevados": [
@@ -46223,6 +46343,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-53",
       "Artículo 53. Calificación de las pruebas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-8",
+      "Artículo 8. Características de las pruebas selectivas."
     ]
   ],
   "electrificacion": [
@@ -48799,6 +48925,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
     ]
   ],
   "elegibilidad": [
@@ -49529,6 +49661,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Cláusula anti-elusión."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a las operaciones in"
     ]
   ],
   "elevadas": [
@@ -49933,6 +50071,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-56",
       "Artículo 56. Comisión Permanente, Comisiones y Ponencia"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "eliminarse": [
@@ -50061,6 +50205,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios técnicos de adecuación de capita"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "elevandose": [
@@ -50863,6 +51025,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Junta Técnica Territorial."
     ]
   ],
   "elevarla": [
@@ -50987,6 +51155,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-10",
       "Artículo 10. La Dirección."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Junta Técnica Territorial."
     ]
   ],
   "electrificado": [
@@ -51445,6 +51619,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de adecuación de capital adicion"
     ]
   ],
   "elor": [
@@ -52447,6 +52627,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-68",
+      "Artículo 68. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-70",
+      "Artículo 70. Tasa de seguridad."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "electromagneticas": [
@@ -52581,6 +52791,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "elaboradores": [
@@ -54649,6 +54871,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-63",
       "Artículo 63. Diferencias de cambio derivadas de partida"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Vigilancia de la salud."
     ]
   ],
   "elevadora": [
@@ -54879,6 +55107,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
     ]
   ],
   "eleva": [
@@ -55763,6 +55997,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-32",
+      "Artículo 32. Sistema de selección."
     ]
   ],
   "electrificada": [

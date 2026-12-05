@@ -5303,6 +5303,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-13",
+      "Artículo 13. Excepciones a la obligación de facilitar l"
     ]
   ],
   "necesario": [
@@ -15147,6 +15153,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "negociacion": [
@@ -17583,6 +17595,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-29",
       "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización municipal para la construcció"
     ]
   ],
   "negociar": [
@@ -20339,6 +20357,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-15",
+      "Artículo 15. Redes propias de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y deberes de los miembros de los "
     ]
   ],
   "negociarse": [
@@ -22133,6 +22163,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-27",
       "Artículo 27. Prima."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-66",
+      "Artículo 66. Reordenación de efectivos."
     ]
   ],
   "negociaran": [
@@ -22601,6 +22637,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
     ]
   ],
   "negociadores": [
@@ -23915,6 +23963,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen de funcionamiento de la comisión ne"
+    ],
+    [
+      "BOE-A-2006-3435",
+      "title1",
+      "articulo-uno-casacion-de-ofertas-en-el-mercado-diario-e-intr",
+      "Artículo uno. Casación de ofertas en el mercado diario "
     ]
   ],
   "neta": [
@@ -28859,6 +28913,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-8",
       "Artículo 8. Masas de agua artificiales y muy modificada"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-92",
+      "Artículo 92. Resistencia, excusa o negativa a las actua"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "negare": [
@@ -29053,6 +29125,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-29",
+      "Artículo 29. Juramento o promesa y toma de posesión."
     ]
   ],
   "negocial": [
@@ -29593,6 +29671,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-34",
       "Artículo 34. Cumplimiento de trámites por los inspeccio"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-92",
+      "Artículo 92. Resistencia, excusa o negativa a las actua"
     ]
   ],
   "negociable": [
@@ -29967,6 +30051,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ],
   "new": [
@@ -31697,6 +31787,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-49",
       "Artículo 49. Deuda Pública."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
     ]
   ],
   "necesitase": [
@@ -34445,6 +34541,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Gestores de las redes de distribución."
+    ]
+  ],
+  "nerviosos": [
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

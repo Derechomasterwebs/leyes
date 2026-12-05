@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -7595,6 +7601,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "evaluara": [
@@ -11073,6 +11085,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación con otros organismos y entidad"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-10",
+      "Artículo 10. Exigencias básicas de seguridad estructura"
     ]
   ],
   "evaluado": [
@@ -13777,6 +13795,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-22",
       "Artículo 22. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-12",
+      "Artículo 12. De los programas de deshabituación tabáqui"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-4",
+      "Artículo 4. Otras definiciones."
     ]
   ],
   "evaluaran": [
@@ -14337,6 +14367,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-15",
       "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-19",
+      "Artículo 19. Auditorías de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-37",
+      "Artículo 37. Fases del proceso selectivo."
     ]
   ],
   "evaluaciones": [
@@ -16865,6 +16913,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-29",
       "Artículo 29. Designación de los oficiales y suboficiale"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
     ]
   ],
   "evacuar": [
@@ -18061,6 +18115,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-16",
       "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "evacuara": [
@@ -18605,6 +18665,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
     ]
   ],
   "evaporada": [
@@ -20303,6 +20381,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "evitarse": [
@@ -20845,6 +20941,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y determinación de la Administración"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-3",
+      "Artículo 3. Propuesta y autorización de asistentes reli"
     ]
   ],
   "evaluador": [
@@ -22625,6 +22733,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de la acción preventiva."
     ]
   ],
   "evacuen": [
@@ -24457,6 +24571,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-46",
       "Artículo 46. Cumplimiento."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-5",
+      "Artículo 5. Integración de la prevención de riesgos lab"
     ]
   ],
   "evitaran": [
@@ -24753,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones en relación con el almacenamie"
     ]
   ],
   "eventualidad": [
@@ -25809,6 +25935,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-10",
       "Artículo 10. Medidas de gestión."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
     ]
   ],
   "evacuo": [
@@ -25995,6 +26127,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-42",
       "Artículo 42. Mantenimiento de las condiciones."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de las Unidades de Apoyo a la Act"
     ]
   ],
   "evolucionen": [
@@ -26459,6 +26597,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitud de asistencia religiosa."
     ]
   ],
   "evangelicos": [
@@ -27067,6 +27211,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "eva": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

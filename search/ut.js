@@ -15571,6 +15571,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ],
   "utilizo": [
@@ -17573,6 +17579,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "uti": [
@@ -17631,6 +17643,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Premoriencia del marido."
     ]
   ],
   "utm": [

@@ -2155,6 +2155,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "gibraltar": [
@@ -2843,6 +2849,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-39",
       "Artículo 39. Equipos de seguridad de la navegación."
+    ]
+  ],
+  "giren": [
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-76",
+      "Artículo 76. Tesorería Municipal."
     ]
   ]
 };

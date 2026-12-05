@@ -15017,6 +15017,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "hacerlo": [
@@ -23721,6 +23727,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-14",
       "Artículo 14. Habilitación del Libro de Subcontratación."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "habilitadas": [
@@ -27891,6 +27903,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-94",
       "Artículo 94. Ejecución."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-10",
+      "Artículo 10. Locales."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title3",
+      "art-8",
+      "Artículo 8. Organismos de inspección."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "hardware": [
@@ -29403,6 +29433,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Denegación de colegiación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-78",
+      "Artículo 78. Iniciación."
     ]
   ],
   "habilidades": [
@@ -40871,6 +40907,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-8",
+      "Artículo 8. Habilitación de zonas para fumar."
     ]
   ],
   "habilitarse": [
@@ -41011,6 +41053,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Registros de los datos."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "habitaciones": [
@@ -41127,6 +41175,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-57",
       "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-8",
+      "Artículo 8. Habilitación de zonas para fumar."
     ]
   ],
   "haciendas": [
@@ -44009,6 +44069,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-9",
+      "Artículo 9. Generalidades."
     ]
   ],
   "habilitara": [
@@ -45713,6 +45785,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-73",
+      "Artículo 73. Procedimiento de extinción."
     ]
   ],
   "habersela": [
@@ -46727,6 +46805,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-99",
       "Artículo 99. Dividendo preferente."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-52",
+      "Artículo 52. Actuaciones de obtención de información."
     ]
   ],
   "habrian": [
@@ -48471,6 +48555,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-67",
       "Artículo 67. Otros equipos."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "harinas": [
@@ -48859,6 +48949,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "habiendolos": [
@@ -49193,6 +49295,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-16",
+      "Artículo 16. Comunicación de variaciones de los percept"
     ]
   ],
   "habria": [
@@ -50343,6 +50451,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Zonas de promoción económica."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -52365,6 +52479,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-51",
+      "Artículo 51. Impuesto sobre el Incremento del Valor de "
     ]
   ],
   "habilitarlos": [
@@ -55371,6 +55491,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-165",
       "Artículo 165. Inexistencia de indicios de responsabilid"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-11",
+      "Artículo 11. Forma o formato de la información."
     ]
   ],
   "habito": [
@@ -55469,6 +55595,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción de la industria editorial y del c"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "hacerle": [
@@ -56283,6 +56421,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "habilitarla": [
@@ -57325,6 +57475,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "hayase": [
@@ -58529,6 +58685,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-5",
       "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
     ]
   ],
   "habiendoseles": [
@@ -58671,6 +58833,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
     [
       "BOE-A-2013-10949",
       "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
       "art-2",
       "Artículo 2. Definiciones."
     ]

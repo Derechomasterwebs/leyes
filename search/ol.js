@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones en relación con el almacenamie"
     ]
   ],
   "oliva": [
@@ -1471,6 +1477,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title7",
       "art-103",
       "Artículo 103. Compatibilidad de los regímenes de ayuda "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-9",
+      "Artículo 9. Pequeños agricultores."
     ]
   ],
   "olografa": [

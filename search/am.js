@@ -7563,6 +7563,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Ordenación de las actuaciones de inspecció"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-13",
+      "Artículo 13. Excepciones a la obligación de facilitar l"
     ]
   ],
   "ampliara": [
@@ -8219,6 +8225,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
     ]
   ],
   "ambientales": [
@@ -10871,6 +10883,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Materiales, equipos y aparatos de gas."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
     ]
   ],
   "ampliar": [
@@ -12117,6 +12135,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "ampliando": [
@@ -12888,6 +12912,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2007-22295",
+      "title1",
+      "art-12",
+      "Artículo 12. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2005-21525",
       "title1",
       "art-12",
       "Artículo 12. De las ampliaciones e incorporaciones de c"
@@ -14321,6 +14351,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "amejoramiento": [
@@ -15867,6 +15903,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y duración de los proyectos de e"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-75",
+      "Artículo 75. Plazo de tramitación de las solicitudes de"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58",
+      "Artículo 58. Informe técnico sobre el resultado de los "
     ]
   ],
   "amortizacion": [
@@ -18851,6 +18899,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficientes de corrección monetaria."
     ]
   ],
   "ampliada": [
@@ -21109,6 +21181,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16",
       "Artículo 16. Situación legal de desempleo por finalizac"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-54",
+      "Artículo 54. Participación del Municipio de Barcelona e"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-102",
+      "Artículo 102. Financiación de instituciones del Municip"
     ]
   ],
   "amplie": [
@@ -21303,6 +21399,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-20",
       "Artículo 20. Memorias y cuentas anuales de los Fondos."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación del público en la elaboració"
     ]
   ],
   "amortizada": [
@@ -21627,6 +21729,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
     ]
   ],
   "amueblamiento": [
@@ -22363,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-17",
       "Artículo 17. Verificación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-74",
+      "Artículo 74. Empleo de medios electrónicos, informático"
     ]
   ],
   "amparara": [
@@ -25891,6 +26005,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-17",
       "Artículo 17. Normas especiales para las sociedades de c"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-11",
+      "Artículo 11. Instalación subterránea de las redes de se"
     ]
   ],
   "amparadas": [
@@ -28851,6 +28971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-13",
+      "Artículo 13. Excepciones a la obligación de facilitar l"
     ]
   ],
   "america": [
@@ -31245,6 +31371,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción de la industria editorial y del c"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-15",
+      "Artículo 15. Campañas de información y sensibilización."
     ]
   ],
   "amplificacion": [
@@ -33267,6 +33399,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "americanos": [
@@ -33299,6 +33437,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "ambiciosa": [

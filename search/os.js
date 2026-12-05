@@ -4185,6 +4185,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Cumplimiento de los compromisos asumidos po"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen general."
     ]
   ],
   "ostentada": [
@@ -5925,6 +5931,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-102",
       "Artículo 102. Sanciones."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ostentando": [
@@ -7711,6 +7723,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-17",
       "Artículo 17. Clasificación de las instalaciones de rayo"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "oseo": [
@@ -7827,6 +7845,22 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ]
+  ],
+  "ostreatus": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "ostra": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

@@ -23329,6 +23329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
     ]
   ],
   "virtual": [
@@ -24461,6 +24467,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Inscripción previa."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
     ]
   ],
   "virtuales": [
@@ -32819,6 +32831,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejercicio profesional ilegal o clandestino"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-16",
+      "Artículo 16. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-17",
+      "Artículo 17. Efectos económicos, nacimiento, modificaci"
     ]
   ],
   "vigesimoquinta": [
@@ -33693,6 +33729,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "violacion": [
@@ -41035,6 +41101,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de menores y otras medidas de a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "videoconferencia": [
@@ -42541,6 +42619,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-21",
       "Artículo 21. Permisos válidos para conducir en España."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "visiblemente": [
@@ -43151,6 +43235,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-47",
+      "Artículo 47. Examen de forma."
     ]
   ],
   "vial": [
@@ -44199,6 +44295,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación del Archivo General e Histórico de"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title2",
+      "art-3",
+      "Artículo 3. Relaciones entre las instituciones estatale"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de capitalidad de la Villa de Madri"
     ]
   ],
   "vicepresidentes": [
@@ -45313,6 +45427,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Normas de aplicación del sistema de puntos "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-15",
+      "Artículo 15. Resoluciones de los tribunales. Revisión e"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatorias."
     ]
   ],
   "viviendas": [
@@ -59769,6 +59895,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
     ]
   ],
   "vistos": [
@@ -60093,6 +60225,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "videomagneticos": [
@@ -60569,6 +60707,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "vicies": [
@@ -63247,6 +63391,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación y pago de la ayuda."
     ]
   ],
   "vizcaya": [
@@ -65213,6 +65363,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripciones catastrales provisionales."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "viese": [
@@ -65433,6 +65595,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
     ]
   ],
   "vive": [
@@ -66189,6 +66357,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "visibilidad": [
@@ -68831,6 +69005,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "victimizacion": [
@@ -71417,6 +71597,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "viuda": [
@@ -72343,6 +72529,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-14",
+      "Artículo 14. Exigencias básicas de protección frente al"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-6",
+      "Artículo 6. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia de la salud."
     ]
   ],
   "vientos": [
@@ -73553,6 +73793,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-16",
+      "Artículo 16. Productores."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud de autorización y registro de un"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-20",
+      "Artículo 20. Relación nacional de productores y laborat"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-16",
+      "Artículo 16. Presunciones legales."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-20",
+      "Artículo 20. Información oficial."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title5",
+      "art-25",
+      "Artículo 25. Incoación de procedimientos."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-71",
+      "Artículo 71. Verificación de la variedad."
     ]
   ],
   "vid": [
@@ -73749,6 +74043,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-63",
+      "Artículo 63. Acceso a la información de expedientes en "
     ]
   ],
   "vigesimotercera": [
@@ -74517,6 +74817,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-32",
       "Artículo 32. Elaboración de mapas de ruido."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-4",
+      "Artículo 4. Información al público."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-8",
+      "Artículo 8. Identificación y elaboración de mapas estra"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-9",
+      "Artículo 9. Delimitación del ámbito territorial de los "
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes de acción."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración en la elaboración de mapas es"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-14",
+      "Artículo 14. Información a la Comisión Europea."
     ]
   ],
   "vigesimocuarta": [
@@ -77009,6 +77351,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "visitante": [
@@ -77945,6 +78293,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "viticultoras": [
@@ -78907,6 +79261,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "viejo": [
@@ -79667,6 +80027,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienestar e higiene."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
     ]
   ],
   "vieren": [
@@ -80433,6 +80799,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-12",
+      "Artículo 12. Diagnóstico preimplantacional."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-13",
+      "Artículo 13. Técnicas terapéuticas en el preembrión."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "viscosidad": [
@@ -80483,6 +80897,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "victoria": [
@@ -80743,6 +81163,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Valores límite de vibración aplicables a l"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-6",
+      "Artículo 6. Información y formación de los trabajadores"
     ]
   ],
   "virolas": [
@@ -81003,6 +81447,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title31",
       "art-27-4",
       "Artículo 27. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-14",
+      "Artículo 14. Inspecciones oficiales."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
     ]
   ],
   "vinalopo": [
@@ -84623,6 +85079,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "vitrosidad": [
@@ -84811,6 +85273,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "violan": [
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
+    ]
+  ],
+  "viciadas": [
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ]
 };

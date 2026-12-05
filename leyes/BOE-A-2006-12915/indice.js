@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2006-12915 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2006-12915"] = {
+  "idBoe": "BOE-A-2006-12915",
+  "titulo": "Ley 25/2006, de 17 de julio, por la que se modifica el régimen fiscal de las reorganizaciones empresariales y del sistema portuario y se aprueban medidas tributarias para la financiación sanitaria y para el sector del transporte por carretera.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20060717",
+  "fechaPublicacion": "20060718",
+  "fechaVigencia": "20060719",
+  "fechaActualizacionBoe": "20251218T213533Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2006/07/17/25",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 4,
+  "articulos": [
+    {
+      "id": "art-32",
+      "titulo": "Artículo primero. Modificación del apartado 2 del artículo 32 del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-12915/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Modificación del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-39",
+      "titulo": "Artículo segundo. Modificación del apartado 2 del artículo 39 del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-12915/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Modificación del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "titulo": "Artículo tercero. Modificación del Capítulo VIII del Título VII del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-12915/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Modificación del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "titulo": "Artículo cuarto. Modificación de la Ley 21/2001, de 27 de diciembre, por la que se regulan las medidas fiscales y administrativas del nuevo sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2006-12915/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Modificación de la Ley 21/2001, de 27 de diciembre, por la que se regulan las medidas fiscales y administrativas del nuevo sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto-bonificacion-en-el-impuesto-sobre-las-primas",
+      "titulo": "Artículo quinto. Bonificación en el Impuesto sobre las Primas de Seguros de las operaciones de seguro de transporte público urbano y por carretera.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2006-12915/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-bonificacion-en-el-impuesto-sobre-actividades",
+      "titulo": "Artículo sexto. Bonificación en el Impuesto sobre Actividades Económicas para el transporte por carretera para los años 2006 y 2007.",
+      "bloque": "title4",
+      "archivo": "leyes/BOE-A-2006-12915/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -2327,6 +2327,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación del concepto de hijo o menor a"
     ]
   ],
   "lugares": [
@@ -5091,6 +5103,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-58",
       "Artículo 58. Zona de navegación 3."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-48",
+      "Artículo 48. Beneficios fiscales por razón de mecenazgo"
     ]
   ],
   "luchar": [
@@ -5765,6 +5783,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lubrificantes": [
@@ -6611,6 +6635,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión de aceites usados mediante regenera"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "lucrativas": [
@@ -7989,6 +8025,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "lumbreras": [
@@ -8789,6 +8837,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "luacion": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "lumbalgias": [
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

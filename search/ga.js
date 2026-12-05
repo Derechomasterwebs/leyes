@@ -6989,6 +6989,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Promoción de la lectura."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "garantizara": [
@@ -11259,6 +11265,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y garantías de la investigación "
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "garantizando": [
@@ -20527,6 +20539,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "ganaderia": [
@@ -26341,6 +26359,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "gasoleos": [
@@ -26757,6 +26793,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "garajes": [
@@ -27005,6 +27053,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-59",
       "Artículo 59. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "galvanicos": [
@@ -28141,6 +28201,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-42",
       "Artículo 42. Préstamos convenidos a los adquirentes."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "gaseosas": [
@@ -28981,6 +29053,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-107",
+      "Artículo 107. Fondos de Compensación Interterritorial."
     ]
   ],
   "gallego": [
@@ -29783,6 +29861,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
     ]
   ],
   "gama": [
@@ -30055,6 +30139,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de derechos exclusivos."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
     ]
   ],
   "gananciales": [
@@ -31193,6 +31283,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
     ]
   ],
   "gasoleo": [
@@ -31801,6 +31897,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-35",
       "Artículo 35. Tarifas, y primas para instalaciones de la"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
     ]
   ],
   "gaseoso": [
@@ -31899,6 +32001,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-73",
       "Artículo 73. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "ganada": [
@@ -33113,6 +33221,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias en materia de seguridad públi"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-30",
+      "Artículo 30. Competencias del Ayuntamiento de Barcelona"
     ]
   ],
   "gasificacion": [
@@ -33279,6 +33399,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -33745,6 +33871,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-35",
       "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-14",
+      "Artículo 14. Utilización de gametos con fines de invest"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-17",
+      "Artículo 17. Calificación y autorización de los centros"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title7",
+      "art-21",
+      "Artículo 21. Registro nacional de donantes."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "garantizandoles": [
@@ -35775,6 +35949,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-28",
+      "Artículo 28. Asignación inicial de puestos de trabajo."
     ]
   ],
   "gasogenos": [

@@ -6977,6 +6977,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-21",
+      "Artículo 21. Determinación del beneficiario."
     ]
   ],
   "abandono": [
@@ -18335,6 +18341,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-25",
       "Artículo 25. Pérdida."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "abandonar": [
@@ -19129,6 +19141,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitudes de ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-63",
+      "Artículo 63. Traslado por causa de violencia sobre la m"
     ]
   ],
   "abuso": [
@@ -22671,6 +22689,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-94",
       "Artículo 94. Ejecución."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title6",
+      "art-20",
+      "Artículo 20. Objeto, composición y funciones."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-10",
+      "Artículo 10. Procesos electorales y de referéndum."
     ]
   ],
   "abonada": [
@@ -23459,6 +23489,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-114",
       "Artículo 114. Supuestos de devolución de tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "abogacia": [
@@ -24997,6 +25033,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "abiertas": [
@@ -27259,6 +27301,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-44",
       "Artículo 44. Facultades de la Dirección General de Fond"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-30",
+      "Artículo 30. Hechos, actos o negocios objeto de comunic"
     ]
   ],
   "abonado": [
@@ -33203,6 +33251,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-54",
       "Artículo 54. Directrices para la protección de acuífero"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-14",
+      "Artículo 14. Transferencias a la Cuenta de Fondos Provi"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-14",
+      "Artículo 14. Cómputo de los ingresos."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-25",
+      "Artículo 25. Determinación del beneficiario."
     ]
   ],
   "abstractos": [
@@ -33605,6 +33683,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-20",
       "Artículo 20. De las votaciones y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-11",
+      "Artículo 11. Exigencias básicas de seguridad en caso de"
     ]
   ],
   "abreviado": [
@@ -34075,6 +34159,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-56",
       "Artículo 56. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-15",
+      "Artículo 15. Planteamiento del conflicto derivado de la"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title7",
+      "art-21",
+      "Artículo 21. Procedimiento abreviado."
     ]
   ],
   "abusivo": [
@@ -35549,6 +35645,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-24",
+      "Artículo 24. Normas generales."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "absolutoria": [
@@ -36965,6 +37073,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-72",
       "Artículo 72. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones del edificio."
     ]
   ],
   "abstracta": [
@@ -37435,6 +37549,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-14",
       "Artículo 14. Justificación y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title4",
+      "art-13",
+      "Artículo 13. Justificación y pago de las ayudas."
     ]
   ],
   "abarque": [
@@ -42405,6 +42525,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "abandonaron": [
@@ -44413,6 +44545,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho de reexpedición y rehúse de los en"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-4",
+      "Artículo 4. Otras definiciones."
     ]
   ],
   "abandonarse": [
@@ -44825,6 +44963,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "abocadas": [
@@ -45519,6 +45663,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-28",
+      "Artículo 28. Gastos por inmovilización del vehículo."
     ]
   ],
   "abolida": [

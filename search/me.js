@@ -2893,6 +2893,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-6",
+      "Artículo 6. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia de la salud."
     ]
   ],
   "media": [
@@ -7663,6 +7699,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Preceptos del Convenio SOLAS aplicables."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "medidas": [
@@ -35591,6 +35633,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-22",
+      "Artículo 22. Tramitación de las licencias obligatorias "
     ]
   ],
   "mejorara": [
@@ -36315,6 +36363,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-5",
+      "Artículo 5. Índices de ruido y su aplicación."
     ]
   ],
   "metodos": [
@@ -40917,6 +40983,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title2",
+      "art-12",
+      "Artículo 12. Plan anual de publicidad y comunicación in"
     ]
   ],
   "meces": [
@@ -41365,6 +41443,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
     ]
   ],
   "metodologicas": [
@@ -44399,6 +44483,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Asignaciones familiares por hijo a cargo."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-20",
+      "Artículo 20. Información oficial."
     ]
   ],
   "mensuales": [
@@ -50135,6 +50225,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-13",
+      "Artículo 13. Técnicas terapéuticas en el preembrión."
     ]
   ],
   "medie": [
@@ -51735,6 +51831,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-14",
       "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-82",
+      "Artículo 82. Denegación del derecho de acceso a la info"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
     ]
   ],
   "meteorologicos": [
@@ -52825,6 +52933,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución, cometidos y funcionamiento de"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Mesa general: composición y funciones."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "mediara": [
@@ -53601,6 +53739,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-187",
       "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-7",
+      "Artículo 7. Recepción material y ocupación de dinero."
     ]
   ],
   "medicion": [
@@ -54547,6 +54697,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
     ]
   ],
   "merindades": [
@@ -57867,6 +58023,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Oferta de canales."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios finales."
     ]
   ],
   "metropolitanas": [
@@ -59723,6 +59885,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-30",
       "Artículo 30. Instrumentos de medida."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
     ]
   ],
   "meteorologica": [
@@ -61123,6 +61297,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-39",
       "Artículo 39. Ámbito de aplicación del capítulo."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "metodologias": [
@@ -64565,6 +64745,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de riesgos y control interno."
     ]
   ],
   "menoscabar": [
@@ -68515,6 +68707,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Suministro de información de las instalacio"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-9",
+      "Artículo 9. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-6",
+      "Artículo 6. Información y formación de los trabajadores"
     ]
   ],
   "metro": [
@@ -69999,6 +70215,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-13",
+      "Artículo 13. Excepciones a la obligación de facilitar l"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mensurables": [
@@ -70773,6 +71001,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-6",
+      "Artículo 6. Fomento de soportes respetuosos con el medi"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "mencionaran": [
@@ -72893,6 +73139,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-24",
+      "Artículo 24. Medios de prueba."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-6",
+      "Artículo 6. Métodos de evaluación de los índices de rui"
     ]
   ],
   "medicamentos": [
@@ -74593,6 +74851,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "mecenazgo": [
@@ -75159,6 +75423,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Medalla de Oro de la Real Academia de la H"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-48",
+      "Artículo 48. Beneficios fiscales por razón de mecenazgo"
     ]
   ],
   "mediado": [
@@ -75587,6 +75857,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas supletorias sobre vigencia, prórrog"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-87",
+      "Artículo 87. Presentación de declaraciones fuera de pla"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "mentales": [
@@ -77543,6 +77825,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de las campañas institucionales "
     ]
   ],
   "mencione": [
@@ -78461,6 +78749,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "merecer": [
@@ -79511,6 +79805,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "mediadora": [
@@ -80237,6 +80555,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios finales."
     ]
   ],
   "merman": [
@@ -80473,6 +80797,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-113",
       "Artículo 113. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-54",
+      "Artículo 54. Participación del Municipio de Barcelona e"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-102",
+      "Artículo 102. Financiación de instituciones del Municip"
     ]
   ],
   "menosprecien": [
@@ -80657,6 +80999,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Incumplimientos."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "medioambiente": [
@@ -82613,6 +82961,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte en ferrocarril metropolitano."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "metas": [
@@ -85115,6 +85469,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "medicamento": [
@@ -88187,6 +88547,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "megavatio": [
@@ -89759,6 +90125,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title18",
       "art-88",
       "Artículo 88. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-3",
+      "Artículo 3. Fabricación y puesta en el mercado de aceit"
     ]
   ],
   "mezclen": [
@@ -91599,6 +91971,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-16",
       "Articulo 16. Prohibiciones, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos del Consejo."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-6",
+      "Artículo 6. La Comisión de laboratorios asociados."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-8",
+      "Artículo 8. La Secretaría Técnica."
     ]
   ],
   "metrologica": [
@@ -91817,6 +92231,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Nivel mínimo de recuperación de vapores de "
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-8",
+      "Artículo 8. La Secretaría Técnica."
     ]
   ],
   "metabolicas": [
@@ -92601,6 +93033,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-100",
       "Artículo 100. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-83",
+      "Artículo 83. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-88",
+      "Artículo 88. Determinación de las entregas a cuenta."
     ]
   ],
   "mediateca": [
@@ -94531,6 +94993,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "mecanizado": [
@@ -96531,6 +97011,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-25",
+      "Artículo 25. Lotes."
     ]
   ],
   "mequinenza": [
@@ -97985,6 +98471,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
       "Artículo decimoséptimo. Beneficios fiscales aplicables "
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la importación y exportació"
     ]
   ],
   "membresia": [
@@ -98325,6 +98817,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de riesgos y control interno."
     ]
   ],
   "mediadas": [
@@ -98825,6 +99323,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Donación y obtención de células y tejidos e"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ],
   "mecha": [
@@ -99419,6 +99929,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ]
+  ],
+  "medi": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "mecionados": [
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades y talleres que pueden ser autori"
     ]
   ]
 };

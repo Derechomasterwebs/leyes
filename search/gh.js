@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["gh"] = {
       "title5",
       "art-66",
       "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ]
 };

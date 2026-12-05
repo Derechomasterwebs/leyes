@@ -6035,6 +6035,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "naviera": [
@@ -6289,6 +6295,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-12",
+      "Artículo 12. Bonificaciones por la utilización de línea"
     ]
   ],
   "navales": [
@@ -14061,6 +14073,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-24",
       "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "nacera": [
@@ -15259,6 +15277,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-7",
+      "Artículo 7. Filiación de los hijos nacidos mediante téc"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación legal de la filiación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Premoriencia del marido."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-20",
+      "Artículo 20. Hijos que dan derecho a la prestación."
     ]
   ],
   "nacion": [
@@ -20361,6 +20409,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-21",
       "Artículo 21. Aprobación de los planes económico-financi"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "nave": [
@@ -21043,6 +21097,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-17",
       "Artículo 17. Nacimiento, duración y extinción."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-7",
+      "Artículo 7. Filiación de los hijos nacidos mediante téc"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestación por sustitución."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title7",
+      "art-21",
+      "Artículo 21. Registro nacional de donantes."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-24",
+      "Artículo 24. Hijos que dan derecho a la prestación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-25",
+      "Artículo 25. Determinación del beneficiario."
     ]
   ],
   "nacionalizado": [
@@ -21515,6 +21611,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-7",
+      "Artículo 7. Responsabilidades familiares."
     ]
   ],
   "nacionalizacion": [
@@ -24747,6 +24849,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-14",
       "Artículo 14. Intercambio de información y sistema de in"
+    ]
+  ],
+  "narcotrafico": [
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-13",
+      "Artículo 13. Transferencias al Tesoro Público."
+    ]
+  ],
+  "nas": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ]
 };

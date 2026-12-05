@@ -60,5 +60,19 @@ window.BOE_SEARCH_SHARDS["lp"] = {
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
     ]
+  ],
+  "lpico": [
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ]
   ]
 };

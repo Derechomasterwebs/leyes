@@ -18879,6 +18879,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglas aplicables a denominaciones comunes"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "situarse": [
@@ -27555,6 +27585,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "sincronicas": [
@@ -29797,6 +29833,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-20",
+      "Artículo 20. Listas de admitidos y excluidos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-44",
+      "Artículo 44. Convocatoria de concursos para puestos gen"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
     ]
   ],
   "significativa": [
@@ -33251,6 +33317,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-44",
       "Artículo 44. Información, pruebas y comparecencias."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Delegados de prevención."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y deberes de los miembros de los "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-34",
+      "Artículo 34. Convocatoria y orden del día de las reunio"
     ]
   ],
   "simultanearse": [
@@ -33849,6 +33933,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Promoción de la lectura."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-4",
+      "Artículo 4. Las Cortes Generales."
     ]
   ],
   "siniestros": [
@@ -35641,6 +35731,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
     ]
   ],
   "siniestralidad": [
@@ -36045,6 +36141,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-12",
       "Artículo 12. Formación de recursos humanos de las empre"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos Reconocidos y Registro General d"
     ]
   ],
   "significativas": [
@@ -38507,6 +38609,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación del espacio aéreo."
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación y pago de la ayuda."
     ]
   ],
   "siendole": [
@@ -45041,6 +45149,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "simple": [
@@ -46509,6 +46623,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "simbolico": [
@@ -46677,6 +46797,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayuda a la diversificación."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "sindic": [
@@ -46785,6 +46911,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-77",
+      "Artículo 77. Fiscalización del Tribunal de Cuentas y de"
     ]
   ],
   "sindicos": [
@@ -47837,6 +47969,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-64",
+      "Artículo 64. Régimen jurídico de los convenios."
     ]
   ],
   "significativos": [
@@ -53751,6 +53889,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-9",
+      "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-9",
+      "Artículo 9. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "simples": [
@@ -54395,6 +54551,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-63",
       "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
     ]
   ],
   "sirvieron": [
@@ -56535,6 +56697,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-6",
+      "Artículo 6. Usuarios de las técnicas."
     ]
   ],
   "siembra": [
@@ -57553,6 +57721,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a las operaciones in"
     ]
   ],
   "simbologia": [
@@ -58301,6 +58481,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "signifique": [
@@ -58785,6 +58971,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Catálogo de medios y recursos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-40",
+      "Artículo 40. Formas de provisión."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-50",
+      "Artículo 50. Comisiones de Valoración."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-51",
+      "Artículo 51. Resolución."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-65",
+      "Artículo 65. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-74",
+      "Artículo 74. Sustituciones."
     ]
   ],
   "singularizada": [
@@ -59089,6 +59311,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Mantenimiento del derecho de residencia"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglas aplicables a denominaciones comunes"
     ]
   ],
   "situen": [
@@ -59319,6 +59547,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-229",
       "Artículo 229. Deber de evitar situaciones de conflicto "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "simplificada": [
@@ -60757,6 +60991,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Responsabilidad patrimonial de la sociedad"
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción protectora."
     ]
   ],
   "significa": [
@@ -61223,6 +61463,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-7",
+      "Artículo 7. Sanidad."
     ]
   ],
   "sistemica": [
@@ -62247,6 +62493,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-58",
       "Artículo 58. Medidas para evitar un aumento de la conta"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-54",
+      "Artículo 54. Ensayos de identificación."
     ]
   ],
   "siembras": [
@@ -62345,6 +62609,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-54",
+      "Artículo 54. Ensayos de identificación."
     ]
   ],
   "sitges": [
@@ -63957,6 +64227,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sito": [
@@ -64293,6 +64569,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-46",
+      "Artículo 46. Derecho de prioridad."
     ]
   ],
   "sinteticos": [
@@ -68477,6 +68765,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-45",
       "Artículo 45. Asunción por el Estado de Deuda del Instit"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "singularizan": [
@@ -68985,6 +69279,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación del Comité Estatal de Coordinación"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-7",
+      "Artículo 7. El responsable de seguridad."
     ]
   ],
   "sidere": [
@@ -69143,6 +69443,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "sintomatologia": [
@@ -70117,6 +70423,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "situandolas": [
@@ -71025,6 +71337,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-54",
+      "Artículo 54. Renuncia a puestos de trabajo obtenidos po"
     ]
   ],
   "simbolicas": [
@@ -73011,6 +73329,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ]
+  ],
+  "siva": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ]
 };

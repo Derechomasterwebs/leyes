@@ -1801,6 +1801,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-22-bis",
       "Artículo 22 bis. Presencia de los recursos preventivos."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
     ]
   ],
   "ahijado": [

@@ -3553,6 +3553,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de asignación de la referencia cata"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones por la utilización de trans"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-12",
+      "Artículo 12. Bonificaciones por la utilización de línea"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "identificara": [
@@ -10643,6 +10667,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-74",
       "Artículo 74. Medicamentos destinados al tratamiento de "
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "idioma": [
@@ -13897,6 +13933,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-13",
       "Artículo 13. Expedición de certificado por el Registro."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistemas integrados de gestión de aceites "
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "ideas": [
@@ -14133,6 +14187,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "identificarse": [
@@ -14987,6 +15047,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-13",
+      "Artículo 13. Excepciones a la obligación de facilitar l"
     ]
   ],
   "idoneos": [
@@ -15619,6 +15685,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-99",
       "Artículo 99. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-24",
+      "Artículo 24. Medios de prueba."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación del Ayuntamiento de Barcelon"
     ]
   ],
   "identica": [
@@ -17153,6 +17231,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58-bis",
+      "Artículo 58 bis. Composición integra del expediente adm"
     ]
   ],
   "identificativa": [
@@ -17665,6 +17749,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Constancia registral de los protocolos."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-13",
+      "Artículo 13. Contraseña identificativa y registro de en"
     ]
   ],
   "idoneo": [
@@ -20677,6 +20767,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-19",
       "Artículo 19. Marcado."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-4",
+      "Artículo 4. Otras definiciones."
     ]
   ],
   "idiomas": [
@@ -21555,6 +21651,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la designación en los puest"
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios para la designación de funcionari"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-37",
+      "Artículo 37. Fases del proceso selectivo."
     ]
   ],
   "idea": [
@@ -22125,6 +22239,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-9",
       "Artículo 9. Cancelación, rectificación y acceso a los d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-69",
+      "Artículo 69. Suministro de información a la Dirección G"
     ]
   ],
   "identificador": [
@@ -22625,6 +22745,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de asignación de la referencia cata"
     ]
   ],
   "identificables": [
@@ -22993,6 +23119,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido del CTE."
     ]
   ],
   "ida": [
@@ -23361,6 +23493,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-106",
       "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "idoneamente": [
@@ -24735,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ],
   "identificandose": [
@@ -25675,6 +25819,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
     ]
   ],
   "idi": [

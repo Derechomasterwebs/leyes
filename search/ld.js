@@ -16,5 +16,39 @@ window.BOE_SEARCH_SHARDS["ld"] = {
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
     ]
+  ],
+  "lday": [
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
+    ]
+  ],
+  "lden": [
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-5",
+      "Artículo 5. Índices de ruido y su aplicación."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-6",
+      "Artículo 6. Métodos de evaluación de los índices de rui"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-9",
+      "Artículo 9. Delimitación del ámbito territorial de los "
+    ]
   ]
 };

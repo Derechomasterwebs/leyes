@@ -651,6 +651,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-8",
       "Artículo 8. Verificación de la aplicación de los recurs"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-12",
+      "Artículo 12. Reintegros de cantidades: mandamientos de "
     ]
   ],
   "ibiza": [
@@ -1721,6 +1727,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. El Embajador Extraordinario y Plenipotencia"
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno de la Comisión."
     ]
   ],
   "iba": [

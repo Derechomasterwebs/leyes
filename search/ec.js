@@ -8251,6 +8251,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión y minoración de las a"
     ]
   ],
   "ecologicas": [
@@ -8535,6 +8547,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-37",
       "Artículo 37. Objetivos medioambientales menos rigurosos"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ecologicos": [
@@ -12133,6 +12151,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-52",
       "Artículo 52. Medidas para prevenir o reducir las reperc"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ecr": [
@@ -12887,6 +12911,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -12979,6 +13009,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "eciiee": [
@@ -13347,6 +13383,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-98",
       "Artículo 98. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -13439,6 +13499,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -13531,6 +13597,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ecd": [

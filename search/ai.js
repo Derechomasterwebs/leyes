@@ -2923,6 +2923,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-7",
       "Artículo 7. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-4",
+      "Artículo 4. Subvenciones y cuantía de las mismas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "aislada": [
@@ -3819,6 +3831,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "aisladas": [
@@ -5051,6 +5069,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "aires": [

@@ -3911,6 +3911,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-45",
       "Artículo 45. Mesa Electoral y campaña electoral."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del ponente."
     ]
   ],
   "ajena": [
@@ -7507,6 +7513,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-15",
       "Artículo 15. Tolerancia de los resultados."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios de la Hacienda municipal de Bar"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-70",
+      "Artículo 70. Aprobación."
     ]
   ],
   "ajustes": [
@@ -10821,6 +10839,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-Ley 1/1986, d"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección individual."
     ]
   ],
   "ajustandose": [
@@ -14839,6 +14863,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-14",
       "Artículo 14. Inexigibilidad de la obligación de sufraga"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-6",
+      "Artículo 6. Origen."
     ]
   ],
   "ajuar": [

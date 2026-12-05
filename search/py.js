@@ -1179,6 +1179,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3-3",
       "Artículo 3.ter. Conjuntos de datos de alto valor."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "pygmaeus": [

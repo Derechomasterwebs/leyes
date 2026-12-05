@@ -198,5 +198,21 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "lnterministerial": [
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ]
+  ],
+  "lnight": [
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
+    ]
   ]
 };

@@ -2693,6 +2693,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-14",
       "Artículo 14. Difusión de canales de operadores independ"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-47",
+      "Artículo 47. Consejo Tributario."
     ]
   ],
   "oidas": [

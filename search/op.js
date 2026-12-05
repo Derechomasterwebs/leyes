@@ -3225,6 +3225,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación del Ayuntamiento de Barcelon"
     ]
   ],
   "optimizacion": [
@@ -4019,6 +4025,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Comité Nacional de Seguridad "
     ]
   ],
   "operen": [
@@ -15377,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-8",
+      "Artículo 8. Características de las pruebas selectivas."
     ]
   ],
   "oportuna": [
@@ -17707,6 +17725,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-90",
       "Artículo 90. Fijación de precios."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "optara": [
@@ -21143,6 +21173,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-40",
       "Artículo 40. Procedimiento de negociación de los derech"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-19",
+      "Artículo 19. Discapacidades."
     ]
   ],
   "opte": [
@@ -22917,6 +22959,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación del público en la elaboració"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Mesa general: composición y funciones."
     ]
   ],
   "oportunidad": [
@@ -26171,6 +26225,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de las secciones y suplementos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 20/1987, de 7 de oc"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-39",
+      "Artículo 39. Reconocimiento del secreto de obtención."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-59",
+      "Artículo 59. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-60",
+      "Artículo 60. Tramitación de las oposiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-61",
+      "Artículo 61. Información y pruebas."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-62",
+      "Artículo 62. Resolución de las oposiciones."
     ]
   ],
   "operaran": [
@@ -27135,6 +27225,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Métodos de cálculo de la electricidad de co"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-92",
+      "Artículo 92. Resistencia, excusa o negativa a las actua"
     ]
   ],
   "operar": [
@@ -30001,6 +30097,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-42",
       "Artículo 42. Derecho de defensa."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
     ]
   ],
   "opera": [
@@ -32123,6 +32225,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2006-5283",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-5283",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "optico": [
@@ -32953,6 +33067,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-16",
       "Artículo 16. Informe de la Abogacía del Estado."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
     ]
   ],
   "oponga": [
@@ -33687,6 +33807,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Constitución de las juntas arbitrales de ig"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
     ]
   ],
   "oponen": [
@@ -33773,6 +33905,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-26",
       "Artículo 26. Autorizaciones exigidas por otros organism"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-51",
+      "Artículo 51. Acumulación de expedientes."
     ]
   ],
   "opusiere": [
@@ -34193,6 +34331,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-8",
+      "Artículo 8. Características de las pruebas selectivas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de las convocatorias."
     ]
   ],
   "opositor": [
@@ -34237,6 +34387,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-60",
+      "Artículo 60. Tramitación de las oposiciones."
     ]
   ],
   "opusieren": [
@@ -35123,6 +35279,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-95",
       "Artículo 95. Valoración de la prescripción."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización municipal para la construcció"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "operatividad": [
@@ -35653,6 +35821,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de la autoridad competente."
     ]
   ],
   "optimicen": [
@@ -36169,6 +36343,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "optima": [
@@ -36429,6 +36609,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de la autoridad competente."
     ]
   ],
   "oponible": [
@@ -38489,6 +38675,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2005-19785",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "opcionales": [
@@ -39093,6 +39285,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "operada": [
@@ -40281,6 +40479,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-36",
       "Artículo 36. Memoria anual."
+    ],
+    [
+      "BOE-A-2006-5283",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-5283",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "opp": [
@@ -41029,6 +41239,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-33",
       "Artículo 33. Liquidación."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title4",
+      "articulo-cuarto-modificacion-de-la-ley-22-1993-de-29-de-dici",
+      "Artículo cuarto. Modificación de la Ley 22/1993, de 29 "
     ]
   ],
   "oprc": [

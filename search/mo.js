@@ -9725,6 +9725,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-62",
       "Artículo 62. Garantías de la suspensión."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "motor": [
@@ -24695,6 +24701,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "modificar": [
@@ -31705,6 +31717,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-43",
       "Artículo 43. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-60",
+      "Artículo 60. Nombramientos."
     ]
   ],
   "monotono": [
@@ -32035,6 +32053,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de la subcontratación."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "motivadora": [
@@ -33699,6 +33729,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-25",
       "Artículo 25. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento de solicitud de excepción."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-12",
+      "Artículo 12. Excepciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-21",
+      "Artículo 21. Tramitación de las licencias obligatorias "
     ]
   ],
   "moderar": [
@@ -34169,6 +34223,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias del Presidente de la Comisión "
     ]
   ],
   "motivar": [
@@ -36715,6 +36775,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-113",
       "Artículo 113. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-88",
+      "Artículo 88. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-102",
+      "Artículo 102. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de las rentas."
     ]
   ],
   "modificarse": [
@@ -38027,6 +38129,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-68",
       "Artículo 68. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-33",
+      "Artículo 33. Renuncia y suspensión del procedimiento de"
     ]
   ],
   "motivarlo": [
@@ -39833,6 +39941,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-66",
       "Artículo 66. Moción de censura."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
     ]
   ],
   "mociones": [
@@ -42573,6 +42687,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficientes de corrección monetaria."
     ]
   ],
   "moral": [
@@ -43403,6 +43529,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Oferta de canales."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-52",
+      "Artículo 52. Medidas para el cumplimiento de la legalid"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la asistencia religiosa."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-30",
+      "Artículo 30. Competencias del Ayuntamiento de Barcelona"
     ]
   ],
   "movimiento": [
@@ -44717,6 +44861,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "modifiquen": [
@@ -46927,6 +47077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-15",
+      "Artículo 15. Resoluciones de los tribunales. Revisión e"
     ]
   ],
   "motivara": [
@@ -47343,6 +47499,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-51",
+      "Artículo 51. Resolución."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-21",
+      "Artículo 21. Tramitación de las licencias obligatorias "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-54",
+      "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-67",
+      "Artículo 67. Desistimiento y renuncia."
     ]
   ],
   "movilizarlo": [
@@ -50179,6 +50365,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-24",
+      "Artículo 24. Medios de prueba."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripciones catastrales provisionales."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-53",
+      "Artículo 53. Actuaciones de valoración."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "motivando": [
@@ -50693,6 +50909,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "monaco": [
@@ -53641,6 +53863,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-100",
       "Artículo 100. Modificación de las solicitudes."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-60",
+      "Artículo 60. Tramitación de las oposiciones."
     ]
   ],
   "motocicletas": [
@@ -54075,6 +54303,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-42",
       "Artículo 42. Préstamos convenidos a los adquirentes."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "modificase": [
@@ -56653,6 +56887,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "motivaba": [
@@ -58739,6 +58979,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-15",
       "Artículo 15. Descansos, vacaciones, fiestas y permisos."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
     ]
   ],
   "modernizar": [
@@ -59343,6 +59589,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-44",
       "Artículo 44. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "modificandola": [
@@ -60449,6 +60701,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "motos": [
@@ -61891,6 +62149,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-3",
       "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias en materia de seguridad públi"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-30",
+      "Artículo 30. Competencias del Ayuntamiento de Barcelona"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "molestias": [
@@ -62175,6 +62451,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-14",
+      "Artículo 14. Exigencias básicas de protección frente al"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-21",
+      "Artículo 21. Inmovilización de los vehículos."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mostrar": [
@@ -62965,6 +63283,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-54",
+      "Artículo 54. Ensayos de identificación."
     ]
   ],
   "montar": [
@@ -67195,6 +67519,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-43",
       "Artículo 43. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
     ]
   ],
   "monofonicos": [
@@ -67287,6 +67617,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "monocanales": [
@@ -67379,6 +67715,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "motril": [
@@ -68735,6 +69077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Accesibilidad a los servicios de atención "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "motorizado": [
@@ -68767,6 +69115,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 3/1995, de 23 de ma"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "monitorizado": [
@@ -71411,6 +71765,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva."
     ]
   ],
   "mondas": [
@@ -71723,6 +72089,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title14",
       "art-172-quater",
       "Artículo 172 quater."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "moverlos": [

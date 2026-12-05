@@ -2687,6 +2687,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-45",
       "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "bilateral": [
@@ -5899,6 +5917,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-33",
       "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-18",
+      "Artículo 18. Normas relacionadas con el medio ambiente."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bilaterales": [
@@ -8101,6 +8143,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-12",
+      "Artículo 12. Bonificaciones por la utilización de línea"
     ]
   ],
   "billetes": [
@@ -8775,6 +8823,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-7",
+      "Artículo 7. Recepción material y ocupación de dinero."
     ]
   ],
   "bienal": [
@@ -13635,6 +13695,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-18",
+      "Artículo 18. Normas relacionadas con el medio ambiente."
     ]
   ],
   "bim": [
@@ -14613,6 +14679,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-33",
       "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestación por sustitución."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "bibliografia": [
@@ -15133,6 +15211,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-15",
       "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -16302,6 +16386,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -17583,6 +17673,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-18",
+      "Artículo 18. Normas relacionadas con el medio ambiente."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "biomedica": [
@@ -18519,6 +18621,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la integridad de la persona."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "biopsicosocial": [
@@ -20089,6 +20197,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. El Consejo Científico."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "bilbao": [
@@ -20683,6 +20797,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title4",
+      "art-8",
+      "Artículo 8. Composición de la Comisión."
     ]
   ],
   "bizkaia": [
@@ -23421,6 +23541,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bioiliquidos": [
@@ -23515,6 +23641,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-73",
       "Artículo 73. Responsabilidades."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-25",
+      "Artículo 25. Responsables."
     ]
   ],
   "bisabuela": [
@@ -23637,6 +23775,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Apoyo organizativo."
+    ]
+  ],
+  "bitorquis": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "bisporus": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

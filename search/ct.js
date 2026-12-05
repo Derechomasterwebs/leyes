@@ -61,6 +61,60 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title3",
       "art-6",
       "Artículo 6. Concesión de suplementos de crédito en el p"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-3",
+      "Artículo 3. Contenido del CTE."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos Reconocidos y Registro General d"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-6",
+      "Artículo 6. Condiciones del proyecto."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones del edificio."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-9",
+      "Artículo 9. Generalidades."
     ]
   ],
   "cts": [

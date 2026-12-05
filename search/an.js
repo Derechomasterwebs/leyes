@@ -8241,6 +8241,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Administración del Fondo para Operaciones "
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
     ]
   ],
   "anuales": [
@@ -18821,6 +18827,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrucción de las ayudas."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-68",
+      "Artículo 68. Informe de la Intervención."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de emergencia."
     ]
   ],
   "anticipar": [
@@ -19441,6 +19465,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-109",
       "Artículo 109. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "animales": [
@@ -22359,6 +22389,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-10",
+      "Artículo 10. Exigencias básicas de seguridad estructura"
     ]
   ],
   "anuncios": [
@@ -24465,6 +24501,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-45",
       "Artículo 45. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-28",
+      "Artículo 28. Anotación de título de protección europeo."
     ]
   ],
   "anotadas": [
@@ -25791,6 +25833,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-23",
+      "Artículo 23. Aportación de documentación."
     ]
   ],
   "anulados": [
@@ -33271,6 +33319,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Aprobación y asignación del número de regi"
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "anulabilidad": [
@@ -33721,6 +33781,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "anormal": [
@@ -39757,6 +39823,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "anuncien": [
@@ -39903,6 +39975,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-42",
       "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-48",
+      "Artículo 48. Méritos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-62",
+      "Artículo 62. Cese."
     ]
   ],
   "anejo": [
@@ -41623,6 +41707,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "antiguo": [
@@ -42273,6 +42363,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-52",
       "Artículo 52. Nombramiento de instructor y secretario."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-13",
+      "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
     ]
   ],
   "analoga": [
@@ -44519,6 +44615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Gestor de área funcional."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "analogo": [
@@ -47549,6 +47651,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-24",
       "Artículo 24. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios técnicos de adecuación de capita"
     ]
   ],
   "anticipo": [
@@ -50679,6 +50793,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Accidentes."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones del edificio."
     ]
   ],
   "analizadas": [
@@ -51763,6 +51883,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-45",
       "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-26",
+      "Artículo 26. Trámite de audiencia."
     ]
   ],
   "anadido": [
@@ -53137,6 +53263,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas."
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-4",
+      "Artículo 4. Restitución a la Generalidad de Cataluña."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-46",
+      "Artículo 46. Derecho de prioridad."
     ]
   ],
   "anormales": [
@@ -53681,6 +53819,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-74",
       "Artículo 74. Consulta pública."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-40",
+      "Artículo 40. Reivindicación del derecho de prioridad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-45",
+      "Artículo 45. Estructura y contenido del boletín."
     ]
   ],
   "anunciados": [
@@ -54161,6 +54311,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-54",
       "Artículo 54. Notificación de concentración económica."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
     ]
   ],
   "antecedente": [
@@ -54451,6 +54607,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-91",
+      "Artículo 91. Incumplimiento del deber de suministrar al"
     ]
   ],
   "anonimato": [
@@ -54735,6 +54897,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Cancelación, rectificación y acceso a los d"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-6",
+      "Artículo 6. Usuarios de las técnicas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
     ]
   ],
   "anualizado": [
@@ -55159,6 +55333,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "antiguedades": [
@@ -56005,6 +56185,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión."
     ]
   ],
   "anticipadas": [
@@ -57385,6 +57571,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Reactivos."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades financieras y sector financiero."
     ]
   ],
   "anatomia": [
@@ -58223,6 +58415,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación del Sistema Especial para Trabajad"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-3",
+      "Artículo 3. Nomenclatura y autorización para disponer d"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-14",
+      "Artículo 14. Cómputo de los ingresos."
     ]
   ],
   "anadirla": [
@@ -58779,6 +58983,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Reactivos."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-59",
+      "Artículo 59. Sistema de información contable: estructur"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-61",
+      "Artículo 61. Contabilidad analítica."
     ]
   ],
   "angulo": [
@@ -59097,6 +59319,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Reincidencia y concurso de infracciones."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-8",
+      "Artículo 8. Exenciones y bonificaciones en tasas o prec"
     ]
   ],
   "antisemitas": [
@@ -60025,6 +60253,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-43",
       "Artículo 43. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-29",
+      "Artículo 29. Anotaciones contractuales y judiciales."
     ]
   ],
   "anotada": [
@@ -60177,6 +60411,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-16",
       "Artículo 16. Obligaciones y derechos relativos al Libro"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-3",
+      "Artículo 3. Control del estado de tramitación de los di"
     ]
   ],
   "antiguos": [
@@ -62107,6 +62347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "art-535-ter",
       "Artículo 535 ter. Mecanismos de reembolso de los accion"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-54",
+      "Artículo 54. Renuncia a puestos de trabajo obtenidos po"
     ]
   ],
   "anexion": [
@@ -62389,6 +62635,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios técnicos de adecuación de capita"
     ]
   ],
   "antiguas": [
@@ -66289,6 +66541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-96",
       "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2006-12309",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "anatomicas": [
@@ -67163,6 +67421,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "anclados": [
@@ -68625,6 +68889,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-100",
+      "Artículo 100. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-42",
+      "Artículo 42. Variedades modificadas genéticamente."
     ]
   ],
   "analcoholica": [
@@ -69309,6 +69585,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "anclajes": [
@@ -69755,6 +70037,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-45",
       "Artículo 45. Juntas públicas."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las campañas institucionales "
     ]
   ],
   "anunciadores": [
@@ -69917,6 +70205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantías."
     ]
   ],
   "anexas": [
@@ -70081,6 +70375,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-49",
       "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
     ]
   ],
   "antivertido": [
@@ -70493,6 +70793,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión de Becas y Ayudas al Estudio y Ren"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestor del túnel."
     ]
   ],
   "anticompetitivas": [
@@ -70975,6 +71281,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-19",
       "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
     ]
   ],
   "anestesia": [
@@ -71517,6 +71829,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación del Ayuntamiento de Barcelon"
     ]
   ],
   "anilla": [
@@ -74935,6 +75253,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "antedicha": [
@@ -75105,6 +75429,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-107",
+      "Artículo 107. Fondos de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -76499,6 +76829,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-5",
+      "Artículo 5. El Informe del Servicio Público de Empleo."
     ]
   ],
   "andana": [
@@ -76847,6 +77183,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-12",
+      "Artículo 12. Diagnóstico preimplantacional."
     ]
   ],
   "antibrucelares": [

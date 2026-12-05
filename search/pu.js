@@ -21065,6 +21065,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-8",
+      "Artículo 8. Pureza específica."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
     ]
   ],
   "puro": [
@@ -21777,6 +21789,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title2",
+      "art-14",
+      "Artículo 14. Informe anual de publicidad y comunicación"
     ]
   ],
   "publicara": [
@@ -27789,6 +27813,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales en materia de inform"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en materia de difu"
     ]
   ],
   "publicitaria": [
@@ -28193,6 +28229,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-105",
       "Artículo 105. Solicitud previa al ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantías."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
     ]
   ],
   "pura": [
@@ -31579,6 +31627,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-23",
       "Artículo 23. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-5",
+      "Artículo 5. Integración de la prevención de riesgos lab"
     ]
   ],
   "publicarlos": [
@@ -37247,6 +37301,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "publicandolos": [
@@ -38691,6 +38751,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-85-ter",
       "Artículo 85 ter. Exclusión de la prestación farmacéutic"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de las campañas institucionales "
     ]
   ],
   "puros": [
@@ -40725,6 +40791,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-32",
+      "Artículo 32. Funciones de la Comisión."
     ]
   ],
   "pudiere": [
@@ -41429,6 +41501,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-65",
       "Artículo 65. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-35",
+      "Artículo 35. Permiso retribuido para funcionarios que a"
     ]
   ],
   "publiquen": [
@@ -41905,6 +41983,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-23",
+      "Artículo 23. Aportación de documentación."
     ]
   ],
   "pudo": [
@@ -43429,6 +43513,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "publiciten": [
@@ -44131,6 +44221,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Director de la demostración aérea."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-56",
+      "Artículo 56. Sistema de planificación del Ayuntamiento "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-20",
+      "Artículo 20. Información oficial."
     ]
   ],
   "puntuaciones": [
@@ -44439,6 +44541,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho preferente a centro."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y deberes de los miembros de los "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-37",
+      "Artículo 37. Fases del proceso selectivo."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
     ]
   ],
   "pulverulentos": [
@@ -46721,6 +46841,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-10",
       "Artículo 10. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-37",
+      "Artículo 37. Fases del proceso selectivo."
     ]
   ],
   "pupilo": [
@@ -47441,6 +47567,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de selección."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
     ]
   ],
   "punzonar": [

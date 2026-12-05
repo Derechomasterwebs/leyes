@@ -9373,6 +9373,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-13",
+      "Artículo 13. Técnicas terapéuticas en el preembrión."
     ]
   ],
   "bucodental": [
@@ -9655,6 +9661,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratación pública e incentivos."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "burunduky": [

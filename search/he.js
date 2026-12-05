@@ -6747,6 +6747,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Asesora de Destinos en el Exterior"
     ]
   ],
   "hechas": [
@@ -8191,6 +8197,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-2",
+      "Artículo 2. El sistema de información del Ministerio Fi"
     ]
   ],
   "herencia": [
@@ -10119,6 +10131,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title15",
       "art-523",
       "Artículo 523. Conflicto de intereses del representante."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-2",
+      "Artículo 2. Reconocimiento de la condición de familia n"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación del concepto de hijo o menor a"
     ]
   ],
   "hepatitis": [
@@ -10457,6 +10493,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos de preferencia en relación con la "
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
     ]
   ],
   "heligoland": [
@@ -11697,6 +11751,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-12",
+      "Artículo 12. Diagnóstico preimplantacional."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "hereditaria": [
@@ -12559,6 +12637,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-12",
       "Artículo 12. Enajenación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-13",
+      "Artículo 13. Técnicas terapéuticas en el preembrión."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
     ]
   ],
   "hermanas": [
@@ -13573,6 +13663,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuantía de la ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "hermosura": [
@@ -14321,6 +14417,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-35",
       "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -15149,6 +15251,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "hemicelulosa": [
@@ -16697,6 +16805,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas complementarias de protección."
+    ]
+  ],
+  "hematopoyeticas": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "hematopoyeti": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ]
 };

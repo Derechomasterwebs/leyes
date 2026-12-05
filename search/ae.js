@@ -2315,6 +2315,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aereas": [
@@ -7929,6 +7935,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-13",
+      "Artículo 13. Comités locales de seguridad de los aeropu"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aeronave": [
@@ -13139,6 +13157,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-37",
       "Artículo 37. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-14",
+      "Artículo 14. Actualización del Programa Nacional de Seg"
     ]
   ],
   "aeroespaciales": [
@@ -15031,6 +15055,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title3",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "aede": [
@@ -16733,6 +16763,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "aeronavegabilidad": [
@@ -19531,6 +19567,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "aegerita": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

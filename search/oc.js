@@ -1545,6 +1545,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-74",
+      "Artículo 74. Sustituciones."
     ]
   ],
   "oceanografia": [
@@ -4897,6 +4903,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias en materia de seguridad públi"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-30",
+      "Artículo 30. Competencias del Ayuntamiento de Barcelona"
     ]
   ],
   "ocasion": [
@@ -6967,6 +6985,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-69",
       "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de las rentas."
     ]
   ],
   "ocasione": [
@@ -7791,6 +7827,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-14",
       "Artículo 14. Accidentes."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen económico."
     ]
   ],
   "ocupabilidad": [
@@ -8305,6 +8347,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión."
     ]
   ],
   "ocupaciones": [
@@ -12487,6 +12535,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-22",
       "Artículo 22. Estructura de los servicios de prevención."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-6",
+      "Artículo 6. La Comisión de laboratorios asociados."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
     ]
   ],
   "ocupe": [
@@ -13769,6 +13829,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Designación de consejeros."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la importación y exportació"
     ]
   ],
   "ochenta": [
@@ -15215,6 +15287,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesta en servicio de instalaciones."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestor del túnel."
     ]
   ],
   "octavo": [
@@ -19439,6 +19517,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-10",
       "Artículo 10. De las comisiones técnicas de cooperación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-69",
+      "Artículo 69. Reingreso al servicio activo."
     ]
   ],
   "ocupando": [
@@ -19951,6 +20035,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-87",
       "Artículo 87. Adscripción temporal de especialistas."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-63",
+      "Artículo 63. Traslado por causa de violencia sobre la m"
     ]
   ],
   "oculten": [
@@ -23399,6 +23489,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
     ]
   ],
   "octiesdecies": [
@@ -25091,6 +25187,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title3",
+      "articulo-quinto-bonificacion-en-el-impuesto-sobre-las-primas",
+      "Artículo quinto. Bonificación en el Impuesto sobre las "
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-11",
+      "Artículo 11. Exigencias básicas de seguridad en caso de"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "ocasionadas": [
@@ -25671,6 +25785,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de construcciones en los bienes inmue"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-9",
+      "Artículo 9. Amenaza inminente para la salud humana o el"
     ]
   ],
   "ocultando": [
@@ -25763,6 +25883,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de reintegro."
     ]
   ],
   "ocultado": [
@@ -26423,6 +26549,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-21",
       "Artículo 21. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title6",
+      "art-15",
+      "Artículo 15. Informes de incidencias."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-20",
+      "Artículo 20. Relación nacional de productores y laborat"
     ]
   ],
   "ocean": [
@@ -26675,6 +26813,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-26",
       "Artículo 26. Asignación de puestos durante los períodos"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-63",
+      "Artículo 63. Traslado por causa de violencia sobre la m"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-78",
+      "Artículo 78. Iniciación."
     ]
   ],
   "ocurrido": [
@@ -30051,6 +30201,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-13",
+      "Artículo 13. Plazos de permanencia de los funcionarios "
     ]
   ],
   "ochos": [

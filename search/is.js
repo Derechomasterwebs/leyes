@@ -1781,6 +1781,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "isla": [
@@ -2891,6 +2897,36 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-1",
       "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y determinación de la Administración"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-3",
+      "Artículo 3. Propuesta y autorización de asistentes reli"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitud de asistencia religiosa."
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ],
   "isfas": [
@@ -3517,6 +3553,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title7",
       "art-97",
       "Artículo 97. Gestión de información sobre recetas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-111",
+      "Artículo 111. Cotización a las Mutualidades Generales d"
     ]
   ],
   "isciii": [
@@ -3631,6 +3673,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ],
   "islamicas": [
@@ -3705,6 +3759,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-1",
       "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
+    ],
+    [
+      "BOE-A-2006-2872",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ],
   "isv": [

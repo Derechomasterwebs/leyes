@@ -5889,6 +5889,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
     ]
   ],
   "laboratorios": [
@@ -8923,6 +8929,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Etiquetado específico de los preparados de "
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ],
   "laborables": [
@@ -10257,6 +10269,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lacustre": [
@@ -13875,6 +13893,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "laminados": [
@@ -14509,6 +14533,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-52",
+      "Artículo 52. Examen técnico."
     ]
   ],
   "largas": [
@@ -14911,6 +14941,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Finalidad, funciones y relaciones entre lo"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-10",
+      "Artículo 10. Procesos electorales y de referéndum."
     ]
   ],
   "laminada": [
@@ -14999,6 +15035,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-15",
       "Artículo 15. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-2",
+      "Artículo 2. El sistema de información del Ministerio Fi"
     ]
   ],
   "laboratoriales": [
@@ -17609,6 +17651,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-35",
       "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -19871,6 +19919,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "law": [
@@ -19933,6 +19993,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ]
+  ],
+  "laje": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la importación y exportació"
     ]
   ]
 };

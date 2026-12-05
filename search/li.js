@@ -5659,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
     ]
   ],
   "libremente": [
@@ -17243,6 +17249,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-51",
       "Artículo 51. Medidas respecto a las sustancias priorita"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades y talleres que pueden ser autori"
     ]
   ],
   "libertades": [
@@ -18453,6 +18471,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. Adjudicaciones de las obras, suministros y"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-26",
+      "Artículo 26. Notificación de las sanciones."
     ]
   ],
   "listado": [
@@ -24637,6 +24661,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Recaudación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "lista": [
@@ -26267,6 +26297,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas generales sobre cesión de datos."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-30",
+      "Artículo 30. Zonas de interés para la defensa."
     ]
   ],
   "librar": [
@@ -26805,6 +26847,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-1986-de-13-",
       "Artículo único. Modificación de la Ley Orgánica 2/1986,"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-12",
+      "Artículo 12. Mapas estratégicos de ruido limítrofes."
     ]
   ],
   "litigios": [
@@ -28197,6 +28245,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-20",
       "Artículo 20. Designación del colegio arbitral."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "limiten": [
@@ -29075,6 +29129,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Difusión de canales de operadores independ"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-51",
+      "Artículo 51. Actuaciones de comprobación e investigació"
     ]
   ],
   "liquidador": [
@@ -29601,6 +29667,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Inaplicación del régimen económico."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-70",
+      "Artículo 70. Suministro de información por la Dirección"
     ]
   ],
   "liquidado": [
@@ -30829,6 +30901,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Administración del Fondo para Operaciones "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
     ]
   ],
   "limitara": [
@@ -34823,6 +34901,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-48",
+      "Artículo 48. Méritos."
     ]
   ],
   "libres": [
@@ -36569,6 +36653,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-67",
       "Artículo 67. Otros equipos."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación en la gestión de infraestruct"
     ]
   ],
   "literarias": [
@@ -38203,6 +38293,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-69",
+      "Artículo 69. Concertación de operaciones de crédito a l"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "liquidadores": [
@@ -40195,6 +40303,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "licitacion": [
@@ -41723,6 +41837,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-88",
       "Artículo 88. Principio de igualdad territorial y proced"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
     ]
   ],
   "liquidativo": [
@@ -47211,6 +47331,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "litros": [
@@ -50391,6 +50523,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-19",
+      "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "lienzos": [
@@ -50935,6 +51079,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-31",
       "Artículo 31. Participación en el mercado."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "liquidadas": [
@@ -51881,6 +52031,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas urgentes."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-12",
+      "Artículo 12. Mapas estratégicos de ruido limítrofes."
     ]
   ],
   "limitados": [
@@ -52471,6 +52627,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-36",
       "Artículo 36. Cálculo de la garantía financiera mediante"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58-bis",
+      "Artículo 58 bis. Composición integra del expediente adm"
     ]
   ],
   "limitativas": [
@@ -52851,6 +53013,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-26",
       "Artículo 26. Modalidades."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "liquidatorios": [
@@ -55103,6 +55277,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-101",
       "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
     ]
   ],
   "liquidas": [
@@ -55687,6 +55867,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "liberado": [
@@ -59755,6 +59947,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-58",
+      "Artículo 58. Escala general del Impuesto."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-59",
+      "Artículo 59. Escala autonómica o complementaria del Imp"
     ]
   ],
   "liquidaran": [
@@ -60219,6 +60423,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "litigiosos": [
@@ -60969,6 +61179,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-65",
       "Artículo 65. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "limitativos": [
@@ -63155,6 +63371,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-15",
       "Artículo 15. Cumplimiento del objetivo de estabilidad."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-2",
+      "Artículo 2. Adjudicación del contrato de apertura y ges"
     ]
   ],
   "liar": [
@@ -63353,6 +63575,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-55",
       "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "ligeros": [
@@ -65531,6 +65765,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Etiquetado específico de los preparados de "
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
     ]
   ],
   "liberalizacion": [
@@ -65839,6 +66091,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "liberaliza": [
@@ -66789,6 +67053,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-19",
+      "Artículo 19. Registro y eficacia de la toma de razón de"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-20",
+      "Artículo 20. Información oficial."
     ]
   ],
   "licenciada": [
@@ -67909,6 +68185,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "liberalizado": [
@@ -68381,6 +68663,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-109",
       "Artículo 109. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "libretas": [
@@ -68923,6 +69211,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-12",
+      "Artículo 12. Reintegros de cantidades: mandamientos de "
     ]
   ],
   "liquidativa": [
@@ -69143,6 +69437,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-40",
       "Artículo 40. Licitud de la publicidad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-50",
+      "Artículo 50. Examen de fondo."
     ]
   ],
   "licitatorio": [
@@ -70797,6 +71097,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. Creación del Registro de órganos de repres"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "librilla": [
@@ -71755,6 +72061,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "liechtenstein": [
@@ -73031,6 +73343,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "liberatoria": [
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

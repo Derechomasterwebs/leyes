@@ -2341,6 +2341,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-32",
       "Artículo 32. Clasificación del estado de las aguas subt"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "clausulas": [
@@ -16485,6 +16497,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "climatica": [
@@ -16769,6 +16787,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "claramente": [
@@ -18021,6 +18045,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-50",
       "Artículo 50. Medicamentos homeopáticos."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de los administradores de las s"
     ]
   ],
   "clave": [
@@ -19275,6 +19311,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-14",
       "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales en materia de inform"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
     ]
   ],
   "clasificaciones": [
@@ -19799,6 +19847,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "clemencia": [
@@ -20691,6 +20745,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-2",
+      "Artículo 2. Reconocimiento de la condición de familia n"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-3",
+      "Artículo 3. Renovación, modificación o pérdida del títu"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-4",
+      "Artículo 4. Fecha de efectos."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-8",
+      "Artículo 8. Exenciones y bonificaciones en tasas o prec"
     ]
   ],
   "clasificado": [
@@ -24335,6 +24413,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-48",
       "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "clinicas": [
@@ -25189,6 +25273,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-12",
+      "Artículo 12. Diagnóstico preimplantacional."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
     ]
   ],
   "cliches": [
@@ -28909,6 +29017,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones por la utilización de trans"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-12",
+      "Artículo 12. Bonificaciones por la utilización de línea"
     ]
   ],
   "clasifiquen": [
@@ -29189,6 +29309,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-12",
       "Artículo 12. Usos del agua."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "climaticos": [
@@ -30713,6 +30839,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "cl2020m": [
@@ -30763,6 +30895,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "cltp": [
@@ -30771,6 +30909,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "climatologicos": [
@@ -31347,6 +31491,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-28",
       "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-6",
+      "Artículo 6. Usuarios de las técnicas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
     ]
   ],
   "cloracion": [
@@ -31437,6 +31599,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la integridad de la persona."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "clavijo": [
@@ -32193,6 +32361,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-30",
       "Artículo 30. Instrumentos de medida."
+    ]
+  ],
+  "clusiva": [
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ]
 };

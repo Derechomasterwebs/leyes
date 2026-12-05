@@ -609,6 +609,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-7",
+      "Artículo 7. Recepción material y ocupación de dinero."
     ]
   ],
   "chipre": [
@@ -699,6 +711,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "checoslovaquia": [
@@ -2955,6 +2973,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-3",
+      "Artículo 3. El Comité de Honor."
     ]
   ],
   "charca": [
@@ -3437,6 +3461,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "chopo": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

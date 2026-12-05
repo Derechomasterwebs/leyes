@@ -3939,6 +3939,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-28",
+      "Artículo 28. Asignación inicial de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-67",
+      "Artículo 67. Reasignación forzosa."
     ]
   ],
   "ofrecer": [
@@ -6305,6 +6317,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "oficiales": [
@@ -10389,6 +10407,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-14",
       "Artículo 14. Difusión de canales de operadores independ"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-28",
+      "Artículo 28. Asignación inicial de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-34",
+      "Artículo 34. Derechos de los funcionarios de promoción "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-68",
+      "Artículo 68. Adscripción provisional."
     ]
   ],
   "oficina": [
@@ -12249,6 +12285,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-15",
       "Artículo 15. Medida para el refuerzo de la atención a l"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de las convocatorias."
     ]
   ],
   "ofrecerse": [
@@ -13673,6 +13715,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Calendario y características de las subasta"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-28",
+      "Artículo 28. Asignación inicial de puestos de trabajo."
     ]
   ],
   "ofrecido": [
@@ -18347,6 +18395,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-67",
+      "Artículo 67. Reasignación forzosa."
     ]
   ],
   "ofreciera": [
@@ -19019,6 +19073,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-38",
       "Artículo 38. Reglas de distribución y prorrateo."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-2",
+      "Artículo 2. Adjudicación del contrato de apertura y ges"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "oficinales": [
@@ -19645,6 +19717,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas para favorecer la empleabilidad y l"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-44",
+      "Artículo 44. Convocatoria de concursos para puestos gen"
     ]
   ],
   "ofendido": [

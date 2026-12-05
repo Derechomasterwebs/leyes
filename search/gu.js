@@ -4679,6 +4679,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
     ]
   ],
   "guardador": [
@@ -7879,6 +7885,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-17",
       "Artículo 17. Admisión de las solicitudes."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -8801,6 +8813,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-14",
       "Artículo 14. Expedición y vigencia del certificado de r"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
     ]
   ],
   "guerra": [
@@ -10321,6 +10339,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "gubernamental": [
@@ -13131,6 +13155,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "guadiana": [
@@ -14759,6 +14789,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-14",
+      "Artículo 14. Registro de instalaciones y comprobaciones"
     ]
   ],
   "guarnicion": [
@@ -15825,6 +15861,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ]
+  ],
+  "gurara": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ]
 };

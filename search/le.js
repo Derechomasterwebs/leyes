@@ -651,6 +651,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "les": [
@@ -3177,6 +3183,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-28",
+      "Artículo 28. Gastos por inmovilización del vehículo."
     ]
   ],
   "legales": [
@@ -20619,6 +20637,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title4",
+      "art-23",
+      "Artículo 23. Legitimación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-76",
+      "Artículo 76. Aplicación a los fines previstos en la sol"
     ]
   ],
   "legitima": [
@@ -22291,6 +22321,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title1",
+      "art-2",
+      "Artículo 2. Autonomía municipal."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-29",
+      "Artículo 29. Juramento o promesa y toma de posesión."
     ]
   ],
   "legislativas": [
@@ -23573,6 +23621,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-86",
       "Artículo 86. Aprobación del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de la información objeto d"
     ]
   ],
   "legislador": [
@@ -24863,6 +24917,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-14",
+      "Artículo 14. Alcalde."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "legados": [
@@ -25845,6 +25917,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-103",
       "Artículo 103. Modificaciones estatutarias lesivas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "lenguas": [
@@ -29271,6 +29349,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-27",
       "Artículo 27. Ámbito de aplicación de las disposiciones "
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-3",
+      "Artículo 3. Fabricación y puesta en el mercado de aceit"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-5",
+      "Artículo 5. Fechas de aplicación."
     ]
   ],
   "leve": [
@@ -32391,6 +32487,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas supletorias sobre vigencia, prórrog"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-77",
+      "Artículo 77. Régimen de cesiones y autorizaciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-81",
+      "Artículo 81. Terminación."
     ]
   ],
   "leyendas": [
@@ -38713,6 +38821,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title20",
       "art-208",
       "Artículo 208."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
     ]
   ],
   "levantadas": [
@@ -38895,6 +39009,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Labores de vigilancia, inspección y control"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-24",
+      "Artículo 24. Normas generales."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-18",
+      "Artículo 18. Disposiciones generales."
     ]
   ],
   "legalizada": [
@@ -39081,6 +39207,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-26",
       "Artículo 26. Secretaría."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-13",
+      "Artículo 13. Reglas adicionales sobre su composición y "
     ]
   ],
   "leido": [
@@ -40327,6 +40459,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Profesores asociados y visitantes."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -42317,6 +42455,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "legitiman": [
@@ -43363,6 +43507,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-8",
+      "Artículo 8. Objetivos ecológicos."
     ]
   ],
   "letonia": [
@@ -43535,6 +43691,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "lenosas": [
@@ -43597,6 +43759,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
     ]
   ],
   "legibles": [
@@ -45247,6 +45415,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-6",
+      "Artículo 6. Condiciones del proyecto."
     ]
   ],
   "legalizarse": [
@@ -45851,6 +46025,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-207",
       "Artículo 207. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "lema": [
@@ -47189,6 +47369,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-5",
       "Artículo 5. Edificaciones, construcciones e instalacion"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "legitimen": [
@@ -48599,6 +48785,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title5",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
     ]
   ],
   "letter": [
@@ -48839,6 +49031,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ]
+  ],
+  "levening": [
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
+    ]
+  ],
+  "lepista": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "lentinula": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

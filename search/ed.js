@@ -2309,6 +2309,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-44",
       "Artículo 44. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-51",
+      "Artículo 51. Boletín de la Ciudad de Madrid y tablón de"
     ]
   ],
   "edicto": [
@@ -2545,6 +2551,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-26",
+      "Artículo 26. Trámite de audiencia."
     ]
   ],
   "editar": [
@@ -8539,6 +8551,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración para el acceso a la"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-5",
+      "Artículo 5. El Informe del Servicio Público de Empleo."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "edificio": [
@@ -14347,6 +14371,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-77",
       "Artículo 77. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
     ]
   ],
   "educador": [
@@ -15851,6 +15881,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
     ]
   ],
   "edificando": [

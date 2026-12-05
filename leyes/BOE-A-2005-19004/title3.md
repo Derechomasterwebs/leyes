@@ -1,0 +1,10 @@
+<!-- ART:articulo-tercero-modificacion-del-texto-refundido-de-la-ley- -->
+# Artículo tercero. Modificación del Texto Refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por el Real Decreto Legislativo 1/1993, de 24 de septiembre.
+
+El Texto Refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por el Real Decreto Legislativo 1/1993, de 24 de septiembre, se modifica en los siguientes términos:
+
+Uno. El apartado 19 del apartado I.B) del artículo 45, que regula las exenciones de las instituciones de inversión colectiva, pasa a ser el apartado 20, y el actual apartado 20 pasa a ser el 21.
+
+Dos. El párrafo 3 del apartado I.B).20 del artículo 45 queda redactado del siguiente modo:
+
+«3. Las instituciones de inversión colectiva inmobiliaria reguladas en la ley citada anteriormente que, con el carácter de instituciones de inversión colectiva no financieras, tengan por objeto social exclusivo la adquisición y la promoción, incluyendo la compra de terrenos, de cualquier tipo de inmueble de naturaleza urbana para su arrendamiento, siempre que, además, las viviendas, las residencias estudiantiles y las residencias de la tercera edad, en los términos que reglamentariamente se establezcan, representen conjuntamente, al menos el 50 por ciento del total del activo, tendrán el mismo régimen de tributación que el previsto en los dos apartados anteriores. Del mismo modo, dichas instituciones gozarán de una bonificación del 95 por ciento de la cuota de este impuesto por la adquisición de viviendas destinadas al arrendamiento y por la adquisición de terrenos para la promoción de viviendas destinadas al arrendamiento, siempre que, en ambos casos, cumplan los requisitos específicos sobre mantenimiento de los inmuebles establecidos en las letras c) y d) del artículo 28.5 del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo, salvo que, con carácter excepcional, medie la autorización expresa de la Comisión Nacional del Mercado de Valores.»

@@ -3789,6 +3789,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-63",
       "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radioelectronico": [
@@ -10835,6 +10841,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades y talleres que pueden ser autori"
     ]
   ],
   "razonable": [
@@ -14693,6 +14711,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de las convocatorias."
     ]
   ],
   "ratificados": [
@@ -17835,6 +17859,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-60",
+      "Artículo 60. Tramitación de las oposiciones."
     ]
   ],
   "rastrojeras": [
@@ -20279,6 +20309,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-57",
       "Artículo 57. Delegados provinciales, territoriales o in"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-47",
+      "Artículo 47. Desafectación de inmuebles del Estado."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-9",
+      "Artículo 9. Desafectación de inmuebles del Estado."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-16",
+      "Artículo 16. Bienes del Patrimonio Histórico-Artístico."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-80",
+      "Artículo 80. Criterios para la formulación de la propue"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalación y comprobación del funcionamien"
     ]
   ],
   "racismo": [
@@ -23241,6 +23301,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento para otorgar las autorizacion"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radiofonica": [
@@ -23785,6 +23851,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Cálculo del volumen de negocios."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
     ]
   ],
   "razonadamente": [
@@ -24719,6 +24791,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "ratios": [
@@ -25643,6 +25721,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-12",
       "Artículo 12. Clasificación anual y estado de la calidad"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-11",
+      "Artículo 11. Presencia de organismos nocivos."
     ]
   ],
   "racionalizar": [
@@ -30413,6 +30497,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-51",
       "Artículo 51. Asunción de deuda del Ente Público Radiote"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "radicado": [
@@ -33907,6 +34021,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title38",
       "art-13-8",
       "Artículo 13. Requisitos del equipo eléctrico."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
     ]
   ],
   "radicare": [
@@ -34013,6 +34133,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "ratificarse": [
@@ -36997,6 +37123,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "rastreo": [
@@ -37243,6 +37375,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rastrojos": [
@@ -37403,6 +37541,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
     ]
   ],
   "radios": [
@@ -39397,6 +39541,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "rasantes": [
@@ -39747,6 +39897,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-176",
       "Artículo 176."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "radicalmente": [
@@ -39921,6 +40077,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "raspadura": [
@@ -40575,6 +40737,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación del Ayuntamiento de Barcelon"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radiocomunicaciones": [
@@ -41255,6 +41429,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Gestión indirecta por personas físicas o j"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "ralentizaran": [
@@ -41597,6 +41777,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radiolocalizacion": [
@@ -41695,6 +41881,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radioenlace": [
@@ -41787,6 +41979,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radioelectricamente": [
@@ -42037,6 +42235,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radioenlaces": [
@@ -42129,6 +42333,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "radiobusqueda": [
@@ -42233,6 +42443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "ram": [
@@ -43485,6 +43701,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
     ]
   ],
   "rapidos": [
@@ -46637,6 +46859,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Exenciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "radicacion": [
@@ -46877,6 +47105,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "articulo-decimonoveno-beneficios-fiscales-aplicables-al-prog",
       "Artículo decimonoveno. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-8",
+      "Artículo 8. Validez de la inscripción."
     ]
   ],
   "rasgadas": [
@@ -47055,6 +47289,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Encomienda de funciones en materia de prot"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "razonaran": [
@@ -48631,6 +48871,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "rasos": [
@@ -48879,6 +49125,26 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-65",
       "Artículo 65. Pesca de litoral."
+    ]
+  ],
+  "razonarse": [
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-12",
+      "Artículo 12. Excepciones."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ]
 };

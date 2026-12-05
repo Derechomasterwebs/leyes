@@ -12595,6 +12595,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-37",
       "Artículo 37. Formas de liquidación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "mientras": [
@@ -22681,6 +22693,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-71",
       "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrucción de las ayudas."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title4",
+      "art-12",
+      "Artículo 12. Resolución."
     ]
   ],
   "minerales": [
@@ -24829,6 +24853,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-13",
+      "Artículo 13. Distribución de la cuantía de la asignació"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-30",
+      "Artículo 30. Incompatibilidades."
     ]
   ],
   "mineros": [
@@ -27159,6 +27231,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-64",
+      "Artículo 64. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de riesgos y control interno."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title3",
+      "art-15",
+      "Artículo 15. Identificación del conglomerado financiero"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title3",
+      "art-16",
+      "Artículo 16. Cooperación entre autoridades competentes."
     ]
   ],
   "minoraran": [
@@ -27449,6 +27545,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-3435",
+      "title1",
+      "articulo-dos-consideracion-de-los-derechos-de-emision-de-gas",
+      "Artículo dos. Consideración de los derechos de emisión "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras subvenciones a las Entidades Locales"
     ]
   ],
   "minusvalias": [
@@ -29977,6 +30085,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrucción de las ayudas."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title5",
+      "art-15",
+      "Artículo 15. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minusvalia": [
@@ -30429,6 +30585,90 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación e incentivos a la cont"
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-5",
+      "Artículo 5. Beneficiarios de las subvenciones."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de las Unidades de Apoyo a la A"
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-5",
+      "Artículo 5. El Informe del Servicio Público de Empleo."
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestaciones familiares en su modalidad no "
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-13",
+      "Artículo 13. Distribución de la cuantía de la asignació"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-14",
+      "Artículo 14. Cómputo de los ingresos."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación del grado de minusvalía."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-20",
+      "Artículo 20. Hijos que dan derecho a la prestación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-24",
+      "Artículo 24. Hijos que dan derecho a la prestación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación de solicitudes."
     ]
   ],
   "minorias": [
@@ -30863,6 +31103,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minoraciones": [
@@ -31069,6 +31315,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificaciones de crédito por reprogramaci"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento de aprobación del Presupuest"
     ]
   ],
   "milesimas": [
@@ -31541,6 +31793,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "mineralogia": [
@@ -33287,6 +33557,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-11",
       "Artículo 11. Excepciones al precio fijo."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "milesima": [
@@ -35371,6 +35647,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-24",
       "Artículo 24. Informe del órgano de administración de la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
     ]
   ],
   "miras": [
@@ -38701,6 +38983,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrucción de las ayudas."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección e información."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title5",
+      "art-15",
+      "Artículo 15. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minoritarios": [
@@ -39143,6 +39467,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-127",
       "Artículo 127. Compatibilidades."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-13",
+      "Artículo 13. Distribución de la cuantía de la asignació"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación del grado de minusvalía."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-18",
+      "Artículo 18. Devengo y pago."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-22",
+      "Artículo 22. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-30",
+      "Artículo 30. Incompatibilidades."
     ]
   ],
   "minoren": [
@@ -41549,6 +41921,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-11",
       "Artículo 11. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
     ]
   ],
   "miercoles": [
@@ -42203,6 +42587,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 40/2002, de 14 de no"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-43",
+      "Artículo 43. Precedencia de una solicitud."
     ]
   ],
   "minimicen": [
@@ -43291,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Renovación."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-47",
+      "Artículo 47. Consejo Tributario."
     ]
   ],
   "milimetro": [
@@ -43797,6 +44193,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión y minoración de las a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "mino": [
@@ -44159,6 +44585,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-61",
       "Artículo 61. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la concesión de microcréditos p"
     ]
   ],
   "midan": [
@@ -46665,6 +47097,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Calificación sanitaria de las muestras de a"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "minimizara": [
@@ -47405,6 +47843,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Exclusión, suspensión, minoración y pérdida"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión y minoración de las a"
     ]
   ],
   "microcapsulas": [
@@ -47623,6 +48067,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Formación de aspirantes para adquirir la c"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title4",
+      "art-15",
+      "Artículo 15. Misiones."
     ]
   ],
   "mix": [
@@ -47757,6 +48207,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11. Exenciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro voluntario de importadores y expor"
     ]
   ],
   "minibus": [
@@ -47917,6 +48373,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Tecnologías de la información y las comunic"
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-4",
+      "Artículo 4. Restitución a la Generalidad de Cataluña."
     ]
   ],
   "mii": [
@@ -48141,6 +48603,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones de material de multiplicación."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-21",
+      "Artículo 21. Identificación del material de multiplicac"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-24",
+      "Artículo 24. Justificación de adquisiciones."
     ]
   ],
   "micologica": [
@@ -48171,6 +48657,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "minal": [

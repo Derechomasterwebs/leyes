@@ -12213,6 +12213,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "persistir": [
@@ -12353,6 +12359,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-48",
+      "Artículo 48. Méritos."
     ]
   ],
   "personalidad": [
@@ -20665,6 +20677,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-18",
       "Artículo 18. Incumplimiento de objetivos."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ],
   "perdure": [
@@ -23957,6 +23975,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-54",
+      "Artículo 54. Actuaciones de informe y asesoramiento."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Delegados de prevención."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "periodos": [
@@ -35421,6 +35463,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "pendencias": [
@@ -50187,6 +50235,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte en ferrocarril metropolitano."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "pesos": [
@@ -58433,6 +58487,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-54",
       "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
     ]
   ],
   "permitiendose": [
@@ -58687,6 +58747,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Distribución y venta."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "persigue": [
@@ -62369,6 +62435,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-76",
       "Artículo 76. Tasas administrativas del Ministerio de Ju"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-78",
+      "Artículo 78. Iniciación."
     ]
   ],
   "penitenciarias": [
@@ -62845,6 +62917,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y determinación de la Administración"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "pescadores": [
@@ -63255,6 +63339,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Asesor de Medio Ambiente."
     ]
   ],
   "permanecera": [
@@ -64055,6 +64145,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-27",
       "Artículo 27. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-66",
+      "Artículo 66. Duración del procedimiento."
     ]
   ],
   "pension": [
@@ -68055,6 +68151,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "perdiendose": [
@@ -71805,6 +71907,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-67",
       "Artículo 67. Ejecución de la sanción de pérdida de habe"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "periodicas": [
@@ -73065,6 +73179,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites y cuantías de las subvenciones."
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-8",
+      "Artículo 8. Tramitación y pago de la ayuda."
     ]
   ],
   "percibida": [
@@ -75383,6 +75503,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-10",
       "Artículo 10. Procedimiento de tramitación de solicitude"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitudes de información ambiental."
     ]
   ],
   "permaneceran": [
@@ -76105,6 +76231,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de ensayo."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-12",
+      "Artículo 12. Excepciones."
     ]
   ],
   "persista": [
@@ -77607,6 +77739,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-33",
+      "Artículo 33. Renuncia y suspensión del procedimiento de"
     ]
   ],
   "percibiendo": [
@@ -88081,6 +88219,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-36",
       "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "pecuniarias": [
@@ -88911,6 +89055,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
     ]
   ],
   "persistencia": [
@@ -91873,6 +92023,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-71",
+      "Artículo 71. Verificación de la variedad."
     ]
   ],
   "personalizadas": [
@@ -96051,6 +96207,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "pena": [
@@ -97561,6 +97729,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "pediatrica": [
@@ -97581,6 +97755,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-11",
       "Artículo 11. Prevención de deficiencias y de intensific"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-13",
+      "Artículo 13. Adopción de medidas."
     ]
   ],
   "penitenciarios": [
@@ -98249,6 +98429,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas relativas a la ordenación del perso"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-3",
+      "Artículo 3. Propuesta y autorización de asistentes reli"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de la asistencia religiosa."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitud de asistencia religiosa."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-10",
+      "Artículo 10. Locales."
     ]
   ],
   "personificaciones": [
@@ -103991,6 +104201,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Organización del servicio penitenciario."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-5",
+      "Artículo 5. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de la asistencia religiosa."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-10",
+      "Artículo 10. Locales."
     ]
   ],
   "perecederas": [
@@ -110221,6 +110449,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-21",
       "Artículo 21. Reservas patrimoniales y margen de solvenc"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "penalizaciones": [
@@ -117203,6 +117437,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-34",
+      "Artículo 34. Información a los titulares catastrales."
     ]
   ],
   "perfeccionados": [
@@ -117463,6 +117703,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "personalisimos": [
@@ -117501,6 +117747,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-23",
       "Artículo 23. Carácter personalísimo."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-52",
+      "Artículo 52. Medidas para el cumplimiento de la legalid"
     ]
   ],
   "peticionario": [
@@ -118843,6 +119095,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-2",
       "Artículo 2. Alcance subjetivo del Inventario de Entes d"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "pequenos": [
@@ -119559,6 +119817,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-38",
       "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-9",
+      "Artículo 9. Pequeños agricultores."
     ]
   ],
   "perfeccione": [
@@ -121931,6 +122195,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-1",
+      "Artículo 1. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "perforacion": [
@@ -124599,6 +124875,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los miembros del Consejo "
     ]
   ],
   "perlas": [
@@ -125443,6 +125731,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-10",
+      "Artículo 10. Nivel de remuneración."
     ]
   ],
   "perturbaciones": [
@@ -126093,6 +126387,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "peligrosidad": [
@@ -127213,6 +127525,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-24",
       "Artículo 24. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
     ]
   ],
   "persisten": [
@@ -130699,6 +131017,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-3",
+      "Artículo 3. Propuesta y autorización de asistentes reli"
     ]
   ],
   "perturbaren": [
@@ -132483,6 +132807,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Promotores de proyectos de empleo con apoyo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
     ]
   ],
   "perseguida": [
@@ -132707,6 +133049,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-97-ter",
       "Artículo 97 ter. Fomento de la competencia y la competi"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-80",
+      "Artículo 80. Acceso de las Administraciones públicas a "
     ]
   ],
   "pertenecia": [
@@ -132835,6 +133183,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los funcionarios en "
     ]
   ],
   "peticionaria": [
@@ -132909,6 +133263,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Inscripción previa."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
     ]
   ],
   "permaneciera": [
@@ -133911,6 +134271,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-24",
+      "Artículo 24. Periodo de prácticas o curso selectivo."
     ]
   ],
   "pericialmente": [
@@ -134441,6 +134807,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-55",
+      "Artículo 55. Permutas."
     ]
   ],
   "perciben": [
@@ -135143,6 +135515,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-44",
       "Artículo 44. Derechos de carácter laboral y de segurida"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades financieras y sector financiero."
     ]
   ],
   "perteneciera": [
@@ -136185,6 +136563,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación del concepto de hijo o menor a"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación de solicitudes."
     ]
   ],
   "permitieran": [
@@ -136401,6 +136791,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-39",
       "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
     ]
   ],
   "periurbana": [
@@ -137097,6 +137493,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "perjudiciales": [
@@ -138153,6 +138561,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-31",
       "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-10",
+      "Artículo 10. Valorización energética de aceites usados."
     ]
   ],
   "perturben": [
@@ -138419,6 +138833,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "pecuniario": [
@@ -139715,6 +140135,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-6",
+      "Artículo 6. Equipos de trabajo."
     ]
   ],
   "peligrosa": [
@@ -140819,6 +141245,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-44",
       "Artículo 44. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "perfecta": [
@@ -141839,6 +142271,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Sistema de Referencia Altimétrico."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
     ]
   ],
   "peninsular": [
@@ -142453,6 +142891,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "pedagogico": [
@@ -143695,6 +144139,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "perimetro": [
@@ -145345,6 +145795,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-111",
+      "Artículo 111. Cotización a las Mutualidades Generales d"
     ]
   ],
   "percibiendolos": [
@@ -145557,6 +146025,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "percibirla": [
@@ -145643,6 +146123,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "art-393",
       "Artículo 393. Contenido del derecho a la cuota de liqui"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-30",
+      "Artículo 30. Incompatibilidades."
     ]
   ],
   "penosa": [
@@ -146287,6 +146779,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de derechos exclusivos."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-5",
+      "Artículo 5. Estabilidad."
     ]
   ],
   "percebeiros": [
@@ -146739,6 +147237,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejecución del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-13",
+      "Artículo 13. Transferencias al Tesoro Público."
     ]
   ],
   "perceptible": [
@@ -146929,6 +147433,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "pesados": [
@@ -151257,6 +151767,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-16",
       "Artículo 16. Aparcamiento y elementos de control y prot"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "perimetral": [
@@ -157443,6 +157965,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-31",
       "Artículo 31. Ayudas para la participación en festivales"
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "penalizado": [
@@ -157733,6 +158261,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-43",
       "Artículo 43. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
     ]
   ],
   "penadas": [
@@ -158169,6 +158703,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno de la Comisión."
     ]
   ],
   "pelagicas": [
@@ -159547,6 +160087,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pesarse": [
@@ -160435,6 +160981,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "percibieran": [
@@ -162373,6 +162925,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-23",
       "Artículo 23. Recuperación de la condición de reservista"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title6",
+      "art-78",
+      "Artículo 78. Iniciación."
     ]
   ],
   "pedaneos": [
@@ -165661,6 +166219,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-15",
       "Artículo 15. Inspección e información."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title5",
+      "art-14",
+      "Artículo 14. Inspección e información."
     ]
   ],
   "pel": [
@@ -167681,6 +168245,22 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-26",
       "Artículo 26. Efectos en el caso de constitución de la S"
+    ]
+  ],
+  "perso": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "petentes": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ]
 };

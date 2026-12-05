@@ -9967,6 +9967,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-26",
       "Artículo 26. Autorizaciones exigidas por otros organism"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-10",
+      "Artículo 10. Procesos electorales y de referéndum."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios Generales."
     ]
   ],
   "superen": [
@@ -14881,6 +14893,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-32",
       "Artículo 32. Donación de ovocitos y preembriones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-20",
+      "Artículo 20. Información oficial."
     ]
   ],
   "sustituido": [
@@ -22025,6 +22043,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-41",
       "Artículo 41. Provisión de cargos vacantes."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-16",
+      "Artículo 16. Participación del público en la elaboració"
     ]
   ],
   "suficientes": [
@@ -36629,6 +36653,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de funcionamiento del órgano de re"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-3",
+      "Artículo 3. Fabricación y puesta en el mercado de aceit"
     ]
   ],
   "suministrada": [
@@ -51515,6 +51545,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de venta y suministro en determ"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "sufrido": [
@@ -63083,6 +63125,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-64",
       "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-66",
+      "Artículo 66. Eficacia."
     ]
   ],
   "suministren": [
@@ -63859,6 +63907,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-7",
       "Artículo 7. Sometimiento al sistema arbitral."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
     ]
   ],
   "subproducto": [
@@ -67175,6 +67229,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-27",
       "Artículo 27. Suspensión de derechos políticos."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión y minoración de las a"
     ]
   ],
   "subjetivas": [
@@ -68157,6 +68217,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-17",
       "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-52",
+      "Artículo 52. Medidas para el cumplimiento de la legalid"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "suplemento": [
@@ -69655,6 +69727,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-36",
+      "Artículo 36. Características de las pruebas."
     ]
   ],
   "supervisada": [
@@ -69987,6 +70065,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "suscriben": [
@@ -71477,6 +71561,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-16",
       "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "subsanada": [
@@ -75337,6 +75427,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
     ]
   ],
   "suponga": [
@@ -77671,6 +77767,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-34",
+      "Artículo 34. Información a los titulares catastrales."
     ]
   ],
   "suscriba": [
@@ -78965,6 +79067,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-44",
       "Artículo 44. Convocatoria de elecciones y proclamación "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-62",
+      "Artículo 62. Suscripción de convenios de colaboración."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-102",
+      "Artículo 102. Financiación de instituciones del Municip"
     ]
   ],
   "superada": [
@@ -81701,6 +81815,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2006-12790",
+      "title1",
+      "art-2",
+      "Artículo 2. Protección por desempleo de los trabajadore"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
     ]
   ],
   "suplidos": [
@@ -82129,6 +82255,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
     ]
   ],
   "subrogara": [
@@ -83039,6 +83171,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Devolución de pasaportes."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen sancionador."
     ]
   ],
   "sustenta": [
@@ -84491,6 +84629,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "art-32",
+      "Artículo primero. Modificación del apartado 2 del artíc"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-6",
+      "Artículo 6. Duración de la autorización."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "sustituirlo": [
@@ -84577,6 +84733,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-86",
       "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-5",
+      "Artículo 5. Cese de los titulares de las vocalías."
     ]
   ],
   "sufragio": [
@@ -85691,6 +85853,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de la acción preventiva."
     ]
   ],
   "subsistiera": [
@@ -86355,6 +86523,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-78",
       "Artículo 78. Recurso contencioso-disciplinario militar."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-8",
+      "Artículo 8. Informes sobre el estado del medio ambiente"
     ]
   ],
   "sustituible": [
@@ -88205,6 +88379,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentación de la subcontratación."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-8",
+      "Artículo 8. Contratos."
     ]
   ],
   "subcontratistas": [
@@ -92565,6 +92745,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-29",
       "Artículo 29. Designación de los representantes de los t"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-17",
+      "Artículo 17. Cotitularidad."
     ]
   ],
   "sustituto": [
@@ -94293,6 +94479,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-74",
+      "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-75",
+      "Artículo 75. Sustitución en las Oficinas de Justicia en"
     ]
   ],
   "suplentes": [
@@ -106717,6 +106915,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias del Presidente de la Comisión "
     ]
   ],
   "sufran": [
@@ -107325,6 +107529,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-11",
+      "Artículo 11. Exigencias básicas de seguridad en caso de"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "sustituirse": [
@@ -108209,6 +108431,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-111",
       "Artículo 111. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-11",
+      "Artículo 11. Renuncia del derecho."
     ]
   ],
   "sugerencias": [
@@ -111023,6 +111257,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los Altos Cargos del Gobi"
     ]
   ],
   "subsecretario": [
@@ -114983,6 +115223,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "suprimen": [
@@ -123775,6 +124021,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25. Pérdida."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
     ]
   ],
   "suscribirla": [
@@ -125495,6 +125753,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "suspendio": [
@@ -125765,6 +126029,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Transporte urbano y suburbano en autobús."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "suspendidas": [
@@ -127355,6 +127625,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-26",
       "Artículo 26. Correcciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sustantivo": [
@@ -128483,6 +128759,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras subvenciones a las Entidades Locales"
     ]
   ],
   "sufragios": [
@@ -129999,6 +130281,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección social."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-16",
+      "Artículo 16. Ámbito y composición."
     ]
   ],
   "suple": [
@@ -133991,6 +134285,42 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-19",
       "Artículo 19. De la Memoria Anual y el Plan de Actuación"
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Comité Nacional de Seguridad "
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-8",
+      "Artículo 8. Pleno, Comisión Permanente, subcomisiones y"
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-10",
+      "Artículo 10. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-11",
+      "Artículo 11. Subcomisiones y grupos de trabajo."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title4",
+      "art-12",
+      "Artículo 12. Asesores y expertos."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "sustantiva": [
@@ -134439,6 +134769,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-5",
+      "Artículo 5. Índices de ruido y su aplicación."
     ]
   ],
   "sucesivo": [
@@ -137895,6 +138231,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones comunes."
     ]
   ],
   "supervisado": [
@@ -142753,6 +143095,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-15",
       "Artículo 15. Remisión de información y contenido."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
     ]
   ],
   "subyacentes": [
@@ -143637,6 +143985,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-17",
       "Artículo 17. Del Comité Asesor."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
     ]
   ],
   "sustitutorios": [
@@ -144607,6 +144961,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Sistema de modulación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "suspenso": [
@@ -149077,6 +149443,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-74",
       "Artículo 74. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-45",
+      "Artículo 45. Ordenación del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-25",
+      "Artículo 25. Ordenación del tráfico."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-13",
+      "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
     ]
   ],
   "subordinado": [
@@ -149487,6 +149871,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligación de notificación y suspensión de "
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-12",
+      "Artículo 12. El Estado Mayor de la Defensa."
     ]
   ],
   "supusiesen": [
@@ -150423,6 +150813,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Definición de zona de cobertura."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-86",
+      "Artículo 86. Falta de presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "supedite": [
@@ -151023,6 +151425,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-53",
       "Artículo 53. Precios máximos y financiación de la adqui"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-23",
+      "Artículo 23. Aportación de documentación."
     ]
   ],
   "sustituirlos": [
@@ -151669,6 +152077,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-39",
       "Artículo 39. De las garantías."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos de preferencia en el acceso a act"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "sustancialmente": [
@@ -162309,6 +162729,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "suministradores": [
@@ -162941,6 +163367,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
     ]
   ],
   "sufridos": [
@@ -163705,6 +164137,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-76",
       "Artículo 76. Cuantificación de los daños y perjuicios."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title3",
+      "articulo-quinto-bonificacion-en-el-impuesto-sobre-las-primas",
+      "Artículo quinto. Bonificación en el Impuesto sobre las "
     ]
   ],
   "sucesores": [
@@ -164729,6 +165167,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-14",
       "Artículo 14. Exclusión de socios profesionales."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-8",
+      "Artículo 8. Informes sobre el estado del medio ambiente"
     ]
   ],
   "suministrador": [
@@ -166615,6 +167059,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-7",
       "Artículo 7. Residencia superior a tres meses de ciudada"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title1",
+      "art-4",
+      "Artículo 4. Reglas aplicables a los cálculos necesarios"
     ]
   ],
   "sustituiran": [
@@ -167019,6 +167469,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Comité de recursos."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-15",
+      "Artículo 15. Los Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-13",
+      "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
     ]
   ],
   "sufriera": [
@@ -167947,6 +168409,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-48",
+      "Artículo 48. Remisión de la solicitud."
     ]
   ],
   "subhipotecados": [
@@ -169071,6 +169539,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-70",
       "Artículo 70. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-5",
+      "Artículo 5. Estabilidad."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-71",
+      "Artículo 71. Verificación de la variedad."
     ]
   ],
   "suerte": [
@@ -169451,6 +169931,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "subrogaran": [
@@ -170237,6 +170723,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-20",
       "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
     ]
   ],
   "subsiguiente": [
@@ -172003,6 +172495,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "subjetivos": [
@@ -174457,6 +174955,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección individual."
     ]
   ],
   "sucesiones": [
@@ -175035,6 +175539,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-105",
+      "Artículo 105. Aplicación de la garantía de financiación"
     ]
   ],
   "subsidiaria": [
@@ -177541,6 +178051,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-16",
       "Artículo 16. Solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "subsisten": [
@@ -178347,6 +178863,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-103",
       "Artículo 103. Otras medidas."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "subsumibles": [
@@ -178689,6 +179217,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
       "Artículo único. Establecimiento de una modalidad de pag"
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la autorización."
     ]
   ],
   "sumados": [
@@ -178793,6 +179327,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
     ]
   ],
   "sumarse": [
@@ -180019,6 +180559,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-21",
       "Artículo 21. Extensión de efectos de la resolución firm"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title7",
+      "art-22",
+      "Artículo 22. Extensión de efectos de la resolución firm"
     ]
   ],
   "sucintamente": [
@@ -181655,6 +182201,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "sustanciado": [
@@ -182055,6 +182607,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y procedimiento."
     ]
   ],
   "suscitado": [
@@ -183559,6 +184117,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-59",
       "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias de la Junta Arbitral."
     ]
   ],
   "suscribiran": [
@@ -184343,6 +184907,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-20",
       "Artículo 20. El Director de Gestión."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-35",
+      "Artículo 35. Permiso retribuido para funcionarios que a"
     ]
   ],
   "subsanados": [
@@ -185047,6 +185617,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-17",
       "Artículo 17. Comunicación de incidencias a la Dirección"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-21",
+      "Artículo 21. Inmovilización de los vehículos."
     ]
   ],
   "sustanciar": [
@@ -185297,6 +185879,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-96",
       "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones generales de participación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-71",
+      "Artículo 71. Reingreso de los declarados en situación d"
     ]
   ],
   "subsidio": [
@@ -186737,6 +187331,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-37",
       "Artículo 37. Formas de liquidación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-100",
+      "Artículo 100. Información a suministrar por las Corpora"
     ]
   ],
   "suprimidos": [
@@ -188495,6 +189107,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "suprainsular": [
@@ -189387,6 +190005,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
     ]
   ],
   "subdivide": [
@@ -190069,6 +190693,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Resolución."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "subsistiran": [
@@ -191709,6 +192339,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-60",
       "Artículo 60. Financiación de la rehabilitación de edifi"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficios generales en materia de viviend"
     ]
   ],
   "subcontrate": [
@@ -192161,6 +192797,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y evaluación de los riesgos."
     ]
   ],
   "sumariales": [
@@ -192351,6 +192993,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-34",
       "Artículo 34. Efectos legales en España de las decisione"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "supervisores": [
@@ -193237,6 +193885,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-28",
       "Artículo 28. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-40",
+      "Artículo 40. Competencias en materia de seguridad vial."
     ]
   ],
   "sumideros": [
@@ -194575,6 +195229,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de adecuación de capital adicion"
     ]
   ],
   "subgobernador": [
@@ -195287,6 +195947,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "subordinar": [
@@ -195721,6 +196387,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2005-20788",
+      "title1",
+      "art-5",
+      "Artículo 5. El Informe del Servicio Público de Empleo."
     ]
   ],
   "subdelegar": [
@@ -196537,6 +197209,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Apoyo organizativo."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
     ]
   ],
   "surtan": [
@@ -196821,6 +197499,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "supla": [
@@ -198425,6 +199109,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones en relación con el almacenamie"
     ]
   ],
   "subdividirse": [
@@ -199471,6 +200161,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de los suministrado"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-44",
+      "Artículo 44. Colaboración con la Administración tributa"
     ]
   ],
   "superpuestas": [
@@ -200033,6 +200729,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-13",
+      "Artículo 13. Distribución de la cuantía de la asignació"
     ]
   ],
   "suministrara": [
@@ -200497,6 +201205,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión del Fondo para Inversiones en el Ex"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-70",
+      "Artículo 70. Suministro de información por la Dirección"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-71",
+      "Artículo 71. Suministro de información a las Entidades "
     ]
   ],
   "sustitutorias": [
@@ -200615,6 +201335,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones en relación con el almacenamie"
     ]
   ],
   "sustanciaran": [
@@ -201727,6 +202453,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-22",
+      "Artículo 22. Cuantía de la prestación."
     ]
   ],
   "superviviente": [
@@ -202175,6 +202913,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "superstite": [
@@ -202381,6 +203131,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-10",
       "Artículo 10. Derecho a residir con carácter permanente."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Premoriencia del marido."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "superpuesto": [
@@ -203127,6 +203889,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Cotización."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "subalterno": [
@@ -203821,6 +204607,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios Generales."
     ]
   ],
   "subordinara": [
@@ -204397,6 +205189,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-16",
+      "Artículo 16. Notificación del planteamiento del conflic"
     ]
   ],
   "supuestas": [
@@ -204877,6 +205675,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "suprimiendo": [
@@ -205387,6 +206191,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-16",
       "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "sustanciandose": [
@@ -209527,6 +210337,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-79",
       "Artículo 79. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-16",
+      "Artículo 16. Presunciones legales."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-17",
+      "Artículo 17. Cotitularidad."
     ]
   ],
   "sublicencia": [
@@ -211203,6 +212025,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "subsistiesen": [
@@ -211651,6 +212491,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-85-bis",
       "Artículo 85 bis. Sistemas de información para apoyo a l"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-59",
+      "Artículo 59. Sistema de información contable: estructur"
     ]
   ],
   "surcos": [
@@ -212053,6 +212899,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación de los sistemas integrados de"
     ]
   ],
   "sustentar": [
@@ -212133,6 +212985,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-90-bis",
       "Artículo 90 bis. Del Comité Asesor para la Financiación"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripciones catastrales provisionales."
     ]
   ],
   "suecia": [
@@ -213829,6 +214687,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-68",
       "Artículo 68. Ruptura de compromisos agroambientales par"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-65",
+      "Artículo 65. Redistribución de efectivos."
     ]
   ],
   "subacuaticos": [
@@ -214303,6 +215167,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-19",
+      "Artículo 19. Discapacidades."
     ]
   ],
   "suspensas": [
@@ -214703,6 +215573,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencias de inspección y sanción."
     ]
   ],
   "subcomite": [
@@ -218361,6 +219237,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado."
     ]
   ],
   "subcategorias": [
@@ -219371,6 +220253,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "subfederales": [
@@ -219807,6 +220695,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-52",
       "Artículo 52. Gases medicinales."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ],
   "supeditara": [
@@ -222573,6 +223467,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de menores y otras medidas de a"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad a las campañas institucionale"
     ]
   ],
   "suscribieron": [
@@ -223303,6 +224203,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "supraautonomicas": [
@@ -224391,6 +225297,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
     ]
   ],
   "sucia": [
@@ -224757,6 +225669,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-45",
+      "Artículo 45. Estructura y contenido del boletín."
     ]
   ],
   "subarrienden": [
@@ -225191,6 +226109,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "subiendo": [
@@ -225283,6 +226207,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "sumandose": [
@@ -225417,6 +226347,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-94",
       "Artículo 94. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-83",
+      "Artículo 83. Entregas a cuenta."
     ]
   ],
   "subsanase": [
@@ -225745,6 +226681,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-106",
       "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "subsanarlos": [
@@ -226679,6 +227621,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25. Bienes y servicios de naturaleza turística"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
     ]
   ],
   "sustento": [
@@ -226929,6 +227877,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "subscriba": [
@@ -226937,6 +227891,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "sut": [
@@ -226957,6 +227917,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "sumergibles": [
@@ -232833,6 +233799,60 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-68",
       "Artículo 68. Gestión."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Junta Técnica Territorial."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del ponente."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-28",
+      "Artículo 28. Lugar y plazo de presentación de las decla"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-55",
+      "Artículo 55. Plan de inspección catastral."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-63",
+      "Artículo 63. Tramitación de los convenios de colaboraci"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-69",
+      "Artículo 69. Suministro de información a la Dirección G"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-70",
+      "Artículo 70. Suministro de información por la Dirección"
     ]
   ],
   "substituirlas": [
@@ -233873,6 +234893,90 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimientos de valoración colectiva de "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-16",
+      "Artículo 16. Ámbito y composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-30",
+      "Artículo 30. Hechos, actos o negocios objeto de comunic"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-32",
+      "Artículo 32. Plazo de comunicación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-33",
+      "Artículo 33. Renuncia y suspensión del procedimiento de"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-35",
+      "Artículo 35. Alcance y contenido de la obligación de co"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-39",
+      "Artículo 39. Información sobre rectificaciones del suje"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-41",
+      "Artículo 41. Tramitación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-43",
+      "Artículo 43. Confirmación de las rectificaciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-60",
+      "Artículo 60. Planificación de las actuaciones de inspec"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-61",
+      "Artículo 61. Tramitación de las actuaciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-63",
+      "Artículo 63. Tramitación de los convenios de colaboraci"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-65",
+      "Artículo 65. Especialidades en materia de valoración e "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-69",
+      "Artículo 69. Suministro de información a la Dirección G"
     ]
   ],
   "subgerente": [
@@ -233881,6 +234985,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-41",
       "Artículo 41. Documentos acreditativos de la referencia "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-16",
+      "Artículo 16. Ámbito y composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-57",
+      "Artículo 57. Especialidades en las actuaciones de inves"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-58",
+      "Artículo 58. Especialidades en las actuaciones de compr"
     ]
   ],
   "subcatalogo": [
@@ -234823,6 +235951,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "subestudios": [
@@ -234929,6 +236063,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "sustituyendolas": [
@@ -235767,6 +236907,22 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ]
+  ],
+  "superaba": [
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ]
+  ],
+  "sueno": [
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ]
 };

@@ -16851,6 +16851,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-6",
+      "Artículo 6. El Presidente del Gobierno."
     ]
   ],
   "planteadas": [
@@ -17729,6 +17735,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-47",
       "Artículo 47. Resolución final del procedimiento."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-18",
+      "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ],
   "plurianuales": [
@@ -19323,6 +19347,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-21",
       "Artículo 21. Forma de cálculo del número de trabajadore"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
     ]
   ],
   "plantee": [
@@ -19843,6 +19873,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title7",
+      "art-23",
+      "Artículo 23. Incidente de ejecución."
     ]
   ],
   "planteados": [
@@ -20139,6 +20175,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title7",
+      "art-23",
+      "Artículo 23. Incidente de ejecución."
     ]
   ],
   "plantearse": [
@@ -20573,6 +20615,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Competencias del órgano de representación "
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title7",
+      "art-22",
+      "Artículo 22. Extensión de efectos de la resolución firm"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-12",
+      "Artículo 12. Tribunales."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-59",
+      "Artículo 59. Oposiciones a la concesión del título de o"
     ]
   ],
   "planteamiento": [
@@ -21193,6 +21253,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-45-bis",
       "Artículo 45 bis. Medidas para aplicar el planteamiento "
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-10",
+      "Artículo 10. Iniciación del procedimiento ante la Junta"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-11",
+      "Artículo 11. Planteamiento del conflicto por la Adminis"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-12",
+      "Artículo 12. Planteamiento del conflicto por la Comunid"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-13",
+      "Artículo 13. Planteamiento del conflicto por la Adminis"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-15",
+      "Artículo 15. Planteamiento del conflicto derivado de la"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-16",
+      "Artículo 16. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "planteada": [
@@ -21699,6 +21813,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-13",
       "Artículo 13. Abstención y recusación de los árbitros."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
     ]
   ],
   "pluralidad": [
@@ -23657,6 +23777,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Acuerdos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de la Comisión de Selección."
     ]
   ],
   "plenipotenciario": [
@@ -24777,6 +24903,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-121",
       "Artículo 121. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-108",
+      "Artículo 108. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-109",
+      "Artículo 109. Dotación de Compensación de Insularidad."
     ]
   ],
   "plenas": [
@@ -28605,6 +28743,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-16",
       "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "planos": [
@@ -31177,6 +31327,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-71",
       "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "plastico": [
@@ -32129,6 +32285,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-49-bis",
       "Artículo 49 bis. Medidas para evitar o controlar la con"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title3",
+      "art-18",
+      "Artículo 18. Normas relacionadas con el medio ambiente."
     ]
   ],
   "plantacion": [
@@ -33621,6 +33783,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
     ]
   ],
   "plantas": [
@@ -34897,6 +35065,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "planchas": [
@@ -37053,6 +37233,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "pleito": [
@@ -38679,6 +38865,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Transporte en vehículo adaptado de arre"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y evaluación de los riesgos."
     ]
   ],
   "plenario": [
@@ -39167,6 +39359,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la determinación de la s"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-13",
+      "Artículo 13. Secretaría General del Pleno."
     ]
   ],
   "plurianualidad": [
@@ -40285,6 +40483,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Ordenación de las actuaciones de inspecció"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "pluviales": [
@@ -43903,6 +44107,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "platica": [
@@ -44788,6 +44998,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2006-4414",
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
@@ -45985,6 +46201,38 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Adaptación al cambio climático."
+    ]
+  ],
+  "planificadores": [
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos en materia de medio ambiente."
+    ]
+  ],
+  "plastificante": [
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "plimentara": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
+    ]
+  ],
+  "pleurotus": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

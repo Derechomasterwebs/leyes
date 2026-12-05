@@ -6329,6 +6329,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-34",
       "Artículo 34. Competencia."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "tareas": [
@@ -8647,6 +8653,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones administrativas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "tacita": [
@@ -9111,6 +9129,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "tablon": [
@@ -9971,6 +9995,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-51",
+      "Artículo 51. Boletín de la Ciudad de Madrid y tablón de"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-26",
+      "Artículo 26. Notificación de las sanciones."
     ]
   ],
   "tablones": [
@@ -12073,6 +12109,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-46",
       "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-11",
+      "Artículo 11. Acciones y programas."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-13",
+      "Artículo 13. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-14",
+      "Artículo 14. Criterios y protocolos de las unidades de "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-17",
+      "Artículo 17. Del destino de las sanciones impuestas."
     ]
   ],
   "taxis": [
@@ -12195,6 +12261,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Transporte en vehículo adaptado de arre"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "tabaquica": [
@@ -12203,6 +12275,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-12",
+      "Artículo 12. De los programas de deshabituación tabáqui"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-17",
+      "Artículo 17. Del destino de las sanciones impuestas."
     ]
   ],
   "tabacos": [
@@ -12829,6 +12913,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title3",
+      "art-9",
+      "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencias de inspección y sanción."
     ]
   ],
   "tarifaria": [
@@ -16411,6 +16513,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5",
       "Artículo 5. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "tasador": [
@@ -20015,6 +20123,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tarjeta": [
@@ -21933,6 +22047,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-57",
       "Artículo 57. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ],
   "taric": [
@@ -23295,6 +23415,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
     ]
   ],
   "tacticos": [
@@ -26251,6 +26377,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Aplicación supletoria."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tallo": [
@@ -27035,6 +27173,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-decimoquinto-beneficios-fiscales-aplicables-a-salam",
       "Artículo decimoquinto. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la importación y exportació"
     ]
   ],
   "tachaduras": [
@@ -28949,6 +29093,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -29041,6 +29191,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "tabulados": [
@@ -29139,6 +29295,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "tabulacion": [
@@ -29231,6 +29393,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "talavera": [
@@ -29671,6 +29839,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Vehículos con dispositivo de limitación de "
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-8",
+      "Artículo 8. Instalación y comprobación del funcionamien"
     ]
   ],
   "taludes": [
@@ -30375,6 +30549,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "tablero": [
@@ -31037,6 +31217,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-152",
       "Artículo 152."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro voluntario de importadores y expor"
     ]
   ],
   "tanatologicas": [
@@ -31303,6 +31489,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14",
       "Artículo 14. Normas generales."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "taquillaje": [
@@ -31819,6 +32017,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ]
+  ],
+  "tadores": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro voluntario de importadores y expor"
+    ]
+  ],
+  "tam": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
+    ]
+  ],
+  "tador": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-12",
+      "Artículo 12. Colaboración con las comunidades autónomas"
     ]
   ]
 };

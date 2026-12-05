@@ -7863,6 +7863,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-21",
       "Artículo 21. La extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestación por sustitución."
     ]
   ],
   "nula": [
@@ -9097,6 +9103,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de las convocatorias."
     ]
   ],
   "nulos": [
@@ -10493,6 +10505,78 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-2",
+      "Artículo 2. Reconocimiento de la condición de familia n"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-3",
+      "Artículo 3. Renovación, modificación o pérdida del títu"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-4",
+      "Artículo 4. Fecha de efectos."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-8",
+      "Artículo 8. Exenciones y bonificaciones en tasas o prec"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones por la utilización de trans"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-12",
+      "Artículo 12. Bonificaciones por la utilización de línea"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos de preferencia en el acceso a act"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficios generales en materia de viviend"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidad contributiva."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title2",
+      "art-5",
+      "Artículo 5. Período computable."
     ]
   ],
   "nuclear": [
@@ -12893,6 +12977,90 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Beneficiarios de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-2",
+      "Artículo 2. Reconocimiento de la condición de familia n"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-4",
+      "Artículo 4. Fecha de efectos."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-6",
+      "Artículo 6. Prestaciones familiares de la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos de preferencia en relación con la "
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones en los precios de los servi"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones por la utilización de trans"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-12",
+      "Artículo 12. Bonificaciones por la utilización de línea"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-13",
+      "Artículo 13. Bonificaciones por la utilización de trans"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos de preferencia en el acceso a act"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficios generales en materia de viviend"
     ]
   ],
   "nucleo": [
@@ -13675,6 +13843,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-14",
       "Artículo 14. Gestión indirecta por personas físicas o j"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-20",
+      "Artículo 20. Hijos que dan derecho a la prestación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-24",
+      "Artículo 24. Hijos que dan derecho a la prestación."
     ]
   ],
   "numerados": [
@@ -16387,6 +16567,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-85-ter",
       "Artículo 85 ter. Exclusión de la prestación farmacéutic"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nucleares": [
@@ -18283,6 +18469,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-26",
       "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de las comunicaciones."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "nudo": [

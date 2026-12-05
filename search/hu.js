@@ -4167,6 +4167,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-9",
+      "Artículo 9. Amenaza inminente para la salud humana o el"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "hundimiento": [
@@ -9453,6 +9465,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
     ]
   ],
   "huida": [
@@ -10049,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-8",
+      "Artículo 8. Habilitación de zonas para fumar."
     ]
   ],
   "humo": [
@@ -10213,6 +10249,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title4",
+      "art-13",
+      "Artículo 13. Adopción de medidas."
     ]
   ],
   "humos": [
@@ -10359,6 +10401,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-21",
+      "Artículo 21. Inmovilización de los vehículos."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-8",
+      "Artículo 8. Habilitación de zonas para fumar."
     ]
   ],
   "humanitaria": [
@@ -10949,6 +11021,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-14",
       "Artículo 14. Expedición y vigencia del certificado de r"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title4",
+      "art-15",
+      "Artículo 15. Misiones."
     ]
   ],
   "huelgas": [
@@ -12105,6 +12183,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Política Exterior."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones."
     ]
   ],
   "humanitario": [
@@ -12359,6 +12443,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2005-19785",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "humanidad": [
@@ -12907,6 +12997,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-55",
       "Artículo 55. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huerfanos": [
@@ -13431,6 +13527,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-14",
+      "Artículo 14. Cómputo de los ingresos."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-25",
+      "Artículo 25. Determinación del beneficiario."
     ]
   ],
   "humanizacion": [
@@ -14191,6 +14329,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-9",
+      "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-21",
+      "Artículo 21. Determinación del beneficiario."
     ]
   ],
   "huerfanas": [
@@ -14705,6 +14861,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de los productores en régimen"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
     ]
   ],
   "hungria": [
@@ -16389,6 +16551,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-22",
       "Artículo 22. Abonos y enmiendas del suelo de origen org"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huevo": [

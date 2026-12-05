@@ -25565,6 +25565,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Notificación y registro de radiobalizas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-6",
+      "Artículo 6. Usuarios de las técnicas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
     ]
   ],
   "matricula": [
@@ -46447,6 +46471,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-14",
       "Artículo 14. Comunicación de la resolución judicial."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos formales de las operaciones."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-12",
+      "Artículo 12. Reintegros de cantidades: mandamientos de "
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-14",
+      "Artículo 14. Transferencias a la Cuenta de Fondos Provi"
     ]
   ],
   "matriz": [
@@ -49081,6 +49123,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Mantenimiento a título personal del derecho"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación a vehículos de las categorías M2"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-5",
+      "Artículo 5. Fechas de aplicación."
     ]
   ],
   "masteres": [
@@ -52959,6 +53013,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "mantenga": [
@@ -55419,6 +55479,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-83-quater",
       "Artículo 83 quater. Elaboración y aprobación de los pla"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-67",
+      "Artículo 67. Denuncia."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-9",
+      "Artículo 9. Estroma."
     ]
   ],
   "manana": [
@@ -72957,6 +73029,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-6",
+      "Artículo 6. Origen."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-15",
+      "Artículo 15. Declaraciones y estadísticas."
     ]
   ],
   "mandatos": [
@@ -73505,6 +73595,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-69",
       "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "mancomunidades": [
@@ -74707,6 +74809,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-27",
       "Artículo 27. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-70",
+      "Artículo 70. Tasa de seguridad."
     ]
   ],
   "mantenidos": [
@@ -75411,6 +75525,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Autocertificación anual."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de la información objeto d"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-15",
+      "Artículo 15. Ingresos de derecho público y privado."
     ]
   ],
   "margen": [
@@ -78715,6 +78841,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17-bis",
       "Artículo 17 bis. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-102",
+      "Artículo 102. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "magnitud": [
@@ -83149,6 +83287,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos formales de las operaciones."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-12",
+      "Artículo 12. Reintegros de cantidades: mandamientos de "
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title2",
+      "art-14",
+      "Artículo 14. Transferencias a la Cuenta de Fondos Provi"
     ]
   ],
   "materialmente": [
@@ -84639,6 +84801,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de la subcontratación."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-6",
+      "Artículo 6. Equipos de trabajo."
     ]
   ],
   "mantenido": [
@@ -85331,6 +85499,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-45",
       "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-71",
+      "Artículo 71. Verificación de la variedad."
     ]
   ],
   "man": [
@@ -87173,6 +87353,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-4",
+      "Artículo 4. Información al público."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-5",
+      "Artículo 5. Índices de ruido y su aplicación."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-8",
+      "Artículo 8. Identificación y elaboración de mapas estra"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-9",
+      "Artículo 9. Delimitación del ámbito territorial de los "
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes de acción."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración en la elaboración de mapas es"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-12",
+      "Artículo 12. Mapas estratégicos de ruido limítrofes."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-14",
+      "Artículo 14. Información a la Comisión Europea."
     ]
   ],
   "manufactura": [
@@ -90161,6 +90389,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestación por sustitución."
     ]
   ],
   "manipulados": [
@@ -91113,6 +91347,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-83-ter",
       "Artículo 83 ter. Notificación de los planes hidrológico"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
     ]
   ],
   "materialicen": [
@@ -94011,6 +94251,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-quinto-la-conversion-de-deuda",
       "Artículo quinto. La conversión de deuda."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-13",
+      "Artículo 13. Falta de denominación adecuada."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-71",
+      "Artículo 71. Verificación de la variedad."
     ]
   ],
   "mancomunen": [
@@ -94547,6 +94799,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-83",
+      "Artículo 83. Expedición de certificados catastrales."
     ]
   ],
   "mallorca": [
@@ -96375,6 +96633,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Tecnologías de la información y las comunic"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 20/1987, de 7 de oc"
     ]
   ],
   "mareografos": [
@@ -97361,6 +97625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos para obtener y mantener en vigor"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación del beneficiario."
     ]
   ],
   "mayoracion": [
@@ -100765,6 +101035,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-10",
+      "Artículo 10. Exigencias básicas de seguridad estructura"
     ]
   ],
   "manifestando": [
@@ -105429,6 +105711,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación del Comité Científico de la Agen"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mata": [
@@ -106093,6 +106381,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
     ]
   ],
   "manipulaciones": [
@@ -106317,6 +106611,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "manipular": [
@@ -106987,6 +107287,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-51",
       "Artículo 51. El Tesorero."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-29",
+      "Artículo 29. Aportación de otros recursos."
     ]
   ],
   "marginales": [
@@ -107837,6 +108149,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-43",
       "Artículo 43. Tramitación de las oposiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-61",
+      "Artículo 61. Información y pruebas."
     ]
   ],
   "mayoritarias": [
@@ -108063,6 +108381,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "matematico": [
@@ -110173,6 +110497,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-36",
+      "Artículo 36. Participación del Estado en la Junta Local"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-31",
+      "Artículo 31. Participación del Estado en la Junta Local"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title5",
+      "art-21",
+      "Artículo 21. Régimen disciplinario."
     ]
   ],
   "manifestarlas": [
@@ -110825,6 +111167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "marismas": [
@@ -114913,6 +115261,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-107",
+      "Artículo 107. Fondos de Compensación Interterritorial."
     ]
   ],
   "mazonado": [
@@ -116307,6 +116661,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-73",
       "Artículo 73. Principio de no discriminación por razón d"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "manteniendolos": [
@@ -116351,6 +116711,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos de participación."
     ]
   ],
   "materializaron": [
@@ -118449,6 +118815,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-6",
+      "Artículo 6. Usuarios de las técnicas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación legal de la filiación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Premoriencia del marido."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
     ]
   ],
   "mayuscula": [
@@ -120101,6 +120491,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-18",
+      "Artículo 18. Normas de asignación de la referencia cata"
     ]
   ],
   "mazapanes": [
@@ -122767,6 +123163,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "malversadas": [
@@ -122839,6 +123241,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y finalidad."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-3",
+      "Artículo 3. El Comité de Honor."
     ]
   ],
   "malformaciones": [
@@ -123737,6 +124145,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Documentación."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ],
   "manorreductores": [
@@ -123927,6 +124341,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     [
       "BOE-A-2014-8495",
       "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
     ]
@@ -124521,6 +124941,22 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-quinto-la-conversion-de-deuda",
       "Artículo quinto. La conversión de deuda."
+    ]
+  ],
+  "mandoles": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "mangos": [
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ]
 };

@@ -865,6 +865,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ive": [

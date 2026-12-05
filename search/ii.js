@@ -1989,6 +1989,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title8",
       "art-31",
       "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "iia": [
@@ -2057,6 +2063,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title8",
       "art-31",
       "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "iiib": [

@@ -116,5 +116,13 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
     ]
+  ],
+  "shiitake": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
   ]
 };

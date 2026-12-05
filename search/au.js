@@ -19495,6 +19495,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio de Prevención."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title4",
+      "art-18",
+      "Artículo 18. Servicio de Prevención."
     ]
   ],
   "autonomo": [
@@ -21469,6 +21481,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-20",
+      "Artículo 20. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimientos de recaudación y embargo."
     ]
   ],
   "autoempleo": [
@@ -27041,6 +27065,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones comunes."
     ]
   ],
   "autos": [
@@ -32125,6 +32155,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Actividades comerciales en la vía pública."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "audiovisual": [
@@ -36461,6 +36503,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-14",
       "Artículo 14. Expedición y vigencia del certificado de r"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-74",
+      "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación de solicitudes."
     ]
   ],
   "ausentarse": [
@@ -37239,6 +37293,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-28",
       "Artículo 28. Control de la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
     ]
   ],
   "automaticamente": [
@@ -39793,6 +39853,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-76",
       "Artículo 76. El Registro de Conductores e Infractores."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-3",
+      "Artículo 3. Control del estado de tramitación de los di"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligatoriedad de la utilización de los sis"
     ]
   ],
   "auditadas": [
@@ -40641,6 +40713,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Memorias y cuentas anuales de los Fondos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-100",
+      "Artículo 100. Información a suministrar por las Corpora"
     ]
   ],
   "autoricen": [
@@ -42917,6 +42995,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "autentico": [
@@ -45225,6 +45315,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-39-bis",
+      "Artículo 39 bis. Relaciones de puestos de los servicios"
     ]
   ],
   "autorizante": [
@@ -45749,6 +45845,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Naturaleza y contenido del DUE."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-40",
+      "Artículo 40. Contenido de la información."
     ]
   ],
   "auditados": [
@@ -49017,6 +49125,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-18",
       "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
+      "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades y talleres que pueden ser autori"
     ]
   ],
   "aumentos": [
@@ -49475,6 +49607,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-17",
       "Artículo 17. Normas especiales para las sociedades de c"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
     ]
   ],
   "auditores": [
@@ -52061,6 +52199,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "autoconsumo": [
@@ -54261,6 +54405,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-48",
       "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-42",
+      "Artículo 42. La autoliquidación en tributos locales."
     ]
   ],
   "autoturismos": [
@@ -54479,6 +54629,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
     ]
   ],
   "aumenten": [
@@ -56509,6 +56665,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Transporte urbano y suburbano en autobús."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "autotutela": [
@@ -57461,6 +57623,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-9",
+      "Artículo 9. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Vigilancia de la salud."
     ]
   ],
   "aumentandose": [
@@ -58001,6 +58175,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Director suplente."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-26",
+      "Artículo 26. Notificación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-74",
+      "Artículo 74. Sustituciones."
     ]
   ],
   "autorizare": [
@@ -58127,6 +58313,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-15",
       "Artículo 15. Del secretario permanente del Consejo de P"
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title1",
+      "art-1",
+      "Artículo 1. Designación de la autoridad competente."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-12",
+      "Artículo 12. El Estado Mayor de la Defensa."
     ]
   ],
   "autoadministre": [
@@ -58251,6 +58449,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las campañas institucionales "
     ]
   ],
   "autoctona": [
@@ -59083,6 +59287,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorización de los costes de personal de "
     ]
   ],
   "auditada": [
@@ -61815,6 +62025,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "auna": [
@@ -62641,6 +62857,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "autorizarlas": [
@@ -63577,6 +63799,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-75",
       "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "ausentes": [
@@ -64873,6 +65107,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "aularios": [
@@ -66429,6 +66669,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title4",
+      "art-18",
+      "Artículo 18. Servicio de Prevención."
     ]
   ],
   "autoinmunes": [
@@ -66623,6 +66869,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Profesorado de apoyo."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Vigilancia de la salud."
     ]
   ],
   "autosuficiente": [
@@ -67051,6 +67309,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-106",
       "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-100",
+      "Artículo 100. Información a suministrar por las Corpora"
     ]
   ],
   "autoliquidado": [
@@ -67275,6 +67539,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-310",
       "Artículo 310. Aumento incompleto en las sociedades de r"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "autoliquidando": [
@@ -67849,6 +68119,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Preparadores laborales."
+    ],
+    [
+      "BOE-A-2006-7171",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios finales."
     ]
   ],
   "aurita": [
@@ -68801,6 +69077,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de menores y otras medidas de a"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad a las campañas institucionale"
     ]
   ],
   "audiodescritos": [
@@ -69927,6 +70209,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección individual."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-9",
+      "Artículo 9. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-10",
+      "Artículo 10. Consulta y participación de los trabajador"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-12",
+      "Artículo 12. Excepciones."
     ]
   ],
   "aumentativas": [
@@ -72943,6 +73267,38 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ]
+  ],
+  "audiometrico": [
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Vigilancia de la salud."
+    ]
+  ],
+  "audiometricos": [
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Vigilancia de la salud."
+    ]
+  ],
+  "autori": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-11",
+      "Artículo 11. Facultades de la Administración General de"
+    ]
+  ],
+  "autogamas": [
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-4",
+      "Artículo 4. Homogeneidad."
     ]
   ]
 };

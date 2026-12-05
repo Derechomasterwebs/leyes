@@ -12015,6 +12015,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Gestión operativa de las empresas objeto d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas responsables."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-31",
+      "Artículo 31. Cultura de Defensa."
     ]
   ],
   "solicitudes": [
@@ -32345,6 +32357,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Comunicación de enfermedades que podrían se"
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "software": [
@@ -32836,6 +32854,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2008-20802",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2005-19004",
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
@@ -38339,6 +38363,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "solicitaran": [
@@ -43445,6 +43481,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-45",
       "Artículo 45. Mesa Electoral y campaña electoral."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de las convocatorias."
     ]
   ],
   "sobrantes": [
@@ -43789,6 +43831,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-36",
       "Artículo 36. Acceso a los ovocitos y a los preembriones"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-16",
+      "Artículo 16. Conservación y utilización de los preembri"
     ]
   ],
   "sola": [
@@ -45305,6 +45371,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Reuniones del Consejo Escolar del Estado e"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-17",
+      "Artículo 17. Laboratorios."
     ]
   ],
   "solucionado": [
@@ -48827,6 +48905,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Líneas de actuación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "sobrevenidos": [
@@ -49009,6 +49093,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-11",
       "Artículo 11. Elaboración, contenido y aprobación del Pl"
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title2",
+      "art-13",
+      "Artículo 13. Campañas no previstas en el plan anual."
     ]
   ],
   "solidaridad": [
@@ -52713,6 +52803,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras condiciones exigibles a los proyectos"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
     ]
   ],
   "sostenidos": [
@@ -52949,6 +53045,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos de preferencia en relación con la "
     ]
   ],
   "socioeconomico": [
@@ -56437,6 +56545,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "someterla": [
@@ -58381,6 +58495,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "socavar": [
@@ -59903,6 +60023,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-7",
+      "Artículo 7. Cese, revocación y suspensión de la autoriz"
     ]
   ],
   "sobrevaloracion": [
@@ -60693,6 +60819,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-9",
+      "Artículo 9. Concentración de riesgos."
     ]
   ],
   "someterlas": [
@@ -62231,6 +62363,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "soportado": [
@@ -63507,6 +63657,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2005-21524",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantías."
     ]
   ],
   "societarios": [
@@ -63991,6 +64147,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes de acción."
     ]
   ],
   "solicitarlos": [
@@ -64911,6 +65073,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "solicito": [
@@ -67065,6 +67233,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-79",
       "Artículo 79. Gestión financiera."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-67",
+      "Artículo 67. Desistimiento y renuncia."
     ]
   ],
   "soportaron": [
@@ -68163,6 +68337,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "solidarios": [
@@ -69265,6 +69451,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Transporte ferroviario."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "sobraron": [
@@ -69477,6 +69669,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-83",
       "Artículo 83. Reducción de las deducciones de la cuota e"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
     ]
   ],
   "sostenida": [
@@ -70639,6 +70837,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-5",
+      "Artículo 5. Programa de control."
     ]
   ],
   "sostuvieren": [
@@ -70721,6 +70925,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-15",
       "Artículo 15. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-16",
+      "Artículo 16. Notificación del planteamiento del conflic"
     ]
   ],
   "solicitaren": [
@@ -74043,6 +74253,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-23",
       "Artículo 23. Cancelación de las inscripciones de rebeld"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-17",
+      "Artículo 17. Tramitación."
     ]
   ],
   "sobrepasarse": [
@@ -77693,6 +77909,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Concurrencia de ayudas financieras."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "solapa": [
@@ -77825,6 +78071,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios generales de redes."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-11",
+      "Artículo 11. Instalación subterránea de las redes de se"
     ]
   ],
   "soldaduras": [
@@ -78795,6 +79047,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-57",
       "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-11",
+      "Artículo 11. Facultades de la Administración General de"
     ]
   ],
   "someterlo": [
@@ -80353,6 +80611,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-14",
       "Artículo 14. Gestión indirecta por personas físicas o j"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-79",
+      "Artículo 79. Documentación catastral."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "sostenido": [
@@ -81775,6 +82051,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. Emisión de ruido de las máquinas de uso al"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "soportarlos": [
@@ -83045,6 +83327,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-15",
       "Artículo 15. Controles a efectuar por los servicios de "
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "someterlos": [
@@ -84945,6 +85233,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sobriedad": [
@@ -85049,6 +85343,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-12",
       "Artículo 12. Planteamiento del conflicto por la Adminis"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-13",
+      "Artículo 13. Planteamiento del conflicto por la Adminis"
     ]
   ],
   "sobrevivir": [
@@ -87085,6 +87385,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-46",
       "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
     ]
   ],
   "sobrecarga": [
@@ -87301,6 +87607,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-11",
       "Artículo 11. Planteamiento del conflicto por las Diputa"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-11",
+      "Artículo 11. Planteamiento del conflicto por la Adminis"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-12",
+      "Artículo 12. Planteamiento del conflicto por la Comunid"
     ]
   ],
   "solidificado": [
@@ -89225,6 +89543,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de exposición."
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-8",
+      "Artículo 8. Limitación de exposición."
     ]
   ],
   "sorprendido": [
@@ -90419,6 +90743,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación requerida."
+    ]
+  ],
+  "soterramiento": [
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-11",
+      "Artículo 11. Instalación subterránea de las redes de se"
+    ]
+  ],
+  "soli": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de datos de carácter personal."
     ]
   ]
 };

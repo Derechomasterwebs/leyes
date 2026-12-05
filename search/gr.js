@@ -9201,6 +9201,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-14",
       "Artículo 14. Principios."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-25",
+      "Artículo 25. Tribunal Económico-Administrativo Municipa"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title3",
+      "art-11",
+      "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title4",
+      "art-15",
+      "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-47",
+      "Artículo 47. Consejo Tributario."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-15",
+      "Artículo 15. Bonificaciones en los precios de los centr"
     ]
   ],
   "gratuita": [
@@ -10995,6 +11025,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-29",
+      "Artículo 29. Aportación de otros recursos."
     ]
   ],
   "grafica": [
@@ -12965,6 +13001,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-79",
+      "Artículo 79. Documentación catastral."
     ]
   ],
   "graduado": [
@@ -15391,6 +15439,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -16233,6 +16287,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-73",
+      "Artículo 73. Comisiones de servicio."
     ]
   ],
   "gran": [
@@ -19121,6 +19193,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
     ]
   ],
   "grandes": [
@@ -22961,6 +23039,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-51",
+      "Artículo 51. Impuesto sobre el Incremento del Valor de "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-3",
+      "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones."
     ]
   ],
   "graficos": [
@@ -23149,6 +23245,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-14",
       "Artículo 14. Coordinación de Seguridad."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-64",
+      "Artículo 64. Régimen jurídico de los convenios."
     ]
   ],
   "gratuitos": [
@@ -23655,6 +23757,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-98",
       "Artículo 98. Garantía, formalización y pago."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-15",
+      "Artículo 15. Ingresos de derecho público y privado."
     ]
   ],
   "gramos": [
@@ -24041,6 +24149,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Muestras oficiales."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gratuitamente": [
@@ -25739,6 +25853,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-7",
       "Artículo 7. Servidumbre acústica."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "grasas": [
@@ -26927,6 +27053,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "gravado": [
@@ -27145,6 +27277,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-129",
       "Artículo 129. Destino."
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-51",
+      "Artículo 51. Impuesto sobre el Incremento del Valor de "
     ]
   ],
   "graven": [
@@ -28147,6 +28291,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-67",
       "Artículo 67. Escalas general y complementaria del Impue"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-58",
+      "Artículo 58. Escala general del Impuesto."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-59",
+      "Artículo 59. Escala autonómica o complementaria del Imp"
     ]
   ],
   "grandeza": [
@@ -28299,6 +28461,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-72",
       "Artículo 72. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de las tarifas por transmisi"
     ]
   ],
   "gravoso": [
@@ -28883,6 +29051,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-75",
       "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-24",
+      "Artículo 24. Periodo de prácticas o curso selectivo."
     ]
   ],
   "grabado": [
@@ -29693,6 +29879,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de las tarifas por transmisi"
     ]
   ],
   "gravaran": [
@@ -31021,6 +31213,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "graneles": [
@@ -33137,6 +33335,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-16",
+      "Artículo 16. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "gradualidad": [

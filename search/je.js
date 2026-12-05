@@ -2333,6 +2333,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-2",
+      "Artículo 2. Dependencia."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-34",
+      "Artículo 34. La Guardia Urbana de Barcelona."
     ]
   ],
   "jerarquicamente": [
@@ -2785,6 +2797,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los funcionarios en "
     ]
   ],
   "jerarquico": [
@@ -3561,6 +3579,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-39",
       "Artículo 39. Recursos."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los funcionarios en materi"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-62",
+      "Artículo 62. Resolución de las oposiciones."
     ]
   ],
   "jefatura": [
@@ -5691,6 +5721,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-7",
+      "Artículo 7. Información, consulta y participación de lo"
     ]
   ],
   "jefa": [
@@ -6325,6 +6361,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-7",
       "Artículo 7. Depósito o precinto, público o domiciliario"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Delegados de prevención."
     ]
   ],
   "jerez": [
@@ -6477,6 +6519,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "jerarquizados": [

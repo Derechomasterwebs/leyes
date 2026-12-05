@@ -12099,6 +12099,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones personales de la aplicación de "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "afinidad": [
@@ -16889,6 +16901,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-13",
       "Artículo 13. Inclusión en la Seguridad Social."
+    ],
+    [
+      "BOE-A-2006-10349",
+      "title1",
+      "art-5",
+      "Artículo 5. Concesión de la autorización."
     ]
   ],
   "afectarles": [
@@ -17605,6 +17623,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito de actuación de los dos Fondos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-105",
+      "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "afectaran": [
@@ -18243,6 +18273,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-17",
       "Artículo 17. Competencias del órgano de representación "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-48",
+      "Artículo 48. Atribución y ejercicio de las funciones in"
     ]
   ],
   "afectiva": [
@@ -20599,6 +20635,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-49-ter",
       "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-29",
+      "Artículo 29. Aportación de otros recursos."
     ]
   ],
   "afirmativos": [
@@ -23453,6 +23495,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-105",
       "Artículo 105. Solicitud previa al ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Defensa Nacional."
     ]
   ],
   "afianzar": [

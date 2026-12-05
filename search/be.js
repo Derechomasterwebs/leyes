@@ -8087,6 +8087,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-52",
+      "Artículo 52. Tasas."
     ]
   ],
   "bebidas": [
@@ -10543,6 +10555,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-75",
       "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "beneficencia": [
@@ -11071,6 +11101,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Política Exterior."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-25",
+      "Artículo 25. Coordinación de actuaciones."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-28",
+      "Artículo 28. Sistema de cooperación en materia de Prote"
     ]
   ],
   "beneficia": [

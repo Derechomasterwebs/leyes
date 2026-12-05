@@ -36783,6 +36783,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
     ]
   ],
   "fijan": [
@@ -40777,6 +40783,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-20",
       "Artículo 20. Disposiciones subsidiarias en materia de p"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-52",
+      "Artículo 52. Toma de posesión."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-73",
+      "Artículo 73. Comisiones de servicio."
     ]
   ],
   "firmeza": [
@@ -48777,6 +48795,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-46",
       "Artículo 46. Terminación convencional."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
     ]
   ],
   "firmado": [
@@ -54115,6 +54139,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "finalizara": [
@@ -56971,6 +57001,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
     ]
   ],
   "finalizo": [
@@ -59477,6 +59513,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-27",
       "Artículo 27. Prima."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "ficheros": [
@@ -61685,6 +61727,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-29",
+      "Artículo 29. Juramento o promesa y toma de posesión."
     ]
   ],
   "financieramente": [
@@ -63951,6 +63999,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-107",
+      "Artículo 107. Fondos de Compensación Interterritorial."
     ]
   ],
   "financie": [
@@ -65271,6 +65325,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "figuras": [
@@ -66065,6 +66125,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-35",
+      "Artículo 35. Alcance y contenido de la obligación de co"
     ]
   ],
   "fiscalia": [
@@ -67581,6 +67653,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-3",
+      "Artículo 3. Nomenclatura y autorización para disponer d"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-76",
+      "Artículo 76. Tesorería Municipal."
     ]
   ],
   "firman": [
@@ -73007,6 +73097,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-88",
       "Artículo 88. Principio de igualdad territorial y proced"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "figurando": [
@@ -73515,6 +73611,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Acuerdos con organismos multilaterales de "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "fincas": [
@@ -75015,6 +75117,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-11",
       "Artículo 11. Servidumbres acústicas y planeamiento terr"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "financien": [
@@ -75911,6 +76019,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "figurase": [
@@ -77123,6 +77237,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-39",
+      "Artículo 39. Información sobre rectificaciones del suje"
     ]
   ],
   "figurado": [
@@ -78845,6 +78965,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. La Subdirección General de Gestión Financie"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "finca": [
@@ -81373,6 +81499,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2006-12915",
+      "title1",
+      "articulo-tercero-modificacion-del-capitulo-viii-del-titulo-v",
+      "Artículo tercero. Modificación del Capítulo VIII del Tí"
     ]
   ],
   "firmadas": [
@@ -84111,6 +84243,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-7",
+      "Artículo 7. Filiación de los hijos nacidos mediante téc"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación legal de la filiación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Premoriencia del marido."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestación por sustitución."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestaciones familiares en su modalidad no "
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-20",
+      "Artículo 20. Hijos que dan derecho a la prestación."
     ]
   ],
   "finalizadora": [
@@ -84131,6 +84299,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-13",
       "Artículo 13. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58-bis",
+      "Artículo 58 bis. Composición integra del expediente adm"
     ]
   ],
   "fisonomicos": [
@@ -84765,6 +84939,60 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-2",
+      "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-3",
+      "Artículo 3. Control del estado de tramitación de los di"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligatoriedad de la utilización de los sis"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title3",
+      "art-6",
+      "Artículo 6. Red integrada de comunicaciones electrónica"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title4",
+      "art-7",
+      "Artículo 7. Constitución de la Comisión Nacional de inf"
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-73",
+      "Artículo 73. Comisiones de servicio."
     ]
   ],
   "finalizare": [
@@ -85157,6 +85385,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-51",
       "Artículo 51. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-30",
+      "Artículo 30. Selección y nombramiento."
     ]
   ],
   "financiaciones": [
@@ -85941,6 +86175,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones de la Junta de Gobierno territor"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-72",
+      "Artículo 72. Control de legalidad."
     ]
   ],
   "finalizaran": [
@@ -86795,6 +87035,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "fisicoquimicas": [
@@ -87331,6 +87577,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
     ]
   ],
   "finalizando": [
@@ -88195,6 +88447,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fiscalizando": [
@@ -88359,6 +88617,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-44",
+      "Artículo 44. Personal auxiliar de la policía municipal."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-22",
+      "Artículo 22. Retirada de los vehículos."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-24",
+      "Artículo 24. Personal auxiliar de la guardia urbana."
     ]
   ],
   "filmaciones": [
@@ -88869,6 +89151,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "figurativos": [
@@ -89717,6 +90005,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 30/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "fitopatologia": [
@@ -89961,6 +90255,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
     ]
   ],
   "fisionables": [
@@ -90029,6 +90329,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "figurarla": [
@@ -92729,6 +93035,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-10",
+      "Artículo 10. Controles por los productores."
     ]
   ],
   "ficticia": [
@@ -92989,6 +93301,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-40",
       "Artículo 40. Retribución."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title3",
+      "art-10",
+      "Artículo 10. Nivel de remuneración."
     ]
   ],
   "firmandola": [

@@ -5351,6 +5351,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la protección frente a los riesgo"
     ]
   ],
   "llevarse": [
@@ -9201,6 +9207,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistemas integrados de gestión de aceites "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-59",
+      "Artículo 59. Definición."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title4",
+      "art-32",
+      "Artículo 32. Sistema de selección."
     ]
   ],
   "llamamiento": [
@@ -9809,6 +9839,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-11",
+      "Artículo 11. Atribuciones del Pleno."
     ]
   ],
   "llegue": [
@@ -10645,6 +10681,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen aplicable a los controles sobre la"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title5",
+      "art-18",
+      "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-18",
+      "Artículo 18. Solicitudes."
     ]
   ],
   "llevadas": [
@@ -15373,6 +15421,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title2",
+      "art-5",
+      "Artículo 5. Período computable."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-19",
+      "Artículo 19. Beneficiarios."
     ]
   ],
   "llegaren": [
@@ -15873,6 +15939,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-91",
+      "Artículo 91. Incumplimiento del deber de suministrar al"
     ]
   ],
   "llamada": [
@@ -18611,6 +18683,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de entrega de aceites usados."
     ]
   ],
   "llevare": [
@@ -19651,6 +19729,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de complementariedad y compatib"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-6",
+      "Artículo 6. Equipos de trabajo."
     ]
   ],
   "llenadores": [
@@ -20375,6 +20459,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Declaración de conformidad."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "llama": [

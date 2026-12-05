@@ -9943,6 +9943,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-6",
+      "Artículo 6. Condiciones del proyecto."
     ]
   ],
   "otorgante": [
@@ -12905,6 +12911,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones."
     ]
   ],
   "otpce": [
@@ -14087,6 +14105,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ]
+  ],
+  "ototoxicas": [
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ]
 };

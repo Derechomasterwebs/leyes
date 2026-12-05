@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-52",
+      "Artículo 52. Medidas para el cumplimiento de la legalid"
     ]
   ],
   "iprem": [
@@ -855,6 +867,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-6",
       "Artículo 6. Modalidad y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title2",
+      "art-1",
+      "Artículo 1. Condiciones de la familia numerosa."
     ]
   ],
   "ipeem": [
@@ -1039,6 +1057,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-90",
       "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -1131,6 +1155,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-98",
       "Artículo 98. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [

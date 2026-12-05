@@ -2635,6 +2635,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2006-2967",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones de la Comisión."
     ]
   ],
   "unicamente": [
@@ -4633,6 +4639,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-76",
       "Artículo 76. Tasas administrativas del Ministerio de Ju"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales en materia de inform"
     ]
   ],
   "universal": [
@@ -14305,6 +14317,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -16515,6 +16533,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-18",
       "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-33",
+      "Artículo 33. Renuncia y suspensión del procedimiento de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-75",
+      "Artículo 75. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "universalmente": [
@@ -17047,6 +17095,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-64",
       "Artículo 64. Votaciones."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title2",
+      "art-6",
+      "Artículo 6. Presidencia de la Comisión Interadministrat"
     ]
   ],
   "unidas": [
@@ -18713,6 +18767,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "universalidad": [
@@ -23009,6 +23069,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-9",
+      "Artículo 9. Premoriencia del marido."
     ]
   ],
   "unipersonales": [
@@ -23623,6 +23689,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title5",
+      "art-55",
+      "Artículo 55. Funciones de fe pública."
     ]
   ],
   "unspsc": [
@@ -24985,6 +25057,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios de asignación e imputación de lo"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title9",
+      "art-72",
+      "Artículo 72. Procedimiento de comprobación."
     ]
   ],
   "univoca": [
@@ -27267,6 +27351,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -29311,6 +29401,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-38",
       "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatorias."
     ]
   ],
   "unificar": [
@@ -29963,6 +30065,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-36",
+      "Artículo 36. Adopción de acuerdos y aprobación de actas"
     ]
   ],
   "unidos": [
@@ -30487,6 +30595,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-20",
       "Artículo 20. Solicitud de colegiación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras subvenciones a las Entidades Locales"
     ]
   ],
   "unificadas": [
@@ -30555,6 +30669,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-9",
       "Artículo 9. Evaluaciones para la renovación del comprom"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-43",
+      "Artículo 43. Especialidades en la recaudación de los tr"
     ]
   ],
   "uniprovincial": [
@@ -30683,6 +30803,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-26",
       "Artículo 26. Publicidad del plan económico-financiero."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "unicameral": [
@@ -31889,6 +32015,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de los productores en régimen"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "unifilar": [
@@ -32419,6 +32551,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-53",
       "Artículo 53. Comunicaciones orientadas al dato."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "unifica": [
@@ -32677,6 +32815,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-17",
       "Artículo 17. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
     ]
   ],
   "unguiculata": [

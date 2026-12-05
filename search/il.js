@@ -523,6 +523,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-12",
+      "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "ilicitas": [
@@ -2361,6 +2373,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-74",
       "Artículo 74. Medicamentos destinados al tratamiento de "
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title5",
+      "art-23",
+      "Artículo 23. Ejercicio de acciones individuales y colec"
     ]
   ],
   "ilicito": [
@@ -5595,6 +5613,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ilegitimamente": [

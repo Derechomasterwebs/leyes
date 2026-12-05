@@ -829,6 +829,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "turismo": [
@@ -10283,6 +10289,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen general de los debates."
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos de preferencia en el acceso a act"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ],
   "tuviese": [
@@ -13765,6 +13783,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-79",
       "Artículo 79. Prueba de sobrecostes y de su repercusión."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
     ]
   ],
   "tuviesen": [
@@ -15845,6 +15869,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de las Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-83",
+      "Artículo 83. Entregas a cuenta."
     ]
   ],
   "tumultuosos": [
@@ -16179,6 +16215,78 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad administrativa."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestor del túnel."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-7",
+      "Artículo 7. El responsable de seguridad."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title3",
+      "art-8",
+      "Artículo 8. Organismos de inspección."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title3",
+      "art-9",
+      "Artículo 9. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title4",
+      "art-12",
+      "Artículo 12. Metodología de análisis de riesgo."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento de solicitud de excepción."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title6",
+      "art-15",
+      "Artículo 15. Informes de incidencias."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "turisticas": [
@@ -16553,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de las Consejerías de Turismo."
     ]
   ],
   "tumbas": [
@@ -16925,6 +17039,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad administrativa."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestor del túnel."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-7",
+      "Artículo 7. El responsable de seguridad."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title3",
+      "art-8",
+      "Artículo 8. Organismos de inspección."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title3",
+      "art-9",
+      "Artículo 9. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title3",
+      "art-10",
+      "Artículo 10. Inspecciones con informe desfavorable."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title4",
+      "art-11",
+      "Artículo 11. Análisis de riesgo."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title5",
+      "art-13",
+      "Artículo 13. Excepción por técnicas innovadoras o por o"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title5",
+      "art-14",
+      "Artículo 14. Procedimiento de solicitud de excepción."
     ]
   ],
   "turquesa": [
@@ -17375,6 +17549,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title3",
+      "art-13",
+      "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
     ]
   ],
   "turistica": [
@@ -17935,6 +18115,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de las Consejerías de Turismo."
     ]
   ],
   "tuberia": [
@@ -19469,6 +19655,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tutorial": [
@@ -20993,6 +21185,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tupidos": [
@@ -21035,6 +21233,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistema de formación de especialistas."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-2",
+      "Artículo 2. Técnicas de reproducción humana asistida."
     ]
   ],
   "turnada": [

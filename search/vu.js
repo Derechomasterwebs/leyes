@@ -319,6 +319,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. El ejercicio del poder de dirección de los "
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title4",
+      "art-22",
+      "Artículo 22. Acción popular en asuntos medioambientales"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones."
     ]
   ],
   "vulnerar": [
@@ -665,6 +677,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-21",
       "Artículo 21. La extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title4",
+      "art-21",
+      "Artículo 21. Reclamaciones y ejecución forzosa."
     ]
   ],
   "vuelva": [
@@ -967,6 +991,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-14",
       "Artículo 14. Suspensión y cese de las actividades del c"
+    ],
+    [
+      "BOE-A-2006-4414",
+      "title1",
+      "art-8",
+      "Artículo 8. Limitación de exposición."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "vulnera": [
@@ -2029,6 +2065,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos en materia de medio ambiente."
     ]
   ],
   "vulnerables": [
@@ -3689,6 +3737,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de fumar."
     ]
   ],
   "vuelo": [
@@ -5171,6 +5231,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-5",
       "Artículo 5. Necesidades y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "vulnerabilidad": [
@@ -6383,6 +6449,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-14",
+      "Artículo 14. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "vuelvan": [
@@ -7667,6 +7739,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-92",
       "Artículo 92. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vuelquen": [

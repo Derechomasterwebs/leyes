@@ -3927,6 +3927,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
     ]
   ],
   "ubicaciones": [
@@ -7821,6 +7827,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-46",
       "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
     ]
   ],
   "ubicara": [
@@ -7949,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-10",
       "Artículo 10. Precios máximos de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-19",
+      "Artículo 19. Registro y eficacia de la toma de razón de"
     ]
   ],
   "ubicuidad": [

@@ -100,5 +100,13 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
     ]
+  ],
+  "pholliota": [
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
   ]
 };

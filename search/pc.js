@@ -735,6 +735,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title4",
       "art-9",
       "Artículo 9. Real Decreto 1378/1999, de 27 de agosto, po"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

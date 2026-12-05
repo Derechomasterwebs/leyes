@@ -1861,6 +1861,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación a vehículos de las categorías M2"
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación a vehículos de las categorías N2"
     ]
   ],
   "kilogramo": [
@@ -2181,6 +2205,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-13",
+      "Artículo 13. Financiación de los sistemas integrados de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "kioto": [
@@ -2279,6 +2315,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-13",
       "Artículo 13. Aplicación de las Directrices de doble con"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución, cometidos y funcionamiento de"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Mesa general: composición y funciones."
     ]
   ],
   "kilovatios": [
@@ -2715,6 +2763,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "kilotoneladas": [

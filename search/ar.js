@@ -6833,6 +6833,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-63",
       "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-76",
+      "Artículo 76. Tesorería Municipal."
     ]
   ],
   "armador": [
@@ -9687,6 +9693,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-90",
       "Artículo 90. Fijación de precios."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title2",
+      "art-3",
+      "Artículo 3. Relaciones entre las instituciones estatale"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Interadministrativa de Capitalidad"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión de Colaboración Interadministrativ"
     ]
   ],
   "articulara": [
@@ -10467,6 +10491,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantías básicas de la prestación de inter"
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-3",
+      "Artículo 3. Mesa general: composición y funciones."
     ]
   ],
   "arbolada": [
@@ -10939,6 +10969,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
     ]
   ],
   "arbolado": [
@@ -17007,6 +17043,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "artes": [
@@ -20227,6 +20269,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-25",
       "Artículo 25. Falta de comparecencia de las partes."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title4",
+      "art-4",
+      "Artículo 4. Composición de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-18",
+      "Artículo 18. Resolución."
     ]
   ],
   "arbitro": [
@@ -20493,6 +20553,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-15",
       "Artículo 15. Normas aplicables a la solución del litigi"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-18",
+      "Artículo 18. Resolución."
     ]
   ],
   "articularse": [
@@ -21379,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen de recursos en relación con actos "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "arancel": [
@@ -27085,6 +27163,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "arrendatario": [
@@ -28037,6 +28121,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "aranceles": [
@@ -28399,6 +28489,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-10",
       "Artículo 10. Cálculo de los costes arancelarios."
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-6",
+      "Artículo 6. Exenciones tributarias."
     ]
   ],
   "arbitrarse": [
@@ -33635,6 +33731,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos Reconocidos y Registro General d"
+    ],
+    [
+      "BOE-A-2006-624",
+      "title4",
+      "art-18",
+      "Artículo 18. Servicio de Prevención."
     ]
   ],
   "art": [
@@ -36251,6 +36365,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de incumplimiento."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatoria de concursos específicos para"
     ]
   ],
   "arriendo": [
@@ -38015,6 +38135,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición."
     ]
   ],
   "arrendamientos": [
@@ -39305,6 +39431,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-14",
+      "Artículo 14. Cómputo de los ingresos."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "arquitectonicas": [
@@ -39879,6 +40023,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "argumento": [
@@ -41123,6 +41273,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones para la contratación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición."
     ]
   ],
   "arrendatarios": [
@@ -41871,6 +42027,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19990",
+      "title1",
+      "art-15",
+      "Artículo 15. Otros requisitos que deben cumplir las ent"
     ]
   ],
   "arrienden": [
@@ -41915,6 +42077,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del tipo superreducido del Impu"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "arquitectonicamente": [
@@ -42279,6 +42447,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title8",
+      "art-110",
+      "Artículo 110. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "arancelarios": [
@@ -44271,6 +44445,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-22",
+      "Artículo 22. Disposición permanente de los recursos."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-23",
+      "Artículo 23. Guardia Civil."
     ]
   ],
   "archivado": [
@@ -45341,6 +45527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "armonizar": [
@@ -45715,6 +45907,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
       "Artículo séptimo. La gestión de la deuda externa y la c"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-8347",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
     ]
   ],
   "aragones": [
@@ -47317,6 +47533,138 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y deberes de los abogados."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-47",
+      "Artículo 47. Desafectación de inmuebles del Estado."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-31",
+      "Artículo 31. Alcance y contenido de la obligación de co"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-35",
+      "Artículo 35. Alcance y contenido de la obligación de co"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-44",
+      "Artículo 44. Inicio de los procedimientos."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-64",
+      "Artículo 64. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-70",
+      "Artículo 70. Suministro de información por la Dirección"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-74",
+      "Artículo 74. Empleo de medios electrónicos, informático"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-77",
+      "Artículo 77. Régimen de cesiones y autorizaciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-80",
+      "Artículo 80. Acceso de las Administraciones públicas a "
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-91",
+      "Artículo 91. Incumplimiento del deber de suministrar al"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-94",
+      "Artículo 94. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-9",
+      "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-14",
+      "Artículo 14. Sanciones."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-22",
+      "Artículo 22. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2005-19151",
+      "title3",
+      "art-24",
+      "Artículo 24. Hijos que dan derecho a la prestación."
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-4",
+      "Artículo 4. Las Cortes Generales."
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo segundo. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "armonizado": [
@@ -50099,6 +50447,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
     ]
   ],
   "armonizara": [
@@ -51701,6 +52055,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-60",
       "Artículo 60. Financiación de la rehabilitación de edifi"
+    ],
+    [
+      "BOE-A-2005-19004",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "artificiosos": [
@@ -58257,6 +58617,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Defensa Nacional."
     ]
   ],
   "armazon": [
@@ -59225,6 +59597,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-105",
+      "Artículo 105. Aplicación de la garantía de financiación"
     ]
   ],
   "arreglados": [
@@ -65457,6 +65835,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "artesanias": [
@@ -65518,6 +65902,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
   "arbolados": [
     [
       "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7678",
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"

@@ -10345,6 +10345,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones de la Junta de Gobierno."
     ]
   ],
   "urbana": [
@@ -11441,6 +11447,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-9",
+      "Artículo 9. Generalidades."
     ]
   ],
   "url": [
@@ -13517,6 +13529,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-16",
       "Artículo 16. Objetivos de calidad acústica aplicables a"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "urbanizada": [
@@ -13549,6 +13567,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-10",
       "Artículo 10. Delimitación de las zonas de servidumbre a"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "urbanizar": [
@@ -13847,6 +13871,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title8",
       "art-25",
       "Artículo 25. Remisión."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title5",
+      "art-19",
+      "Artículo 19. Evaluación del sistema de prevención."
     ]
   ],
   "urda": [
@@ -14041,6 +14071,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "urgell": [
@@ -14147,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "urola": [

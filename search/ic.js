@@ -1143,6 +1143,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-4",
       "Artículo 4. Estructura del Comité Ejecutivo del Fondo p"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
     ]
   ],
   "icts": [
@@ -1555,6 +1561,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [

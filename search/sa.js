@@ -30765,6 +30765,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-23",
       "Artículo 23. Fichero Informativo de Vehículos Asegurado"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title5",
+      "art-24",
+      "Artículo 24. Norma preferente."
     ]
   ],
   "satisfaga": [
@@ -31577,6 +31583,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Transporte en vehículo adaptado de arre"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal de la Seguridad"
     ]
   ],
   "satisfechas": [
@@ -35759,6 +35771,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. Plazos para alcanzar los objetivos medioam"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-6",
+      "Artículo 6. Exenciones tributarias."
     ]
   ],
   "sancionarse": [
@@ -38107,6 +38137,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-86",
+      "Artículo 86. Falta de presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-87",
+      "Artículo 87. Presentación de declaraciones fuera de pla"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-89",
+      "Artículo 89. Incumplimiento del deber de aportar la ref"
     ]
   ],
   "sanguesa": [
@@ -39585,6 +39645,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y deberes de los admitidos."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "satisfactorio": [
@@ -40279,6 +40345,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-33",
+      "Artículo 33. Acceso de los miembros de la Comisión al s"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-58-bis",
+      "Artículo 58 bis. Composición integra del expediente adm"
     ]
   ],
   "satisfacerla": [
@@ -42375,6 +42453,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-97-bis",
       "Artículo 97 bis. Fundamentos de los sistemas de informa"
+    ],
+    [
+      "BOE-A-2006-674",
+      "title3",
+      "art-12",
+      "Artículo 12. Bonificaciones por la utilización de línea"
     ]
   ],
   "satisfacerlas": [
@@ -43161,6 +43245,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
     ]
   ],
   "satisfagan": [
@@ -44457,6 +44547,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la inscripción en el Regist"
     ]
   ],
   "sanatorios": [
@@ -45947,6 +46055,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-87",
+      "Artículo 87. Presentación de declaraciones fuera de pla"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-89",
+      "Artículo 89. Incumplimiento del deber de aportar la ref"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-90",
+      "Artículo 90. Incumplimiento del deber de comunicación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-91",
+      "Artículo 91. Incumplimiento del deber de suministrar al"
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
     ]
   ],
   "satisfara": [
@@ -46201,6 +46339,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-81",
       "Artículo 81. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-15",
+      "Artículo 15. Exigencias básicas de ahorro de energía (H"
     ]
   ],
   "sano": [
@@ -47577,6 +47721,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-3",
+      "Artículo 3. El Comité de Honor."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno de la Comisión."
+    ],
+    [
+      "BOE-A-2006-2451",
+      "title1",
+      "art-6",
+      "Artículo 6. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "sancionar": [
@@ -48377,6 +48545,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-39",
+      "Artículo 39. Ordenación local del tráfico."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title4",
+      "art-19",
+      "Artículo 19. Registro y eficacia de la toma de razón de"
     ]
   ],
   "sabados": [
@@ -49225,6 +49411,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12690",
+      "title1",
+      "art-12",
+      "Artículo 12. Tomas de posesión y ceses."
     ]
   ],
   "salvaguardia": [
@@ -49923,6 +50115,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title2",
+      "art-7",
+      "Artículo 7. El responsable de seguridad."
     ]
   ],
   "salubridad": [
@@ -50207,6 +50405,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-45",
       "Artículo 45. Medidas para aplicar la legislación sobre "
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title4",
+      "art-37",
+      "Artículo 37. Participación del Ayuntamiento en la gesti"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión de infraestructuras y competencias "
     ]
   ],
   "salvaguardarse": [
@@ -51649,6 +51865,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de las tasas por reserva de"
     ]
   ],
   "saludables": [
@@ -53693,6 +53915,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "satisfacerlos": [
@@ -54763,6 +54991,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2005-19250",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de riesgos y control interno."
     ]
   ],
   "salvaguarde": [
@@ -55379,6 +55619,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-15",
       "Artículo 15. Hora oficial."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
     ]
   ],
   "salvadas": [
@@ -59465,6 +59711,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienes inmuebles de características especi"
     ]
   ],
   "salarlo": [
@@ -60873,6 +61125,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación y evaluación de los riesgos."
     ]
   ],
   "salpicarse": [
@@ -63127,6 +63385,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ]
+  ],
+  "sani": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro voluntario de importadores y expor"
+    ]
+  ],
+  "salvaguardan": [
+    [
+      "BOE-A-2005-18933",
+      "title6",
+      "art-31",
+      "Artículo 31. Cultura de Defensa."
     ]
   ]
 };

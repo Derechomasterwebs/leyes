@@ -15629,6 +15629,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-14",
       "Artículo 14. Principios."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-66",
+      "Artículo 66. Reordenación de efectivos."
     ]
   ],
   "volado": [
@@ -17651,6 +17657,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-66",
       "Artículo 66. Moción de censura."
+    ],
+    [
+      "BOE-A-2006-6243",
+      "title6",
+      "art-18",
+      "Artículo 18. Resolución."
     ]
   ],
   "votarse": [
@@ -20399,6 +20411,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-10",
       "Artículo 10. El Comité Técnico Permanente."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-6",
+      "Artículo 6. La Comisión de laboratorios asociados."
+    ],
+    [
+      "BOE-A-2006-9297",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "voluminosos": [
@@ -20671,6 +20707,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-17",
       "Artículo 17. Modificación del Real Decreto 117/2003, de"
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "voltio": [
@@ -21457,6 +21499,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-5-5",
       "Artículo 5. Requisitos iniciales comunes."
+    ],
+    [
+      "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volumetria": [

@@ -6183,6 +6183,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraccionada": [
@@ -6929,6 +6935,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title6",
+      "art-88",
+      "Artículo 88. Presentación de declaraciones falsas, inco"
     ]
   ],
   "francas": [
@@ -10713,6 +10731,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-70",
       "Artículo 70. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "fronteriza": [
@@ -12275,6 +12299,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Infraestructuras, equipamientos y servicio"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "frutas": [
@@ -15225,6 +15255,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-12",
+      "Artículo 12. Mapas estratégicos de ruido limítrofes."
     ]
   ],
   "fraudulenta": [
@@ -16363,6 +16399,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Cotizaciones de las empresas al fondo temp"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "frustrado": [
@@ -16943,6 +16991,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-69",
       "Artículo 69. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-61",
+      "Artículo 61. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "franjas": [
@@ -19591,6 +19645,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
     ]
   ],
   "fructificaciones": [
@@ -19599,6 +19659,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-34",
       "Artículo 34. Duración de los ensayos de identificación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-55",
+      "Artículo 55. Realización del ensayo de identificación."
     ]
   ],
   "franquiciado": [
@@ -19699,6 +19765,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title2",
+      "art-4",
+      "Artículo 4. Venta y suministro a través de máquinas exp"
     ]
   ],
   "fruto": [
@@ -22173,6 +22245,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2006-12309",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "franquistas": [
@@ -22797,6 +22875,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
       "Artículo primero. Modificación Real Decreto 3099/1977, "
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-18",
+      "Artículo 18. Requisitos para la autorización y registro"
     ]
   ],
   "fritas": [
@@ -22823,6 +22907,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2006-3546",
+      "title1",
+      "art-4",
+      "Artículo 4. Mesas sectoriales: composición y funciones."
     ]
   ],
   "fresas": [
@@ -24073,6 +24163,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ]
+  ],
+  "fraccionarla": [
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-53",
+      "Artículo 53. Contribuciones especiales."
     ]
   ]
 };

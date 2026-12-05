@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title7",
       "art-91",
       "Artículo 91. Revisión del precio."
+    ],
+    [
+      "BOE-A-2005-20792",
+      "title1",
+      "art-3",
+      "Articulo 3. Definiciones."
     ]
   ],
   "globales": [

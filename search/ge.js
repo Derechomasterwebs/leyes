@@ -11433,6 +11433,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title2",
+      "art-20",
+      "Artículo 20. Asignación de la referencia catastral a bi"
     ]
   ],
   "generar": [
@@ -16701,6 +16707,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
     ]
   ],
   "geografico": [
@@ -18327,6 +18339,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-85",
       "Artículo 85. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de entrega de aceites usados."
     ]
   ],
   "genitales": [
@@ -18859,6 +18883,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "genetica": [
@@ -19605,6 +19641,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-2",
+      "Artículo 2. Exclusiones especiales."
+    ],
+    [
+      "BOE-A-2005-19085",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones de material de multiplicación."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title6",
+      "art-31",
+      "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-42",
+      "Artículo 42. Variedades modificadas genéticamente."
     ]
   ],
   "genealogico": [
@@ -21533,6 +21611,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2005-18262",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "generalista": [
@@ -23257,6 +23341,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-16",
       "Artículo 16. Alcance y límites de las medidas."
+    ],
+    [
+      "BOE-A-2006-11793",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
     ]
   ],
   "geolocalizacion": [
@@ -25477,6 +25567,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title1",
+      "art-2",
+      "Artículo 2. Técnicas de reproducción humana asistida."
     ]
   ],
   "generalizado": [
@@ -27193,6 +27289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Comiso y enajenación cautelar."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title8",
+      "art-68",
+      "Artículo 68. Denominaciones."
     ]
   ],
   "geotermicos": [
@@ -28653,6 +28755,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "generaus": [
@@ -28981,6 +29095,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2005-21261",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title5",
+      "art-23",
+      "Artículo 23. Otras infracciones administrativas."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-38",
+      "Artículo 38. Solicitud."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-42",
+      "Artículo 42. Variedades modificadas genéticamente."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-56",
+      "Artículo 56. Ensayos de variedades modificadas genética"
     ]
   ],
   "gestoras": [
@@ -35151,6 +35313,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-69",
+      "Artículo 69. Reingreso al servicio activo."
     ]
   ],
   "geotecnico": [
@@ -36105,6 +36291,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "gerencia": [
@@ -37885,6 +38077,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. El Secretario."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-16",
+      "Artículo 16. Ámbito y composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-57",
+      "Artículo 57. Especialidades en las actuaciones de inves"
     ]
   ],
   "genericos": [
@@ -38343,6 +38559,114 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-28",
+      "Artículo 28. Asignación inicial de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-39",
+      "Artículo 39. Centros de destino."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-40",
+      "Artículo 40. Formas de provisión."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-42",
+      "Artículo 42. Bases Marco."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones generales de participación."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-44",
+      "Artículo 44. Convocatoria de concursos para puestos gen"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-45",
+      "Artículo 45. Órganos competentes."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos y condiciones de participación "
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-47",
+      "Artículo 47. Presentación de solicitudes de participaci"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-48",
+      "Artículo 48. Méritos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-51",
+      "Artículo 51. Resolución."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-52",
+      "Artículo 52. Toma de posesión."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-54",
+      "Artículo 54. Renuncia a puestos de trabajo obtenidos po"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-62",
+      "Artículo 62. Cese."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-65",
+      "Artículo 65. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-66",
+      "Artículo 66. Reordenación de efectivos."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-67",
+      "Artículo 67. Reasignación forzosa."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-74",
+      "Artículo 74. Sustituciones."
     ]
   ],
   "gestacion": [
@@ -38591,6 +38915,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-14",
       "Artículo 14. Expedición y vigencia del certificado de r"
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestación por sustitución."
+    ],
+    [
+      "BOE-A-2006-624",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de protección de la maternidad."
     ]
   ],
   "gestiona": [
@@ -39711,6 +40047,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión de Colaboración Interadministrativ"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación en la gestión de infraestruct"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios de la Hacienda municipal de Bar"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-39",
+      "Artículo 39. Recursos de la Hacienda municipal de Barce"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-55",
+      "Artículo 55. Subvenciones y transferencias."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-69",
+      "Artículo 69. Concertación de operaciones de crédito a l"
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title4",
+      "art-77",
+      "Artículo 77. Fiscalización del Tribunal de Cuentas y de"
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-4",
+      "Artículo 4. Restitución a la Generalidad de Cataluña."
+    ],
+    [
+      "BOE-A-2005-18934",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y procedimiento."
     ]
   ],
   "gerencias": [
@@ -39923,6 +40325,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Apostilla de documentos judiciales."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Junta Técnica Territorial."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del ponente."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title1",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-28",
+      "Artículo 28. Lugar y plazo de presentación de las decla"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title3",
+      "art-55",
+      "Artículo 55. Plan de inspección catastral."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-63",
+      "Artículo 63. Tramitación de los convenios de colaboraci"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-69",
+      "Artículo 69. Suministro de información a la Dirección G"
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title4",
+      "art-70",
+      "Artículo 70. Suministro de información por la Dirección"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title3",
+      "art-20",
+      "Artículo 20. Listas de admitidos y excluidos."
     ]
   ],
   "gestionaran": [
@@ -40297,6 +40759,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-36",
       "Artículo 36. Fomento de la cinematografía y el audiovis"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8345",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2006-7678",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "gestoria": [
@@ -42835,6 +43315,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-71",
       "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "generaran": [
@@ -43137,6 +43629,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones del productor de residuos de c"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-53",
+      "Artículo 53. Destinos."
     ]
   ],
   "generarse": [
@@ -44181,6 +44679,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-44",
       "Artículo 44. Protección en caso de modificaciones estru"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-14",
+      "Artículo 14. Información a las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2006-7264",
+      "title5",
+      "art-74",
+      "Artículo 74. Empleo de medios electrónicos, informático"
     ]
   ],
   "germenes": [
@@ -44273,6 +44783,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-28",
       "Artículo 28. Criterios relativos al calostro."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-13",
+      "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
     ]
   ],
   "generase": [
@@ -44655,6 +45171,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de entrega de aceites usados."
     ]
   ],
   "generalist": [
@@ -44707,6 +45229,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-53",
+      "Artículo 53. Material necesario para el examen técnico."
     ]
   ],
   "genealogicos": [
@@ -44817,6 +45345,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-54",
+      "Artículo 54. Ensayos de identificación."
     ]
   ],
   "gestionables": [
@@ -45239,6 +45773,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title8",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "generalizaran": [
@@ -45613,6 +46153,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Límites de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2006-9292",
+      "title2",
+      "art-5",
+      "Artículo 5. Donantes y contratos de donación."
     ]
   ],
   "gerontologica": [
@@ -47549,6 +48095,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-28",
       "Artículo 28. Generalidades."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-6",
+      "Artículo 6. Condiciones del proyecto."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2006-5515",
+      "title4",
+      "art-9",
+      "Artículo 9. Generalidades."
     ]
   ],
   "gerona": [
@@ -48485,6 +49055,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-24-bis",
       "Artículo 24 bis. Estructura informática del registro de"
+    ],
+    [
+      "BOE-A-2006-9296",
+      "title4",
+      "art-11",
+      "Artículo 11. Análisis de riesgo."
     ]
   ],
   "germinales": [
@@ -49191,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "genotipado": [
@@ -49257,6 +49839,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gelatina": [
@@ -49337,6 +49925,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Categorías de patata de siembra."
+    ],
+    [
+      "BOE-A-2005-18264",
+      "title7",
+      "art-38",
+      "Artículo 38. Solicitud."
     ]
   ],
   "genealogias": [
@@ -50123,6 +50717,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "gene": [
+    [
+      "BOE-A-2006-1916",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ]
 };

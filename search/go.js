@@ -2845,6 +2845,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-42",
       "Artículo 42. Electores y elegibles."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-54",
+      "Artículo 54. Renuncia a puestos de trabajo obtenidos po"
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-67",
+      "Artículo 67. Reasignación forzosa."
     ]
   ],
   "gozar": [
@@ -3249,6 +3261,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-9832",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistemas integrados de gestión de aceites "
     ]
   ],
   "gobiernos": [
@@ -3887,6 +3905,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2005-18933",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Defensa Nacional."
     ]
   ],
   "goce": [
@@ -4441,6 +4465,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-40",
       "Artículo 40. Ejercicio de los cargos."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-64",
+      "Artículo 64. Exenciones en los arrendamientos de vivien"
     ]
   ],
   "gozara": [
@@ -6049,6 +6079,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2006-12057",
+      "title1",
+      "art-2",
+      "Artículo 2. Autonomía municipal."
+    ],
+    [
+      "BOE-A-2006-4583",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen especial de Barcelona."
     ]
   ],
   "gocen": [

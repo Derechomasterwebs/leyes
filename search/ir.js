@@ -6461,6 +6461,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2005-21264",
+      "title5",
+      "art-53",
+      "Artículo 53. Destinos."
     ]
   ],
   "irrelevantes": [
@@ -6897,6 +6903,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "irrogase": [
@@ -7405,6 +7423,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-21525",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas y precios públicos por servicios pre"
     ]
   ],
   "irrealizable": [
@@ -7943,6 +7967,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-41",
       "Artículo 41. Exenciones."
+    ],
+    [
+      "BOE-A-2006-13010",
+      "title2",
+      "art-13",
+      "Artículo 13. Excepciones a la obligación de facilitar l"
     ]
   ],
   "irion": [
