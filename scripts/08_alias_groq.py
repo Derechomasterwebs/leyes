@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
 Paso 8 (opcional y autónomo): Enriquecedor diario de alias/abreviaciones
-jurídicas mediante Groq API (con búsqueda web integrada).
+jurídicas mediante Groq API.
 - Se autocontrola para ejecutarse como máximo 1 vez cada 24 horas.
-- Procesa normas relevantes (relevancia >= 3) en lotes de 25.
+- Procesa normas relevantes (relevancia >= 3) en lotes de 15.
 - Guarda `0` cuando una ley no tiene siglas conocidas para no reconsultarla.
-- Ante cualquier error de API/cuota, no marca el lote fallido y aplaza a mañana.
+- Ante cualquier error de API/cuota, no marca el lote fallido y aplaza.
 """
 
 from __future__ import annotations
@@ -29,8 +29,8 @@ ALIAS_IA_FILE = core.LEYES_DIR / "alias_ia.js"
 GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
 DEFAULT_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b").strip() or "openai/gpt-oss-120b"
 HORAS_ENTRE_EJECUCIONES = 24
-TAMANO_LOTE_DEFECTO = 25
-MAX_LOTES_POR_DIA = 20  # 20 x 25 = máx. 500 normas al día
+TAMANO_LOTE_DEFECTO = 15
+MAX_LOTES_POR_DIA = 30  # 30 x 15 = máx. 450 normas al día
 
 
 def normalizar_alias(texto: str) -> str:
@@ -100,17 +100,17 @@ def consultar_lote_groq(api_key: str, modelo: str, lote: list[tuple[str, str]]) 
     Envía un lote de (idBoe, titulo) a Groq y devuelve un dict {idBoe: list[str] | 0}.
     Lanza excepción si la API falla o devuelve una respuesta inválida.
     """
-    lista_entrada = [{"id": id_boe, "titulo": titulo} for id_boe, titulo in lote]
+    lista_entrada = [{"id": id_boe, "titulo": titulo[:220]} for id_boe, titulo in lote]
 
     system_prompt = (
         "Eres un jurista español experto en legislación del BOE. "
-        "Para cada norma de la lista, busca y devuelve SOLO las abreviaciones o siglas "
-        "realmente usadas en la práctica jurídica española (ej. 'LGT', 'LAU', 'LPH', 'LSC', "
-        "'TRLGSS', 'LPRL', 'LOREG', 'LECrim'). "
+        "Para cada norma de la lista, devuelve SOLO las abreviaciones o siglas "
+        "realmente usadas en la práctica jurídica española (ej. 'lgt', 'lau', 'lph', 'lsc', "
+        "'trlgss', 'lprl', 'loreg', 'lecrim'). "
         "REGLAS ESTRICTAS:\n"
         "1. NO inventes siglas juntando iniciales si esa sigla no se usa habitualmente en España.\n"
         "2. Si una norma no tiene abreviación o sigla consolidada en la práctica, devuelve exactamente 0.\n"
-        "3. Máximo 3 alias por norma, en minúsculas y sin el número de ley (eso ya lo extraemos aparte).\n"
+        "3. Máximo 3 alias por norma, en minúsculas y sin el número de ley.\n"
         "4. Responde ÚNICAMENTE con un objeto JSON válido donde cada clave sea el 'id' BOE y el valor sea "
         "una lista de strings (ej. [\"lau\"]) o el número 0. Sin explicaciones adicionales."
     )
@@ -118,15 +118,13 @@ def consultar_lote_groq(api_key: str, modelo: str, lote: list[tuple[str, str]]) 
     payload: dict = {
         "model": modelo,
         "temperature": 0,
+        "max_completion_tokens": 1024,
+        "response_format": {"type": "json_object"},
         "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": json.dumps(lista_entrada, ensure_ascii=False)},
         ],
     }
-
-    # Activa búsqueda web integrada en los modelos gpt-oss de Groq
-    if "gpt-oss" in modelo.lower():
-        payload["tools"] = [{"type": "browser_search"}]
 
     req = urllib.request.Request(
         GROQ_ENDPOINT,
@@ -139,7 +137,7 @@ def consultar_lote_groq(api_key: str, modelo: str, lote: list[tuple[str, str]]) 
         method="POST",
     )
 
-    with urllib.request.urlopen(req, timeout=90) as resp:
+    with urllib.request.urlopen(req, timeout=60) as resp:
         raw_body = resp.read().decode("utf-8")
 
     data = json.loads(raw_body)
@@ -169,7 +167,6 @@ def sanear_valor_alias(valor: object) -> list[str] | int:
         if not isinstance(item, str):
             continue
         norm = normalizar_alias(item)
-        # Filtramos basura, siglas demasiado largas o simples números/años
         if 2 <= len(norm) <= 28 and not re.fullmatch(r"\d+(?:/\d+)?", norm) and norm not in vistos:
             vistos.add(norm)
             limpios.append(norm)
@@ -209,7 +206,6 @@ def main() -> int:
     for id_boe, meta in sorted(catalogo.items()):
         if meta.get("sinArticulado"):
             continue
-        # Solo consultamos normas relevantes (evitamos leyes modificativas y decretos menores)
         if int(meta.get("relevancia", 2)) < 3:
             continue
         if id_boe in ya_consultadas:
@@ -231,7 +227,7 @@ def main() -> int:
     normas_actualizadas = 0
     con_siglas = 0
     sin_siglas = 0
-    detenido_por_error = False
+    detenido_por_cuota = False
 
     for num_lote in range(args.max_lotes):
         ini = num_lote * args.tamano_lote
@@ -244,18 +240,17 @@ def main() -> int:
         except urllib.error.HTTPError as exc:
             cuerpo_err = ""
             try:
-                cuerpo_err = exc.read().decode("utf-8", errors="ignore")[:200]
+                cuerpo_err = exc.read().decode("utf-8", errors="ignore")[:220]
             except Exception:
                 pass
-            print(f"[AVISO] Lote {num_lote + 1} detenido por HTTP {exc.code}: {cuerpo_err}. Mañana sigo.")
-            detenido_por_error = True
+            print(f"[AVISO] Lote {num_lote + 1} detenido por HTTP {exc.code}: {cuerpo_err}")
+            if exc.code == 429:
+                detenido_por_cuota = True
             break
         except Exception as exc:
-            print(f"[AVISO] Lote {num_lote + 1} detenido por error de API/modelo ({exc}). Mañana sigo.")
-            detenido_por_error = True
+            print(f"[AVISO] Lote {num_lote + 1} detenido por error de API/modelo ({exc}).")
             break
 
-        # Solo marcamos las IDs que realmente vinieron en la respuesta JSON
         for id_boe, _ in lote:
             if id_boe not in respuesta:
                 continue
@@ -269,13 +264,11 @@ def main() -> int:
 
         lotes_ok += 1
         estado["modelo"] = DEFAULT_MODEL
-        # Guardado incremental tras cada lote para no perder progreso si falla el siguiente
         guardar_estado_alias_ia(estado)
         print(f"   -> Lote {num_lote + 1} OK ({len(lote)} normas procesadas).")
         time.sleep(2.0)
 
-    # Registramos la fecha de ejecución de hoy para no reintentar cada 20 min si hubo cuota agotada o ya avanzamos hoy
-    if lotes_ok > 0 or detenido_por_error:
+    if lotes_ok > 0 or detenido_por_cuota:
         estado["ultimaEjecucionUtc"] = ahora.isoformat()
         guardar_estado_alias_ia(estado)
 
