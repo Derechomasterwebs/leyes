@@ -5917,6 +5917,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-25",
       "Artículo 25. Normas generales para el reconocimiento de"
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de acompañamiento."
     ]
   ],
   "navales": [
@@ -14419,6 +14425,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-4",
+      "Artículo 4. Traslado del domicilio a otro Estado miembr"
     ]
   ],
   "nacion": [
@@ -15713,6 +15725,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "nauticos": [
@@ -18669,6 +18687,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisito de procedibilidad y libre disposi"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio del sufragio activo."
     ]
   ],
   "nace": [
@@ -21865,6 +21889,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "navines": [
@@ -22677,6 +22713,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-24",
+      "Artículo 24. Empleos."
     ]
   ],
   "navios": [

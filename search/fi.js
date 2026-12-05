@@ -36747,6 +36747,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y ámbito territorial."
     ]
   ],
   "fijan": [
@@ -40687,6 +40693,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la condición de reservista volunt"
     ]
   ],
   "firmeza": [
@@ -48519,6 +48543,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento para presentar listas de can"
     ]
   ],
   "firmado": [
@@ -51689,6 +51725,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-55",
+      "Artículo 55. Incorporación y activación de reservistas "
     ]
   ],
   "fijo": [
@@ -57479,6 +57521,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-27",
       "Artículo 27. Inscripción del régimen y su modificación."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-12",
+      "Artículo 12. Presentación de candidatos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento para presentar listas de can"
     ]
   ],
   "finaliza": [
@@ -57823,6 +57883,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Particularidades en el encuadramiento de lo"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
     ]
   ],
   "fijando": [
@@ -63841,6 +63913,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Subvención extraordinaria para infraestruct"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "fiscalizador": [
@@ -66597,6 +66675,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificación de la Ley 10/1970, de 4 de ju"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "firman": [
@@ -71819,6 +71903,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe máximo de endeudamiento."
     ]
   ],
   "figurando": [
@@ -80673,6 +80763,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-4",
       "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "fijandose": [
@@ -83103,6 +83199,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-15",
+      "Artículo 15. Lugares de realización de las prácticas."
     ]
   ],
   "finalizare": [
@@ -84311,6 +84413,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-21",
+      "Artículo 21. Finalización y resolución del compromiso."
     ]
   ],
   "fijase": [
@@ -84921,6 +85029,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
     ]
   ],
   "fisiologia": [
@@ -85575,6 +85695,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-18",
       "Artículo 18. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "figuracion": [
@@ -87745,6 +87871,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-15",
       "Artículo 15. Composición de las Comisiones Nacionales d"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "fie": [
@@ -88019,6 +88157,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "figurarla": [
@@ -90957,6 +91101,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title16",
       "art-267",
       "Artículo 267."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-8",
+      "Artículo 8. Las Comisiones de Garantía Electoral."
     ]
   ],
   "finalizarse": [
@@ -91071,6 +91221,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-9",
+      "Artículo 9. Centros depositarios y de conservación."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ],
   "filetes": [
@@ -91281,6 +91443,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "fiduciaria": [
@@ -92703,6 +92871,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-27",
       "Artículo 27. Estudios de estabilidad geotécnica."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "filtraciones": [
@@ -93617,6 +93791,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ],
   "fijaciones": [
@@ -94467,6 +94647,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "finiquitos": [

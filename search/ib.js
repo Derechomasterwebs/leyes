@@ -497,6 +497,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-4396",
+      "title1",
+      "articulo-unico-objeto-de-la-norma",
+      "Artículo único. Objeto de la norma."
     ]
   ],
   "ibericas": [

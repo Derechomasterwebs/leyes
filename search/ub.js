@@ -4975,6 +4975,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-7",
+      "Artículo 7. Inspección y seguimiento a los gestores de "
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-9",
+      "Artículo 9. Interventores y representantes."
     ]
   ],
   "ubica": [
@@ -6233,6 +6245,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-17",
+      "Artículo 17. Excepciones."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "ubicarla": [
@@ -7401,6 +7431,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-8",
+      "Artículo 8. Las Comisiones de Garantía Electoral."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "ubicara": [
@@ -7583,6 +7625,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ]
+  ],
+  "ubs": [
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos humanos."
     ]
   ]
 };

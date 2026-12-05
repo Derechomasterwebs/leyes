@@ -2913,6 +2913,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-19",
+      "Artículo 19. Medios y recursos para posibilitar el ejer"
     ]
   ],
   "aviso": [
@@ -4887,6 +4893,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-31",
       "Artículo 31. Naturaleza y órganos directivos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-12",
+      "Artículo 12. Presentación de candidatos."
     ]
   ],
   "avalar": [
@@ -7015,6 +7027,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "aviones": [
@@ -7197,6 +7227,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-19",
       "Artículo 19. Ámbito de actuación de la Inspección de Tr"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "avion": [
@@ -7403,6 +7439,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-68",
       "Artículo 68. Servicios de restauración y catering."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "aviacion": [
@@ -8957,6 +8999,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "averiguacion": [
@@ -9517,6 +9565,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de los cursos de formación pa"
     ]
   ],
   "avenidas": [
@@ -10819,6 +10873,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
     ]
   ],
   "avisar": [

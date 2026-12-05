@@ -21525,6 +21525,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "mecanismos": [
@@ -22465,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencias."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
     ]
   ],
   "mejor": [
@@ -31007,6 +31019,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones en caso de incumplimiento."
     ]
   ],
   "memorandos": [
@@ -35285,6 +35303,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-25",
       "Artículo 25. Formalización del título ejecutivo."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "mejorara": [
@@ -40407,6 +40431,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
     ]
   ],
   "meces": [
@@ -51057,6 +51087,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-34",
+      "Artículo 34. Activaciones para participar en programas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-39",
+      "Artículo 39. Incorporación para prestar servicio en uni"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-40",
+      "Artículo 40. Incorporación para actuaciones en colabora"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
     ]
   ],
   "meteorologicos": [
@@ -51347,6 +51401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Documentación."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "mesas": [
@@ -52197,6 +52257,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-32",
       "Artículo 32. Competencias de la Junta de Delegaciones."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de participaciones significativas."
     ]
   ],
   "meras": [
@@ -56853,6 +56919,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
     ]
   ],
   "metropolitanas": [
@@ -59483,6 +59555,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición de los órganos de coordinación"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "medido": [
@@ -63475,6 +63553,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Gestora."
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "meramente": [
@@ -66113,6 +66197,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "mediciones": [
@@ -66871,6 +66961,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "metro": [
@@ -68029,6 +68131,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-37",
       "Artículo 37. Régimen sancionador de la sociedad de gest"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "mencionar": [
@@ -69877,6 +69985,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-110",
       "Artículo 110. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "metalico": [
@@ -73577,6 +73691,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
     ]
   ],
   "mentales": [
@@ -74455,6 +74581,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento para la determinación de la c"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
     ]
   ],
   "medias": [
@@ -74859,6 +74991,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de seguimiento, verificación y noti"
     ]
   ],
   "menguadas": [
@@ -75335,6 +75473,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-14",
       "Artículo 14. Condiciones y requisitos del emplazamiento"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución y pago de las ayudas."
     ]
   ],
   "mencione": [
@@ -75567,6 +75711,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
     ]
   ],
   "medalla": [
@@ -77069,6 +77219,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación del Sistema Especial para Trabajad"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
     ]
   ],
   "mediadora": [
@@ -81156,6 +81312,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6236",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -85265,6 +85427,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "megavatio": [
@@ -87477,6 +87645,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "mecu": [
@@ -90013,6 +90199,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-106",
       "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-38",
+      "Artículo 38. Correspondencia entre infracciones y sanci"
     ]
   ],
   "mercator": [
@@ -90351,6 +90543,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicio de acceso a internet de banda anc"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
     ]
   ],
   "mercanias": [
@@ -94765,6 +94963,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Notificación e investigación de supuestas "
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento."
     ]
   ],
   "merr": [
@@ -95533,6 +95737,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "megahercios": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

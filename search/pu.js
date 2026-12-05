@@ -21011,6 +21011,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de pureza."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "puro": [
@@ -21663,6 +21669,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-9",
       "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "publicara": [
@@ -23615,6 +23627,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-9",
       "Artículo 9. Precios máximos de venta, antes de impuesto"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "publicacion": [
@@ -25029,6 +25047,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
     ]
   ],
   "publicado": [
@@ -28935,6 +28959,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-10",
       "Artículo 10. Importes garantizados."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-33",
+      "Artículo 33. Aportaciones y compensaciones de los Coleg"
     ]
   ],
   "puestas": [
@@ -30195,6 +30225,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14. Especificaciones particulares de las insta"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title5",
+      "art-18",
+      "Artículo 18. Convocatoria de la evaluación."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-14",
+      "Artículo 14. Proclamación de candidatos. Recursos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-30",
+      "Artículo 30. Constitución."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-6",
+      "Artículo 6. Publicación de vacantes."
     ]
   ],
   "publicaciones": [
@@ -33043,6 +33097,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas de asignación de los destinos."
     ]
   ],
   "punibles": [
@@ -33461,6 +33521,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "pueblo": [
@@ -35047,6 +35113,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Gestora."
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "publicarlas": [
@@ -35285,6 +35357,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones que deben cumplir las instalac"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
     ]
   ],
   "publicarlo": [
@@ -35471,6 +35549,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
     ]
   ],
   "pujar": [
@@ -37759,6 +37843,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-18",
       "Artículo 18. Promoción de la cultura europea."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
     ]
   ],
   "publicitario": [
@@ -38073,6 +38163,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
     ]
   ],
   "puros": [
@@ -39203,6 +39299,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "punible": [
@@ -41059,6 +41161,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-6",
+      "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
     ]
   ],
   "pudo": [
@@ -43129,6 +43249,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los colegiados."
     ]
   ],
   "puntuaciones": [
@@ -44971,6 +45097,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "purificacion": [
@@ -45289,6 +45427,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "pulpi": [

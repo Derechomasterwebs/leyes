@@ -5967,6 +5967,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-7",
       "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "beneficas": [
@@ -10709,6 +10715,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "belico": [
@@ -13899,6 +13911,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "beneficiaros": [

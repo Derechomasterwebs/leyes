@@ -6313,6 +6313,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-15",
       "Artículo 15. Comités externos del biobanco."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
     ]
   ],
   "etiquetas": [
@@ -7583,6 +7595,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejería delegada."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "etnicas": [
@@ -9203,6 +9239,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-10",
       "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "etanol": [
@@ -10191,6 +10233,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-5",
+      "Artículo 5. Valoración y selección del trabajo."
     ]
   ],
   "etileno": [
@@ -10657,6 +10705,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "etalonaje": [
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ]
 };

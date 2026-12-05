@@ -16317,6 +16317,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración, compromisos y contraprestaciones "
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
     ]
   ],
   "geografico": [
@@ -17919,6 +17925,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. Reservas y excedentes."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicación de la resolución judicial."
     ]
   ],
   "genitales": [
@@ -18355,6 +18367,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-6",
+      "Artículo 6. Componentes del Inventario Español del Patr"
     ]
   ],
   "genetica": [
@@ -18993,6 +19011,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "genealogico": [
@@ -20469,6 +20499,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-1",
+      "Artículo 1. Complementos para pensiones inferiores a la"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación continuada de reservistas volunt"
     ]
   ],
   "generador": [
@@ -21219,6 +21261,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "gestionado": [
@@ -27777,6 +27825,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Conservación del patrimonio documental."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del depósito legal."
     ]
   ],
   "generaus": [
@@ -30997,6 +31051,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12. Patronato del Parque Nacional."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-39",
+      "Artículo 39. Incorporación para prestar servicio en uni"
     ]
   ],
   "generica": [
@@ -31677,6 +31737,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "generalmente": [
@@ -32525,6 +32591,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "gestione": [
@@ -33879,6 +33951,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Real Decreto Ley 8/2010, d"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de las prácticas externas."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geotecnico": [
@@ -34053,6 +34137,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-53",
       "Artículo 53. Fin del procedimiento."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios."
     ]
   ],
   "gestionandose": [
@@ -37043,6 +37133,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-26",
+      "Artículo 26. Asignación de puestos durante los períodos"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "gestiona": [
@@ -37501,6 +37603,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-98-bis",
       "Artículo 98 bis. Subdelegación de funciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "geograficamente": [
@@ -38611,6 +38719,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrumentos del Inventario Español del Pat"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "gestoria": [
@@ -38801,6 +38921,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-13",
       "Artículo 13. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "generaria": [
@@ -38845,6 +38971,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido del plan de reestructuración."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe máximo de endeudamiento."
     ]
   ],
   "gestionando": [
@@ -39027,6 +39159,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "genericamente": [
@@ -39205,6 +39349,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "generaliza": [
@@ -39539,6 +39689,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5. Miembros honoríficos."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
+      "Artículo tercero. Modificación del Real Decreto 860/201"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "geofisicos": [
@@ -39733,6 +39907,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "geoespacial": [
@@ -42965,6 +43145,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "generalizaran": [
@@ -43087,6 +43279,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-19",
       "Artículo 19. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
+      "Artículo tercero. Modificación del Real Decreto 860/201"
     ]
   ],
   "ged": [
@@ -43989,6 +44199,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-6",
+      "Artículo 6. Componentes del Inventario Español del Patr"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "geoespaciales": [
@@ -44739,6 +44961,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-93",
       "Artículo 93. Contenido del estudio básico de dinámica l"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 42/2007, de 13 de d"
     ]
   ],
   "gestcuotas": [
@@ -45111,6 +45339,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Inventario de las carreteras del Estado."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geles": [

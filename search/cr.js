@@ -11389,6 +11389,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "criticos": [
@@ -11871,6 +11877,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-24",
       "Artículo 24. Medidas preliminares."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-10",
+      "Artículo 10. Equipos de auditoría."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-13",
+      "Artículo 13. Informes."
     ]
   ],
   "creadas": [
@@ -14843,6 +14873,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
     ]
   ],
   "crearse": [
@@ -15535,6 +15577,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-31",
+      "Artículo 31. Comisión Ejecutiva del Consejo General."
     ]
   ],
   "creen": [
@@ -16661,6 +16709,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-53",
       "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "creados": [
@@ -18735,6 +18789,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crueldad": [
@@ -19605,6 +19665,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crimen": [
@@ -24055,6 +24139,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-9",
+      "Artículo 9. Interventores y representantes."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-28",
+      "Artículo 28. Proclamación de electos."
     ]
   ],
   "creaciones": [
@@ -24647,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-15",
+      "Artículo 15. Prelación en la asignación de destinos."
     ]
   ],
   "cruzadas": [
@@ -26717,6 +26819,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crecimientoyalamejora": [
@@ -28763,6 +28871,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "cruciales": [
@@ -29151,6 +29283,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los planes de integración, pr"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "creador": [
@@ -29277,6 +29415,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencias en materia de currículo."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
     ]
   ],
   "crien": [
@@ -30035,6 +30179,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "credibilidad": [
@@ -32253,6 +32421,28 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "cromos": [
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ]
+  ],
+  "crucigramas": [
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ]
 };

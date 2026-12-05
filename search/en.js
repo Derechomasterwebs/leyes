@@ -27053,6 +27053,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-20",
+      "Artículo 20. Supervisión."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-8",
+      "Artículo 8. Desarrollo de los acuerdos de colaboración "
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "enfoque": [
@@ -30571,6 +30589,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-7",
+      "Artículo 7. Límites de los acuerdos de colaboración ent"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "encomienda": [
@@ -32665,6 +32695,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-19",
       "Artículo 19. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-8",
+      "Artículo 8. Acceso de las personas usuarias a los servi"
     ]
   ],
   "envolturas": [
@@ -34139,6 +34175,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "envase": [
@@ -37889,6 +37955,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-25",
       "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-13",
+      "Artículo 13. Constitución del depósito de publicaciones"
     ]
   ],
   "enteros": [
@@ -38235,6 +38307,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "enfermedades": [
@@ -43073,6 +43157,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "engloba": [
@@ -47121,6 +47211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-12",
       "Artículo 12. Criterios de valoración de los proyectos o"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "entenderan": [
@@ -48421,6 +48517,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de garantía."
     ]
   ],
   "entregando": [
@@ -50823,6 +50925,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Particularidades en el encuadramiento de lo"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-25",
+      "Artículo 25. Encuadramiento y destinos."
     ]
   ],
   "encargarse": [
@@ -52625,6 +52733,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "entienden": [
@@ -61719,6 +61833,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas y empresas usuarias de los servici"
     ]
   ],
   "entrado": [
@@ -66343,6 +66463,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-12",
       "Artículo 12. Suministro de datos e información."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "enriquecimiento": [
@@ -66765,6 +66891,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "envases": [
@@ -68707,6 +68839,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la condición de reservista volunt"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-25",
+      "Artículo 25. Encuadramiento y destinos."
     ]
   ],
   "enganosa": [
@@ -69125,6 +69269,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación de aspirantes para adquirir la c"
     ]
   ],
   "entranar": [
@@ -70399,6 +70549,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "entres": [
@@ -71039,6 +71207,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos y obligaciones de las empresas ges"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-22",
+      "Artículo 22. El escrutinio electrónico y el acta del mi"
     ]
   ],
   "encomendarse": [
@@ -71655,6 +71835,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "enumeren": [
@@ -72403,6 +72589,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-49",
       "Artículo 49. Inversión en valores no cotizados."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title5",
+      "art-17",
+      "Artículo 17. Emisión y reembolso."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-6",
+      "Artículo 6. Componentes del Inventario Español del Patr"
     ]
   ],
   "enumeracion": [
@@ -73849,6 +74053,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "entregas": [
@@ -76429,6 +76639,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-22",
       "Artículo 22. Del orden del día."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-23",
+      "Artículo 23. Previsión."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-4",
+      "Artículo 4. Situación de disponibilidad de los reservis"
     ]
   ],
   "entredicho": [
@@ -79259,6 +79481,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-19",
       "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2011-9736",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de normalización organizativa."
     ]
   ],
   "enumera": [
@@ -83071,6 +83299,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-5",
+      "Artículo 5. Recursos materiales."
     ]
   ],
   "entregue": [
@@ -83649,6 +83883,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas de fomento del patrimonio document"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
     ]
   ],
   "envien": [
@@ -83825,6 +84071,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "articulo-undecimo-modificacion-de-la-ley-14-1994-de-1-de-jun",
       "Artículo undécimo. Modificación de la Ley 14/1994, de 1"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "entregarlos": [
@@ -84201,6 +84453,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones a los pagos en efectivo."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos de carácter laboral y de segurida"
     ]
   ],
   "entiendase": [
@@ -85109,6 +85367,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ensilado": [
@@ -85725,6 +85989,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-22",
+      "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "envejecimiento": [
@@ -86485,6 +86761,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-28",
+      "Artículo 28. Proclamación de electos."
     ]
   ],
   "encuentro": [
@@ -89045,6 +89327,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-35",
       "Artículo 35. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-24",
+      "Artículo 24. Incorporación y relevos."
     ]
   ],
   "enfermeria": [
@@ -89437,6 +89725,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotación de personal."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos humanos."
     ]
   ],
   "entren": [
@@ -91171,6 +91465,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-25",
       "Artículo 25. Presidente/a."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title3",
+      "art-11",
+      "Artículo 11. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title3",
+      "art-12",
+      "Artículo 12. Apertura de sucursales y libre prestación "
     ]
   ],
   "encontraren": [
@@ -93029,6 +93335,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-80",
       "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-16",
+      "Artículo 16. Propaganda y actos de campaña electoral."
     ]
   ],
   "entrevistas": [
@@ -93337,6 +93649,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-13",
       "Artículo 13. Informe Anual sobre la situación de plazos"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas y empresas usuarias de los servici"
     ]
   ],
   "encubrieren": [
@@ -93353,6 +93671,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-98",
       "Artículo 98. Procedimiento disciplinario y medidas prov"
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "entecedentes": [
@@ -96813,6 +97137,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-30",
       "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "ensenas": [
@@ -99617,6 +99947,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "ensenar": [
@@ -100231,6 +100567,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-2",
+      "Artículo 2. Regularización de la sociedad cooperativa e"
     ]
   ],
   "enmarquen": [
@@ -101491,6 +101833,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas laborales y de Seguridad Social pa"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-40",
+      "Artículo 40. Incorporación para actuaciones en colabora"
     ]
   ],
   "enviadas": [
@@ -101843,6 +102197,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-27",
       "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
     ]
   ],
   "encontraron": [
@@ -101931,6 +102291,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-cuantia-de-la-tasa-por-ins",
       "Artículo único. Modificación de la cuantía de la tasa p"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-4",
+      "Artículo 4. Inmovilización de buques."
     ]
   ],
   "enrolados": [
@@ -102851,6 +103223,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-48",
       "Artículo 48. Condicionamientos para los usos no profesi"
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido del Registro."
     ]
   ],
   "envuelven": [
@@ -105699,6 +106077,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-10",
       "Artículo 10. El Cuartel General."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos y deberes de carácter militar."
     ]
   ],
   "enmarcarse": [
@@ -106675,6 +107059,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas consideradas equivalentes."
     ]
   ],
   "encaje": [
@@ -107123,6 +107513,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos humanos."
     ]
   ],
   "enfermeros": [
@@ -107275,6 +107671,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimiento de acreditación de las enfer"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos humanos."
     ]
   ],
   "encarga": [
@@ -107415,6 +107817,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ensayadas": [
@@ -107673,6 +108081,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración de servicio esencial."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de los cursos de formación pa"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias de los cursos de formación pa"
     ]
   ],
   "enunciativo": [
@@ -107759,6 +108179,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "enriqueciendo": [
@@ -107875,6 +108301,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "enclavamiento": [
@@ -108417,6 +108849,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-26",
       "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
     ]
   ],
   "encuadernados": [
@@ -111309,6 +111747,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "encuentres": [
@@ -111525,6 +111969,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-16",
+      "Artículo 16. Tutorías."
     ]
   ],
   "entendiendola": [
@@ -111673,6 +112123,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud a la Comisión Europea de la revoc"
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "enmendaba": [
@@ -112125,6 +112593,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos y deberes de las partes."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "entorpecimiento": [
@@ -112641,6 +113115,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "encaminamiento": [
@@ -112887,6 +113367,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "encendido": [
@@ -113219,6 +113705,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado de los disolventes de extracción"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "encaminen": [
@@ -113247,6 +113739,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "enajenarlas": [
@@ -114103,6 +114601,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "entredoses": [
@@ -114329,6 +114833,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-16",
       "Artículo 16. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ],
   "encabecen": [
@@ -114783,6 +115293,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-66",
       "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "enterrado": [
@@ -120473,6 +120989,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de acompañamiento."
     ]
   ],
   "endogeno": [
@@ -121369,6 +121891,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-28",
       "Artículo 28. Instrumentos de apoyo financiero."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-8",
+      "Artículo 8. Desarrollo de los acuerdos de colaboración "
     ]
   ],
   "encauzadas": [
@@ -121663,6 +122191,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "enarbolan": [
+    [
+      "BOE-A-2011-10972",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "enfrentarse": [
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de las prácticas externas."
+    ]
+  ],
+  "encuadraban": [
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
     ]
   ]
 };

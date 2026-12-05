@@ -78,5 +78,19 @@ window.BOE_SEARCH_SHARDS["td"] = {
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
     ]
+  ],
+  "tdd": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ]
   ]
 };

@@ -10007,6 +10007,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "cuenten": [
@@ -20525,6 +20531,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Notificación previa a la llegada a puerto d"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
     ]
   ],
   "cuadro": [
@@ -25079,6 +25091,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cualitativa": [
@@ -25615,6 +25633,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cultura": [
@@ -32133,6 +32157,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-12",
       "Artículo 12. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
     ]
   ],
   "cumpliendo": [
@@ -43917,6 +43953,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-97",
       "Artículo 97. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
     ]
   ],
   "cursadas": [
@@ -44381,6 +44423,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title4",
+      "art-13",
+      "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title4",
+      "art-13",
+      "Artículo 13. Preferencias para el acceso a este ciclo f"
     ]
   ],
   "cursados": [
@@ -44707,6 +44761,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Procedimientos generales de admisión."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "curricular": [
@@ -45216,6 +45282,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -47735,6 +47819,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-27",
       "Artículo 27. Plazas reservadas a deportistas de alto ni"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-16",
+      "Artículo 16. Destinos que pueden ser asignados a los mi"
     ]
   ],
   "culminara": [
@@ -50453,6 +50543,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
     ]
   ],
   "cumplimentados": [
@@ -50871,6 +50967,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-23",
       "Artículo 23. Evaluación de la formación: Impacto y efic"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-10",
+      "Artículo 10. Destinos de concurso de méritos."
     ]
   ],
   "curriculo": [
@@ -53429,6 +53531,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Tutorías y requisitos para ejercerlas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-53",
+      "Artículo 53. Suspensión de la incorporación de reservis"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "cuidado": [
@@ -56821,6 +56935,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-9",
+      "Artículo 9. Beneficios por cuidados de hijos."
     ]
   ],
   "cubrira": [
@@ -57405,6 +57525,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ejercicio de la garantía."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-30",
+      "Artículo 30. Constitución."
     ]
   ],
   "cualificados": [
@@ -62921,6 +63047,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cuantias": [
@@ -64739,6 +64871,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "cuadros": [
@@ -65197,6 +65335,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-39",
+      "Artículo 39. Incorporación para prestar servicio en uni"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
     ]
   ],
   "cuantitativos": [
@@ -68653,6 +68809,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedencia de sus fondos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-25",
+      "Artículo 25. Remisión."
     ]
   ],
   "cualitativos": [
@@ -69267,6 +69429,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración, compromisos y contraprestaciones "
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title1",
+      "art-3",
+      "Artículo 3. Estrategia Española de Empleo y Plan Anual "
     ]
   ],
   "culmina": [
@@ -76233,6 +76401,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-24",
       "Artículo 24. Libramientos a las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-4",
+      "Artículo 4. Los Colegios Profesionales. Ámbito territor"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-25",
+      "Artículo 25. Encuadramiento y destinos."
     ]
   ],
   "cuantitativas": [
@@ -76487,6 +76667,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title3",
+      "art-5",
+      "Artículo 5. Relaciones de puestos militares."
     ]
   ],
   "cualitativas": [
@@ -76669,6 +76855,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Informe Anual sobre la situación de plazos"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title3",
+      "art-5",
+      "Artículo 5. Relaciones de puestos militares."
     ]
   ],
   "cumplimente": [
@@ -77045,6 +77237,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-32",
       "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-9",
+      "Artículo 9. Destinos de libre designación."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-10",
+      "Artículo 10. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-11",
+      "Artículo 11. Destinos de provisión por antigüedad."
     ]
   ],
   "cumpliria": [
@@ -78548,6 +78758,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title4",
+      "art-13",
+      "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title4",
+      "art-13",
+      "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2011-6236",
       "title4",
       "art-13",
       "Artículo 13. Preferencias para el acceso a este ciclo f"
@@ -80427,6 +80649,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido."
     ]
   ],
   "cuerdas": [
@@ -80805,6 +81033,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-11",
+      "Artículo 11. Prelación de indemnizaciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-22",
+      "Artículo 22. Reclamaciones por daños a las personas, a "
     ]
   ],
   "cuadernos": [
@@ -82159,6 +82399,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "cursaran": [
@@ -82377,6 +82635,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-48",
       "Artículo 48. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-46",
+      "Artículo 46. Adquisición de la condición de reservista "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen del reservista de especial disponi"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-49",
+      "Artículo 49. Pérdida de la condición de reservista de e"
     ]
   ],
   "cumplian": [
@@ -83149,6 +83437,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "cuidador": [
@@ -84389,6 +84707,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura contra reclamaciones de derecho m"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-10",
+      "Artículo 10. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificación y ámbitos de las políticas "
     ]
   ],
   "cubre": [
@@ -84751,6 +85081,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Información adicional a incluir en el "
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "custodiaran": [
@@ -87079,6 +87415,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Publicaciones en línea objeto de depósito l"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de esta ley."
     ]
   ],
   "cuidando": [
@@ -87303,6 +87645,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas generales de protección física en "
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-16",
+      "Artículo 16. Propaganda y actos de campaña electoral."
     ]
   ],
   "cuantificado": [
@@ -88449,6 +88797,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title20",
       "art-388",
       "Artículo 388."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "curatelar": [
@@ -88711,6 +89065,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Ayuda nacional."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen económico."
     ]
   ],
   "cuatrienal": [
@@ -88991,6 +89351,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "cuatriciclos": [
@@ -89521,6 +89887,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-141",
       "Artículo 141. Gastos de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "cumplimentarla": [
@@ -90319,6 +90691,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-51",
+      "Artículo 51. Determinación del número de efectivos."
     ]
   ],
   "curativos": [
@@ -91291,6 +91669,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-16",
       "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-51",
+      "Artículo 51. Determinación del número de efectivos."
     ]
   ],
   "cultivada": [
@@ -91493,6 +91877,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-18",
       "Artículo 18. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "cunicultura": [
@@ -91683,6 +92073,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-49",
       "Artículo 49. Presidente."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
     ]
   ],
   "cualificar": [
@@ -91703,6 +92099,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
     ]
   ],
   "custodiado": [
@@ -91819,6 +92221,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Archivos históricos."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "cursarla": [
@@ -91942,6 +92350,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -93869,6 +94295,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-17",
       "Artículo 17. Sistema de información."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cumpliesen": [
@@ -95361,6 +95793,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido."
     ]
   ],
   "cuatrocientos": [
@@ -97177,6 +97615,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "cultivan": [
@@ -99199,6 +99643,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Estructura del MECES."
+    ]
+  ],
+  "cumpliendola": [
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguridad Social y prevención de riesgos l"
+    ]
+  ],
+  "culta": [
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "cursaban": [
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos de carácter laboral y de segurida"
     ]
   ]
 };

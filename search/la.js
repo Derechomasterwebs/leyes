@@ -7285,6 +7285,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación e interpretación del convenio co"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilidad interna negociada."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "laudos": [
@@ -7647,6 +7671,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-22",
       "Artículo 22. De la evitación del proceso"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación e interpretación del convenio co"
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "lactancia": [
@@ -10811,6 +10847,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
     ]
   ],
   "laboratorio": [
@@ -12173,6 +12215,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-19",
       "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "latas": [
@@ -13341,6 +13395,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "laminados": [
@@ -16223,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "lazaretos": [
@@ -16505,6 +16571,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "labradas": [
@@ -17295,6 +17373,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
     ]
   ],
   "lanos": [
@@ -18650,6 +18734,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
   "larvario": [
     [
       "BOE-A-2011-19534",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."

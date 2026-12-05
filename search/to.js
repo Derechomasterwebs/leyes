@@ -2623,6 +2623,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
     ]
   ],
   "toxicas": [
@@ -3123,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-106",
       "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "totalmente": [
@@ -5355,6 +5373,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "torax": [
@@ -6066,6 +6096,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -10249,6 +10285,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "tomaran": [
@@ -13573,6 +13615,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8",
       "Artículo 8. Determinación de la amenaza base de diseño."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "toman": [
@@ -17401,6 +17455,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura contra reclamaciones de derecho m"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "torturas": [
@@ -18793,6 +18853,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "torneo": [
@@ -19981,6 +20077,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
     ]
   ],
   "toxicidad": [
@@ -20345,6 +20447,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración y efectos."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "totalizados": [
@@ -20949,6 +21057,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "tolerancias": [
@@ -21251,6 +21365,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "tocante": [
@@ -21397,6 +21529,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-73",
       "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
     ]
   ],
   "torre": [
@@ -21831,6 +21969,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "torrejon": [

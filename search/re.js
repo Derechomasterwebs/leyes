@@ -10217,6 +10217,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-17",
+      "Artículo 17. Destinos durante el compromiso inicial de "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
     ]
   ],
   "recreo": [
@@ -70739,6 +70751,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-17",
       "Artículo 17. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilidad interna negociada."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title3",
+      "art-5",
+      "Artículo 5. Relaciones de puestos militares."
     ]
   ],
   "reservadas": [
@@ -85087,6 +85111,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "representen": [
@@ -96522,6 +96552,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -118339,6 +118387,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "resultado": [
@@ -129893,6 +129947,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-9",
+      "Artículo 9. Condiciones generales para el ingreso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-30",
+      "Artículo 30. Historial militar."
     ]
   ],
   "recurso": [
@@ -136769,6 +136841,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificación y ámbitos de las políticas "
     ]
   ],
   "recaiga": [
@@ -143679,6 +143757,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-10",
       "Artículo 10. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "reflotado": [
@@ -149619,6 +149703,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-51",
       "Artículo 51. Gestión de los envases vacíos y restos de "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reclamacion": [
@@ -151329,6 +151419,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Suspensión del procedimiento de preasignaci"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "restringir": [
@@ -171995,6 +172091,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-38",
       "Artículo 38. Niveles mínimos de protección física para "
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-3",
+      "Artículo 3. Comprobación de las condiciones operativas "
     ]
   ],
   "reciban": [
@@ -183903,6 +184005,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Prórroga del programa de recualificación pr"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificación y ámbitos de las políticas "
     ]
   ],
   "regulado": [
@@ -187157,6 +187265,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-5",
+      "Artículo 5. Contrato de los peajes de acceso."
     ]
   ],
   "respetando": [
@@ -190449,6 +190563,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
     ]
   ],
   "recogida": [
@@ -192291,6 +192411,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-29",
       "Artículo 29. Itinerario individual y personalizado de e"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-8",
+      "Artículo 8. Acceso de las personas usuarias a los servi"
     ]
   ],
   "recolocacion": [
@@ -195763,6 +195889,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-37",
       "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-1",
+      "Artículo 1. Organización Colegial. Definición. Personal"
     ]
   ],
   "referido": [
@@ -199481,6 +199613,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 56/2003, de 16 de di"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "responda": [
@@ -200131,6 +200269,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "requerir": [
@@ -203801,6 +203945,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-49",
       "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-23",
+      "Artículo 23. Servidumbre."
     ]
   ],
   "reponerlos": [
@@ -205277,6 +205427,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-5",
+      "Artículo 5. Administración Electoral."
     ]
   ],
   "reunan": [
@@ -221999,6 +222155,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Reserva de Competencias."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "remitidas": [
@@ -231463,6 +231625,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-20",
+      "Artículo 20. Desarrollo de las votaciones."
     ]
   ],
   "reconstruir": [
@@ -236833,6 +237001,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución y pago de las ayudas."
     ]
   ],
   "realizaron": [
@@ -239121,6 +239295,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Promoción de la seguridad operacional entre"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-1",
+      "Artículo 1. Estructura de la negociación colectiva y co"
     ]
   ],
   "reconstruccion": [
@@ -247919,6 +248099,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 42/2007, de 13 de d"
     ]
   ],
   "recoja": [
@@ -249245,6 +249437,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-22",
+      "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
     ]
   ],
   "recoger": [
@@ -255459,6 +255657,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Contrato para la formación y el aprendizaje"
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos para la formación y el aprendizaj"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-10",
+      "Artículo 10. Destinos de concurso de méritos."
     ]
   ],
   "refuerce": [
@@ -257161,6 +257377,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "renueve": [
@@ -258471,6 +258693,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Validez y renovación de la autorización."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-6",
+      "Artículo 6. Acreditación de los cursos de formación imp"
     ]
   ],
   "renovar": [
@@ -259219,6 +259447,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo segundo. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "recaidas": [
@@ -259961,6 +260195,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "revisiones": [
@@ -264103,6 +264343,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-7",
+      "Artículo 7. Mesa Electoral Única. Composición y funcion"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "resolveran": [
@@ -267167,6 +267419,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Bonificaciones de cuotas por transformación"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-24",
+      "Artículo 24. Incorporación y relevos."
     ]
   ],
   "resultase": [
@@ -270699,6 +270963,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-5",
+      "Artículo 5. Administración Electoral."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-16",
+      "Artículo 16. Propaganda y actos de campaña electoral."
     ]
   ],
   "retributivo": [
@@ -273449,6 +273725,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Contrato a tiempo parcial y contrato de rel"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
     ]
   ],
   "recibo": [
@@ -275741,6 +276023,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio del sufragio activo."
     ]
   ],
   "resumenes": [
@@ -276681,6 +276969,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13",
       "Artículo 13. Creación del Registro de órganos de repres"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-5",
+      "Artículo 5. Colaboración institucional."
     ]
   ],
   "retribuiran": [
@@ -283015,6 +283309,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "revelar": [
@@ -283485,6 +283791,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuación del mediador."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio del sufragio activo."
     ]
   ],
   "retrasare": [
@@ -287013,6 +287325,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-514",
       "Artículo 514. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-11",
+      "Artículo 11. Prelación de indemnizaciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-22",
+      "Artículo 22. Reclamaciones por daños a las personas, a "
     ]
   ],
   "regresar": [
@@ -287255,6 +287579,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-195",
       "Artículo 195. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-22",
+      "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
     ]
   ],
   "regreso": [
@@ -287803,6 +288133,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos y deberes de carácter económico."
     ]
   ],
   "resueltas": [
@@ -288549,6 +288885,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan de Paralizaciones Definitivas."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-46",
+      "Artículo 46. Adquisición de la condición de reservista "
     ]
   ],
   "realizasen": [
@@ -300531,6 +300879,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-95",
       "Artículo 95. Comercialización por las SGIIC de acciones"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo de Relaciones Laborales y de Negoci"
     ]
   ],
   "reunirse": [
@@ -303669,6 +304023,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Complementos por mínimos en las pensiones d"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-1",
+      "Artículo 1. Complementos para pensiones inferiores a la"
     ]
   ],
   "representativo": [
@@ -304529,6 +304889,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Cálculo de los requerimientos de recursos "
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo General."
     ]
   ],
   "reingreso": [
@@ -312075,6 +312441,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-11",
       "Artículo 11. Direcciones Generales."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines esenciales de la Organización Colegia"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "retrasos": [
@@ -316303,6 +316681,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad en el ingreso de las cotiza"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-5",
+      "Artículo 5. Valoración y selección del trabajo."
     ]
   ],
   "revisables": [
@@ -316919,6 +317303,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Retribuciones."
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "reciente": [
@@ -317473,6 +317863,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Información adicional a incluir en el "
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "reestructuraciones": [
@@ -318781,6 +319177,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Clases de vehículos de transporte sanitario"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-32",
+      "Artículo 32. Recursos del Consejo General."
     ]
   ],
   "remitiendo": [
@@ -320699,6 +321113,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title3",
+      "art-18",
+      "Artículo 18. Consejo de control."
     ]
   ],
   "rebasar": [
@@ -321049,6 +321469,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-1",
+      "Artículo 1. Complementos para pensiones inferiores a la"
     ]
   ],
   "relevados": [
@@ -321141,6 +321567,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-23",
       "Artículo 23. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "relevado": [
@@ -322379,6 +322811,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-14",
+      "Artículo 14. Efectos."
     ]
   ],
   "resolvera": [
@@ -323829,6 +324273,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-6",
+      "Artículo 6. La Junta Electoral. Composición y funciones"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "recibira": [
@@ -328657,6 +329113,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilidad interna negociada."
     ]
   ],
   "renunciado": [
@@ -329235,6 +329709,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la condición de reservista volunt"
     ]
   ],
   "receptora": [
@@ -329801,6 +330293,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Financiación de los desguaces."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de los convenios colectivos."
     ]
   ],
   "revisar": [
@@ -334069,6 +334567,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title5",
+      "art-11",
+      "Artículo 11. Publicación y reclamaciones."
     ]
   ],
   "revestir": [
@@ -334431,6 +334935,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "recusado": [
@@ -339215,6 +339725,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-8",
+      "Artículo 8. Factor de sostenibilidad del sistema de la "
     ]
   ],
   "resulta": [
@@ -341959,6 +342475,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "revisados": [
@@ -344011,6 +344533,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de ADSG."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "remanentes": [
@@ -346801,6 +347335,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-111",
       "Artículo 111. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "recomendacion": [
@@ -347819,6 +348359,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación, concepto, forma y cla"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "recogieron": [
@@ -350067,6 +350613,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida y suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "realizare": [
@@ -356541,6 +357093,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Gestora."
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "recabados": [
@@ -356879,6 +357437,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title12",
       "art-54",
       "Artículo 54. Cálculo de Valores de Referencia Nacionale"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-10",
+      "Artículo 10. Protección de datos de carácter personal."
     ]
   ],
   "refrendo": [
@@ -357115,6 +357679,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-27",
       "Artículo 27. Normas para el reconocimiento de títulos e"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
     ]
   ],
   "rechazo": [
@@ -361249,6 +361819,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2011-9736",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de normalización organizativa."
     ]
   ],
   "refundir": [
@@ -362879,6 +363455,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-12",
+      "Artículo 12. Formación profesional para el empleo."
     ]
   ],
   "reserve": [
@@ -364125,6 +364707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Criterios de valoración de los proyectos o"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "remover": [
@@ -369777,6 +370365,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
     ]
   ],
   "reduzca": [
@@ -372215,6 +372809,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho causante de la pensión de jubilación "
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "requieren": [
@@ -373335,6 +373935,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Titular de la dirección científica del bio"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "regularse": [
@@ -375887,6 +376493,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "respetuosas": [
@@ -377185,6 +377797,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
     ]
   ],
   "religiosas": [
@@ -378039,6 +378663,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen de los reservistas obligatorios qu"
     ]
   ],
   "remunerado": [
@@ -380291,6 +380921,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Responsabilidad en materia de protección fí"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidad del explotador."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-14",
+      "Artículo 14. Presidencia."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-29",
+      "Artículo 29. Presidencia del Consejo General."
     ]
   ],
   "revalorizacion": [
@@ -382461,6 +383109,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Particularidades de la acción protectora de"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
     ]
   ],
   "reanudarse": [
@@ -386597,6 +387251,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones a la capacidad de inversión."
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title1",
+      "art-1",
+      "Artículo 1. Proceso voluntario de regularización."
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-2",
+      "Artículo 2. Regularización de la sociedad cooperativa e"
     ]
   ],
   "restriccion": [
@@ -389659,6 +390325,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida y suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-49",
+      "Artículo 49. Pérdida de la condición de reservista de e"
     ]
   ],
   "reciprocamente": [
@@ -391563,6 +392235,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-49",
       "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de la reclamación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-15",
+      "Artículo 15. Protección de la maternidad durante la for"
     ]
   ],
   "reputacion": [
@@ -393549,6 +394233,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Informe sobre los planes económicos-financ"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-3",
+      "Artículo 3. Regla de gasto de las administraciones públ"
     ]
   ],
   "reiterar": [
@@ -394009,6 +394699,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-37",
       "Artículo 37. Validez del certificado de conformidad de "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
     ]
   ],
   "retirado": [
@@ -397561,6 +398257,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
     ]
   ],
   "resultasen": [
@@ -398007,6 +398709,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión de las ayudas del Plan. Convenios d"
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas consideradas equivalentes."
     ]
   ],
   "reputaran": [
@@ -401753,6 +402461,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación de aspirantes para adquirir la c"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-41",
+      "Artículo 41. Incorporación de reservistas voluntarios e"
     ]
   ],
   "reflejen": [
@@ -403299,6 +404019,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-47",
       "Artículo 47. Suspensión o revocación de autorizaciones."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-5",
+      "Artículo 5. Revocación."
     ]
   ],
   "reelegidos": [
@@ -403565,6 +404291,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-30",
+      "Artículo 30. Constitución."
     ]
   ],
   "reproduccion": [
@@ -405419,6 +406151,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
     ]
   ],
   "rentabilidades": [
@@ -407513,6 +408251,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "recomprar": [
@@ -407557,6 +408301,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "reembolsos": [
@@ -408419,6 +409169,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "realizarlos": [
@@ -408995,6 +409751,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "reproduzca": [
@@ -411171,6 +411933,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Coordinación registral."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-20",
+      "Artículo 20. Desarrollo de las votaciones."
     ]
   ],
   "residual": [
@@ -411823,6 +412591,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-34",
       "Artículo 34. Comprobaciones registrales previas a la in"
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de acompañamiento."
     ]
   ],
   "rehabilitados": [
@@ -412655,6 +413429,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reconstruirse": [
@@ -414095,6 +414875,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Contratos con empresas españolas del sector"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
     ]
   ],
   "redactandose": [
@@ -414109,6 +414895,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-425",
       "Artículo 425 (1)."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "redactaran": [
@@ -414561,6 +415353,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-10",
+      "Artículo 10. Transformación de una sociedad cooperativa"
     ]
   ],
   "rechazando": [
@@ -415497,6 +416295,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "referiran": [
@@ -416207,6 +417011,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración, compromisos y contraprestaciones "
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title1",
+      "art-3",
+      "Artículo 3. Estrategia Española de Empleo y Plan Anual "
     ]
   ],
   "reponer": [
@@ -417755,6 +418565,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "recupere": [
@@ -417859,6 +418699,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-28",
       "Artículo 28. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
     ]
   ],
   "relevar": [
@@ -421209,6 +422055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
     ]
   ],
   "reclamara": [
@@ -421517,6 +422369,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-26",
       "Artículo 26. Indemnizaciones y reembolsos."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "remitirlo": [
@@ -422341,6 +423199,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-49",
       "Artículo 49. Inversión en valores no cotizados."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
     ]
   ],
   "reclamando": [
@@ -422807,6 +423671,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "requirieran": [
@@ -424597,6 +425467,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-90",
       "Artículo 90. Recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reciproca": [
@@ -425391,6 +426273,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Pleno y Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reajustarse": [
@@ -425991,6 +426879,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title5",
+      "art-17",
+      "Artículo 17. Contenido de la evaluación."
     ]
   ],
   "recabarse": [
@@ -427201,6 +428095,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Fondo de capitalización."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "remediar": [
@@ -428525,6 +429431,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-43",
       "Artículo 43. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejecución e impugnación de los actos y reso"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-5",
+      "Artículo 5. Oposición al traslado del domicilio a otro "
     ]
   ],
   "restringidos": [
@@ -429249,6 +430167,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "recogerse": [
@@ -429757,6 +430681,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas para el saneamiento de los balances"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
     ]
   ],
   "restrinja": [
@@ -431639,6 +432569,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Información previa."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
     ]
   ],
   "recibiera": [
@@ -432883,6 +433819,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-49",
       "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-8",
+      "Artículo 8. Sustancias fuera de la instalación."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de repetición del explotador respon"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-22",
+      "Artículo 22. Reclamaciones por daños a las personas, a "
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "revelaran": [
@@ -436887,6 +437859,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "replanteado": [
@@ -438683,6 +439661,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-40",
       "Artículo 40. Ejercicio colectivo de la Abogacía."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Consejos Autonómicos."
     ]
   ],
   "recibirlos": [
@@ -439299,6 +440283,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "resolverse": [
@@ -440063,6 +441065,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
     ]
   ],
   "redondas": [
@@ -440779,6 +441787,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimiento para la atribución de actuac"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
     ]
   ],
   "recopilar": [
@@ -441189,6 +442203,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del depósito legal."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title8",
+      "art-23",
+      "Artículo 23. Sistema de notificación voluntaria."
     ]
   ],
   "relacionara": [
@@ -442341,6 +443367,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "respalden": [
@@ -442461,6 +443493,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-74",
       "Artículo 74. Consecuencias del ejercicio del derecho de"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title4",
+      "art-15",
+      "Artículo 15. Agentes."
     ]
   ],
   "restablecido": [
@@ -442841,6 +443879,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-150",
       "Artículo 150. Obligaciones de información sobre la ejec"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
     ]
   ],
   "remate": [
@@ -444751,6 +445795,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reputara": [
@@ -447519,6 +448569,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "repercutira": [
@@ -453769,6 +454825,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen de los reservistas obligatorios qu"
     ]
   ],
   "reexportados": [
@@ -455079,6 +456141,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos y obligaciones de las empresas ges"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para realizar la acti"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-5",
+      "Artículo 5. Contrato de los peajes de acceso."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-6",
+      "Artículo 6. Imposibilidad de continuar en el ejercicio "
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "retenidas": [
@@ -456951,6 +458049,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-77",
       "Artículo 77. Rectificación de cuotas impositivas reperc"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-24",
+      "Artículo 24. Incorporación y relevos."
     ]
   ],
   "reproductores": [
@@ -458703,6 +459807,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "refrescantes": [
@@ -458765,6 +459905,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "revendedores": [
@@ -461225,6 +462389,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-1",
+      "Artículo 1. Estructura de la negociación colectiva y co"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de repetición del explotador respon"
     ]
   ],
   "regularizaran": [
@@ -461871,6 +463047,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "reintegradas": [
@@ -462891,6 +464073,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro español de «ayudas de minimis» en "
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
     ]
   ],
   "remota": [
@@ -468113,6 +469301,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-40",
       "Artículo 40. Modificación del Real Decreto 485/2009, de"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen del reservista de especial disponi"
     ]
   ],
   "restaurara": [
@@ -468685,6 +469879,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-34",
       "Artículo 34. Funciones de la Junta de Gobierno Territor"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "revisandose": [
@@ -473447,6 +474653,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-16",
+      "Artículo 16. Propaganda y actos de campaña electoral."
     ]
   ],
   "regrese": [
@@ -476679,6 +477891,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-22",
+      "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
     ]
   ],
   "reuniera": [
@@ -477123,6 +478347,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Forma de iniciación."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "restaurar": [
@@ -477383,6 +478613,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rebelion": [
@@ -478759,6 +479995,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-31",
       "Artículo 31. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-6",
+      "Artículo 6. La Junta Electoral. Composición y funciones"
     ]
   ],
   "repartiendo": [
@@ -479153,6 +480395,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Falta de conformidad y riesgos de los prod"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo tercero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "restaren": [
@@ -479905,6 +481153,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "resena": [
@@ -481951,6 +483205,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Autorización de entrada a los archivos y d"
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-1",
+      "Artículo 1. Supresión del Museo Nacional de Reproduccio"
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "repetirlo": [
@@ -482307,6 +483573,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "renunciante": [
@@ -483143,6 +484415,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-89",
       "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
     ]
   ],
   "reintegrarse": [
@@ -483737,6 +485015,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-93",
       "Artículo 93. Concurrencia de peticiones para cubrir vac"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
     ]
   ],
   "revocarse": [
@@ -483943,6 +485227,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-20",
       "Artículo 20. Medidas administrativas derivadas del proc"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-5",
+      "Artículo 5. Revocación."
     ]
   ],
   "renuncian": [
@@ -484537,6 +485827,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reproche": [
@@ -486275,6 +487571,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Académicos y Académicas supernumerarios."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "relacione": [
@@ -487131,6 +488433,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reelegido": [
@@ -487659,6 +488973,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "retribuyen": [
@@ -488649,6 +489975,276 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-reservistas-de-l",
+      "Artículo único. Aprobación del Reglamento de Reservista"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición y clasificación de reservistas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-4",
+      "Artículo 4. Situación de disponibilidad de los reservis"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-5",
+      "Artículo 5. Asociaciones de reservistas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo a los empleadores de reservistas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-7",
+      "Artículo 7. Provisión anual de plazas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación continuada de reservistas volunt"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-14",
+      "Artículo 14. Formación de reservistas voluntarios en si"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-15",
+      "Artículo 15. Protección de la maternidad durante la for"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-16",
+      "Artículo 16. Adquisición de la condición de reservista "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-18",
+      "Artículo 18. Compromiso inicial."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-21",
+      "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-22",
+      "Artículo 22. Pérdida de la condición de reservista volu"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-24",
+      "Artículo 24. Empleos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-25",
+      "Artículo 25. Encuadramiento y destinos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-30",
+      "Artículo 30. Historial militar."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-31",
+      "Artículo 31. Situación de disponibilidad."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-32",
+      "Artículo 32. Situación de activado."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-34",
+      "Artículo 34. Activaciones para participar en programas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-35",
+      "Artículo 35. Períodos de activación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen de personal."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen económico."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-38",
+      "Artículo 38. Cometidos, funciones y atribuciones."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-39",
+      "Artículo 39. Incorporación para prestar servicio en uni"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-40",
+      "Artículo 40. Incorporación para actuaciones en colabora"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-41",
+      "Artículo 41. Incorporación de reservistas voluntarios e"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos y deberes de carácter militar."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos de carácter laboral y de segurida"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos y deberes de carácter económico."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-46",
+      "Artículo 46. Adquisición de la condición de reservista "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen del reservista de especial disponi"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-50",
+      "Artículo 50. Declaración general de reservistas obligat"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-51",
+      "Artículo 51. Determinación del número de efectivos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-53",
+      "Artículo 53. Suspensión de la incorporación de reservis"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-54",
+      "Artículo 54. Objeción de conciencia de los reservistas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-55",
+      "Artículo 55. Incorporación y activación de reservistas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-56",
+      "Artículo 56. Formación y asignación de destinos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-57",
+      "Artículo 57. Régimen de personal de los reservistas obl"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen de los reservistas obligatorios qu"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-59",
+      "Artículo 59. Cese en la condición militar del reservist"
     ]
   ],
   "retroactividad": [
@@ -490007,6 +491603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "resolutiva": [
@@ -492339,6 +493941,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-32",
       "Artículo 32. Aplicación a presupuestos."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación prevista en la Disposición adic"
     ]
   ],
   "recapitulativas": [
@@ -493157,6 +494771,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title5",
+      "art-17",
+      "Artículo 17. Emisión y reembolso."
     ]
   ],
   "reformulacion": [
@@ -494001,6 +495621,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Documentación exigida."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-10",
+      "Articulo 10. Información general y particular."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-11",
+      "Artículo 11. Prelación de indemnizaciones."
     ]
   ],
   "reconociese": [
@@ -497301,6 +498933,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones del Consejo de Orientación Estra"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "retransmision": [
@@ -497923,6 +499573,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "respecte": [
@@ -498355,6 +500011,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-27",
       "Artículo 27. Colaboración entre los órganos gestores y "
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "reglamentara": [
@@ -500165,6 +501827,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-31",
       "Artículo 31. Sistemas de información."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "residuo": [
@@ -501921,6 +503589,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Programa específico para la dinamización in"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
     ]
   ],
   "representarse": [
@@ -502301,6 +503975,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-16",
       "Artículo 16. Junta de Gobierno: composición y cargos."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-6",
+      "Artículo 6. Jornada y horario."
     ]
   ],
   "resumidas": [
@@ -502931,6 +504611,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "repeticiones": [
@@ -504427,6 +506113,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "reformulaciones": [
@@ -505297,6 +506989,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "retirarlos": [
@@ -507509,6 +509207,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
     ]
   ],
   "rectificara": [
@@ -508879,6 +510601,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "retornados": [
@@ -514179,6 +515913,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "retenido": [
@@ -516325,6 +518065,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para el nacimiento del derecho a"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-5",
+      "Artículo 5. Jubilación anticipada."
     ]
   ],
   "revoque": [
@@ -516855,6 +518607,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-117",
       "Artículo 117. Pago de las entregas a cuenta de los recu"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios generales para la asignación de "
     ]
   ],
   "rebajada": [
@@ -517009,6 +518773,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "redondeado": [
@@ -517185,6 +518955,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "restablecera": [
@@ -517979,6 +519755,234 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-5",
+      "Artículo 5. Asociaciones de reservistas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-7",
+      "Artículo 7. Provisión anual de plazas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-8",
+      "Artículo 8. Procesos de selección."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-9",
+      "Artículo 9. Condiciones generales para el ingreso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación de aspirantes para adquirir la c"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación continuada de reservistas volunt"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-15",
+      "Artículo 15. Protección de la maternidad durante la for"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-16",
+      "Artículo 16. Adquisición de la condición de reservista "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la condición de reservista volunt"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-18",
+      "Artículo 18. Compromiso inicial."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-21",
+      "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-22",
+      "Artículo 22. Pérdida de la condición de reservista volu"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-25",
+      "Artículo 25. Encuadramiento y destinos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-28",
+      "Artículo 28. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-29",
+      "Artículo 29. Títulos honoríficos y distinciones."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-30",
+      "Artículo 30. Historial militar."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-33",
+      "Artículo 33. Cese en la situación de activado."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-34",
+      "Artículo 34. Activaciones para participar en programas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen económico."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-38",
+      "Artículo 38. Cometidos, funciones y atribuciones."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-40",
+      "Artículo 40. Incorporación para actuaciones en colabora"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos y deberes de carácter militar."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos de carácter laboral y de segurida"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-46",
+      "Artículo 46. Adquisición de la condición de reservista "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen del reservista de especial disponi"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-49",
+      "Artículo 49. Pérdida de la condición de reservista de e"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-51",
+      "Artículo 51. Determinación del número de efectivos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-52",
+      "Artículo 52. Notificación de la condición de reservista"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-53",
+      "Artículo 53. Suspensión de la incorporación de reservis"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-54",
+      "Artículo 54. Objeción de conciencia de los reservistas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-57",
+      "Artículo 57. Régimen de personal de los reservistas obl"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-59",
+      "Artículo 59. Cese en la condición militar del reservist"
     ]
   ],
   "reuniendose": [
@@ -518485,6 +520489,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-44",
+      "Artículo 44. Derechos de carácter laboral y de segurida"
     ]
   ],
   "rederas": [
@@ -520405,6 +522421,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-103",
       "Artículo 103. Participación de las entidades locales de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "repoblaciones": [
@@ -520461,6 +522483,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "repercutible": [
@@ -524709,6 +526755,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-5",
+      "Artículo 5. Colaboración institucional."
     ]
   ],
   "retenedor": [
@@ -526541,6 +528593,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-190",
       "Artículo 190. Clases de liquidaciones derivadas de las "
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-2",
+      "Artículo 2. Regularización de la sociedad cooperativa e"
     ]
   ],
   "recibimiento": [
@@ -529511,6 +531569,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "reclamarlos": [
@@ -530352,6 +532416,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -531581,6 +533651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title12",
       "art-299",
       "Art. 299."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "reembargados": [
@@ -533397,6 +535473,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-12",
+      "Artículo 12. Asamblea General."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
     ]
   ],
   "reteniendo": [
@@ -535995,6 +538083,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. Declaración responsable de los reparadores"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-11",
+      "Artículo 11. Prelación de indemnizaciones."
     ]
   ],
   "rectorado": [
@@ -537853,6 +539947,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "recomienda": [
@@ -538917,6 +541017,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title5",
+      "art-17",
+      "Artículo 17. Emisión y reembolso."
     ]
   ],
   "reprogramar": [
@@ -540531,6 +542637,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "reparabilidad": [
@@ -543279,6 +545391,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "recuperaciones": [
@@ -543629,6 +545747,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
     ]
   ],
   "relacional": [
@@ -543791,6 +545915,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-326",
       "Artículo 326. Deberes recíprocos."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidad del explotador."
     ]
   ],
   "reubicacion": [
@@ -547075,6 +549211,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-139",
       "Artículo 139. Derecho de retención."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "reparado": [
@@ -547303,6 +549445,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "regulatorias": [
@@ -554627,6 +556775,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las asociaciones de criador"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
     ]
   ],
   "reglamentarlas": [
@@ -557519,6 +559673,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Viabilidad financiera del sistema de prote"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title4",
+      "art-14",
+      "Artículo 14. Delegación de la prestación de funciones o"
     ]
   ],
   "recurren": [
@@ -558099,6 +560259,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "revelarse": [
@@ -558155,6 +560321,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "resumiran": [
@@ -558795,6 +560967,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-27",
       "Artículo 27. Condiciones generales aplicables a los der"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "reparte": [
@@ -559411,6 +561589,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "remolcados": [
@@ -559749,6 +561933,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-36",
       "Artículo 36. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido."
     ]
   ],
   "relevada": [
@@ -560753,6 +562949,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación de la CNAE-2025 en los registros"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "revalidacion": [
@@ -561263,6 +563465,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "repsol": [
@@ -561527,6 +563735,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "redimir": [
@@ -563297,6 +565511,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "rectangulo": [
@@ -564567,6 +566787,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
     ]
   ],
   "reglamentaran": [
@@ -566691,6 +568917,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-28",
+      "Artículo 28. Proclamación de electos."
     ]
   ],
   "requisitar": [
@@ -567166,6 +569398,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2013-155",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -567893,6 +570137,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas y empresas usuarias de los servici"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-12",
+      "Artículo 12. Formación profesional para el empleo."
     ]
   ],
   "resultaba": [
@@ -569287,6 +571561,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones del Organismo de coordinación de "
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe sobre el estado del Patrimonio Natu"
     ]
   ],
   "resilientes": [
@@ -569441,6 +571721,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "react": [
@@ -570455,6 +572741,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Curso para la obtención del diploma de est"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias en relación con los cuerpos co"
     ]
   ],
   "redireccion": [
@@ -570777,6 +573069,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-9",
+      "Artículo 9. Colectivos prioritarios."
     ]
   ],
   "receptacion": [
@@ -571857,6 +574161,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rehabilitadas": [
@@ -572781,6 +575091,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "reeducadoras": [
@@ -573013,6 +575329,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-5",
+      "Artículo 5. Valoración y selección del trabajo."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguridad Social y prevención de riesgos l"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title4",
+      "art-19",
+      "Articulo 19. Sustitución de penas."
     ]
   ],
   "reclamos": [
@@ -575775,6 +578115,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-2",
+      "Artículo 2. Regularización de la sociedad cooperativa e"
     ]
   ],
   "reintroducida": [
@@ -577143,6 +579489,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "restando": [
@@ -577315,6 +579667,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "reforzarlos": [
@@ -579731,6 +582089,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-59",
       "Artículo 59. Relevos en el destino."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-24",
+      "Artículo 24. Incorporación y relevos."
     ]
   ],
   "recreos": [
@@ -582889,6 +585253,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "reorientando": [
@@ -585923,6 +588293,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de esta ley."
     ]
   ],
   "reprodujese": [
@@ -586391,6 +588767,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-78-bis",
       "Artículo 78 bis. Declaración Responsable para actividad"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "retrasadas": [
@@ -586979,6 +589361,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-16",
       "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title5",
+      "art-11",
+      "Artículo 11. Publicación y reclamaciones."
     ]
   ],
   "rejada": [
@@ -588137,6 +590525,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rejilla": [
@@ -588939,6 +591333,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. Declaración responsable de los reparadores"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "recabarla": [
@@ -591495,6 +593895,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "recolocados": [
@@ -591878,6 +594284,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -594065,6 +596483,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
     ]
   ],
   "retrorreflectante": [
@@ -594787,6 +597211,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "revelarlas": [
@@ -595767,6 +598197,124 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "reedicion": [
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de esta ley."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "reediciones": [
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ]
+  ],
+  "revendido": [
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-6",
+      "Artículo 6. Imposibilidad de continuar en el ejercicio "
+    ]
+  ],
+  "relacionandola": [
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "registrandolos": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ]
+  ],
+  "revierten": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ]
+  ],
+  "revierte": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ]
+  ],
+  "revaloriza": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ]
+  ],
+  "repitieran": [
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
+    ]
+  ],
+  "retribuyendose": [
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ]
+  ],
+  "revenderia": [
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ]
 };

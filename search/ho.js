@@ -2787,6 +2787,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Estudios susceptibles de reconocimiento."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-27",
+      "Artículo 27. Papeletas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-10",
+      "Artículo 10. Titulaciones del sistema educativo general"
     ]
   ],
   "hospital": [
@@ -6163,6 +6175,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios marco para garantizar tiempos máx"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "homogeneidad": [
@@ -21147,6 +21165,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "horizontal": [
@@ -23115,6 +23139,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-4",
+      "Artículo 4. Cursos de formación."
     ]
   ],
   "homologada": [
@@ -25661,6 +25691,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes de los miembros colegiados."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los colegiados."
     ]
   ],
   "horizontales": [
@@ -27511,6 +27553,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-128",
       "Artículo 128. Menciones honoríficas y títulos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-29",
+      "Artículo 29. Títulos honoríficos y distinciones."
     ]
   ],
   "homologo": [
@@ -28483,6 +28531,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-128",
       "Artículo 128. Menciones honoríficas y títulos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-29",
+      "Artículo 29. Títulos honoríficos y distinciones."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
     ]
   ],
   "horquillas": [
@@ -29219,6 +29279,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
     ]
   ],
   "hollin": [
@@ -30763,6 +30829,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title36",
       "art-614",
       "Artículo 614."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-17",
+      "Artículo 17. Excepciones."
     ]
   ],
   "hostigamiento": [

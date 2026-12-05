@@ -2314,5 +2314,291 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
+  ],
+  "uc1131": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1493": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1492": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1130": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0727": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1132": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1129": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1128": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0007": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0009": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0008": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0730": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0085": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1498": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0086": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1488": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1487": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1499": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1486": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0728": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0083": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0729": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0286": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0017": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0018": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0287": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0283": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0285": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0019": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1622": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0020": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0284": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
   ]
 };

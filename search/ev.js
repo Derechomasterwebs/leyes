@@ -7511,6 +7511,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-38",
       "Artículo 38. Transporte de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2011-9736",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de normalización organizativa."
     ]
   ],
   "evaluara": [
@@ -11621,6 +11627,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuación en España de entidades de dinero"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
     ]
   ],
   "evaluativo": [
@@ -13905,6 +13917,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Delegada del Gobierno para Polític"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido."
     ]
   ],
   "evaluaciones": [
@@ -15771,6 +15789,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
     ]
   ],
   "evita": [
@@ -18879,6 +18903,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Evaluación y seguimiento de la sostenibilid"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-12",
+      "Artículo 12. Supervisión, inspección y evaluación de la"
     ]
   ],
   "evitarla": [
@@ -21115,6 +21145,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-6",
+      "Artículo 6. Acreditación de los cursos de formación imp"
     ]
   ],
   "evolucionar": [
@@ -21557,6 +21593,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
     ]
   ],
   "evacuen": [
@@ -21877,6 +21919,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-60",
       "Artículo 60. Presunción de conformidad de los organismo"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Comisión de evaluación."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Calificación de la evaluación."
     ]
   ],
   "evaluadores": [
@@ -25031,6 +25085,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
     ]
   ],
   "evacuarlos": [
@@ -25385,6 +25445,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title13",
       "art-224",
       "Artículo 224. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "evaporador": [
@@ -25729,6 +25795,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "eve": [
+    [
+      "BOE-A-2011-3174",
+      "title1",
+      "articulo-unico-baremo-de-valoracion-de-los-grados-y-niveles-",
+      "Artículo único. Baremo de valoración de los grados y ni"
     ]
   ]
 };

@@ -163,6 +163,54 @@ window.BOE_SEARCH_SHARDS["mh"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-9",
+      "Artículo 9. Limitación temporal a las operaciones de tr"
     ]
   ],
   "mhb": [

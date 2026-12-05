@@ -22265,6 +22265,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-13",
+      "Artículo 13. Profesorado."
     ]
   ],
   "citara": [
@@ -22969,6 +22975,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "ciertas": [
@@ -23547,6 +23559,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimientos limitados."
     ]
   ],
   "circunscrita": [
@@ -23725,6 +23743,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Tasa de retribución financiera del activo "
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-3",
+      "Artículo 3. Regla de gasto de las administraciones públ"
     ]
   ],
   "citaciones": [
@@ -27535,6 +27559,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "cigarritos": [
@@ -29425,6 +29473,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-68",
       "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "cinegeticos": [
@@ -29553,6 +29619,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios de los contratos."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cinematografica": [
@@ -29855,6 +29939,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
     ]
   ],
   "circo": [
@@ -30209,6 +30299,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-5",
+      "Artículo 5. Valoración y selección del trabajo."
     ]
   ],
   "circular": [
@@ -31287,6 +31383,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "circulares": [
@@ -33787,6 +33889,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-110",
       "Artículo 110. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-26",
+      "Artículo 26. Sentido positivo del silencio administrati"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "cinematograficas": [
@@ -34383,6 +34497,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos obligados a solicitar el número de "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ],
   "ciegos": [
@@ -34861,6 +34987,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "cigarrillos": [
@@ -38543,6 +38675,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "cines": [
@@ -38799,6 +38949,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la inscripción, modifica"
     ]
   ],
   "cios": [
@@ -42213,6 +42369,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ],
   "cisternas": [
@@ -47077,6 +47239,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "circunstanciales": [
@@ -47309,6 +47477,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "citandoles": [
@@ -47507,6 +47687,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ],
   "circunscritos": [
@@ -48017,6 +48203,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "ciprian": [
@@ -48149,6 +48341,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-55",
       "Artículo 55. Comisiones circunstanciales."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-32",
+      "Artículo 32. Situación de activado."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
     ]
   ],
   "cinturones": [
@@ -48841,6 +49045,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "ciclismo": [

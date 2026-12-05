@@ -12243,6 +12243,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title5",
+      "art-17",
+      "Artículo 17. Responsables."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "tiempos": [
@@ -13495,6 +13507,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 34/2007, de 15 de n"
     ]
   ],
   "titulados": [
@@ -14301,6 +14319,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tituladas": [
@@ -14983,6 +15007,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-37",
+      "Artículo 37. Tipificación de sanciones:"
     ]
   ],
   "tipicidad": [
@@ -16111,6 +16153,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-33",
       "Artículo 33. Facultades del titular de derechos de apro"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ticu": [
@@ -20973,6 +21021,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones a los pagos en efectivo."
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas consideradas equivalentes."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación del texto refundido de la Ley"
     ]
   ],
   "tie": [
@@ -21573,6 +21639,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "tipograficos": [
@@ -22873,6 +22945,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos obligatorios mínimos de venta o c"
     ]
   ],
   "tireostatico": [
@@ -24041,6 +24119,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tiva": [
@@ -24655,6 +24739,20 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "time": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
     ]
   ]
 };

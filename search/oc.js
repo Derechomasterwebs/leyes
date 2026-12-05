@@ -1485,6 +1485,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title3",
+      "art-5",
+      "Artículo 5. Relaciones de puestos militares."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-38",
+      "Artículo 38. Cometidos, funciones y atribuciones."
     ]
   ],
   "oceanografia": [
@@ -6161,6 +6179,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
     ]
   ],
   "ocupada": [
@@ -6649,6 +6673,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-16",
       "Artículo 16. Inserción de comunicación comercial que no"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas y empresas usuarias de los servici"
     ]
   ],
   "ocasione": [
@@ -7843,6 +7873,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "ocupaciones": [
@@ -9341,6 +9383,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocalías."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas y empresas usuarias de los servici"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto y principios generales de las pol"
     ]
   ],
   "octies": [
@@ -9619,6 +9679,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-9",
+      "Artículo 9. Colectivos prioritarios."
     ]
   ],
   "ocupados": [
@@ -10500,6 +10566,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-6230",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -14579,6 +14663,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Confidencialidad y protección de datos pers"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte."
     ]
   ],
   "octavo": [
@@ -15433,6 +15523,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Subsidio por incapacidad temporal."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-22",
+      "Artículo 22. El escrutinio electrónico y el acta del mi"
     ]
   ],
   "ocupen": [
@@ -18063,6 +18159,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidad del explotador."
     ]
   ],
   "ocurridas": [
@@ -18623,6 +18725,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-319",
       "Artículo 319. Concepto."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "ocupando": [
@@ -19051,6 +19159,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-11",
       "Artículo 11. Académicos y Académicas Supernumerarios."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas de asignación de los destinos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinos de los militares a los que se les"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios generales para la asignación de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-22",
+      "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "oculten": [
@@ -22943,6 +23093,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-21",
+      "Artículo 21. Finalización y resolución del compromiso."
     ]
   ],
   "ocasionan": [
@@ -25415,6 +25571,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-201",
       "Artículo 201. Efectos del contrato de cesión de arriend"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinos de los militares a los que se les"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-26",
+      "Artículo 26. Asignación de puestos durante los períodos"
     ]
   ],
   "ocurrido": [
@@ -25855,6 +26023,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidad del explotador."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte."
     ]
   ],
   "octanaje": [
@@ -26347,6 +26533,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Solicitud."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-11",
+      "Artículo 11. Prelación de indemnizaciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-22",
+      "Artículo 22. Reclamaciones por daños a las personas, a "
     ]
   ],
   "ocultase": [
@@ -27337,6 +27535,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-178",
       "Artículo 178. Actas de registro civil."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-7",
+      "Artículo 7. Accidente durante el transporte."
     ]
   ],
   "ocupandose": [
@@ -27419,6 +27623,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-28",
       "Artículo 28. Indemnización de la facultad de participar"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidad de los explotadores de las"
     ]
   ],
   "ocana": [

@@ -299,6 +299,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title31",
       "art-407",
       "Artículo 407."
+    ],
+    [
+      "BOE-A-2011-5394",
+      "title1",
+      "art-2",
+      "Artículo 2. Sustitución parcial del Decreto 2484/1967, "
     ]
   ],
   "xxiv": [

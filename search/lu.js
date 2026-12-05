@@ -5615,6 +5615,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-31",
       "Artículo 31. Tratamiento especifico de RAEE."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "lubrificantes": [
@@ -6371,6 +6377,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-14",
+      "Artículo 14. Efectos."
     ]
   ],
   "lucrativas": [
@@ -7259,6 +7271,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "lucros": [

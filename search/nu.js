@@ -7647,6 +7647,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios de los contratos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-25",
+      "Artículo 25. Remisión."
     ]
   ],
   "nula": [
@@ -8267,6 +8273,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
     ]
   ],
   "nulas": [
@@ -8749,6 +8761,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "nulos": [
@@ -9645,6 +9663,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-11",
       "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de participaciones significativas."
     ]
   ],
   "numerosa": [
@@ -12485,6 +12509,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-9",
+      "Artículo 9. Beneficios por cuidados de hijos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
     ]
   ],
   "nucleo": [
@@ -13219,6 +13255,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title1",
+      "art-1",
+      "Artículo 1. Inembargabilidad de ingresos mínimos famili"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Indicadores."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "numerados": [
@@ -13617,6 +13671,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "numismatico": [
@@ -15775,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-8562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nucleares": [
@@ -16823,6 +16889,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "num": [
@@ -17089,6 +17161,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de la sociedad cooperativa europea."
     ]
   ],
   "nutren": [
@@ -17465,6 +17543,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro nacional de agrupaciones de defens"
     ]
   ],
   "nuda": [
@@ -18417,6 +18501,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-73",
       "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "numericamente": [
@@ -19123,6 +19213,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "nutrirse": [
@@ -20321,6 +20417,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "nutriran": [
@@ -20337,6 +20439,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. Cálculo del efecto de los biocarburantes, "
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "numerosos": [

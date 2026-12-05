@@ -7133,6 +7133,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la inscripción, modifica"
     ]
   ],
   "nie": [
@@ -7447,6 +7453,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Disposiciones generales sobre la competenci"
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la inscripción, modifica"
     ]
   ],
   "nietos": [
@@ -8947,6 +8959,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "nicotina": [

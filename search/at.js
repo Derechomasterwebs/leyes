@@ -13017,6 +13017,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Financiación de las ayudas y de las actuaci"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title5",
+      "art-11",
+      "Artículo 11. Publicación y reclamaciones."
     ]
   ],
   "atenuar": [
@@ -13319,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-14",
+      "Artículo 14. Efectos."
     ]
   ],
   "atribuir": [
@@ -14059,6 +14071,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilidad interna negociada."
     ]
   ],
   "atribuyendose": [
@@ -14363,6 +14387,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-18",
+      "Artículo 18. Votación y atribución de puestos."
     ]
   ],
   "atribuira": [
@@ -14881,6 +14911,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-16",
+      "Artículo 16. Propaganda y actos de campaña electoral."
     ]
   ],
   "atribuyen": [
@@ -19619,6 +19655,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "atmosferico": [
@@ -19735,6 +19777,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "atestigua": [
@@ -21907,6 +21955,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Complementos por mínimos en las pensiones d"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-1",
+      "Artículo 1. Complementos para pensiones inferiores a la"
     ]
   ],
   "atribuibles": [
@@ -24265,6 +24319,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Información para las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 34/2007, de 15 de n"
     ]
   ],
   "athos": [
@@ -25245,6 +25305,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-8",
+      "Artículo 8. Desarrollo de los acuerdos de colaboración "
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "atribuyese": [
@@ -26237,6 +26321,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-11",
+      "Artículo 11. Prelación de indemnizaciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-22",
+      "Artículo 22. Reclamaciones por daños a las personas, a "
     ]
   ],
   "atribuyendoles": [
@@ -26815,6 +26911,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "atenuando": [
@@ -27097,6 +27211,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-58",
       "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atlantica": [
@@ -28095,6 +28227,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-21",
       "Artículo 21. Documentos en formato electrónico."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimientos limitados."
     ]
   ],
   "atentar": [
@@ -29157,6 +29295,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "atipicas": [
@@ -30855,6 +30999,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "ataque": [
@@ -31345,6 +31495,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "atacar": [
@@ -32291,6 +32447,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "aterrice": [
@@ -32311,6 +32473,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligación especial."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "aterricen": [
@@ -35963,6 +36131,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-26",
       "Artículo 26. Obtención y utilización de muestras biológ"
+    ]
+  ],
+  "atomizado": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

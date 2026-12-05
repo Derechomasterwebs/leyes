@@ -11359,6 +11359,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mundial": [
@@ -12671,6 +12677,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "mutuo": [
@@ -16045,6 +16057,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-17",
       "Artículo 17. Recursos propios."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-7",
+      "Artículo 7. Recursos propios."
     ]
   ],
   "muerte": [
@@ -26677,6 +26695,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Nombramiento."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
+      "Artículo tercero. Modificación del Real Decreto 860/201"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "multiplex": [
@@ -27077,6 +27107,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "mutual": [
@@ -28967,6 +29003,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
       "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "murales": [
@@ -31783,6 +31849,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
     ]
   ],
   "municipalizacion": [
@@ -33213,6 +33291,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "mutualista": [
@@ -33833,6 +33917,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Consideración excepcional como situación a"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-5",
+      "Artículo 5. Jubilación anticipada."
     ]
   ],
   "mugeju": [
@@ -37881,6 +37971,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "museal": [
@@ -38027,6 +38123,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "museistico": [
@@ -44031,6 +44133,38 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo único. Desarrollo del artículo 1 del Acuerdo d"
+    ]
+  ],
+  "musicalmente": [
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "muestro": [
+    [
+      "BOE-A-2011-8562",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigilancia sanitaria en el ganado porcino."
+    ]
+  ],
+  "multiplexacion": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "municipalistas": [
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
     ]
   ]
 };

@@ -44,5 +44,53 @@ window.BOE_SEARCH_SHARDS["dl"] = {
       "art-9",
       "Artículo 9. Los centros asesores."
     ]
+  ],
+  "dlxxvii": [
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ]
+  ],
+  "dlxxiii": [
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ]
+  ],
+  "dlxxv": [
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ]
+  ],
+  "dlxxiv": [
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ]
+  ],
+  "dlxxvi": [
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ]
+  ],
+  "dlxxii": [
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ]
   ]
 };

@@ -64,5 +64,33 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "art-6",
       "Artículo 6. Normas y estándares internacionales."
     ]
+  ],
+  "tca": [
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title4",
+      "art-16",
+      "Artículo 16. Procedimientos."
+    ]
+  ],
+  "tco2e": [
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de seguimiento, verificación y noti"
+    ]
   ]
 };

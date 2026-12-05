@@ -3927,6 +3927,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-26",
       "Artículo 26. Secciones del Registro de Entidades Religi"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen de los reservistas obligatorios qu"
     ]
   ],
   "iguale": [

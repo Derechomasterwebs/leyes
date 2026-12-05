@@ -4781,6 +4781,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido."
     ]
   ],
   "bancarios": [
@@ -8281,6 +8287,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-5",
+      "Artículo 5. Asociaciones de reservistas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación de aspirantes para adquirir la c"
     ]
   ],
   "basico": [
@@ -9941,6 +9959,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-30",
       "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos generales."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-4",
+      "Artículo 4. El Sistema Nacional de Empleo."
     ]
   ],
   "basara": [
@@ -19317,6 +19347,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-100",
       "Artículo 100. Honorarios Profesionales y servicio de co"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-11",
+      "Artículo 11. Prelación de indemnizaciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-22",
+      "Artículo 22. Reclamaciones por daños a las personas, a "
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-10",
+      "Artículo 10. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
     ]
   ],
   "bay": [
@@ -21867,6 +21933,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de integración."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "barras": [
@@ -23023,6 +23095,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-112",
       "Artículo 112. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "barcos": [
@@ -24025,6 +24103,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "bancos": [
@@ -26071,6 +26155,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "bancario": [
@@ -26739,6 +26829,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos del proveedor."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "basaran": [
@@ -29193,6 +29289,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-9",
+      "Artículo 9. Limitación temporal a las operaciones de tr"
     ]
   ],
   "banda": [
@@ -29963,6 +30095,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
     ]
   ],
   "baremo": [
@@ -30805,6 +30973,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2011-3174",
+      "title1",
+      "articulo-unico-baremo-de-valoracion-de-los-grados-y-niveles-",
+      "Artículo único. Baremo de valoración de los grados y ni"
     ]
   ],
   "barnices": [
@@ -31459,6 +31645,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-10",
       "Artículo 10. Procedimientos generales de admisión."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-10",
+      "Artículo 10. Titulaciones del sistema educativo general"
     ]
   ],
   "bachillerato": [
@@ -35019,6 +35211,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
     ]
   ],
   "baterias": [
@@ -35207,6 +35405,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-42",
       "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
     ]
   ],
   "bajada": [
@@ -35605,6 +35821,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "basura": [
@@ -37811,6 +38033,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "badajoz": [
@@ -42241,6 +42469,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos."
+    ]
+  ],
+  "bautizo": [
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ]
 };

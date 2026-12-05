@@ -8105,6 +8105,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Duración de la prestación económica."
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-6",
+      "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
     ]
   ],
   "ambientales": [
@@ -12621,6 +12639,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
     ]
   ],
   "ampare": [
@@ -15381,6 +15405,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-30",
       "Artículo 30. Plazo para resolver y sentido del silencio"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "amortizacion": [
@@ -16983,6 +17013,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-28",
       "Artículo 28. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27-bis",
+      "Artículo 27 bis. Asignación temporal de destinos por ci"
     ]
   ],
   "amortizar": [
@@ -17237,6 +17273,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-20",
+      "Artículo 20. Asignación de destinos en ausencia de peti"
     ]
   ],
   "ambulancia": [
@@ -17451,6 +17493,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "amortizaciones": [
@@ -19353,6 +19401,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title4",
+      "art-16-bis",
+      "Artículo 16 bis. Acceso a cuentas abiertas en entidades"
     ]
   ],
   "amparandose": [
@@ -20161,6 +20215,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocalías."
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amplie": [
@@ -20337,6 +20397,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Convenios marco de colaboración."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas y empresas usuarias de los servici"
     ]
   ],
   "amortizada": [
@@ -21313,6 +21379,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
     ]
   ],
   "amparara": [
@@ -21661,6 +21733,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-20",
       "Artículo 20. Intervención de la comprobación material d"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "ampliamente": [
@@ -22583,6 +22661,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "amojonamiento": [
@@ -23065,6 +23149,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Fases y situaciones de emergencia."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
     ]
   ],
   "amplian": [
@@ -24987,6 +25077,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-5",
+      "Artículo 5. Revocación."
     ]
   ],
   "amplios": [
@@ -25773,6 +25869,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
     ]
   ],
   "amenace": [
@@ -29645,6 +29747,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Supresión de la Gerencia del Sector de la C"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazos de vigencia de la línea financiera."
     ]
   ],
   "amosita": [
@@ -30821,6 +30929,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-42",
       "Artículo 42. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27-ter",
+      "Artículo 27 ter. Asignación de destinos a las víctimas "
     ]
   ],
   "amenazan": [
@@ -31389,6 +31503,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-15",
       "Artículo 15. Aptitud psicofísica."
+    ]
+  ],
+  "amen": [
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ]
 };

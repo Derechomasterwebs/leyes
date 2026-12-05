@@ -11475,6 +11475,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-127",
       "Artículo 127. Venta al público de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos humanos."
     ]
   ],
   "sindical": [
@@ -16717,6 +16723,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-73",
       "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "signos": [
@@ -18645,6 +18663,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-12",
+      "Artículo 12. Presentación de candidatos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento para presentar listas de can"
     ]
   ],
   "situarse": [
@@ -22197,6 +22227,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la incorporación de los "
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 30/2007, de 30 de oc"
     ]
   ],
   "silencio": [
@@ -25589,6 +25631,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-99",
       "Artículo 99. Reserva de denominación y de actividad."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de ADSG."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-12",
+      "Artículo 12. Presentación de candidatos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento para presentar listas de can"
     ]
   ],
   "simultanea": [
@@ -31939,6 +32005,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento para presentar listas de can"
     ]
   ],
   "sindicacion": [
@@ -34789,6 +34867,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-109",
       "Artículo 109. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
     ]
   ],
   "siniestralidad": [
@@ -35157,6 +35241,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Consejo de Personal."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
     ]
   ],
   "significativas": [
@@ -37443,6 +37533,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales para la lectura, fact"
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-2",
+      "Artículo 2. Empresas y establecimientos alimentarios su"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "simplicidad": [
@@ -37843,6 +37945,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-17",
       "Artículo 17. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "similares": [
@@ -40283,6 +40391,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de garantía."
     ]
   ],
   "sirva": [
@@ -43485,6 +43599,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "simbolo": [
@@ -43883,6 +44003,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "simple": [
@@ -45355,6 +45481,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Arán."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "silvicolas": [
@@ -45411,6 +45543,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "sindic": [
@@ -45829,6 +45967,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "siquiera": [
@@ -46149,6 +46293,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "simplificados": [
@@ -49905,6 +50055,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-12",
+      "Artículo 12. Formación profesional para el empleo."
     ]
   ],
   "significativamente": [
@@ -50705,6 +50861,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sistematica": [
@@ -51583,6 +51745,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. De los beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo de Relaciones Laborales y de Negoci"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido."
     ]
   ],
   "significado": [
@@ -52203,6 +52383,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "simples": [
@@ -54407,6 +54599,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "signifiquen": [
@@ -57055,6 +57253,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades sanitarias de los servicios de "
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "situen": [
@@ -58597,6 +58807,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-16",
       "Artículo 16. Régimen del personal no directivo."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "significa": [
@@ -58731,6 +58947,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sintomas": [
@@ -59015,6 +59237,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "sistemica": [
@@ -60453,6 +60687,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-20",
       "Artículo 20. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "simultaneos": [
@@ -61345,6 +61585,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe sobre el estado del Patrimonio Natu"
     ]
   ],
   "sips": [
@@ -61527,6 +61773,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Indicadores."
     ]
   ],
   "sito": [
@@ -64127,6 +64379,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-13",
       "Artículo 13. Jueces ad hoc."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-3",
+      "Artículo 3. Comprobación de las condiciones operativas "
     ]
   ],
   "siniestrados": [
@@ -64455,6 +64713,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-18",
       "Artículo 18. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
     ]
   ],
   "sicc": [
@@ -65701,6 +65965,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "sistematicidad": [
@@ -67681,6 +67951,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "sinopsis": [
@@ -67915,6 +68191,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "simetricamente": [
@@ -68475,6 +68757,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-33",
       "Artículo 33. Funciones del Decano Territorial."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "sirviendoles": [
@@ -69713,6 +70001,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "sirvase": [
@@ -69901,6 +70195,28 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-18",
       "Artículo 18. Reserva de denominación."
+    ]
+  ],
+  "sinteticamente": [
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrumentos del Inventario Español del Pat"
+    ]
+  ],
+  "silvopastorales": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

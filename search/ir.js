@@ -3309,6 +3309,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
       "Artículo segundo. Modificación del Real Decreto Legisla"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-22",
+      "Artículo 22. Información y secreto profesional."
     ]
   ],
   "irregularidades": [
@@ -5617,6 +5623,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-22",
       "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de participaciones significativas."
     ]
   ],
   "irrecurribles": [
@@ -7039,6 +7051,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title14",
       "articulo-ochenta-y-nueve-sanciones",
       "Artículo ochenta y nueve. Sanciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "irrealizable": [

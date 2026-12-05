@@ -8431,6 +8431,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios de las prácticas no laborales"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
     ]
   ],
   "edificio": [
@@ -10831,6 +10843,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-8",
       "Artículo 8. Depósito legal de las publicaciones en líne"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos obligados a solicitar el número de "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-9",
+      "Artículo 9. Centros depositarios y de conservación."
     ]
   ],
   "editorial": [
@@ -11301,6 +11337,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-4",
       "Artículo 4. Autopromociones relativas a la programación"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "editor": [
@@ -11477,6 +11519,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos obligados a solicitar el número de "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-12",
+      "Artículo 12. Constitución del depósito de las publicaci"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
     ]
   ],
   "edulcorantes": [
@@ -11545,6 +11629,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "edicion": [
@@ -12339,6 +12435,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-19",
       "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "ediciones": [
@@ -12497,6 +12623,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
     ]
   ],
   "edictal": [
@@ -13015,6 +13159,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "editara": [
@@ -13669,6 +13825,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "educador": [
@@ -13731,6 +13905,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "educadores": [
@@ -13849,6 +14029,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso de la denominación reservada, medidas o"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición y reserva de denominación."
     ]
   ],
   "edificatoria": [
@@ -14973,6 +15159,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "edifact": [
@@ -15001,6 +15199,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-43",
       "Artículo 43. Responsabilidad, y utilización del sello a"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
     ]
   ],
   "educarlos": [
@@ -15127,6 +15331,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-126",
       "Artículo 126. Precio de certificados médicos oficiales."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edite": [
@@ -15197,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edafoclimatico": [

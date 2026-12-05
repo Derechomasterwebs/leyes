@@ -2399,6 +2399,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen de colaboración entre las entidades"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de esta ley."
     ]
   ],
   "onomastica": [

@@ -9831,6 +9831,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y vigencia de los convenios colec"
     ]
   ],
   "huespedes": [
@@ -11635,6 +11641,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-12",
       "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
+      "Artículo tercero. Modificación del Real Decreto 860/201"
     ]
   ],
   "humanitarios": [
@@ -13125,6 +13137,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-180",
       "Artículo 180. Profesorado distinguido."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
     ]
   ],
   "humedas": [
@@ -14805,6 +14823,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
     ]
   ],
   "humillantes": [
@@ -14960,6 +14984,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6235",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
@@ -15917,6 +15947,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title20",
       "art-364",
       "Artículo 364."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-8",
+      "Artículo 8. Sustancias fuera de la instalación."
     ]
   ],
   "humillar": [

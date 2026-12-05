@@ -483,6 +483,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
     ]
   ],
   "ria": [
@@ -3949,6 +3955,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe sobre el estado del Patrimonio Natu"
     ]
   ],
   "ritmo": [
@@ -6585,6 +6609,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-13",
       "Artículo 13. Obligaciones de los usuarios del servicio "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "riego": [
@@ -7875,6 +7905,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
     ]
   ],
   "rite": [
@@ -9291,6 +9327,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-315",
       "Artículo 315. Infracciones administrativas leves."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
     ]
   ],
   "rio": [
@@ -10771,6 +10813,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
     ]
   ],
   "ritmos": [
@@ -11417,6 +11465,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-40",
       "Artículo 40. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-3",
+      "Artículo 3. Regla de gasto de las administraciones públ"
     ]
   ],
   "rina": [

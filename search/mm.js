@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "mms": [

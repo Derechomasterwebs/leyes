@@ -3087,6 +3087,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. La Junta General territorial."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-8",
+      "Artículo 8. Las Comisiones de Garantía Electoral."
     ]
   ],
   "legales": [
@@ -12113,6 +12119,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidades de los distribuidores."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "legitimo": [
@@ -13365,6 +13377,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "lenguaje": [
@@ -20253,6 +20271,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Iniciación del procedimiento de asignación."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación para la negociación de los con"
     ]
   ],
   "legitima": [
@@ -21793,6 +21817,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
     ]
   ],
   "legislativas": [
@@ -23027,6 +23057,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-6",
+      "Artículo 6. Componentes del Inventario Español del Patr"
     ]
   ],
   "legislador": [
@@ -25141,6 +25177,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-19",
       "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-19",
+      "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-32",
+      "Artículo 32. Recursos del Consejo General."
     ]
   ],
   "lesivas": [
@@ -30991,6 +31039,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "legitimado": [
@@ -31539,6 +31593,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de participaciones significativas."
     ]
   ],
   "leyendas": [
@@ -32777,6 +32837,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-67",
       "Artículo 67. Obligaciones en materia de facturación."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido."
     ]
   ],
   "lectora": [
@@ -32845,6 +32911,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-11",
       "Artículo 11. Competencias y contenidos de carácter tran"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "legalizadas": [
@@ -34197,6 +34275,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-6",
+      "Artículo 6. Acuerdos de colaboración entre servicios de"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-9",
+      "Artículo 9. Subcontratación de actividades por parte de"
     ]
   ],
   "lesa": [
@@ -37455,6 +37545,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "lectivo": [
@@ -38251,6 +38347,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-22",
+      "Artículo 22. El escrutinio electrónico y el acta del mi"
     ]
   ],
   "legatarios": [
@@ -38723,6 +38825,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-55",
       "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
     ]
   ],
   "lectivas": [
@@ -43249,6 +43375,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-7",
+      "Artículo 7. Mesa Electoral Única. Composición y funcion"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-20",
+      "Artículo 20. Desarrollo de las votaciones."
     ]
   ],
   "leader": [
@@ -44969,6 +45107,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-47",
       "Artículo 47. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "leonardo": [
@@ -46749,6 +46893,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-25",
       "Artículo 25. Cargos directivos de la Academia."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "letizia": [
@@ -47119,6 +47269,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ]
+  ],
+  "legarlo": [
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del depósito legal."
     ]
   ]
 };

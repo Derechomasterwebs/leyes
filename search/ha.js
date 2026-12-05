@@ -16749,6 +16749,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotación de personal."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 16/2002, de 1 de ju"
     ]
   ],
   "halla": [
@@ -23523,6 +23529,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-27",
       "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "habilitadas": [
@@ -25929,6 +25941,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habitadas": [
@@ -26911,6 +26935,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios."
     ]
   ],
   "habilitar": [
@@ -27573,6 +27609,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
     ]
   ],
   "hardware": [
@@ -33005,6 +33053,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación prevista en la Disposición adic"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 37/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
     ]
   ],
   "hacersele": [
@@ -36383,6 +36449,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-27",
       "Artículo 27. Inscripción del régimen y su modificación."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title5",
+      "art-11",
+      "Artículo 11. Publicación y reclamaciones."
     ]
   ],
   "habidas": [
@@ -36783,6 +36861,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-121",
       "Artículo 121. Ejecución en España de la resolución sobr"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-9",
+      "Artículo 9. Condiciones generales para el ingreso."
     ]
   ],
   "habitantes": [
@@ -40447,6 +40531,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-25",
       "Artículo 25. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-10",
+      "Artículo 10. Contabilidad y Auditoría."
     ]
   ],
   "habitaciones": [
@@ -44835,6 +44925,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-35",
       "Artículo 35. Disolución y liquidación de los fondos de "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "hacerlas": [
@@ -47031,6 +47127,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas laborales y de Seguridad Social pa"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "hallan": [
@@ -47303,6 +47423,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hayanse": [
@@ -47639,6 +47765,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-28",
+      "Artículo 28. Modificación del Real Decreto-ley 4/2001, "
     ]
   ],
   "habitualidad": [
@@ -52669,6 +52801,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-22",
       "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de participaciones significativas."
     ]
   ],
   "habitaria": [
@@ -54481,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "habitada": [
@@ -55161,6 +55305,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "habitarlas": [
@@ -55233,6 +55401,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-83",
       "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "hap": [

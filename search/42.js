@@ -69,6 +69,18 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "title4",
       "art-64",
       "Artículo 64. Concesión de créditos extraordinarios para"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y financiación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución y pago de las ayudas."
     ]
   ],
   "420b": [

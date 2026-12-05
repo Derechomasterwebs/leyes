@@ -1825,6 +1825,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "giran": [
@@ -2167,6 +2173,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2011-11606",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "giese": [
@@ -2689,6 +2701,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones a la aplicación."
+    ]
+  ],
+  "gigahercios": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

@@ -3273,6 +3273,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "bonos": [
@@ -4711,6 +4723,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-19",
       "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-30",
+      "Artículo 30. Historial militar."
     ]
   ],
   "bolsa": [
@@ -7695,6 +7713,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "botanicos": [
@@ -8229,6 +8253,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "botanica": [
@@ -8279,6 +8309,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "botellas": [
@@ -9753,6 +9795,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "bonald": [
@@ -15027,6 +15081,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title25",
       "art-1044",
       "Artículo 1044."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "botones": [

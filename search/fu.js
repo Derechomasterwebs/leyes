@@ -2585,6 +2585,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
     ]
   ],
   "fuera": [
@@ -6603,6 +6615,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "futuro": [
@@ -22927,6 +22945,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fundamento": [
@@ -28131,6 +28161,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "futura": [
@@ -29089,6 +29131,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-38",
       "Artículo 38. Fusión y escisión."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-4",
+      "Artículo 4. Los Colegios Profesionales. Ámbito territor"
     ]
   ],
   "fusionarse": [
@@ -34187,6 +34235,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-23",
       "Artículo 23. Renovación de la autorización."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "funciona": [
@@ -34315,6 +34369,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
     ]
   ],
   "fundacional": [
@@ -36437,6 +36503,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "funde": [
@@ -37311,6 +37389,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Instrucción del procedimiento y confidencia"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "fundamente": [
@@ -37661,6 +37745,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-11",
       "Artículo 11. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación espacial."
     ]
   ],
   "fundacionales": [
@@ -42607,6 +42703,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de los auditores de seguridad v"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisitos de los inspectores."
     ]
   ],
   "fundarse": [
@@ -43555,6 +43663,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "funerarias": [
@@ -43711,6 +43825,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-64",
       "Artículo 64. Modificaciones en la designación."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones en caso de incumplimiento."
     ]
   ],
   "futbol": [
@@ -44593,6 +44713,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-94",
       "Artículo 94. Actividades relacionadas con la gestión de"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-4",
+      "Artículo 4. Los Colegios Profesionales. Ámbito territor"
     ]
   ],
   "funcionariado": [
@@ -46575,6 +46701,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "fuerteventura": [
@@ -47653,6 +47785,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-6",
+      "Artículo 6. Nombramiento de experto o expertos independ"
     ]
   ],
   "funcione": [
@@ -47777,6 +47915,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-226-bis",
       "Artículo 226 bis. Constitución mediante fusión de una s"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-8",
+      "Artículo 8. Certificación relativa a la sociedad que se"
     ]
   ],
   "furgoneta": [
@@ -48867,6 +49011,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "fumat": [

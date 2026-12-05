@@ -2885,6 +2885,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-11",
       "Artículo 11. Contrastaciones de lotes y contrastaciones"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "zootecnicas": [
@@ -4191,6 +4197,20 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ]
+  ],
+  "zooplancton": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

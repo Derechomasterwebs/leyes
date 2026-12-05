@@ -733,6 +733,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro español de «ayudas de minimis» en "
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución y pago de las ayudas."
     ]
   ],
   "wwwx": [

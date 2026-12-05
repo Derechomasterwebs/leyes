@@ -3453,6 +3453,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-27",
       "Artículo 27. Solicitud de consulta de documentos de acc"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title7",
+      "art-31",
+      "Artículo 31. Recursos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title6",
+      "art-60",
+      "Artículo 60. Recursos, plazos y solicitudes."
     ]
   ],
   "jefatura": [
@@ -6299,6 +6317,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-112",
       "Artículo 112. Objeto y clases."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "jeringuillas": [

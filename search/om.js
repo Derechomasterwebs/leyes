@@ -2123,6 +2123,48 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-6",
       "Artículo 6. Certificados de cobertura."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-4",
+      "Artículo 4. Inmovilización de buques."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de acompañamiento."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-6",
+      "Artículo 6. Auditorías de la OMI."
     ]
   ],
   "omitidos": [

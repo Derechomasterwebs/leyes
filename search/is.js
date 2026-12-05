@@ -2599,6 +2599,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas laborales y de Seguridad Social pa"
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el reconocimiento de ADSG."
     ]
   ],
   "islenos": [
@@ -3673,6 +3679,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "israel": [
@@ -4467,6 +4479,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-6",
       "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
     ]
   ],
   "isocianatos": [

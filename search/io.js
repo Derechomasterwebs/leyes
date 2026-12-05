@@ -691,6 +691,54 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidad de los explotadores de las"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-17",
+      "Artículo 17. Excepciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-20",
+      "Artículo 20. Responsabilidad de varios explotadores o e"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-23",
+      "Artículo 23. Responsabilidad por daños al medio ambient"
     ]
   ],
   "ion": [
@@ -823,6 +871,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "iones": [

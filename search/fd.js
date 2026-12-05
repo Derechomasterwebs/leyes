@@ -24,5 +24,25 @@ window.BOE_SEARCH_SHARDS["fd"] = {
       "art-95",
       "Artículo 95. Participación de las Comunidades Autónomas"
     ]
+  ],
+  "fdd": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-8",
+      "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ]
   ]
 };

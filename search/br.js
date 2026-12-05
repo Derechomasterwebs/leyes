@@ -2517,6 +2517,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Supresión de la Representación Permanente d"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidad del explotador."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-5",
+      "Artículo 5. Disponibilidad de fondos públicos."
     ]
   ],
   "brevedad": [
@@ -3781,6 +3799,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-9",
       "Artículo 9. Selección de los alumnos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-24",
+      "Artículo 24. Empleos."
     ]
   ],
   "brigadas": [
@@ -5267,6 +5291,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title4",
+      "art-17",
+      "Artículo 17. Efectos."
     ]
   ],
   "brindar": [
@@ -6355,6 +6385,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "brucella": [

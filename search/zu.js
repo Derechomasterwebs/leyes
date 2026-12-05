@@ -157,6 +157,18 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "zumo": [
@@ -225,6 +237,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "zujar": [

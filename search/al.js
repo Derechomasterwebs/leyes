@@ -13001,6 +13001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Contrato para la formación y el aprendizaje"
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos para la formación y el aprendizaj"
     ]
   ],
   "alcanzar": [
@@ -23085,6 +23091,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "alegado": [
@@ -26809,6 +26821,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-7",
       "Artículo 7. Valoración en situación de suelo rural."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilidad interna negociada."
     ]
   ],
   "alegada": [
@@ -27839,6 +27857,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-29",
       "Artículo 29. Indemnización de la iniciativa y promoción"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "alegarse": [
@@ -28419,6 +28443,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "alertas": [
@@ -29605,6 +29635,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-28",
       "Artículo 28. Indemnización de la facultad de participar"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "alcanzados": [
@@ -30785,6 +30821,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-7",
+      "Artículo 7. Provisión anual de plazas."
     ]
   ],
   "alterara": [
@@ -32073,6 +32127,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "alterada": [
@@ -33849,6 +33909,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-24",
       "Artículo 24. Protección física de las fuentes radiactiv"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidad de los explotadores de las"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
     ]
   ],
   "almacenaran": [
@@ -43375,6 +43453,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-162",
       "Artículo 162. Supuestos de modificación de las autoriza"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
     ]
   ],
   "alentara": [
@@ -43607,6 +43697,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
     ]
   ],
   "alineados": [
@@ -44825,6 +44921,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-88",
       "Artículo 88. Prevención de conflictos de interés."
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas consideradas equivalentes."
     ]
   ],
   "alojado": [
@@ -46883,6 +46985,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-7",
       "Artículo 7. Valoración en situación de suelo rural."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos humanos."
     ]
   ],
   "alzado": [
@@ -49279,6 +49387,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado de los disolventes de extracción"
+    ],
+    [
+      "BOE-A-2011-5394",
+      "title1",
+      "art-2",
+      "Artículo 2. Sustitución parcial del Decreto 2484/1967, "
     ]
   ],
   "alquileres": [
@@ -54485,6 +54599,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-5",
+      "Artículo 5. Recursos materiales."
     ]
   ],
   "alquile": [
@@ -56837,6 +56957,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "alhajas": [
@@ -56999,6 +57137,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-12",
       "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "alicante": [
@@ -57421,6 +57565,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "alcanzable": [
@@ -60227,6 +60377,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida y suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "alegando": [
@@ -60841,6 +61003,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-16",
       "Artículo 16. Recarga de botellas mediante compresores p"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "alava": [
@@ -60915,6 +61083,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2011-11606",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "aldaia": [
@@ -64277,6 +64451,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "alquilen": [
@@ -65715,6 +65901,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del depósito legal."
     ]
   ],
   "alivio": [
@@ -69727,6 +69919,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "alegaren": [
@@ -71407,6 +71605,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito y naturaleza del Registro Ge"
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-2",
+      "Artículo 2. Empresas y establecimientos alimentarios su"
     ]
   ],
   "alineacion": [
@@ -71907,6 +72117,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-41",
       "Artículo 41. Personal de inspección."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "alteradores": [
@@ -72459,6 +72675,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
     ]
   ],
   "alineamiento": [
@@ -73757,6 +73979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-23",
       "Artículo 23. Evaluación."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
     ]
   ],
   "alterno": [
@@ -74407,6 +74635,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "albacea": [
@@ -76119,6 +76353,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de ADSG."
     ]
   ],
   "alojadas": [
@@ -76631,6 +76871,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-84",
       "Artículo 84. Señalización."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "algodon": [
@@ -77743,6 +77989,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title5",
+      "art-11",
+      "Artículo 11. Publicación y reclamaciones."
     ]
   ],
   "alzamientos": [
@@ -80927,6 +81179,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-24",
+      "Artículo 24. Empleos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen económico."
     ]
   ],
   "alquilada": [
@@ -84271,6 +84535,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "allowance": [
@@ -85459,6 +85729,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-42",
       "Artículo 42. Vigencia de los cargos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-21",
+      "Artículo 21. Finalización y resolución del compromiso."
     ]
   ],
   "alholva": [
@@ -86973,6 +87249,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "alcanzandose": [
@@ -86981,6 +87263,28 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Particularidades en la cotización de los tr"
+    ]
+  ],
+  "alegante": [
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ]
+  ],
+  "alimentadores": [
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

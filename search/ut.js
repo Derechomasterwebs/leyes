@@ -11231,6 +11231,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de inicio de la actividad de g"
     ]
   ],
   "utilizada": [
@@ -15779,6 +15785,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
       "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utiliza": [
@@ -17267,6 +17279,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "uti": [

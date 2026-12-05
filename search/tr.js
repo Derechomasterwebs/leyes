@@ -1401,6 +1401,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Financiación de los desguaces."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "transporte": [
@@ -16897,6 +16903,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
       "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "transmita": [
@@ -20861,6 +20873,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "tramitados": [
@@ -29885,6 +29903,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. Tipos de autorización."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "traspasar": [
@@ -30049,6 +30079,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "transcurrido": [
@@ -38981,6 +39017,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Archivos históricos."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title3",
+      "art-11",
+      "Artículo 11. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificación y ámbitos de las políticas "
     ]
   ],
   "trabajado": [
@@ -39367,6 +39415,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificación y ámbitos de las políticas "
     ]
   ],
   "tripartito": [
@@ -39465,6 +39519,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo de Relaciones Laborales y de Negoci"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-4",
+      "Artículo 4. El Sistema Nacional de Empleo."
     ]
   ],
   "trazabilidad": [
@@ -43545,6 +43611,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-22",
       "Artículo 22. Documentos en formato electrónico transfer"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte."
     ]
   ],
   "tratamiento": [
@@ -51717,6 +51789,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-20",
       "Artículo 20. Expedición, renovación y retirada de carné"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
     ]
   ],
   "transcurridos": [
@@ -53307,6 +53385,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "trasladara": [
@@ -66479,6 +66569,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-39",
       "Artículo 39. Composición del patronato."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "transitar": [
@@ -70043,6 +70139,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-7",
+      "Artículo 7. Extinción del reconocimiento de ADSG."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento."
     ]
   ],
   "tratase": [
@@ -74781,6 +74889,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-26",
       "Artículo 26. Administraciones públicas competentes y co"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación para la negociación de los con"
     ]
   ],
   "transcripcion": [
@@ -75059,6 +75173,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas comunes de procedimiento de la Comis"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
     ]
   ],
   "transmitan": [
@@ -75499,6 +75619,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title8",
+      "art-23",
+      "Artículo 23. Sistema de notificación voluntaria."
     ]
   ],
   "transmitidos": [
@@ -79235,6 +79367,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Conversión de contratos temporales en contr"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-10",
+      "Artículo 10. Transformación de una sociedad cooperativa"
     ]
   ],
   "transformarse": [
@@ -83673,6 +83811,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Bonificaciones de cuotas por transformación"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidad de los explotadores de las"
     ]
   ],
   "transfiera": [
@@ -84673,6 +84817,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "traten": [
@@ -85179,6 +85335,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-40",
       "Artículo 40. Juntas de Gobierno."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "transfieran": [
@@ -86167,6 +86329,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Personal del Museo Nacional Centro de Arte"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
     ]
   ],
   "tributo": [
@@ -88215,6 +88389,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Autoridades competentes y competencias."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-29",
+      "Artículo 29. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-8847",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
+      "Artículo único. Modificación de la Ley 60/2003, de 23 d"
     ]
   ],
   "trasvase": [
@@ -94865,6 +95051,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen financiero."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
     ]
   ],
   "transitorio": [
@@ -97329,6 +97521,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title6",
+      "art-26",
+      "Artículo 26. Traslados de expedientes."
     ]
   ],
   "traspasando": [
@@ -98241,6 +98439,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-10",
+      "Articulo 10. Información general y particular."
     ]
   ],
   "tributen": [
@@ -99857,6 +100061,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
     ]
   ],
   "transmitido": [
@@ -100489,6 +100699,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "transparentes": [
@@ -102079,6 +102301,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-2",
+      "Artículo 2. Exención parcial de la obligación de cotiza"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "trasmitida": [
@@ -102949,6 +103189,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido."
     ]
   ],
   "transigir": [
@@ -104289,6 +104547,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Indicadores."
     ]
   ],
   "tributacion": [
@@ -106823,6 +107087,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-20",
       "Artículo 20. Registro y autorización."
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-10",
+      "Artículo 10. Transformación de una sociedad cooperativa"
     ]
   ],
   "transeuntes": [
@@ -107801,6 +108071,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-35",
       "Artículo 35. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-24",
+      "Artículo 24. Incorporación y relevos."
     ]
   ],
   "trofeos": [
@@ -114551,6 +114827,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas de apoyo a la suspensión de contra"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-9",
+      "Artículo 9. Interventores y representantes."
     ]
   ],
   "transitos": [
@@ -114745,6 +115027,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-10",
+      "Artículo 10. Tránsito por el territorio nacional."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-20",
+      "Artículo 20. Responsabilidad de varios explotadores o e"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-21",
+      "Artículo 21. Garantía por daños a las personas, a los b"
     ]
   ],
   "transitado": [
@@ -115409,6 +115721,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "trasnacional": [
@@ -119119,6 +119443,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas de asignación de los destinos."
     ]
   ],
   "trienio": [
@@ -122171,6 +122501,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2858-1981-de-27",
       "Artículo único. Modificación del Real Decreto 2858/1981"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title5",
+      "art-18",
+      "Artículo 18. Contenido."
     ]
   ],
   "transeuropeas": [
@@ -123775,6 +124129,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe sobre el estado del Patrimonio Natu"
     ]
   ],
   "transcurrieran": [
@@ -125075,6 +125435,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
+      "Artículo segundo. Modificación de la Ley Orgánica 2/200"
     ]
   ],
   "transformandose": [
@@ -129575,6 +129947,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
     ]
   ],
   "trabado": [
@@ -131909,6 +132287,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-43",
       "Artículo 43. Gestión de instrumentos híbridos de capita"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "traduzca": [
@@ -133445,6 +133829,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-13",
       "Artículo 13. Actuaciones ante incidentes con carácter p"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-2",
+      "Artículo 2. Regularización de la sociedad cooperativa e"
     ]
   ],
   "trascendental": [
@@ -134571,6 +134967,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "triplicado": [
@@ -135449,6 +135857,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización de prórroga de los expedientes"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "traera": [
@@ -145395,6 +145809,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "trasvasado": [
@@ -146099,6 +146525,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "transgresoras": [

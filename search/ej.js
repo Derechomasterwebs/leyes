@@ -11111,6 +11111,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-21",
       "Artículo 21. Inspección y control."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "ejecuta": [
@@ -11497,6 +11503,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "ejecutar": [
@@ -12683,6 +12695,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-12",
       "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-5",
+      "Artículo 5. Valoración y selección del trabajo."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title4",
+      "art-15",
+      "Artículo 15. Elaboración del plan de intervención y seg"
     ]
   ],
   "ejes": [
@@ -28609,6 +28639,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de participaciones significativas."
     ]
   ],
   "ejecuten": [
@@ -31935,6 +31971,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-26",
       "Artículo 26. Aplicación de la disposición adicional cua"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-19",
+      "Artículo 19. Medios y recursos para posibilitar el ejer"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title5",
+      "art-21",
+      "Artículo 21. Efectos"
     ]
   ],
   "ejecutarla": [
@@ -36341,6 +36389,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos para ser Académico de Número."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
     ]
   ],
   "ejercientes": [
@@ -36745,6 +36799,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-88",
       "Artículo 88. Cuotas ordinarias."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-13",
+      "Artículo 13. Profesorado."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuotas ordinarias."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-28",
+      "Artículo 28. La Asamblea del Consejo General."
     ]
   ],
   "ejerciente": [
@@ -37659,6 +37743,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-37",
       "Artículo 37. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
     ]
   ],
   "ejecutante": [
@@ -38495,6 +38585,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "ejerciera": [
@@ -40315,6 +40411,72 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición del Consejo de Personal."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title3",
+      "art-4",
+      "Artículo 4. Plantillas orgánicas."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-6",
+      "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-9",
+      "Artículo 9. Destinos de libre designación."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-10",
+      "Artículo 10. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-12",
+      "Artículo 12. Competencia en la asignación de los destin"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-16",
+      "Artículo 16. Destinos que pueden ser asignados a los mi"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-17",
+      "Artículo 17. Destinos durante el compromiso inicial de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-23",
+      "Artículo 23. Servidumbre."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27-bis",
+      "Artículo 27 bis. Asignación temporal de destinos por ci"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-23",
+      "Artículo 23. Recuperación de la condición de reservista"
     ]
   ],
   "ejercieren": [

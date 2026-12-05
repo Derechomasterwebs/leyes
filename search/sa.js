@@ -26085,6 +26085,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "salariales": [
@@ -26933,6 +26945,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-1",
+      "Artículo 1. Estructura de la negociación colectiva y co"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilidad interna negociada."
     ]
   ],
   "salarial": [
@@ -31217,6 +31241,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-23",
+      "Artículo 23. Pagos y recaudación de cuotas."
     ]
   ],
   "satisfechas": [
@@ -32937,6 +32967,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "satisfechos": [
@@ -33925,6 +33961,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "sancionadores": [
@@ -35285,6 +35327,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "sancionarse": [
@@ -35449,6 +35497,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "satisfactoria": [
@@ -36623,6 +36677,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
     ]
   ],
   "sancionada": [
@@ -37429,6 +37489,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-111",
       "Artículo 111. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "sanguesa": [
@@ -39487,6 +39553,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-25",
+      "Artículo 25. Remisión."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "satisfacerla": [
@@ -40031,6 +40109,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de participaciones significativas."
     ]
   ],
   "saldos": [
@@ -41493,6 +41583,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-22",
       "Artículo 22. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "satisfacerlas": [
@@ -44729,6 +44825,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
     ]
   ],
   "satisfara": [
@@ -46203,6 +46305,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "sancionar": [
@@ -46925,6 +47033,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
       "Artículo segundo. Modificación del Real Decreto Legisla"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-22",
+      "Artículo 22. Información y secreto profesional."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "sabados": [
@@ -47125,6 +47245,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "sancione": [
@@ -53971,6 +54103,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-24",
+      "Artículo 24. Empleos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen económico."
     ]
   ],
   "sat": [
@@ -58439,6 +58583,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de garantía."
     ]
   ],
   "sacado": [
@@ -59429,6 +59585,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-16",
       "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de garantía."
     ]
   ],
   "sagep": [

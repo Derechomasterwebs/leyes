@@ -3797,6 +3797,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -6277,6 +6289,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "fenomenos": [
@@ -6775,6 +6799,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación para la negociación de los con"
     ]
   ],
   "federacion": [
@@ -17661,6 +17691,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "ferreas": [
@@ -22781,6 +22817,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-29",
       "Artículo 29. Recompensas."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "federation": [

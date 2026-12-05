@@ -2977,6 +2977,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-122",
       "Artículo 122. Régimen de recursos en relación con actos"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title5",
+      "art-11",
+      "Artículo 11. Publicación y reclamaciones."
     ]
   ],
   "agrupar": [
@@ -3273,6 +3279,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el reconocimiento de ADSG."
     ]
   ],
   "agente": [
@@ -14969,6 +14981,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
     ]
   ],
   "agrupen": [
@@ -16867,6 +16885,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-60",
       "Artículo 60. Actuaciones contra acuerdos colegiales."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "agrupacion": [
@@ -18467,6 +18491,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-6",
       "Artículo 6. Prórroga del programa de recualificación pr"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-30",
+      "Artículo 30. Constitución."
     ]
   ],
   "agota": [
@@ -18841,6 +18877,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-56",
       "Artículo 56. Actuaciones contra las sanciones."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-7",
+      "Artículo 7. Inspección y seguimiento a los gestores de "
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "agrupadas": [
@@ -19371,6 +19419,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title2",
+      "art-5",
+      "Artículo 5. Asociaciones de reservistas."
     ]
   ],
   "agregada": [
@@ -20751,6 +20811,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-27",
       "Artículo 27. Informe semestral y trimestral."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
     ]
   ],
   "agravamiento": [
@@ -22047,6 +22119,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-21",
       "Artículo 21. Naturaleza."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-9",
+      "Artículo 9. Ventanilla única."
     ]
   ],
   "agenda": [
@@ -25109,6 +25187,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. La Dirección General de Políticas de Apoyo "
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-1",
+      "Artículo 1. Organización Colegial. Definición. Personal"
     ]
   ],
   "agricultores": [
@@ -26889,6 +26973,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-30",
       "Artículo 30. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "agrupado": [
@@ -27073,6 +27169,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejecución e impugnación de los actos y reso"
     ]
   ],
   "agregarla": [
@@ -27551,6 +27653,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades sanitarias de los servicios de "
     ]
   ],
   "agilizar": [
@@ -28885,6 +28993,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Suspensión y reanudación del derecho a la "
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
     ]
   ],
   "agrarios": [
@@ -30065,6 +30185,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-5",
       "Artículo 5. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-29",
+      "Artículo 29. Contencioso electoral."
     ]
   ],
   "agruparan": [
@@ -30223,6 +30355,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-6",
+      "Artículo 6. Publicación de vacantes."
     ]
   ],
   "agilizara": [
@@ -32739,6 +32877,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "agrupadoras": [
@@ -33377,6 +33527,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "agendas": [
@@ -33421,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General del Catastro."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "agregando": [
@@ -34115,6 +34283,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-30",
+      "Artículo 30. Constitución."
     ]
   ],
   "agotase": [
@@ -35931,6 +36105,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-89",
       "Artículo 89. Especialidades del recurso de apelación en"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-15",
+      "Artículo 15. Plazo de la garantía y de la acción de rec"
     ]
   ],
   "agrosilvopastorales": [
@@ -37031,6 +37211,96 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ]
+  ],
+  "aga346": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga347": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga0003": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga228": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga464": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "agroecologica": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "aga003": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga462": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga466": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

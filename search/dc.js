@@ -106,5 +106,21 @@ window.BOE_SEARCH_SHARDS["dc"] = {
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
       "Artículo único. Aprobación de la revisión y actualizaci"
     ]
+  ],
+  "dcp": [
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
+    ]
+  ],
+  "dcdm": [
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
+    ]
   ]
 };

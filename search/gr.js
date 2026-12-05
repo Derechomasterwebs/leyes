@@ -5869,6 +5869,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "gravemente": [
@@ -10827,6 +10839,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-6",
+      "Artículo 6. Jubilación parcial."
     ]
   ],
   "grafica": [
@@ -11693,6 +11717,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-18",
       "Artículo 18. Promoción de la cultura europea."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "grosor": [
@@ -13833,6 +13863,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-10",
+      "Artículo 10. Titulaciones del sistema educativo general"
     ]
   ],
   "grados": [
@@ -16915,6 +16963,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "grabarse": [
@@ -18009,6 +18069,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-36",
       "Artículo 36. Ejercicio de la competencia sancionadora p"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "graduaran": [
@@ -22925,6 +22991,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "gratuitamente": [
@@ -25873,6 +25945,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-31",
       "Artículo 31. Formalización notarial y publicidad regist"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "graven": [
@@ -28637,6 +28715,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-8562",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigilancia sanitaria en el ganado porcino."
     ]
   ],
   "gravan": [
@@ -32085,6 +32169,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "grafes": [
@@ -32179,6 +32275,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ],
   "gravasen": [
@@ -32373,6 +32475,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-40",
       "Artículo 40. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "gramatica": [
@@ -32449,6 +32557,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas de denegación de acceso a determin"
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones en caso de incumplimiento."
     ]
   ],
   "grises": [
@@ -33137,6 +33251,28 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Plantas de biogás."
+    ]
+  ],
+  "grabador": [
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos obligados a solicitar el número de "
+    ]
+  ],
+  "gregorio": [
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ]
 };

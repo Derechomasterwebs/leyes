@@ -2845,6 +2845,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencias."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
     ]
   ],
   "europeos": [
@@ -6475,6 +6481,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "euromediterranea": [

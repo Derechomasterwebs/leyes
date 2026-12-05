@@ -4561,6 +4561,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
     ]
   ],
   "universal": [
@@ -14179,6 +14185,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title4",
+      "art-16-bis",
+      "Artículo 16 bis. Acceso a cuentas abiertas en entidades"
     ]
   ],
   "unilaterales": [
@@ -16155,6 +16167,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-108",
       "Artículo 108. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Consejos Autonómicos."
     ]
   ],
   "universalmente": [
@@ -18173,6 +18191,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "universalidad": [
@@ -18681,6 +18711,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Unificación de Colegios y Consejos Autonómi"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "unitario": [
@@ -19711,6 +19753,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
     ]
   ],
   "univocamente": [
@@ -21325,6 +21373,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de fomento y ayudas públicas."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "unida": [
@@ -21723,6 +21789,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "unido": [
@@ -24091,6 +24163,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-122",
       "Artículo 122. Régimen de recursos en relación con actos"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
     ]
   ],
   "univoca": [
@@ -24401,6 +24479,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
     ]
   ],
   "unifamiliares": [
@@ -25385,6 +25469,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales para la lectura, fact"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-5",
+      "Artículo 5. Contrato de los peajes de acceso."
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito y naturaleza del Registro Ge"
     ]
   ],
   "unit": [
@@ -26357,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "uniran": [
@@ -28147,6 +28249,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro Electrónico."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-2",
+      "Artículo 2. Exención parcial de la obligación de cotiza"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title5",
+      "art-17",
+      "Artículo 17. Contenido de la evaluación."
     ]
   ],
   "unificar": [
@@ -29233,6 +29347,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-5",
+      "Artículo 5. Contrato de los peajes de acceso."
     ]
   ],
   "unificadas": [
@@ -29283,6 +29403,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "uniprovincial": [
@@ -30491,6 +30617,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "unifilar": [

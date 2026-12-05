@@ -11279,6 +11279,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-5",
+      "Artículo 5. Recursos materiales."
     ]
   ],
   "url": [
@@ -11619,6 +11625,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "urbanas": [
@@ -12655,6 +12667,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-25",
+      "Artículo 25. Remisión."
     ]
   ],
   "urgencias": [
@@ -13565,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-8",
       "Artículo 8. Edificación forzosa."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-25",
+      "Artículo 25. Remisión."
     ]
   ],
   "urda": [
@@ -13841,6 +13865,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-17",
       "Artículo 17. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "urola": [

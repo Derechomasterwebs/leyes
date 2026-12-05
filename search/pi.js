@@ -3251,6 +3251,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Carácter singular de las ayudas."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-15",
+      "Artículo 15. Colegiación. Ingresos. Traslados."
     ]
   ],
   "piden": [
@@ -3363,6 +3369,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "pisos": [
@@ -4823,6 +4847,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-17",
       "Artículo 17. Formación inicial."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "piedras": [
@@ -5893,6 +5923,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "piedra": [
@@ -6169,6 +6205,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen retributivo de los miembros de las"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-3",
+      "Artículo 3. Regla de gasto de las administraciones públ"
     ]
   ],
   "piscinas": [
@@ -7513,6 +7555,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-13",
+      "Artículo 13. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "pie": [
@@ -9545,6 +9599,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-12",
       "Artículo 12. Establecimiento y modificaciones de los ae"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "pipa": [
@@ -10131,6 +10191,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-12",
       "Artículo 12. Establecimiento y modificaciones de los ae"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "pignorado": [
@@ -15429,6 +15495,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-84",
       "Artículo 84. Determinación de la participación total en"
+    ]
+  ],
+  "pinones": [
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

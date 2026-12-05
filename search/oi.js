@@ -3535,6 +3535,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de fomento y ayudas públicas."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-11",
+      "Artículo 11. Seguimiento, control y calidad de las actu"
     ]
   ],
   "oicvm": [
@@ -4461,6 +4467,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "oirle": [

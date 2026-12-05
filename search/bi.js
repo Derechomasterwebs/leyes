@@ -5009,6 +5009,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Supresión de los incentivos económicos para"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "biologica": [
@@ -5623,6 +5629,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-27",
       "Artículo 27. Destino de las muestras una vez finalizada"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 42/2007, de 13 de d"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "bilaterales": [
@@ -9625,6 +9643,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-9",
+      "Artículo 9. Centros depositarios y de conservación."
     ]
   ],
   "bibliotecas": [
@@ -11791,6 +11815,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-30",
       "Artículo 30. Gastos de la Academia."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de esta ley."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bibliograficos": [
@@ -12567,6 +12609,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Supresión de los incentivos económicos para"
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos obligatorios mínimos de venta o c"
     ]
   ],
   "bingo": [
@@ -13859,6 +13913,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de titulación."
     ]
   ],
   "bibliotecaria": [
@@ -13917,6 +13983,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del depósito legal."
     ]
   ],
   "bibliograficas": [
@@ -14540,6 +14612,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6230",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -17055,6 +17133,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-19",
       "Artículo 19. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
+      "Artículo tercero. Modificación del Real Decreto 860/201"
     ]
   ],
   "biopsicosocial": [
@@ -17889,6 +17985,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de autorización para la constituc"
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el reconocimiento de ADSG."
+    ],
+    [
+      "BOE-A-2011-8562",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigilancia sanitaria en el ganado porcino."
     ]
   ],
   "bifobico": [
@@ -18869,6 +18977,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. El Sistema Español de Archivos."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del depósito legal."
     ]
   ],
   "bibliometria": [
@@ -19005,6 +19119,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2011-11606",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "biologos": [
@@ -20795,6 +20915,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "birf": [
@@ -21399,6 +21531,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "bibliofilo": [
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ]
+  ],
+  "bipartito": [
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo de Relaciones Laborales y de Negoci"
+    ]
+  ],
+  "bicarbonato": [
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ]
 };

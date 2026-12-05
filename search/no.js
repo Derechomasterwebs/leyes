@@ -8185,6 +8185,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-26",
       "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "nombrara": [
@@ -13045,6 +13051,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
     ]
   ],
   "notorio": [
@@ -18311,6 +18323,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Órgano instructor de los procedimientos."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-6",
+      "Artículo 6. Imposibilidad de continuar en el ejercicio "
     ]
   ],
   "notificacion": [
@@ -27855,6 +27873,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-5",
+      "Artículo 5. Administración Electoral."
     ]
   ],
   "normalmente": [
@@ -28709,6 +28733,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "notificadas": [
@@ -30351,6 +30381,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "notifique": [
@@ -33131,6 +33185,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-1",
+      "Artículo 1. Estructura de la negociación colectiva y co"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación para la negociación de los con"
     ]
   ],
   "notificaciones": [
@@ -34605,6 +34671,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-33",
       "Artículo 33. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "nombraran": [
@@ -34895,6 +34967,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "nominativas": [
@@ -35829,6 +35907,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "normativos": [
@@ -41191,6 +41281,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-415",
       "Artículo 415. Seguro múltiple."
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas consideradas equivalentes."
     ]
   ],
   "notificarlo": [
@@ -43433,6 +43529,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "notifican": [
@@ -43853,6 +43955,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Retribución de almacenamientos subterráneo"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-3",
+      "Artículo 3. Regla de gasto de las administraciones públ"
     ]
   ],
   "notificados": [
@@ -48715,6 +48823,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-11",
       "Artículo 11. Direcciones Generales."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases de colegiados."
     ]
   ],
   "noticias": [
@@ -50837,6 +50951,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. Disposiciones específicas para los contrat"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
     ]
   ],
   "nomenclator": [
@@ -50989,6 +51109,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "notificando": [
@@ -51339,6 +51465,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. Alta y baja en el Registro de Mediadores e"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-7",
+      "Artículo 7. Inspección y seguimiento a los gestores de "
     ]
   ],
   "notificarla": [
@@ -54735,6 +54867,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto del Sistema Nacional de Respuesta an"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-28",
+      "Artículo 28. Modificación del Real Decreto-ley 4/2001, "
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 16/2002, de 1 de ju"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 37/2003, de 17 de n"
     ]
   ],
   "novedad": [
@@ -55639,6 +55789,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "notificare": [
@@ -57773,6 +57929,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ]
+  ],
+  "nomadas": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

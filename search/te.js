@@ -18863,6 +18863,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-43",
       "Artículo 43. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27-ter",
+      "Artículo 27 ter. Asignación de destinos a las víctimas "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "termino": [
@@ -28571,6 +28583,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-44",
       "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title5",
+      "art-17",
+      "Artículo 17. Contenido de la evaluación."
     ]
   ],
   "testigos": [
@@ -29637,6 +29655,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-12",
       "Artículo 12. Organización y metodología de estas enseña"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
     ]
   ],
   "terrorismo": [
@@ -31087,6 +31111,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligaciones del gestor de la infraestruct"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Indicadores."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe sobre el estado del Patrimonio Natu"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title1",
+      "art-3",
+      "Artículo 3. Estrategia Española de Empleo y Plan Anual "
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
     ]
   ],
   "ter": [
@@ -40261,6 +40321,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
     ]
   ],
   "temporalidad": [
@@ -41389,6 +41455,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-23",
       "Artículo 23. Aceptación de los cursos de formación inic"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de titulación."
     ]
   ],
   "tematicamente": [
@@ -43813,6 +43891,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Las Comisiones especializadas."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "tenido": [
@@ -57325,6 +57415,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de titulación."
     ]
   ],
   "termales": [
@@ -65037,6 +65133,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad del Registro."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "tendrian": [
@@ -68295,6 +68397,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de titulación."
     ]
   ],
   "tecnicamente": [
@@ -71927,6 +72035,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Actualización de los tiempos máximos de acc"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "telex": [
@@ -73315,6 +73429,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "termico": [
@@ -74441,6 +74561,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines esenciales de la Organización Colegia"
     ]
   ],
   "terdecies": [
@@ -77003,6 +77129,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-21",
+      "Artículo 21. El ejercicio del sufragio activo mediante "
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "teu": [
@@ -77225,6 +77363,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-60",
       "Artículo 60. Temarios."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
     ]
   ],
   "termalismo": [
@@ -77583,6 +77727,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen del reservista de especial disponi"
     ]
   ],
   "templo": [
@@ -78957,6 +79107,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-5",
+      "Artículo 5. Valoración y selección del trabajo."
     ]
   ],
   "temporero": [
@@ -79405,6 +79561,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Asistencias."
+    ],
+    [
+      "BOE-A-2011-9736",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de normalización organizativa."
     ]
   ],
   "testamentaria": [
@@ -79907,6 +80069,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-15",
+      "Artículo 15. Disposiciones generales sobre la campaña e"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-30",
+      "Artículo 30. Constitución."
     ]
   ],
   "tenerlos": [
@@ -81009,6 +81183,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-24",
+      "Artículo 24. Empleos."
     ]
   ],
   "telepresencia": [
@@ -81177,6 +81357,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Reserva de actividad."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title1",
+      "art-2",
+      "Artículo 2. Reserva de actividad."
     ]
   ],
   "teletrabajo": [
@@ -82031,6 +82217,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-9",
+      "Artículo 9. Destinos de libre designación."
     ]
   ],
   "teruel": [
@@ -82511,6 +82703,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-6",
+      "Artículo 6. Banda de frecuencias de 800 MHz."
     ]
   ],
   "tendencial": [
@@ -84417,6 +84615,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción de la sociedad resultante de la"
     ]
   ],
   "tenderse": [
@@ -84425,6 +84629,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Regímenes especiales."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-31",
+      "Artículo 31. Comisión Ejecutiva del Consejo General."
     ]
   ],
   "tendiendo": [
@@ -86129,6 +86339,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-283",
       "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-8",
+      "Artículo 8. Responsabilidad de las organizaciones autor"
     ]
   ],
   "terapeutica": [
@@ -91165,6 +91381,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Venta a distancia y otras formas de venta."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
     ]
   ],
   "telegestion": [
@@ -91915,6 +92143,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
     ]
   ],
   "teleformacion": [
@@ -92076,6 +92310,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2011-19239",
+      "title1",
+      "art-7",
+      "Artículo 7. Formación mediante teleformación."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-10679",
       "title1",
       "art-7",
       "Artículo 7. Formación mediante teleformación."
@@ -93515,6 +93761,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "termia": [
@@ -95993,6 +96245,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-68",
       "Artículo 68. Ingresos de «Aena Aeropuertos, S.A.»"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "telescopica": [
@@ -96007,6 +96265,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "terrestrial": [
@@ -99833,6 +100097,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "testing": [
@@ -100791,6 +101061,96 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26",
       "Artículo 26. Desempeño del puesto de Tesorería."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-1",
+      "Artículo 1. Organización Colegial. Definición. Personal"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines esenciales de la Organización Colegia"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Consejos Autonómicos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo General."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-27",
+      "Artículo 27. Órganos del Consejo General."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-28",
+      "Artículo 28. La Asamblea del Consejo General."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-30",
+      "Artículo 30. Junta de Representación Autonómica del Con"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-35",
+      "Artículo 35. Potestad disciplinaria y competencia sanci"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-40",
+      "Artículo 40. Procedimiento sancionador."
     ]
   ],
   "temperature": [
@@ -101071,6 +101431,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Diligenciado de los títulos."
+    ]
+  ],
+  "terminologica": [
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
+    ]
+  ],
+  "tepes": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "telecom": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
     ]
   ]
 };

@@ -2555,6 +2555,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-23",
+      "Artículo 23. Régimen sancionador."
     ]
   ],
   "aisladamente": [
@@ -3717,6 +3723,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Contrato de producto vacacional de larga du"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-13",
+      "Artículo 13. Compatibilidad de las ayudas."
     ]
   ],
   "aisladas": [

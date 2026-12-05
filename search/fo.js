@@ -17053,6 +17053,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-7",
       "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-4",
+      "Artículo 4. El Sistema Nacional de Empleo."
     ]
   ],
   "fondo": [
@@ -25953,6 +25959,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title6",
+      "art-28",
+      "Artículo 28. Concepto y motivos de las comisiones de se"
     ]
   ],
   "folletos": [
@@ -26267,6 +26291,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10",
+      "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "formados": [
@@ -27429,6 +27471,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-10",
       "Artículo 10. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "fomentaran": [
@@ -38881,6 +38929,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
     ]
   ],
   "formalizarse": [
@@ -43735,6 +43795,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
     ]
   ],
   "formadas": [
@@ -44157,6 +44223,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ],
   "formal": [
@@ -54745,6 +54817,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
     ]
   ],
   "formalizaran": [
@@ -55259,6 +55337,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-10",
       "Artículo 10. Pleno y Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "fotografias": [
@@ -55699,6 +55783,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-73",
       "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "formularse": [
@@ -59181,6 +59271,90 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-6",
+      "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas de asignación de los destinos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-15",
+      "Artículo 15. Prelación en la asignación de destinos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-16",
+      "Artículo 16. Destinos que pueden ser asignados a los mi"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-17",
+      "Artículo 17. Destinos durante el compromiso inicial de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinos de los militares a los que se les"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios generales para la asignación de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-20",
+      "Artículo 20. Asignación de destinos en ausencia de peti"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-22",
+      "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-23",
+      "Artículo 23. Servidumbre."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27",
+      "Artículo 27. Asignación de puestos a la militar víctima"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27-ter",
+      "Artículo 27 ter. Asignación de destinos a las víctimas "
     ]
   ],
   "fotocopias": [
@@ -60067,6 +60241,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "forzado": [
@@ -60709,6 +60907,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "forzadas": [
@@ -62831,6 +63035,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-11",
+      "Artículo 11. Seguimiento, control y calidad de las actu"
     ]
   ],
   "formulo": [
@@ -62947,6 +63157,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "fotocopia": [
@@ -64017,6 +64233,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-12",
+      "Artículo 12. Formación profesional para el empleo."
     ]
   ],
   "fotogrametria": [
@@ -66567,6 +66801,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "formadoras": [
@@ -66889,6 +67129,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "foco": [
@@ -67971,6 +68217,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-25",
       "Artículo 25. Garantía y pago del precio."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "fonprode": [
@@ -71311,6 +71563,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "fotoquimico": [
+    [
+      "BOE-A-2011-13114",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Filmoteca Española."
     ]
   ]
 };

@@ -385,6 +385,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de la sociedad cooperativa europea."
     ]
   ],
   "scomber": [

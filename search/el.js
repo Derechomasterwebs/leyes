@@ -6677,6 +6677,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades sanitarias de los servicios de "
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "elaboracion": [
@@ -19435,6 +19453,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Archivos históricos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-51",
+      "Artículo 51. Determinación del número de efectivos."
     ]
   ],
   "elaborada": [
@@ -32411,6 +32435,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-47",
       "Artículo 47. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio del sufragio activo."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento para presentar listas de can"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-18",
+      "Artículo 18. Votación y atribución de puestos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-19",
+      "Artículo 19. Medios y recursos para posibilitar el ejer"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-21",
+      "Artículo 21. El ejercicio del sufragio activo mediante "
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-24",
+      "Artículo 24. Solicitud previa."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-25",
+      "Artículo 25. Remisión."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-26",
+      "Artículo 26. Recepción fuera de plazo."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-31",
+      "Artículo 31. Pérdida de la condición de Consejero."
     ]
   ],
   "elige": [
@@ -32503,6 +32581,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "electos": [
@@ -33141,6 +33225,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-6",
+      "Artículo 6. La Junta Electoral. Composición y funciones"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-28",
+      "Artículo 28. Proclamación de electos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-30",
+      "Artículo 30. Constitución."
     ]
   ],
   "electronicamente": [
@@ -36395,6 +36497,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-31",
+      "Artículo 31. Comisión Ejecutiva del Consejo General."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-29",
+      "Artículo 29. Títulos honoríficos y distinciones."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen del reservista de especial disponi"
     ]
   ],
   "eligen": [
@@ -38727,6 +38847,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-41",
       "Artículo 41. Condiciones para ser elegible."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title9",
+      "art-31",
+      "Artículo 31. Pérdida de la condición de Consejero."
     ]
   ],
   "elevaran": [
@@ -40547,6 +40673,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-29",
+      "Artículo 29. Presidencia del Consejo General."
     ]
   ],
   "electivos": [
@@ -40939,6 +41071,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen de incompatibilidades de pensiones "
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "elaborarlo": [
@@ -43481,6 +43619,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. La administración de la sociedad."
+    ],
+    [
+      "BOE-A-2011-3254",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "elegidas": [
@@ -44597,6 +44741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "electas": [
@@ -48015,6 +48165,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
     ]
   ],
   "elusion": [
@@ -50453,6 +50609,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "elevan": [
@@ -53059,6 +53221,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "electro": [
@@ -53555,6 +53723,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "elaboro": [

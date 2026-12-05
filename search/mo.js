@@ -20013,6 +20013,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "mortalidad": [
@@ -24389,6 +24395,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title6",
+      "art-22",
+      "Artículo 22. Información y secreto profesional."
     ]
   ],
   "modificar": [
@@ -29045,6 +29063,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe sobre el estado del Patrimonio Natu"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-21",
+      "Artículo 21. El ejercicio del sufragio activo mediante "
     ]
   ],
   "motivaron": [
@@ -31247,6 +31277,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-23",
+      "Artículo 23. Pagos y recaudación de cuotas."
     ]
   ],
   "motivaran": [
@@ -33153,6 +33189,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación prevista en la Disposición adic"
     ]
   ],
   "moderar": [
@@ -33533,6 +33575,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación para la negociación de los con"
     ]
   ],
   "motivar": [
@@ -35345,6 +35393,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
     ]
   ],
   "montante": [
@@ -37145,6 +37199,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-29",
       "Artículo 29. Indemnización de la iniciativa y promoción"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
     ]
   ],
   "motivarlo": [
@@ -39385,6 +39445,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-12",
+      "Artículo 12. Asamblea General."
     ]
   ],
   "monumental": [
@@ -41535,6 +41601,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-62",
       "Artículo 62. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title1",
+      "art-2",
+      "Artículo 2. Reserva de actividad."
     ]
   ],
   "moral": [
@@ -46101,6 +46173,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Reducción del rendimiento neto de actividad"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "movilizarlo": [
@@ -47639,6 +47717,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-23",
       "Artículo 23. Excepciones relativas a redes limitadas y "
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title5",
+      "art-17",
+      "Artículo 17. Emisión y reembolso."
     ]
   ],
   "mostrando": [
@@ -48473,6 +48563,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe máximo de endeudamiento."
     ]
   ],
   "motiven": [
@@ -48781,6 +48877,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "motivando": [
@@ -49241,6 +49343,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
     ]
   ],
   "monaco": [
@@ -52437,6 +52545,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "modificase": [
@@ -53263,6 +53377,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "mostrado": [
@@ -53415,6 +53553,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-39",
+      "Artículo 39. Incorporación para prestar servicio en uni"
     ]
   ],
   "monitores": [
@@ -53689,6 +53833,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-40",
       "Artículo 40. Monitor."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "monitoras": [
@@ -53927,6 +54077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos y deberes de carácter militar."
     ]
   ],
   "modulara": [
@@ -54227,6 +54383,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Cese temporal de la actividad y cierre de "
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "motivaciones": [
@@ -58685,6 +58847,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Ingreso del canon recaudado."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-23",
+      "Artículo 23. Pagos y recaudación de cuotas."
     ]
   ],
   "moderacion": [
@@ -59871,6 +60039,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-30",
       "Artículo 30. Gratuidad de la donación y utilización de "
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title3",
+      "art-12",
+      "Artículo 12. Fuentes de información y su carácter públi"
     ]
   ],
   "mostrar": [
@@ -60281,6 +60455,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones de prescripción."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Indicadores."
     ]
   ],
   "monodosis": [
@@ -62881,6 +63061,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "molido": [
@@ -63131,6 +63335,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "motopropulsores": [
@@ -63597,6 +63807,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-28",
+      "Artículo 28. Modificación del Real Decreto-ley 4/2001, "
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 16/2002, de 1 de ju"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title6",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 37/2003, de 17 de n"
     ]
   ],
   "montadores": [
@@ -64785,6 +65013,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-24",
       "Artículo 24. Suministro de productos fitosanitarios que"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title7",
+      "art-22",
+      "Artículo 22. Cálculo del coste social de los accidentes"
     ]
   ],
   "monomarentales": [
@@ -65677,6 +65911,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "monitorizado": [
@@ -66299,6 +66539,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud a la Comisión Europea de la revoc"
     ]
   ],
   "moro309": [
@@ -68335,6 +68581,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-124",
       "Artículo 124. Administración y representación de la soc"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen aplicable a los sistemas de admini"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title3",
+      "art-13",
+      "Artículo 13. Sistema monista."
     ]
   ],
   "modificaren": [
@@ -69021,6 +69279,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Departamento de Seguridad."
+    ],
+    [
+      "BOE-A-2011-12629",
+      "title1",
+      "art-8",
+      "Artículo 8. Departamento de Seguridad."
     ]
   ],
   "monoplazas": [
@@ -69613,6 +69877,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ]
+  ],
+  "movele": [
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-13",
+      "Artículo 13. Compatibilidad de las ayudas."
+    ]
+  ],
+  "modernizarse": [
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

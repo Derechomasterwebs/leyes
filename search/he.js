@@ -4957,6 +4957,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-19",
       "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-19",
+      "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-32",
+      "Artículo 32. Recursos del Consejo General."
     ]
   ],
   "helipuertos": [
@@ -5373,6 +5385,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-20",
       "Artículo 20. Procedimiento de emisión de informe o cert"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "hemerotecas": [
@@ -12911,6 +12929,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "helipuerto": [
@@ -12979,6 +13003,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-20",
       "Artículo 20. Procedimiento de emisión de informe o cert"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "helicopteros": [

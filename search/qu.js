@@ -16293,6 +16293,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-11",
       "Artículo 11. Contenido de los estatutos sociales de las"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para realizar la acti"
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "quebrantos": [
@@ -17827,6 +17839,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Colaboración con las Administraciones públi"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-1",
+      "Artículo 1. Complementos para pensiones inferiores a la"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-2",
+      "Artículo 2. Exención parcial de la obligación de cotiza"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-3",
+      "Artículo 3. Incapacidad Permanente."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-7",
+      "Artículo 7. Ampliación de la cobertura por accidentes d"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-8",
+      "Artículo 8. Factor de sostenibilidad del sistema de la "
     ]
   ],
   "quedo": [
@@ -19889,6 +19937,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "quaterdecies": [
@@ -20595,6 +20649,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-19",
       "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para realizar la acti"
     ]
   ],
   "quisiera": [
@@ -22745,6 +22805,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
+      "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
+      "Artículo tercero. Modificación del Real Decreto 860/201"
     ]
   ],
   "quimico": [
@@ -23461,6 +23539,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quiebra": [
@@ -24227,6 +24311,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-16",
       "Artículo 16. Elección de cargos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
     ]
   ],
   "quirurgicos": [
@@ -24721,6 +24811,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-72",
       "Artículo 72. Adaptación a la normativa comunitaria."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "querosenos": [
@@ -26651,6 +26747,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2011-4396",
+      "title1",
+      "articulo-unico-objeto-de-la-norma",
+      "Artículo único. Objeto de la norma."
     ]
   ],
   "quebranten": [
@@ -26899,6 +27001,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe máximo de endeudamiento."
     ]
   ],
   "quehaceres": [
@@ -28111,6 +28219,20 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "quinina": [
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ]
 };

@@ -15643,6 +15643,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title2",
+      "art-5",
+      "Artículo 5. El Servicio Público de Empleo Estatal."
     ]
   ],
   "micromodulos": [
@@ -22037,6 +22049,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de formación profesional dual."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "minero": [
@@ -23283,6 +23301,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "minas": [
@@ -27861,6 +27891,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas consideradas equivalentes."
     ]
   ],
   "minorara": [
@@ -30071,6 +30113,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "minoraciones": [
@@ -34479,6 +34533,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-14",
       "Artículo 14. Condiciones y requisitos del emplazamiento"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "ministras": [
@@ -38047,6 +38107,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-93",
       "Artículo 93. Exenciones."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
     ]
   ],
   "minorarse": [
@@ -41553,6 +41619,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "mimeticas": [
@@ -42553,6 +42625,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-33",
       "Artículo 33. Estimación de las dosis de los trabajadore"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-5",
+      "Artículo 5. Contrato de los peajes de acceso."
     ]
   ],
   "microeconomicos": [
@@ -43379,6 +43457,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los solicitantes de ayudas."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y financiación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-8",
+      "Artículo 8. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-13",
+      "Artículo 13. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen jurídico."
     ]
   ],
   "mibgas": [
@@ -45691,6 +45805,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title16",
       "art-321",
       "Art. 321."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación de aspirantes para adquirir la c"
     ]
   ],
   "mix": [
@@ -46743,6 +46863,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ]
+  ],
+  "microficha": [
+    [
+      "BOE-A-2011-13114",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "mityc": [
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución y pago de las ayudas."
+    ]
+  ],
+  "midiendolos": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ]
 };

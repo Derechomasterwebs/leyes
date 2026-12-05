@@ -1505,6 +1505,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. Contratos para la formación y el aprendizaj"
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos para la formación y el aprendizaj"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen aplicable a los sistemas de admini"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title3",
+      "art-14",
+      "Artículo 14. Órganos del sistema dual."
     ]
   ],
   "duelo": [
@@ -2887,6 +2905,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-9736",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios de normalización organizativa."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "duplicidades": [
@@ -4461,6 +4491,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-242",
       "Artículo 242. Duración y cómputo del plazo de demoras."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-15",
+      "Artículo 15. Disposiciones generales sobre la campaña e"
     ]
   ],
   "duradero": [
@@ -8353,6 +8389,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo-introduccion-de-una-nueva-disposicion-adi",
       "Artículo duodécimo. Introducción de una nueva disposici"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title3",
+      "art-8",
+      "Artículo 8. Las Comisiones de Garantía Electoral."
     ]
   ],
   "duraran": [
@@ -8927,6 +8969,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo-introduccion-de-una-nueva-disposicion-adi",
       "Artículo duodécimo. Introducción de una nueva disposici"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "duplicadas": [
@@ -11473,6 +11521,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-10",
       "Artículo 10. Informe de seguridad."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "duros": [
@@ -12535,6 +12589,28 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones."
+    ]
+  ],
+  "duo": [
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "duplex": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
     ]
   ]
 };

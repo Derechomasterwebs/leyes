@@ -483,6 +483,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-95",
       "Artículo 95. Comienzo y cese del abanderamiento tempora"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-4",
+      "Artículo 4. Inmovilización de buques."
     ]
   ],
   "abril": [
@@ -5169,6 +5187,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-3",
+      "Artículo 3. Comprobación de las condiciones operativas "
     ]
   ],
   "abastecimiento": [
@@ -19963,6 +19987,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-24",
+      "Artículo 24. Incorporación y relevos."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "abstenerse": [
@@ -22125,6 +22161,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "abonada": [
@@ -24051,6 +24093,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso de la denominación reservada, medidas o"
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición y reserva de denominación."
     ]
   ],
   "absorbido": [
@@ -31837,6 +31885,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Fondo de capitalización."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "abstenciones": [
@@ -31923,6 +31977,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-27",
       "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-22",
+      "Artículo 22. El escrutinio electrónico y el acta del mi"
     ]
   ],
   "abandonados": [
@@ -32255,6 +32315,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
     ]
   ],
   "abstractos": [
@@ -32391,6 +32457,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-54",
       "Artículo 54. Medidas respecto a los buques de Estado ex"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-7",
+      "Artículo 7. Accidente durante el transporte."
     ]
   ],
   "abancalamiento": [
@@ -32533,6 +32605,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "abiertamente": [
@@ -34367,6 +34445,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-15",
       "Artículo 15. Comités externos del biobanco."
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "absolutoria": [
@@ -34669,6 +34753,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-32",
       "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-22",
+      "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
     ]
   ],
   "abstenga": [
@@ -36829,6 +36919,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-18",
       "Artículo 18. Transferencia de derechos de tráfico."
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de separación de los socios en caso"
     ]
   ],
   "abreviaturas": [
@@ -38885,6 +38981,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-118",
       "Artículo 118. Objeto del programa."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-8",
+      "Artículo 8. Sustancias fuera de la instalación."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "abusividad": [
@@ -41003,6 +41111,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-50",
       "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "aborde": [
@@ -42855,6 +42969,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Protocolo y escolta de la bandera de España"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10132",
+      "title1",
+      "art-3",
+      "Artículo 3. Comprobación de las condiciones operativas "
     ]
   ],
   "abanderarlo": [
@@ -43209,6 +43335,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-6",
       "Artículo 6. Sesiones."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "abortos": [
@@ -43991,6 +44123,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-6",
+      "Artículo 6. Componentes del Inventario Español del Patr"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Indicadores."
     ]
   ],
   "abordase": [

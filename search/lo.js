@@ -1395,6 +1395,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-7",
       "Artículo 7. Establecimiento de medidas en los sistemas "
+    ],
+    [
+      "BOE-A-2011-12629",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de la Presidencia del Go"
     ]
   ],
   "lograr": [
@@ -2587,6 +2593,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-12629",
+      "title1",
+      "art-1",
+      "Artículo 1. Gabinete de la Presidencia del Gobierno."
     ]
   ],
   "localizada": [
@@ -8627,6 +8639,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación e interpretación del convenio co"
     ]
   ],
   "lograrlos": [
@@ -10155,6 +10173,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "localizados": [
@@ -11011,6 +11035,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-6",
+      "Artículo 6. Organizaciones autorizadas."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-38",
+      "Artículo 38. Cometidos, funciones y atribuciones."
     ]
   ],
   "logren": [
@@ -16689,6 +16725,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lonas": [
@@ -16767,6 +16809,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "logrando": [

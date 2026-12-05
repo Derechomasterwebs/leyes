@@ -611,6 +611,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "vuelva": [
@@ -3461,6 +3467,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-9",
       "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "vuelo": [
@@ -4419,6 +4431,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-26",
       "Artículo 26. Funciones de la comisión de control."
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo tercero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "vuelta": [
@@ -6851,6 +6869,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vui": [
@@ -6941,6 +6965,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-29",
       "Artículo 29. Información sobre los derechos y obligacio"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
     ]
   ],
   "vulnerabilidades": [

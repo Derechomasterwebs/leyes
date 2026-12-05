@@ -2827,6 +2827,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-7",
       "Artículo 7. Convocatorias."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-1",
+      "Artículo 1. Organización Colegial. Definición. Personal"
     ]
   ],
   "gozar": [
@@ -3779,6 +3785,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-30",
+      "Artículo 30. Junta de Representación Autonómica del Con"
     ]
   ],
   "goce": [
@@ -9321,6 +9339,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2011-5394",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "gozado": [

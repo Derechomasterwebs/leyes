@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["bt"] = {
       "art-76",
       "Artículo 76. Tasas de la Jefatura Central de Tráfico."
     ]
+  ],
+  "bto": [
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
+      "Artículo tercero. Modificación del Real Decreto 860/201"
+    ]
   ]
 };

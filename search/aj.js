@@ -3645,6 +3645,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title1",
+      "art-2",
+      "Artículo 2. La dimensión local de la política de empleo"
     ]
   ],
   "ajustadas": [
@@ -3869,6 +3875,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-5",
       "Artículo 5. Edificaciones, construcciones e instalacion"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-9",
+      "Artículo 9. Colectivos prioritarios."
     ]
   ],
   "ajena": [
@@ -5649,6 +5661,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-5",
+      "Artículo 5. Recursos materiales."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto y principios generales de las pol"
     ]
   ],
   "ajustan": [
@@ -6455,6 +6485,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-5",
       "Artículo 5. Edificaciones, construcciones e instalacion"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "ajusta": [
@@ -13619,6 +13655,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración del contrato y periodo de prueba."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "ajeno": [
@@ -14311,6 +14353,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-7",
+      "Artículo 7. Límites de los acuerdos de colaboración ent"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-8",
+      "Artículo 8. Desarrollo de los acuerdos de colaboración "
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-9",
+      "Artículo 9. Subcontratación de actividades por parte de"
     ]
   ],
   "ajuar": [
@@ -14811,6 +14871,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "ajos": [
@@ -14869,6 +14953,22 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ]
+  ],
+  "ajustadores": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "ajustador": [
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

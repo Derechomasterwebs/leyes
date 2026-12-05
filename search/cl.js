@@ -277,6 +277,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-30",
       "Artículo 30. Preparación para la reutilización."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-9",
+      "Artículo 9. Destinos de libre designación."
     ]
   ],
   "clasificacion": [
@@ -2257,6 +2269,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2011-4293",
+      "title1",
+      "art-2",
+      "Artículo 2. Empresas y establecimientos alimentarios su"
     ]
   ],
   "clausulas": [
@@ -12147,6 +12165,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
     ]
   ],
   "clases": [
@@ -21297,6 +21321,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Disposiciones generales sobre la evaluación"
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido."
     ]
   ],
   "claros": [
@@ -22399,6 +22429,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-27",
+      "Artículo 27. Papeletas."
     ]
   ],
   "clinicos": [
@@ -23597,6 +23633,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "clinicas": [
@@ -25911,6 +25953,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Proyecto de las instalaciones."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "clientela": [
@@ -29053,6 +29101,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Organización de los tres primeros cursos."
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "clinicoestadistica": [
@@ -29259,6 +29313,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen de los reservistas obligatorios qu"
     ]
   ],
   "clausuraran": [
@@ -30927,6 +30987,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "clasificandose": [
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de Indicadores."
     ]
   ]
 };

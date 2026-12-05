@@ -1573,6 +1573,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "flote": [
@@ -3465,6 +3471,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-52",
       "Artículo 52. Límites en materia de horas extraordinaria"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazos de vigencia de la línea financiera."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title2",
+      "art-6",
+      "Artículo 6. Jornada y horario."
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilidad interna negociada."
     ]
   ],
   "flexible": [
@@ -4037,6 +4067,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "flora": [
@@ -4681,6 +4717,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-6",
+      "Artículo 6. Componentes del Inventario Español del Patr"
+    ],
+    [
+      "BOE-A-2011-7972",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 30/2007, de 30 de oc"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "flagrante": [
@@ -6283,6 +6337,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-14",
       "Artículo 14. Documentación."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title5",
+      "art-18",
+      "Artículo 18. Contenido."
     ]
   ],
   "fluviales": [
@@ -7183,6 +7249,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "fletamiento": [
@@ -7485,6 +7557,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-514",
       "Artículo 514. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "flexibilidades": [
@@ -8765,6 +8843,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-13",
       "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2011-4551",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 5/200"
     ]
   ],
   "fluorados": [
@@ -9641,6 +9725,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-12",
       "Artículo 12. Promoción."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-2",
+      "Articulo 2. Contenido básico de la especialidad de Flam"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-4",
+      "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-5",
+      "Artículo 5. Materias obligatorias de la especialidad, c"
     ]
   ],
   "flegt": [
@@ -9965,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas."
     ]
   ],
   "flojamente": [
@@ -10588,6 +10708,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-2011-19534",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -11249,6 +11381,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ]
+  ],
+  "flamencas": [
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "flamencos": [
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "flamencologia": [
+    [
+      "BOE-A-2011-9988",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias específicas del título de Grad"
     ]
   ]
 };

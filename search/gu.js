@@ -1443,6 +1443,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-81",
       "Artículo 81. Medidas previas al procedimiento sancionad"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
     ]
   ],
   "guias": [
@@ -9821,6 +9827,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title4",
+      "art-14",
+      "Artículo 14. El número de depósito legal en las publica"
     ]
   ],
   "guarderia": [
@@ -10127,6 +10139,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-11606",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "gubernativo": [
@@ -10489,6 +10507,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias de los cursos de formación pa"
     ]
   ],
   "gubernativos": [

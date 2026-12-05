@@ -13745,6 +13745,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "hidraulico": [
@@ -20183,6 +20189,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de garantía."
     ]
   ],
   "hipotecados": [
@@ -21531,6 +21543,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-12",
       "Artículo 12. Solicitud del ejercicio de derecho de esta"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-30",
+      "Artículo 30. Historial militar."
     ]
   ],
   "hipotecar": [
@@ -21771,6 +21795,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title1",
+      "art-1",
+      "Artículo 1. Inembargabilidad de ingresos mínimos famili"
     ]
   ],
   "hiciere": [
@@ -22505,6 +22535,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "hipotecarias": [
@@ -23887,6 +23923,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-126",
       "Artículo 126. Distinciones y honores."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27-ter",
+      "Artículo 27 ter. Asignación de destinos a las víctimas "
     ]
   ],
   "hitos": [
@@ -25339,6 +25381,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-12",
       "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-23",
+      "Artículo 23. Pagos y recaudación de cuotas."
     ]
   ],
   "hipocarbonicos": [
@@ -25729,6 +25777,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-7",
+      "Artículo 7. Solicitud de vacantes."
     ]
   ],
   "higienicas": [
@@ -29719,6 +29773,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "hibridada": [
@@ -32329,6 +32389,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "hibridado": [
@@ -32809,6 +32875,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-30",
+      "Artículo 30. Historial militar."
     ]
   ],
   "hipodermicas": [

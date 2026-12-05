@@ -11535,6 +11535,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-19",
+      "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title3",
+      "art-23",
+      "Artículo 23. Responsabilidad por daños al medio ambient"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-6",
+      "Artículo 6. Imposibilidad de continuar en el ejercicio "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
     ]
   ],
   "vendran": [
@@ -12895,6 +12925,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-27",
       "Artículo 27. Colaboración entre los órganos gestores y "
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-20",
+      "Artículo 20. Desarrollo de las votaciones."
     ]
   ],
   "verificacion": [
@@ -15349,6 +15385,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-27",
+      "Artículo 27. Papeletas."
     ]
   ],
   "verificado": [
@@ -20935,6 +20977,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-23",
       "Artículo 23. Acreditación de las condiciones establecid"
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-19",
+      "Artículo 19. Medios y recursos para posibilitar el ejer"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-9",
+      "Artículo 9. Condiciones generales para el ingreso."
     ]
   ],
   "velaran": [
@@ -22411,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipificación de infracciones."
     ]
   ],
   "ventura": [
@@ -24307,6 +24373,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "venian": [
@@ -26559,6 +26631,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-62",
       "Artículo 62. Recompra y reembolso."
+    ],
+    [
+      "BOE-A-2011-12909",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-27",
+      "Artículo 27. Asignación de puestos a la militar víctima"
     ]
   ],
   "ventas": [
@@ -27997,6 +28081,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidad del explotador."
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-10",
+      "Artículo 10. Tránsito por el territorio nacional."
     ]
   ],
   "veintidos": [
@@ -31913,6 +32009,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-10784",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
+      "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "vencido": [
@@ -32761,6 +32869,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-12",
+      "Artículo 12. Asamblea General."
     ]
   ],
   "vehiculo": [
@@ -34837,6 +34957,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "veintiseis": [
@@ -35715,6 +35841,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "ventilacion": [
@@ -36341,6 +36473,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-5",
+      "Artículo 5. Recursos materiales."
     ]
   ],
   "vecinales": [
@@ -37159,6 +37297,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "vela": [
@@ -42097,6 +42241,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos necesarios para realizar la acti"
     ]
   ],
   "verdadera": [
@@ -44183,6 +44333,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicaciones excluidas del depósito legal."
     ]
   ],
   "vendedores": [
@@ -46507,6 +46663,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-9",
       "Artículo 9. Instrucción del procedimiento y confidencia"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
     ]
   ],
   "vertical": [
@@ -48567,6 +48729,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-5",
       "Artículo 5. Información previa."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-21",
+      "Artículo 21. El ejercicio del sufragio activo mediante "
     ]
   ],
   "verificables": [
@@ -49497,6 +49665,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen jurídico de la suspensión del cont"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "velarse": [
@@ -51787,6 +51961,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "vencidas": [
@@ -52263,6 +52443,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbitos subjetivo y objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe máximo de endeudamiento."
     ]
   ],
   "venzan": [
@@ -53633,6 +53825,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos y deberes de carácter militar."
     ]
   ],
   "venda": [
@@ -54351,6 +54549,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "veterinario": [
@@ -58777,6 +58981,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Miembros del Consejo."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "verosimilitud": [
@@ -59285,6 +59495,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Informe urbanístico del Ayuntamiento."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "versado": [
@@ -60191,6 +60407,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Inadmisión a trámite de una reclamación."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-15",
+      "Artículo 15. Disposiciones generales sobre la campaña e"
     ]
   ],
   "venza": [
@@ -61437,6 +61659,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title2",
+      "art-9",
+      "Artículo 9. Ventanilla única."
     ]
   ],
   "vertebracion": [
@@ -62395,6 +62623,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-14",
+      "Artículo 14. Presidencia."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title4",
+      "art-29",
+      "Artículo 29. Presidencia del Consejo General."
     ]
   ],
   "verdadero": [
@@ -62753,6 +62993,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "veraces": [
@@ -66611,6 +66857,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "vertedero": [
@@ -68259,6 +68517,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2011-4118",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de seguimiento, verificación y noti"
     ]
   ],
   "verla": [
@@ -68887,6 +69157,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "vendidas": [
@@ -69683,6 +69959,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicaciones objeto de depósito legal."
     ]
   ],
   "vetar": [
@@ -74509,6 +74791,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-331",
       "Artículo 331. Contratación de las operaciones."
+    ],
+    [
+      "BOE-A-2011-10972",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de las organizaciones autoriza"
     ]
   ],
   "vertedera": [

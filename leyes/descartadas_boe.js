@@ -1747,5 +1747,73 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2011-15363": {
     "fechaAct": "20251219T130702Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-13319": {
+    "fechaAct": "20251219T130647Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-13118": {
+    "fechaAct": "20251219T130646Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-13046": {
+    "fechaAct": "20251219T130645Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-12107": {
+    "fechaAct": "20251219T130639Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-11827": {
+    "fechaAct": "20251219T130637Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-11605": {
+    "fechaAct": "20251219T130635Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-11345": {
+    "fechaAct": "20251219T130634Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-10973": {
+    "fechaAct": "20251219T130631Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-10286": {
+    "fechaAct": "20251219T130622Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-9995": {
+    "fechaAct": "20251219T130620Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-9737": {
+    "fechaAct": "20251219T130617Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-6714": {
+    "fechaAct": "20251219T130550Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-5393": {
+    "fechaAct": "20251219T130539Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-5196": {
+    "fechaAct": "20251219T130537Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-5197": {
+    "fechaAct": "20251219T130537Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-4119": {
+    "fechaAct": "20251219T130531Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-3893": {
+    "fechaAct": "20251219T130529Z",
+    "motivo": "sin fecha informada"
   }
 };

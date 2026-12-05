@@ -449,6 +449,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title8",
       "art-42",
       "Artículo 42. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2011-19300",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1136/2008, de"
     ]
   ]
 };

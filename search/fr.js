@@ -2455,6 +2455,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-14",
       "Artículo 14. Condiciones y requisitos del emplazamiento"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "fresco": [
@@ -6069,6 +6075,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-17",
       "Artículo 17. Enriquecimiento del patrimonio documental."
+    ],
+    [
+      "BOE-A-2011-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación."
     ]
   ],
   "fraccionada": [
@@ -10335,6 +10347,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-69",
       "Artículo 69. Sujeto pasivo en las adquisiciones intraco"
+    ],
+    [
+      "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "fronteriza": [
@@ -12727,6 +12745,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-4",
+      "Artículo 4. Envasado, etiquetado, presentación y public"
     ]
   ],
   "franqueados": [
@@ -13249,6 +13285,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-12",
       "Artículo 12. Prueba de acceso a la universidad para may"
+    ],
+    [
+      "BOE-A-2011-13117",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
+      "Artículo segundo. Modificación del Real Decreto 1834/20"
     ]
   ],
   "fronteras": [
@@ -15023,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-13114",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones graves."
     ]
   ],
   "fraccionados": [
@@ -19083,6 +19131,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "fracturacion": [
@@ -21051,6 +21105,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias primas."
     ]
   ],
   "freir": [
@@ -21819,6 +21879,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-12070",
+      "title1",
+      "art-2",
+      "Artículo 2. Cualificaciones profesionales que se establ"
     ]
   ],
   "fritas": [
@@ -22071,6 +22137,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-24",
+      "Artículo 24. Empleos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen económico."
     ]
   ],
   "fragmentado": [
@@ -22875,6 +22953,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-13",
       "Artículo 13. Cálculo del término de retribución por otr"
+    ]
+  ],
+  "frequency": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ]
+  ],
+  "france": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ]
+  ],
+  "frecuency": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-7",
+      "Artículo 7. Banda de frecuencias de 2,6 GHz."
     ]
   ]
 };

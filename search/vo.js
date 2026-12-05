@@ -11901,6 +11901,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-43",
       "Artículo 43. Normas específicas relativas al contenido "
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title1",
+      "art-4",
+      "Artículo 4. Traslado del domicilio a otro Estado miembr"
+    ],
+    [
+      "BOE-A-2011-4288",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de separación de los socios en caso"
     ]
   ],
   "volviendo": [
@@ -13777,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-15",
+      "Artículo 15. Lugares de realización de las prácticas."
     ]
   ],
   "vocalias": [
@@ -14759,6 +14777,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title2",
+      "art-7",
+      "Artículo 7. Banco de Datos de la Naturaleza."
     ]
   ],
   "vocacion": [
@@ -15395,6 +15419,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-3",
       "Artículo 3. El Sistema Español de Archivos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-20",
+      "Artículo 20. Manifestaciones de voluntariedad."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-40",
+      "Artículo 40. Incorporación para actuaciones en colabora"
     ]
   ],
   "volado": [
@@ -17225,6 +17261,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de integración."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio del sufragio activo."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title7",
+      "art-21",
+      "Artículo 21. El ejercicio del sufragio activo mediante "
     ]
   ],
   "votarse": [
@@ -17771,6 +17819,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-10",
       "Artículo 10. Constitución. Asistencia. Quórum."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title6",
+      "art-18",
+      "Artículo 18. Votación y atribución de puestos."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-25",
+      "Artículo 25. Remisión."
     ]
   ],
   "volantes": [
@@ -20225,6 +20285,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-12",
       "Artículo 12. Quórum de asistencia y votaciones."
+    ],
+    [
+      "BOE-A-2011-7173",
+      "title8",
+      "art-26",
+      "Artículo 26. Recepción fuera de plazo."
     ]
   ],
   "voluntades": [
@@ -21501,6 +21567,20 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-10",
       "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ]
+  ],
+  "vodafone": [
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
     ]
   ]
 };

@@ -259,6 +259,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad subvencionable."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "ovino": [
@@ -567,6 +579,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento y criterios objetivos de conc"
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ovalos": [

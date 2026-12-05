@@ -3025,6 +3025,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-20",
       "Artículo 20. Tutorías vinculadas al contrato."
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
     ]
   ],
   "tuviere": [
@@ -5889,6 +5895,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-109",
       "Artículo 109. Contrato para la formación y el aprendiza"
+    ],
+    [
+      "BOE-A-2011-3255",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas y empresas usuarias de los servici"
     ]
   ],
   "tutorizado": [
@@ -6367,6 +6379,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Contratación de personas jóvenes que realiz"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-16",
+      "Artículo 16. Tutorías."
     ]
   ],
   "tutora": [
@@ -10073,6 +10091,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Contrato para la formación y el aprendizaje"
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-1",
+      "Artículo 1. Estructura de la negociación colectiva y co"
     ]
   ],
   "tuviese": [
@@ -13435,6 +13459,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-9279",
+      "title2",
+      "art-15",
+      "Artículo 15. Plazo de la garantía y de la acción de rec"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
     ]
   ],
   "tuviesen": [
@@ -14193,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2011-10131",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación e interpretación del convenio co"
     ]
   ],
   "tutelado": [
@@ -15609,6 +15651,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-4555",
+      "title5",
+      "art-18",
+      "Artículo 18. Contenido."
     ]
   ],
   "turisticas": [
@@ -16695,6 +16749,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. La Dirección General de Políticas de Apoyo "
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido de las prácticas externas."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-16",
+      "Artículo 16. Tutorías."
     ]
   ],
   "tutelando": [
@@ -17903,6 +17969,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Convenios de colaboración para las práctica"
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title4",
+      "art-16",
+      "Artículo 16. Tutorías."
     ]
   ],
   "turbinado": [
@@ -18105,6 +18177,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2011-8125",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos subvencionables."
     ]
   ],
   "turba": [
@@ -19823,6 +19901,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-6713",
+      "title1",
+      "art-3",
+      "Artículo 3. Baremos de indemnización."
     ]
   ],
   "tuberosum": [
@@ -21205,6 +21295,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "tutelan": [
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

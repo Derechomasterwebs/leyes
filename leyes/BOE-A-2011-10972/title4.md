@@ -1,0 +1,4 @@
+<!-- ART:art-14 -->
+# Artículo 14. De las infracciones y sanciones.
+
+Las infracciones y sanciones a que haya lugar en relación con las actividades contempladas en este real decreto se regirán, en todo momento, por lo dispuesto en el capítulo III, del título IV de la Ley 27/1992, 24 de noviembre, de Puertos del Estado y de la Marina Mercante, por lo establecido en el título IX de la Ley 30/1992, de 26 de noviembre, así como por lo recogido en los correspondientes reglamentos sobre procedimiento sancionador, desarrollados tanto en el Real Decreto 1398/1993, de 4 de agosto, por el se aprueba el Reglamento del procedimiento para el ejercicio de la potestad sancionadora, como en el anexo II del Real Decreto 1772/1994, de 5 de agosto, por el que se adecuan determinados procedimientos administrativos en materia de transportes y carreteras a la Ley 30/1992, de 26 de noviembre.

@@ -1829,6 +1829,18 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-4",
+      "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-5936",
+      "title1",
+      "art-5",
+      "Artículo 5. Banda de frecuencias de 1.800 MHz"
     ]
   ],
   "ume": [
@@ -1861,6 +1873,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-12869",
+      "title1",
+      "articulo-unico-aprobacion-del-protocolo-de-intervencion-de-l",
+      "Artículo único. Aprobación del Protocolo de Intervenció"
     ]
   ],
   "umbria": [

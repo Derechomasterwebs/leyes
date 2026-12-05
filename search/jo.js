@@ -3641,6 +3641,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title6",
       "art-63",
       "Artículo 63. Rendimientos del trabajo."
+    ],
+    [
+      "BOE-A-2011-11641",
+      "title1",
+      "art-1",
+      "Artículo 1. Inembargabilidad de ingresos mínimos famili"
     ]
   ],
   "jornal": [

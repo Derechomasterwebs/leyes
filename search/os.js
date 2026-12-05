@@ -4143,6 +4143,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Unificación de Colegios y Consejos Autonómi"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación de aspirantes para adquirir la c"
     ]
   ],
   "ostentada": [
@@ -6209,6 +6215,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-17",
       "Artículo 17. Sujetos obligados al pago."
+    ],
+    [
+      "BOE-A-2011-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Comisión de evaluación."
+    ],
+    [
+      "BOE-A-2011-8910",
+      "title1",
+      "art-6",
+      "Artículo 6. Imposibilidad de continuar en el ejercicio "
+    ],
+    [
+      "BOE-A-2011-5836",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización básica."
     ]
   ],
   "ostentaria": [
@@ -6907,6 +6931,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "ostentare": [
@@ -7103,6 +7133,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-6",
       "Artículo 6. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la condición de reservista volunt"
     ]
   ],
   "oscuridad": [

@@ -6821,6 +6821,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-13",
       "Artículo 13. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2011-6235",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-6236",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "garantizara": [
@@ -17309,6 +17321,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2011-12108",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el reconocimiento de ADSG."
     ]
   ],
   "garantiza": [
@@ -25957,6 +25975,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos obligatorios mínimos de venta o c"
     ]
   ],
   "gasoleos": [
@@ -26331,6 +26361,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "garajes": [
@@ -28789,6 +28825,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-23",
       "Artículo 23. Prestación de servicios en Presidencia del"
+    ],
+    [
+      "BOE-A-2011-11428",
+      "title1",
+      "art-5",
+      "Artículo 5. Recursos materiales."
     ]
   ],
   "garantista": [
@@ -30455,6 +30497,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Información al consumidor."
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos obligatorios mínimos de venta o c"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "gasoleo": [
@@ -32445,6 +32499,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8687",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, denominaciones y característi"
     ]
   ],
   "gasoducto": [

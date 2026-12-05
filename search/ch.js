@@ -3188,5 +3188,13 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "art-3",
       "Artículo 3. Reconocimiento de efectos civiles."
     ]
+  ],
+  "chicles": [
+    [
+      "BOE-A-2011-5394",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
   ]
 };

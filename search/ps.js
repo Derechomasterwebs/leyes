@@ -487,6 +487,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "psicologicos": [
@@ -1683,6 +1689,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-37",
       "Artículo 37. Requisitos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-32",
+      "Artículo 32. Situación de activado."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-42",
+      "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-53",
+      "Artículo 53. Suspensión de la incorporación de reservis"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "psicologos": [
@@ -2119,6 +2149,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title4",
+      "art-19",
+      "Articulo 19. Sustitución de penas."
     ]
   ],
   "psiquico": [
@@ -3511,6 +3547,78 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-20",
       "Artículo 20. Pérdida de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-17",
+      "Artículo 17. Destinos durante el compromiso inicial de "
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinos de los militares a los que se les"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-9",
+      "Artículo 9. Condiciones generales para el ingreso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-17",
+      "Artículo 17. Acceso a la condición de reservista volunt"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-21",
+      "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-30",
+      "Artículo 30. Historial militar."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-32",
+      "Artículo 32. Situación de activado."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-53",
+      "Artículo 53. Suspensión de la incorporación de reservis"
+    ],
+    [
+      "BOE-A-2011-4116",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
+      "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
   ],
   "psicofisicas": [
@@ -4245,6 +4353,72 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Informes de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title3",
+      "art-5",
+      "Artículo 5. Relaciones de puestos militares."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title4",
+      "art-6",
+      "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas de asignación de los destinos."
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-18",
+      "Artículo 18. Destinos de los militares a los que se les"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-21",
+      "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2011-6097",
+      "title5",
+      "art-25",
+      "Artículo 25. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-15",
+      "Artículo 15. Protección de la maternidad durante la for"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-21",
+      "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title3",
+      "art-39",
+      "Artículo 39. Incorporación para prestar servicio en uni"
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title4",
+      "art-48",
+      "Artículo 48. Activación e incorporación de reservistas "
     ]
   ],
   "psiquiatrico": [
@@ -4629,6 +4803,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-138",
       "Artículo 138. Grados del perjuicio personal por pérdida"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title3",
+      "art-13",
+      "Artículo 13. Lugar, horario y modo de cumplimiento."
     ]
   ],
   "psicoactivas": [
@@ -4971,6 +5151,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-42",
       "Artículo 42. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-2011-5296",
+      "title5",
+      "art-56",
+      "Artículo 56. Formación y asignación de destinos."
     ]
   ],
   "psicopedagogia": [
@@ -5042,6 +5228,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
     ],
     [
       "BOE-A-2011-19239",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-10679",
       "title1",
       "art-5",
       "Artículo 5. Formadores."
@@ -5349,6 +5541,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-10679",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "psicofarmacos": [
@@ -5517,6 +5715,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-30",
       "Artículo 30. Asistencia psicológica y psiquiátrica inme"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title5",
+      "art-21",
+      "Articulo 21. Competencia de la Administración Penitenci"
+    ],
+    [
+      "BOE-A-2011-10598",
+      "title5",
+      "art-22",
+      "Artículo 22. Cumplimiento en establecimiento o unidad p"
     ]
   ],
   "psiquiatria": [

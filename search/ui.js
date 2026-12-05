@@ -179,6 +179,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la incorporación de los "
+    ],
+    [
+      "BOE-A-2011-8228",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "uif": [

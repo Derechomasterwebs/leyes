@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (bv).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["bv"] = {
+  "bvd": [
+    [
+      "BOE-A-2011-3174",
+      "title1",
+      "articulo-unico-baremo-de-valoracion-de-los-grados-y-niveles-",
+      "Artículo único. Baremo de valoración de los grados y ni"
+    ]
+  ]
+};

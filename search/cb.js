@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title5",
       "art-41",
       "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos obligatorios mínimos de venta o c"
     ]
   ],
   "cbrl": [
@@ -77,6 +83,12 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title5",
       "art-41",
       "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2011-5937",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos obligatorios mínimos de venta o c"
     ]
   ]
 };
